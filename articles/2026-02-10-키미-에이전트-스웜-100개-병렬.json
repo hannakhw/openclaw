@@ -1,0 +1,6 @@
+{
+    "related_keywords": ["Kimi K2.5", "Moonshot AI", "Agent Swarm", "PARL", "Mixture-of-Experts", "GPT-5.2", "Claude 4.5", "open source", "multi-agent", "1 trillion parameters"],
+    "tags": ["키미", "문샷AI", "에이전트스웜", "오픈소스AI", "멀티에이전트", "MoE"],
+    "category": "인공지능",
+    "요약": "중국 문샷AI가 키미 K2.5의 에이전트 스웜 기술을 공개했다. 최대 100개 서브에이전트가 1,500개 도구 호출을 동시 실행하며, 순차 실행 대비 4.5배 빠르다. 1조 파라미터 오픈소스 모델로 HLE, BrowseComp 벤치마크에서 GPT-5.2를 능가하며, 비용은 클로드 대비 10분의 1 수준이다."
+}

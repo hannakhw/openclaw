@@ -1,0 +1,76 @@
+{
+  "topic": "Apple iPhone Flip - 클램셀 폴더블 후속 모델 탐색",
+  "research_date": "2026-02-03",
+  "sources": [
+    {
+      "title": "Bloomberg - Mark Gurman Report",
+      "url": "https://www.macrumors.com/2026/02/01/apple-is-exploring-an-iphone-flip/",
+      "credibility": "high",
+      "key_facts": [
+        "Apple이 클램셀 스타일 폴더블 아이폰 탐색 중",
+        "iPhone Flip은 시장 출시가 보장되지 않음",
+        "iPhone Fold의 성공 여부에 따라 결정"
+      ]
+    },
+    {
+      "title": "9to5Mac - Clamshell iPhone Report",
+      "url": "https://9to5mac.com/2026/02/01/apple-considering-clamshell-style-foldable-iphone-flip/",
+      "credibility": "high",
+      "key_facts": [
+        "iPhone Flip은 2027년 또는 2028년 출시 가능",
+        "삼성 Galaxy Z Flip, 모토로라 Razr와 경쟁 예상"
+      ]
+    },
+    {
+      "title": "AppleInsider - Foldable iPhone Analysis",
+      "url": "https://appleinsider.com/articles/26/02/01/clamshell-iphone-could-be-apples-second-foldable",
+      "credibility": "high",
+      "key_facts": [
+        "클램셀 디자인은 휴대성과 주머니 편의성 강조",
+        "iPhone 12 mini 시대의 작은 폰을 원하는 사용자 타겟"
+      ]
+    },
+    {
+      "title": "TrendForce - Industry Analysis",
+      "url": "https://www.trendforce.com/news/2026/02/02/news-apple-reportedly-plans-clamshell-style-iphone-after-first-foldable-taking-aim-at-galaxy-z-flip/",
+      "credibility": "high",
+      "key_facts": [
+        "Galaxy Z Flip 시리즈 직접 겨냥",
+        "제조 비용이 iPhone Fold보다 낮을 것으로 예상"
+      ]
+    }
+  ],
+  "iphone_fold_specs": {
+    "release_date": "2026년 9월 예정",
+    "inner_display": "7.7-7.8인치",
+    "outer_display": "5.3-5.5인치",
+    "chip": "A20 Pro (TSMC 2nm)",
+    "battery": "5,500mAh 이상",
+    "price_estimate": "$2,000-$2,500 (약 290만~362만원)",
+    "authentication": "Touch ID (전원 버튼 내장)"
+  },
+  "iphone_flip_info": {
+    "status": "탐색/개발 초기 단계",
+    "release_estimate": "2027-2028년 (iPhone Fold 성공 시)",
+    "form_factor": "클램셀(조개껍데기) 스타일",
+    "target_competitors": ["Samsung Galaxy Z Flip", "Motorola Razr"],
+    "market_guarantee": false
+  },
+  "key_quotes": [
+    {
+      "source": "Mark Gurman (Bloomberg)",
+      "quote": "Apple is betting that its first foldable iPhone will be successful enough to generate real demand for the category"
+    },
+    {
+      "source": "Mark Gurman (Bloomberg)",
+      "quote": "A clamshell iPhone is far from guaranteed to reach the market"
+    }
+  ],
+  "handoff": {
+    "timestamp": "2026-02-03T10:30:00",
+    "from_agent": "Research Agent",
+    "to_agent": "Writing Agent",
+    "status": "success",
+    "notes": "4개 신뢰 소스에서 교차 검증 완료. Bloomberg Mark Gurman 보도 기반 핵심 팩트 확인."
+  }
+}

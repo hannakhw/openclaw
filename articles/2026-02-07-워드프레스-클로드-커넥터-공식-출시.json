@@ -1,0 +1,6 @@
+{
+    "related_keywords": ["WordPress", "Anthropic", "Claude", "MCP", "Model Context Protocol", "OAuth 2.1", "AI", "CMS", "커넥터"],
+    "tags": ["워드프레스", "클로드", "Anthropic", "MCP", "AI연동", "CMS"],
+    "category": "소프트웨어",
+    "요약": "워드프레스닷컴이 Anthropic 클로드와 연동되는 공식 커넥터를 출시했다. 워드프레스 호스팅 업체 최초로 OAuth 2.1 기반 읽기 전용 접근을 제공하며, 사용자는 클로드와 대화하며 사이트 트래픽과 콘텐츠를 분석할 수 있다."
+}

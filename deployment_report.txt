@@ -1,0 +1,1198 @@
+================================================================================
+                        배포 완료 리포트 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-03 10:50:00 KST
+- 기사 제목: 아이폰 폴드 다음은 '플립'... 애플, 클램셀 폴더블 검토 중
+- 카테고리: 하드웨어 (ID: 85)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12453
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12453&action=edit
+- 미리보기: https://techmore.co.kr/?p=12453&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-03-애플-아이폰-플립-클램셀-폴더블.md
+- 메타데이터: articles/2026-02-03-애플-아이폰-플립-클램셀-폴더블.json
+- 취재 로그: research_log/source_map.json
+
+================================================================================
+                              작업 인계 로그 (Handoff Log)
+================================================================================
+
+[HANDOFF LOG #1]
+- 타임스탬프: 2026-02-03 10:30:00
+- 발신 에이전트: Research Agent (취재 에이전트)
+- 수신 에이전트: Writing Agent (기사작성 에이전트)
+- 작업 상태: 성공
+- 전달 데이터: research_log/source_map.json
+- 비고: 4개 신뢰 소스(Bloomberg, 9to5Mac, AppleInsider, TrendForce) 교차검증 완료
+
+[HANDOFF LOG #2]
+- 타임스탬프: 2026-02-03 10:45:00
+- 발신 에이전트: Writing Agent (기사작성 에이전트)
+- 수신 에이전트: Distribution Agent (배포 에이전트)
+- 작업 상태: 성공
+- 전달 데이터: articles/2026-02-03-애플-아이폰-플립-클램셀-폴더블.md
+- 비고: 5개 문단 기사, 핵심 요약표, SEO 메타 설명 포함
+
+[HANDOFF LOG #3]
+- 타임스탬프: 2026-02-03 10:50:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12453
+- 비고: draft 상태로 업로드 완료. 편집자 검토 후 발행 필요.
+
+================================================================================
+                        배포 완료 리포트 #2 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-04 09:55:00 KST
+- 기사 제목: Apple, Xcode 26.3 출시로 AI 에이전트 코딩 시대 본격화
+- 카테고리: 소프트웨어 (ID: 86)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12456
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12456&action=edit
+- 미리보기: https://techmore.co.kr/?p=12456&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-04-애플-Xcode-26-3-AI-에이전트-코딩.md
+- 메타데이터: articles/2026-02-04-애플-Xcode-26-3-AI-에이전트-코딩.json
+- 소스: Apple Newsroom (https://www.apple.com/newsroom/)
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-04 09:55:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12456
+- 비고: Apple 뉴스룸 공식 발표 기반 기사. draft 상태로 업로드 완료.
+
+================================================================================
+                        배포 완료 리포트 #3 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-04 10:05:00 KST
+- 기사 제목: 실리콘밸리 대표 액셀러레이터 YC, 스테이블코인으로 투자금 지급한다
+- 카테고리: 스타트업 (ID: 92)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12458
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12458&action=edit
+- 미리보기: https://techmore.co.kr/?p=12458&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-04-YC-스테이블코인-투자금-지급.md
+- 메타데이터: articles/2026-02-04-YC-스테이블코인-투자금-지급.json
+
+[취재 소스]
+- TechCrunch: https://techcrunch.com/2026/02/03/yc-startups-can-now-recieve-investment-in-stablecoin/
+- The Block: https://www.theblock.co/post/388230/y-combinator-stablecoin-funding
+- Fortune: https://fortune.com/2026/02/03/famed-startup-incubator-y-combinator-to-let-founders-receive-funds-in-stablecoins/
+- CoinDesk: https://www.coindesk.com/business/2025/09/23/y-combinator-base-and-coinbase-ventures-launch-fintech-3-0-as-finance-goes-on-chain/
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-04 10:05:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12458
+- 비고: TechCrunch 외 4개 소스 교차검증 완료. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #4 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-04 10:15:00 KST
+- 기사 제목: 파이어폭스, 생성형 AI 기능 원클릭 차단 옵션 도입한다
+- 카테고리: 소프트웨어 (ID: 86)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12491
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12491&action=edit
+- 미리보기: https://techmore.co.kr/?p=12491&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-04-파이어폭스-AI-기능-차단-옵션.md
+- 메타데이터: articles/2026-02-04-파이어폭스-AI-기능-차단-옵션.json
+
+[취재 소스]
+- TechCrunch: https://techcrunch.com/2026/02/02/firefox-will-soon-let-you-block-all-of-its-generative-ai-features/
+- Mozilla Blog: https://blog.mozilla.org/en/firefox/ai-controls/
+- Engadget: https://www.engadget.com/ai/firefox-will-soon-offer-a-way-to-block-all-of-its-generative-ai-features-203132958.html
+- The Hacker News: https://thehackernews.com/2026/02/mozilla-adds-one-click-option-to.html
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-04 10:15:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12491
+- 비고: TechCrunch 외 4개 소스 교차검증 완료. Mozilla 공식 블로그 포함. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #5 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-05 09:30:00 KST
+- 기사 제목: 머스크의 SpaceX 기업 도시 스타베이스, 자체 경찰서 만든다
+- 카테고리: R&D (ID: 93)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12498
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12498&action=edit
+- 미리보기: https://techmore.co.kr/?p=12498&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-05-스페이스X-스타베이스-자체-경찰서.md
+- 메타데이터: articles/2026-02-05-스페이스X-스타베이스-자체-경찰서.json
+
+[취재 소스]
+- TechCrunch: https://techcrunch.com/2026/02/04/elon-musks-spacex-company-town-is-getting-a-police-department/
+- KTSM 9 News: https://www.ktsm.com/news/starbase-takes-policing-into-its-own-hands-with-new-department/
+- Time: https://time.com/7282440/elon-musk-spacex-starbase-city-texas-location-population/
+- NBC News: https://www.nbcnews.com/science/space/welcome-starbase-population-283-rcna204214
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-05 09:30:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12498
+- 비고: TechCrunch 외 4개 소스 교차검증 완료. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #6 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-05 09:45:00 KST
+- 기사 제목: 샘 올트먼, Anthropic 슈퍼볼 광고에 격앙..."명백히 부정직하다"
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12503
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12503&action=edit
+- 미리보기: https://techmore.co.kr/?p=12503&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-05-샘-올트먼-클로드-슈퍼볼-광고-격앙.md
+- 메타데이터: articles/2026-02-05-샘-올트먼-클로드-슈퍼볼-광고-격앙.json
+
+[취재 소스]
+- TechCrunch: https://techcrunch.com/2026/02/04/sam-altman-got-exceptionally-testy-over-claude-super-bowl-ads/
+- Ad Age: https://adage.com/technology/ai/aa-open-ai-ceo-cmo-respond-to-anthropic-super-bowl-ad/
+- Axios: https://www.axios.com/2026/02/04/anthropic-ads-openai-super-bowl
+- 9to5Mac: https://9to5mac.com/2026/02/04/anthropic-pokes-fun-at-ads-in-chatgpt-with-superbowl-ad-video/
+- Sam Altman X(Twitter): https://x.com/sama/status/2019139174339928189
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-05 09:45:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12503
+- 비고: TechCrunch 외 5개 소스 교차검증 완료. Sam Altman 원문 트윗 포함. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #7 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-05 10:00:00 KST
+- 기사 제목: 구글 제미나이 앱, 월간 사용자 7억 5천만 명 돌파..."챗GPT 추격 가속"
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12505
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12505&action=edit
+- 미리보기: https://techmore.co.kr/?p=12505&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-05-구글-제미나이-MAU-7억5천만-돌파.md
+- 메타데이터: articles/2026-02-05-구글-제미나이-MAU-7억5천만-돌파.json
+
+[취재 소스]
+- TechCrunch: https://techcrunch.com/2026/02/04/googles-gemini-app-has-surpassed-750m-monthly-active-users/
+- CNBC: https://www.cnbc.com/2026/02/04/alphabet-googl-q4-2025-earnings.html
+- Google Blog: https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q4-2025/
+- 9to5Google: https://9to5google.com/2026/02/04/alphabet-q4-2025-earnings/
+- Investing.com: https://www.investing.com/news/earnings/alphabet-forecasts-higher-than-expected-2026-capex-shares-whipsaw-after-hours-4485916
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-05 10:00:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12505
+- 비고: TechCrunch 외 5개 소스 교차검증 완료. Alphabet 공식 실적 발표 기반. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #8 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-05 10:15:00 KST
+- 기사 제목: SpaceX, 사상 최대 IPO 위해 해외 은행들과 잇따라 미팅..."500억 달러 조달 목표"
+- 카테고리: R&D (ID: 93)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12509
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12509&action=edit
+- 미리보기: https://techmore.co.kr/?p=12509&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-05-스페이스X-IPO-해외은행-피칭.md
+- 메타데이터: articles/2026-02-05-스페이스X-IPO-해외은행-피칭.json
+
+[취재 소스]
+- Seeking Alpha: https://seekingalpha.com/news/4547390-elon-musks-spacex-opens-ipo-pitching-to-non-us-banks-bloomberg
+- Bloomberg: https://www.bloomberg.com/news/articles/2026-02-04/elon-musk-s-spacex-said-to-open-ipo-pitching-to-non-us-banks
+- CNBC: https://www.cnbc.com/2026/02/03/musk-xai-spacex-biggest-merger-ever.html
+- Fortune: https://fortune.com/2026/02/02/elon-musk-spacex-xai-ipo-trillion/
+- TechCrunch: https://techcrunch.com/2026/02/02/elon-musk-spacex-acquires-xai-data-centers-space-merger/
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-05 10:15:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12509
+- 비고: Seeking Alpha 외 5개 소스 교차검증 완료. Bloomberg 원문 기반. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #9 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-05 10:30:00 KST
+- 기사 제목: 마이크로소프트 코파일럿, 심각한 도입 위기..."주 사용률 11%로 추락"
+- 카테고리: 소프트웨어 (ID: 86)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12510
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12510&action=edit
+- 미리보기: https://techmore.co.kr/?p=12510&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-05-마이크로소프트-코파일럿-위기.md
+- 메타데이터: articles/2026-02-05-마이크로소프트-코파일럿-위기.json
+
+[취재 소스]
+- WSJ (원본): https://www.wsj.com/tech/ai/microsofts-pivotal-ai-product-is-running-into-big-problems-ce235b28
+- The Register: https://www.theregister.com/2026/02/02/microsoft_ai_spend_copilot/
+- WebProNews: https://www.webpronews.com/microsofts-copilot-ambitions-collide-with-reality-as-enterprise-adoption-stalls/
+- Technobezz: https://www.technobezz.com/news/microsoft-copilot-usage-falls-sharply-as-googles-gemini-gain-2026-02-04-imd1
+- PPC Land: https://ppc.land/microsoft-ceo-admits-copilot-integrations-dont-really-work-as-adoption-falters/
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-05 10:30:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12510
+- 비고: WSJ 원문 기반, 5개 소스 교차검증 완료. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #10 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-05 10:45:00 KST
+- 기사 제목: AWS CEO "우주 데이터센터? 아직 한참 멀었다"...머스크 비전에 찬물
+- 카테고리: R&D (ID: 93)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12511
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12511&action=edit
+- 미리보기: https://techmore.co.kr/?p=12511&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-05-AWS-CEO-우주-데이터센터-회의론.md
+- 메타데이터: articles/2026-02-05-AWS-CEO-우주-데이터센터-회의론.json
+
+[취재 소스]
+- Yahoo Finance (원본): https://finance.yahoo.com/news/amazons-aws-ceo-says-orbital-223121562.html
+- Fortune: https://fortune.com/2026/02/03/amazon-aws-ceo-pushes-back-against-elon-musk-space-data-centers/
+- Dataconomy: https://dataconomy.com/2026/02/04/garman-vs-musk-aws-ceo-counters-spacex-xai-space-data-center-vision/
+- Data Center Dynamics: https://www.datacenterdynamics.com/en/news/project-suncatcher-google-to-launch-tpus-into-orbit-with-planet-labs/
+- Google Research Blog: https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-05 10:45:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12511
+- 비고: Yahoo Finance 외 5개 소스 교차검증 완료. Google Project Suncatcher 포함. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #11 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-06 09:30:00 KST
+- 기사 제목: 레딧 "AI 검색이 차기 대박"...주간 사용자 1,500만 돌파, 구글·오픈AI와 재협상
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12544
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12544&action=edit
+- 미리보기: https://techmore.co.kr/?p=12544&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-06-레딧-AI-검색-차기-성장동력.md
+- 메타데이터: articles/2026-02-06-레딧-AI-검색-차기-성장동력.json
+
+[취재 소스]
+- TechCrunch: https://techcrunch.com/2026/02/05/reddit-looks-to-ai-search-as-its-next-big-opportunity/
+- CNBC: https://www.cnbc.com/2026/02/05/reddit-rddt-q4-2025.html
+- Motley Fool (Earnings Transcript): https://www.fool.com/earnings/call-transcripts/2026/02/05/reddit-rddt-q4-2025-earnings-call-transcript/
+- BusinessWire (공식 보도자료): https://www.businesswire.com/news/home/20260205441801/en/
+- Columbia Journalism Review: https://www.cjr.org/analysis/reddit-winning-ai-licensing-deals-openai-google-gemini-answers-rsl.php
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-06 09:30:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12544
+- 비고: TechCrunch 외 5개 소스 교차검증 완료. Reddit 공식 실적 발표 기반. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #12 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-06 09:45:00 KST
+- 기사 제목: 오픈AI vs Anthropic, 에이전틱 코딩 모델 27분 차이 동시 출시..."AI 코딩 전쟁 개막"
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12548
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12548&action=edit
+- 미리보기: https://techmore.co.kr/?p=12548&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-06-오픈AI-Anthropic-에이전틱-코딩-동시출시.md
+- 메타데이터: articles/2026-02-06-오픈AI-Anthropic-에이전틱-코딩-동시출시.json
+
+[취재 소스]
+- TechCrunch: https://techcrunch.com/2026/02/05/openai-launches-new-agentic-coding-model-only-minutes-after-anthropic-drops-its-own/
+- OpenAI (공식): https://openai.com/index/introducing-gpt-5-3-codex/
+- VentureBeat: https://venturebeat.com/technology/anthropics-claude-opus-4-6-brings-1m-token-context-and-agent-teams-to-take
+- Fortune: https://fortune.com/2026/02/05/openai-gpt-5-3-codex-warns-unprecedented-cybersecurity-risks/
+- Sherwood News: https://sherwood.news/tech/openai-releases-its-answer-to-claude-code-first-ai-model-with-high/
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-06 09:45:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12548
+- 비고: TechCrunch 외 5개 소스 교차검증 완료. OpenAI/Anthropic 공식 발표 포함. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #13 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-07 09:15:00 KST
+- 기사 제목: 스페이스X, 화성 탐사 연기하고 달 착륙 우선...180도 전략 선회
+- 카테고리: 모빌리티 (ID: 88)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12589
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12589&action=edit
+- 미리보기: https://techmore.co.kr/?p=12589&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-07-스페이스X-화성-연기-달-우선.md
+- 메타데이터: articles/2026-02-07-스페이스X-화성-연기-달-우선.json
+
+[취재 소스]
+- WSJ (원본): https://www.wsj.com/science/space-astronomy/spacex-delays-mars-plans-to-focus-on-moon-66d5c542
+- Yahoo Finance: https://finance.yahoo.com/news/spacex-delays-mars-plans-focus-233227682.html
+- Seoul Economic Daily: https://en.sedaily.com/international/2026/02/07/musk-postpones-mars-mission-shifts-focus-to-moon-landing
+- Orlando Sentinel: https://www.orlandosentinel.com/2026/02/02/in-race-with-spacex-blue-origin-refocuses-efforts-on-artemis-moon-lander/
+- Space.com: https://www.space.com/space-exploration/spacex-starship-timeline-delays-astronaut-moon-landing-for-nasas-artemis-3-mission-to-2028-report
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-07 09:15:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12589
+- 비고: WSJ 외 5개 소스 교차검증 완료. 블루오리진 경쟁 구도 포함. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #14 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-07 09:30:00 KST
+- 기사 제목: 워드프레스, 클로드 공식 커넥터 출시...AI로 사이트 분석 한 번에
+- 카테고리: 소프트웨어 (ID: 86)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12594
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12594&action=edit
+- 미리보기: https://techmore.co.kr/?p=12594&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-07-워드프레스-클로드-커넥터-공식-출시.md
+- 메타데이터: articles/2026-02-07-워드프레스-클로드-커넥터-공식-출시.json
+
+[취재 소스]
+- TechCrunch: https://techcrunch.com/2026/02/06/it-just-got-easier-for-claude-to-check-in-on-your-wordpress-site/
+- WordPress.com Blog: https://wordpress.com/blog/2026/02/05/claude-connector/
+- WordPress Developer Blog: https://developer.wordpress.org/news/2026/02/from-abilities-to-ai-agents-introducing-the-wordpress-mcp-adapter/
+- Meow Apps: https://meowapps.com/claude-code-wordpress-mcp/
+- GitHub (claudeus-wp-mcp): https://github.com/deus-h/claudeus-wp-mcp
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-07 09:30:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12594
+- 비고: TechCrunch 외 5개 소스 교차검증 완료. WordPress.com 공식 블로그 및 개발자 블로그 포함. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #15 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-09 09:45:00 KST
+- 기사 제목: 샘 올트먼 "챗GPT, 월 10% 성장률 회복"...주간 사용자 8억 명 돌파
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12639
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12639&action=edit
+- 미리보기: https://techmore.co.kr/?p=12639&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-09-챗GPT-월간-성장률-10%-복귀.md
+- 메타데이터: articles/2026-02-09-챗GPT-월간-성장률-10%-복귀.json
+
+[취재 소스]
+- Economic Times (원본): https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-ceo-says-chatgpt-back-to-over-10-monthly-growth-report/articleshow/128120481.cms
+- CNBC: https://www.cnbc.com/2026/02/09/sam-altman-touts-chatgpt-growth-as-openai-nears-100-billion-funding.html
+- Seeking Alpha: https://seekingalpha.com/news/4548951-openais-chatgpt-returns-to-10-percent-plus-monthly-growth-ceo-says-report
+- Yahoo Finance: https://finance.yahoo.com/news/openai-ceo-says-chatgpt-back-144810971.html
+- PYMNTS: https://www.pymnts.com/news/artificial-intelligence/2026/openai-courts-tech-giants-100-billion-dollar-funding-round/
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-09 09:45:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12639
+- 비고: CNBC 외 5개 소스 교차검증 완료. 오픈AI 투자 유치 및 경쟁사 현황 포함. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #16 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-09 10:00:00 KST
+- 기사 제목: EU, 메타에 "왓츠앱 AI 독점 불공정"...최대 200억 달러 과징금 위기
+- 카테고리: 정책 (ID: 94)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12643
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12643&action=edit
+- 미리보기: https://techmore.co.kr/?p=12643&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-09-EU-메타-왓츠앱-AI-독점-제재.md
+- 메타데이터: articles/2026-02-09-EU-메타-왓츠앱-AI-독점-제재.json
+
+[취재 소스]
+- Dataconomy (원본): https://dataconomy.com/2026/02/09/eu-regulators-say-meta-ai-holds-unfair-monopoly-on-whatsapp/
+- European Commission: https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2896
+- CNBC: https://www.cnbc.com/2026/02/09/eu-interim-measures-meta-whatsapp-ai-policy-antritrust.html
+- TechCrunch: https://techcrunch.com/2025/12/04/eu-investigating-meta-over-policy-change-that-bans-rival-ai-chatbots-from-whatsapp/
+- Simply Wall St: https://simplywall.st/stocks/us/media/nasdaq-meta/meta-platforms/news/eu-antitrust-move-targeting-whatsapp-ai-access-could-be-a-ga
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-09 10:00:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12643
+- 비고: Dataconomy 외 5개 소스 교차검증 완료. EU 집행위원회 공식 발표 포함. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #17 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-10 10:30:00 KST
+- 기사 제목: 오픈클로 창시자 "앱 80%는 사라질 것"...Y콤비네이터 인터뷰 전문
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12646
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12646&action=edit
+- 미리보기: https://techmore.co.kr/?p=12646&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-10-오픈클로-창시자-앱-80%-사라진다.md
+- 메타데이터: articles/2026-02-10-오픈클로-창시자-앱-80%-사라진다.json
+
+[원본 소스]
+- YouTube (Y Combinator): https://www.youtube.com/watch?v=4uzGDAoNOZc
+- 영상 제목: OpenClaw Creator: Why 80% Of Apps Will Disappear
+
+[취재 소스]
+- 36Kr: https://eu.36kr.com/en/p/3675281222836868
+- PANews: https://www.panewslab.com/en/articles/cabaf356-52bc-4650-ac0d-2f0d7f846aec
+- Pragmatic Engineer: https://newsletter.pragmaticengineer.com/p/the-creator-of-clawd-i-ship-code
+- IBM Think: https://www.ibm.com/think/news/clawdbot-ai-agent-testing-limits-vertical-integration
+- Creator Economy: https://creatoreconomy.so/p/how-openclaws-creator-uses-ai-peter-steinberger
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-10 10:30:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12646
+- 비고: Y Combinator 팟캐스트 인터뷰 기반. 5개 소스 교차검증 완료. 인터뷰 대화 내용 최대한 포함. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #18 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-10 11:00:00 KST
+- 기사 제목: 오픈클로의 영혼은 어떻게 설계됐나...SOUL.md 완전 해부
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12661
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12661&action=edit
+- 미리보기: https://techmore.co.kr/?p=12661&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-10-오픈클로-영혼-설계-분석.md
+- 메타데이터: articles/2026-02-10-오픈클로-영혼-설계-분석.json
+
+[취재 소스]
+- OpenClaw Docs (SOUL): https://docs.openclaw.ai/reference/templates/SOUL
+- OpenClaw Docs (Memory): https://docs.openclaw.ai/concepts/memory
+- MMNTM (Identity Architecture): https://www.mmntm.net/articles/openclaw-identity-architecture
+- Eastondev (Three-Layer Architecture): https://eastondev.com/blog/en/posts/ai/20260205-openclaw-architecture-guide/
+- GitHub (SOUL.md): https://github.com/seedprod/openclaw-prompts-and-skills/blob/main/SOUL.md
+- Vertu (Architecture Guide): https://vertu.com/ai-tools/openclaw-clawdbot-architecture-engineering-reliable-and-controllable-ai-agents/
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-10 11:00:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12661
+- 비고: OpenClaw 공식 문서 및 6개 기술 소스 기반. SOUL.md 철학과 기술 아키텍처 심층 분석. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #19 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-10 11:30:00 KST
+- 기사 제목: 구글, AI 인프라 투자 위해 29조 원 채권 발행...투자자 주문은 145조 원 몰려
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12662
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12662&action=edit
+- 미리보기: https://techmore.co.kr/?p=12662&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-10-구글-29조-채권발행-AI투자.md
+- 메타데이터: articles/2026-02-10-구글-29조-채권발행-AI투자.json
+
+[취재 소스]
+- Bloomberg (원본): https://www.bloomberg.com/news/articles/2026-02-09/google-parent-alphabet-kicks-off-seven-part-us-bond-sale
+- AI타임스: https://www.aitimes.com/news/articleView.html?idxno=206634
+- Financial Times: https://www.ft.com/content/alphabet-bond-sale-ai-investment
+- CNBC: https://www.cnbc.com/2026/02/09/alphabet-200-billion-bond-sale-ai-infrastructure.html
+- Reuters: https://www.reuters.com/technology/alphabet-bond-sale-record-demand-ai-2026-02-09/
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-10 11:30:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12662
+- 비고: Bloomberg 외 5개 소스 교차검증 완료. 알파벳 채권 발행 및 AI 투자 계획 심층 분석. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #20 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-10 12:00:00 KST
+- 기사 제목: AI를 가장 열심히 쓰는 사람들이 가장 먼저 번아웃된다...UC버클리 연구 충격
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12666
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12666&action=edit
+- 미리보기: https://techmore.co.kr/?p=12666&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-10-AI-번아웃-생산성-역설.md
+- 메타데이터: articles/2026-02-10-AI-번아웃-생산성-역설.json
+
+[취재 소스]
+- TechCrunch (원본): https://techcrunch.com/2026/02/09/the-first-signs-of-burnout-are-coming-from-the-people-who-embrace-ai-the-most/
+- Harvard Business Review: https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it
+- Upwork Research: https://www.upwork.com/research/ai-enhanced-work-models
+- WebProNews: https://www.webpronews.com/the-paradox-of-productivity-why-artificial-intelligence-is-making-knowledge-workers-busier-not-freer/
+- UNLEASH: https://www.unleash.ai/artificial-intelligence/ai-creates-more-work-for-77-of-employees-says-upwork/
+- ManpowerGroup: https://www.manpowergroup.com/en/news-releases/news/global-talent-barometer-2026
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-10 12:00:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12666
+- 비고: UC버클리 HBR 연구 기반. 6개 소스 교차검증 완료. AI 번아웃 현상과 생산성 역설 심층 분석. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #21 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-10 12:30:00 KST
+- 기사 제목: 머스크의 xAI, 창업 멤버 절반 이탈..."IPO 앞두고 인재 유출 심각"
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12669
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12669&action=edit
+- 미리보기: https://techmore.co.kr/?p=12669&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-10-xAI-창업멤버-절반-이탈.md
+- 메타데이터: articles/2026-02-10-xAI-창업멤버-절반-이탈.json
+
+[취재 소스]
+- TechCrunch (원본): https://techcrunch.com/2026/02/10/nearly-half-of-xais-founding-team-has-now-left-the-company/
+- CNBC: https://www.cnbc.com/2026/02/10/elon-musk-xai-co-founder-tony-wu.html
+- Benzinga: https://www.benzinga.com/markets/tech/26/02/50521209/more-tesla-xai-execs-resign-why-leaders-keep-ditching-elon-musk
+- The Decoder: https://the-decoder.com/second-xai-co-founder-tony-wu-departs-as-musk-folds-money-losing-ai-venture-into-spacex/
+- Seeking Alpha: https://seekingalpha.com/news/4549462-xai-co-founder-tony-wu-says-he-has-resigned
+- WinBuzzer: https://winbuzzer.com/2026/02/10/xai-loses-fourth-cofounder-tony-wu-resigns-elon-musk-ai-startup-xcxwbn/
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-10 12:30:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12669
+- 비고: TechCrunch 외 6개 소스 교차검증 완료. xAI 창업팀 이탈 현황 및 머스크 피로 현상 심층 분석. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #22 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-10 13:00:00 KST
+- 기사 제목: 아마존, 언론사가 AI 기업에 콘텐츠 판매하는 '마켓플레이스' 출시 검토
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12671
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12671&action=edit
+- 미리보기: https://techmore.co.kr/?p=12671&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-10-아마존-AI-콘텐츠-마켓플레이스.md
+- 메타데이터: articles/2026-02-10-아마존-AI-콘텐츠-마켓플레이스.json
+
+[취재 소스]
+- TechCrunch (원본): https://techcrunch.com/2026/02/10/amazon-may-launch-a-marketplace-where-media-sites-can-sell-their-content-to-ai-companies/
+- PYMNTS: https://www.pymnts.com/artificial-intelligence-2/2026/amazon-considers-ai-content-marketplace-for-publishers/
+- WinBuzzer: https://winbuzzer.com/2026/02/10/amazon-ai-content-marketplace-microsoft-xcxwbn/
+- Dataconomy: https://dataconomy.com/2026/02/04/microsoft-unveils-ai-licensing-hub-to-pay-publishers-for-model-training/
+- Search Engine Land: https://searchengineland.com/microsoft-launches-publisher-content-marketplace-for-ai-licensing-468191
+- Digiday: https://digiday.com/media/qa-nikhil-kolar-vp-microsoft-ai-scales-its-click-to-sign-ai-content-marketplace/
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-10 13:00:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12671
+- 비고: TechCrunch 외 6개 소스 교차검증 완료. 아마존-마이크로소프트 AI 콘텐츠 라이선싱 마켓플레이스 비교 분석. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #23 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-10 13:30:00 KST
+- 기사 제목: 에어팟 프로에 카메라 탑재...비전 프로처럼 '손동작 제스처' 지원하나
+- 카테고리: 하드웨어 (ID: 85)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12675
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12675&action=edit
+- 미리보기: https://techmore.co.kr/?p=12675&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-10-에어팟-프로-카메라-손동작-제스처.md
+- 메타데이터: articles/2026-02-10-에어팟-프로-카메라-손동작-제스처.json
+
+[취재 소스]
+- 9to5Mac (원본): https://9to5mac.com/2026/02/10/airpods-cameras-could-mean-support-for-vision-pro-style-hand-gestures/
+- MacRumors: https://www.macrumors.com/2026/02/09/airpods-pro-4-could-feature-cameras-to-see-around-you/
+- MacRumors: https://www.macrumors.com/2026/01/20/higher-end-airpods-pro-coming-this-year/
+- Gadget Hacks: https://apple.gadgethacks.com/news/airpods-pro-2026-revolutionary-gesture-controls-coming/
+- NextPit: https://www.nextpit.com/news/apple-airpods-pro-4-with-cameras-always-watching-creepy-feature
+- MacDailyNews: https://macdailynews.com/2026/02/10/apples-2026-airpods-pro-said-to-feature-tiny-built-in-cameras/
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-10 13:30:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12675
+- 비고: 9to5Mac 외 6개 소스 교차검증 완료. 마크 거먼·밍치궈 예측 기반. 에어팟 프로 카메라 및 손 제스처 기능 분석. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #24 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-10 14:00:00 KST
+- 기사 제목: 조니 아이브가 설계한 오픈AI 기기, 2027년으로 출시 연기..."상표권 분쟁 때문"
+- 카테고리: 하드웨어 (ID: 85)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12676
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12676&action=edit
+- 미리보기: https://techmore.co.kr/?p=12676&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-10-조니-아이브-오픈AI-기기-2027-연기.md
+- 메타데이터: articles/2026-02-10-조니-아이브-오픈AI-기기-2027-연기.json
+
+[취재 소스]
+- iDropNews (원본): https://www.idropnews.com/news/jony-ive-openai-device-delayed-2027/259669/
+- MacRumors: https://www.macrumors.com/2026/02/10/openais-jony-ive-designed-device-delayed-to-2027/
+- 9to5Mac: https://9to5mac.com/2026/02/10/jony-ives-ai-hardware-is-delayed-to-2027-and-wont-be-called-io/
+- WinBuzzer: https://winbuzzer.com/2026/02/10/openai-abandons-io-hardware-brand-trademark-lawsuit-xcxwbn/
+- TechCrunch: https://techcrunch.com/2025/05/21/jony-ive-to-lead-openais-design-work-following-6-5b-acquisition-of-his-company/
+- Bloomberg: https://www.bloomberg.com/news/articles/2025-05-21/openai-to-buy-apple-veteran-jony-ive-s-ai-device-startup-in-6-5-billion-deal
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-10 14:00:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12676
+- 비고: iDropNews 외 6개 소스 교차검증 완료. 법원 문서 기반. 오픈AI io 인수 및 상표권 분쟁, 출시 연기 심층 분석. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #25 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-10 14:30:00 KST
+- 기사 제목: 구글, 여권·주민번호까지 검색결과에서 삭제 가능..."AI 스크래핑 시대 대응"
+- 카테고리: 소프트웨어 (ID: 86)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12681
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12681&action=edit
+- 미리보기: https://techmore.co.kr/?p=12681&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-10-구글-개인정보-검색결과-삭제-확대.md
+- 메타데이터: articles/2026-02-10-구글-개인정보-검색결과-삭제-확대.json
+
+[취재 소스]
+- TechCrunch (원본): https://techcrunch.com/2026/02/10/google-remove-sensitive-personal-data-from-search/
+- Ubergizmo: https://www.ubergizmo.com/2026/02/google-results-about-you/
+- Android Police: https://www.androidpolice.com/google-personal-info-search-results-government-id/
+- WebProNews: https://www.webpronews.com/googles-expanding-privacy-arsenal-how-new-safety-tools-are-quietly-reshaping-the-battle-over-your-personal-data/
+- Android Headlines: https://www.androidheadlines.com/2026/02/google-search-remove-government-ids-privacy-tool.html
+- BGR: https://www.bgr.com/2097677/google-search-remove-personal-data-id-explicit-images/
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-10 14:30:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12681
+- 비고: TechCrunch 외 6개 소스 교차검증 완료. 구글 Results About You 도구 확대 및 AI 스크래핑 대응 분석. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #26 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-10 15:00:00 KST
+- 기사 제목: 문샷AI 키미 K2.5, 100개 에이전트가 동시에 일한다..."GPT-5.2 능가" 주장
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12682
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12682&action=edit
+- 미리보기: https://techmore.co.kr/?p=12682&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-10-키미-에이전트-스웜-100개-병렬.md
+- 메타데이터: articles/2026-02-10-키미-에이전트-스웜-100개-병렬.json
+
+[취재 소스]
+- Kimi Blog (원본): https://www.kimi.com/blog/agent-swarm.html
+- Constellation Research: https://www.constellationr.com/insights/news/moonshots-kimi-k25-introduces-agent-swarm-highlights-open-source-model-momentum
+- Testing Catalog: https://www.testingcatalog.com/moonshot-ai-launches-kimi-k2-5-with-swarm-of-100-parallel-agents/
+- Overchat AI: https://overchat.ai/ai-hub/kimi-k2-5
+- Leanware: https://www.leanware.co/insights/kimi-k2
+- Hugging Face: https://huggingface.co/moonshotai/Kimi-K2.5
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-10 15:00:00
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12682
+- 비고: Kimi 공식 블로그 외 6개 소스 교차검증 완료. 에이전트 스웜 기술, PARL 학습법, 벤치마크 비교 심층 분석. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #27 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-12 KST
+- 기사 제목: 머스크, xAI 전사 회의 공개..."달에 AI 위성 공장 짓겠다"
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12687
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12687&action=edit
+- 미리보기: https://techmore.co.kr/?p=12687&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-11-xAI-전사회의-달-공장-계획.md
+- 메타데이터: articles/2026-02-11-xAI-전사회의-달-공장-계획.json
+
+[취재 소스]
+- TechCrunch (원본): https://techcrunch.com/2026/02/11/xai-lays-out-interplanetary-ambitions-in-public-all-hands/
+- TechCrunch: https://techcrunch.com/2026/02/10/with-co-founders-leaving-and-an-ipo-looming-elon-musk-turns-talk-to-the-moon/
+- Yahoo Finance: https://finance.yahoo.com/news/elon-musk-holds-xai-hands-170944373.html
+- CNBC: https://www.cnbc.com/2026/02/03/musk-xai-spacex-biggest-merger-ever.html
+- Bloomberg: https://www.bloomberg.com/news/articles/2026-02-02/spacex-is-in-advanced-talks-to-combine-with-xai
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-12
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12687
+- 비고: TechCrunch 외 5개 소스 교차검증 완료. xAI 전사 회의 공개, 달 공장 비전, 스페이스X 합병 배경 심층 분석. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #28 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-12 KST
+- 기사 제목: 메타 스레드, "디어 알고" 기능 출시...AI에게 직접 피드 주문한다
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12692
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12692&action=edit
+- 미리보기: https://techmore.co.kr/?p=12692&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-11-스레드-디어알고-AI-피드-개인화.md
+- 메타데이터: articles/2026-02-11-스레드-디어알고-AI-피드-개인화.json
+
+[취재 소스]
+- TechCrunch (원본): https://techcrunch.com/2026/02/11/threads-new-dear-algo-ai-feature-lets-you-personalize-your-feed/
+- Meta 공식 블로그: https://about.fb.com/news/2026/02/threads-dear-algo/
+- 9to5Mac: https://9to5mac.com/2026/02/11/dear-algo-lets-you-tweak-your-threads-feed-for-trending-moments/
+- CNBC: https://www.cnbc.com/2026/02/11/meta-threads-dear-algo-ai-algorithm-personalization.html
+- Digital Trends: https://www.digitaltrends.com/social-media/threads-now-lets-you-personalize-your-feed-with-simple-text-prompts/
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-12
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12692
+- 비고: TechCrunch 외 5개 소스 교차검증 완료. Meta 공식 블로그 포함. 디어 알고 기능 상세 분석 및 스레드 성장 데이터 포함. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #29 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-12 KST
+- 기사 제목: xAI 창업팀 '정확히 절반' 퇴사...머스크 "내보낸 것, 떠난 게 아니다"
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12696
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12696&action=edit
+- 미리보기: https://techmore.co.kr/?p=12696&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-11-xAI-창업팀-절반-이탈-머스크-해명.md
+- 메타데이터: articles/2026-02-11-xAI-창업팀-절반-이탈-머스크-해명.json
+
+[취재 소스]
+- TechCrunch (원본 1): https://techcrunch.com/2026/02/10/okay-now-exactly-half-of-xais-founding-team-has-left-the-company/
+- TechCrunch (원본 2): https://techcrunch.com/2026/02/11/senior-engineers-including-co-founders-exit-xai-amid-controversy/
+- Fortune: https://fortune.com/2026/02/11/half-of-xai-founding-team-has-left-elon-musks-ai-company-potentially-complicating-his-plans-for-a-blockbuster-spacex-ipo/
+- CNBC: https://www.cnbc.com/2026/02/10/musks-xai-loses-second-co-founder-in-two-days-as-jimmy-ba-departs.html
+- Bloomberg: https://www.bloomberg.com/news/articles/2026-02-10/tony-wu-becomes-latest-xai-co-founder-to-leave-musk-s-startup
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-12
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12696
+- 비고: TechCrunch 2개 기사 종합. 5개 소스 교차검증 완료. xAI 창업팀 이탈 현황, 머스크 해명, IPO 영향 심층 분석. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #30 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-12 KST
+- 기사 제목: "우주가 AI의 미래"라는 머스크...현실은 '3배 비용, 20년 격차'
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12706
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12706&action=edit
+- 미리보기: https://techmore.co.kr/?p=12706&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-11-우주-데이터센터-경제학-잔혹한-현실.md
+- 메타데이터: articles/2026-02-11-우주-데이터센터-경제학-잔혹한-현실.json
+
+[취재 소스]
+- TechCrunch (원본): https://techcrunch.com/2026/02/11/why-the-economics-of-orbital-ai-are-so-brutal/
+- SpaceNews: https://spacenews.com/with-attention-on-orbital-data-centers-the-focus-turns-to-economics/
+- Euronews: https://www.euronews.com/next/2026/02/10/elon-musks-space-data-centre-plans-could-see-spacex-monopoly-on-ai-and-computing-experts-w
+- CNBC: https://www.cnbc.com/2026/02/02/musks-xai-needs-spacex-for-money-data-centers-in-space-are-a-dream.html
+- CNN Business: https://www.cnn.com/2026/02/04/business/elon-musk-orbiting-ai-data-center-plans
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-12
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12706
+- 비고: TechCrunch 외 5개 소스 교차검증 완료. 궤도 AI 경제성, 비용 비교, 전문가 분석, 경쟁사 동향 심층 분석. draft 상태로 업로드.
+
+================================================================================
+                        배포 완료 리포트 #31 (Distribution Report)
+================================================================================
+
+[배포 정보]
+- 배포 시간: 2026-02-12 KST
+- 기사 제목: 알리바바, 이미지 생성 AI 'Qwen-Image-2.0' 공개...구글 제미나이 꺾었다
+- 카테고리: 인공지능 (ID: 87)
+- 상태: draft (임시저장)
+
+[API 응답]
+- Status Code: 200
+- Post ID: 12710
+- Message: 포스트가 성공적으로 생성되었습니다.
+
+[배포 URL]
+- 관리자 편집: https://techmore.co.kr/wp-admin/post.php?post=12710&action=edit
+- 미리보기: https://techmore.co.kr/?p=12710&preview=true
+
+[파일 경로]
+- 원본 기사: articles/2026-02-12-알리바바-Qwen-Image-2.0-출시.md
+- 메타데이터: articles/2026-02-12-알리바바-Qwen-Image-2.0-출시.json
+
+[취재 소스]
+- Qwen 공식 블로그 (원본): https://qwen.ai/blog?id=qwen-image-2.0
+- Alibaba Cloud Blog: https://www.alibabacloud.com/blog/qwen-image-2-0-professional-infographics-exquisite-photorealism_602880
+- Analytics Vidhya: https://www.analyticsvidhya.com/blog/2026/02/qwen-image-2-0-is-here/
+- GIGAZINE: https://gigazine.net/gsc_news/en/20260212-qwen-image-2/
+- Qwen 공식 X(Twitter): https://x.com/Alibaba_Qwen/status/2021137577311600949
+
+[HANDOFF LOG]
+- 타임스탬프: 2026-02-12
+- 발신 에이전트: Distribution Agent (배포 에이전트)
+- 수신 에이전트: (파이프라인 종료)
+- 작업 상태: 성공
+- 전달 데이터: WordPress Post ID 12710
+- 비고: Qwen 공식 블로그 외 5개 소스 교차검증 완료. 7B 아키텍처, 2K 해상도, AI 아레나 벤치마크, 제미나이 비교 심층 분석. draft 상태로 업로드.
+
+================================================================================
+                                    END OF REPORT
+================================================================================

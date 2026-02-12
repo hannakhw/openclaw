@@ -1,0 +1,63 @@
+name: News Curation
+
+on:
+  # 3시간마다 실행 (UTC 기준: 0, 3, 6, 9, 12, 15, 18, 21시)
+  schedule:
+    - cron: '0 */3 * * *'
+
+  # 수동 실행 가능
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: '최근 N시간 뉴스 수집'
+        required: false
+        default: '24'
+      top_n:
+        description: '상위 N개 선정'
+        required: false
+        default: '10'
+
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: 'news_curator/requirements.txt'
+
+      - name: Install dependencies
+        run: |
+          pip install -r news_curator/requirements.txt
+
+      - name: Create .env file
+        run: |
+          cat << EOF > .env
+          OPENAI_API_KEY=${{ secrets.OPENAI_API_KEY }}
+          TELEGRAM_BOT_TOKEN=${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID=${{ secrets.TELEGRAM_CHAT_ID }}
+          EOF
+
+      - name: Run news curation
+        run: |
+          python -m news_curator curate \
+            --hours ${{ github.event.inputs.hours || '24' }} \
+            --top ${{ github.event.inputs.top_n || '10' }}
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+
+      - name: Upload news cache (optional)
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: news-cache-${{ github.run_number }}
+          path: news_curator/news_cache.db
+          retention-days: 7

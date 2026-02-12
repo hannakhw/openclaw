@@ -1,0 +1,134 @@
+feeds:
+  # AI 전문
+  - name: OpenAI Blog
+    url: https://openai.com/blog/rss.xml
+    category: 인공지능
+
+  - name: Anthropic News
+    url: https://www.anthropic.com/news/rss
+    category: 인공지능
+
+  - name: Google AI Blog
+    url: https://blog.google/technology/ai/rss/
+    category: 인공지능
+
+  - name: DeepMind Blog
+    url: https://deepmind.google/blog/rss.xml
+    category: 인공지능
+
+  - name: HuggingFace Blog
+    url: https://huggingface.co/blog/feed.xml
+    category: 인공지능
+
+  # 테크 종합
+  - name: TechCrunch
+    url: https://techcrunch.com/feed/
+    category: 소프트웨어
+
+  - name: The Verge
+    url: https://www.theverge.com/rss/index.xml
+    category: 소프트웨어
+
+  - name: Ars Technica
+    url: https://feeds.arstechnica.com/arstechnica/technology-lab
+    category: 소프트웨어
+
+  - name: Wired
+    url: https://www.wired.com/feed/rss
+    category: 소프트웨어
+
+  - name: VentureBeat AI
+    url: https://venturebeat.com/category/ai/feed/
+    category: 인공지능
+
+  - name: MIT Technology Review
+    url: https://www.technologyreview.com/feed/
+    category: 소프트웨어
+
+  # 반도체/하드웨어
+  - name: Tom's Hardware
+    url: https://www.tomshardware.com/feeds/all
+    category: 하드웨어
+
+  - name: AnandTech
+    url: https://www.anandtech.com/rss/
+    category: 하드웨어
+
+  # 에너지
+  - name: CleanTechnica
+    url: https://cleantechnica.com/feed/
+    category: 에너지
+
+  - name: Electrek
+    url: https://electrek.co/feed/
+    category: 에너지
+
+  # 로봇/자동화
+  - name: IEEE Spectrum Robotics
+    url: https://spectrum.ieee.org/feeds/topic/robotics.rss
+    category: 하드웨어
+
+  - name: The Robot Report
+    url: https://www.therobotreport.com/feed/
+    category: 하드웨어
+
+  # 뉴스 종합
+  - name: Reuters Technology
+    url: https://www.reutersagency.com/feed/?best-topics=tech
+    category: 소프트웨어
+
+  # 국내
+  - name: ZDNet Korea
+    url: https://zdnet.co.kr/rss/
+    category: 소프트웨어
+
+  - name: Bloter
+    url: https://www.bloter.net/feed
+    category: 소프트웨어
+
+keywords:
+  # 한국 관련 키워드 (높은 가중치)
+  korea_related:
+    - 삼성
+    - Samsung
+    - SK하이닉스
+    - SK Hynix
+    - 현대
+    - Hyundai
+    - LG
+    - 네이버
+    - Naver
+    - 카카오
+    - Kakao
+    - 한국
+    - Korea
+    - Korean
+
+  # 핵심 토픽 키워드
+  topics:
+    - AI
+    - artificial intelligence
+    - GPT
+    - LLM
+    - machine learning
+    - GPU
+    - semiconductor
+    - 반도체
+    - chip
+    - NVIDIA
+    - AMD
+    - Intel
+    - robot
+    - robotics
+    - 로봇
+    - battery
+    - 배터리
+    - EV
+    - electric vehicle
+    - 전기차
+    - energy
+    - solar
+    - renewable
+    - 신재생
+    - autonomous
+    - 자율주행
