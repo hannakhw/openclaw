@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 from datetime import datetime
 from typing import List, Dict, Optional
+from . import db
 
 QUEUE_FILE = Path(__file__).parent.parent / "approved_queue.json"
 
@@ -27,9 +28,10 @@ def add_to_pending(article: Dict) -> bool:
     """기사를 대기열에 추가"""
     queue = load_queue()
 
-    # 중복 체크
+    # 중복 체크 (pending + processing + completed)
     existing_ids = [a['id'] for a in queue['pending']]
     existing_ids += [a['id'] for a in queue['processing']]
+    existing_ids += [a['id'] for a in queue['completed']]
 
     if article['id'] in existing_ids:
         return False
@@ -38,6 +40,19 @@ def add_to_pending(article: Dict) -> bool:
     article['note'] = ''
     queue['pending'].append(article)
     save_queue(queue)
+
+    # DB 동기화: 승인 정보 기록
+    try:
+        db.update_article_approval(article['id'], {
+            'approved_at': article['approved_at'],
+            'score': article.get('score'),
+            'reason': article.get('reason', ''),
+            'keywords': article.get('keywords', []),
+            'evaluated_category': article.get('evaluated_category', article.get('category', '')),
+        })
+    except Exception as e:
+        print(f"[WARN] DB 승인 동기화 실패: {e}")
+
     return True
 
 
@@ -73,6 +88,13 @@ def mark_completed(article_id: str, result_url: str = None):
             queue['completed'].append(article)
             queue['processing'].pop(i)
             save_queue(queue)
+
+            # DB 동기화: 완료 처리
+            try:
+                db.mark_article_completed(article_id)
+            except Exception as e:
+                print(f"[WARN] DB 완료 동기화 실패: {e}")
+
             return True
 
     return False
