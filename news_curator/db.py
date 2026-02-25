@@ -237,6 +237,13 @@ def update_article_written(article_id: str, md_path: str, json_path: str):
     conn.commit()
     conn.close()
 
+    # ChromaDB 벡터 인덱싱 (optional)
+    try:
+        from . import vector_db
+        vector_db.index_article(article_id)
+    except Exception:
+        pass  # chromadb 미설치 또는 인덱싱 실패 시 무시
+
 
 def update_article_published(article_id: str):
     """WordPress 업로드 완료"""

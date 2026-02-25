@@ -19,6 +19,15 @@
 
 6. python -m news_curator.run_pipeline --migrate
    → 기존 데이터(articles/, research_log/) DB 마이그레이션
+
+7. python -m news_curator.run_pipeline --search "AI 에너지"
+   → 의미 기반 기사 검색 (ChromaDB)
+
+8. python -m news_curator.run_pipeline --similar <article_id>
+   → 유사 기사 검색
+
+9. python -m news_curator.run_pipeline --index
+   → 전체 기사 벡터 인덱싱 (최초 1회 또는 재구축)
 """
 
 import argparse
@@ -539,6 +548,107 @@ def _parse_sources(sources) -> list:
     return result
 
 
+# ── 벡터 검색 CLI ─────────────────────────────────
+
+def vector_search(query: str, n: int = 5):
+    """의미 기반 기사 검색"""
+    try:
+        from . import vector_db
+    except ImportError as e:
+        print(f"❌ 벡터 검색 패키지가 설치되지 않았습니다: {e}")
+        print("   pip install chromadb sentence-transformers")
+        return
+
+    stats = vector_db.get_index_stats()
+    if stats["indexed"] == 0:
+        print("⚠️  인덱싱된 기사가 없습니다. 먼저 --index를 실행하세요.")
+        return
+
+    print(f"\n🔍 의미 검색: \"{query}\"")
+    print(f"   (인덱싱 {stats['indexed']}건 중 검색)")
+    print("-" * 70)
+
+    results = vector_db.search(query, n=n)
+    if not results:
+        print("검색 결과가 없습니다.")
+        return
+
+    for i, r in enumerate(results, 1):
+        sim = f"{r['similarity']:.2%}" if r['similarity'] is not None else "N/A"
+        print(f"{i}. [{sim}] {r['title'][:50]}")
+        print(f"   상태: {r['status']}  |  카테고리: {r['category']}  |  날짜: {r['collected_at']}")
+        print(f"   ID: {r['article_id']}")
+        print()
+
+
+def vector_similar(article_id: str, n: int = 5):
+    """유사 기사 검색"""
+    try:
+        from . import vector_db
+    except ImportError as e:
+        print(f"❌ 벡터 검색 패키지가 설치되지 않았습니다: {e}")
+        print("   pip install chromadb sentence-transformers")
+        return
+
+    # 부분 ID 지원
+    conn = db.get_connection()
+    cursor = conn.cursor()
+    cursor.execute("SELECT id, title FROM processed_news WHERE id LIKE ?", (f'{article_id}%',))
+    matches = cursor.fetchall()
+    conn.close()
+
+    if not matches:
+        print(f"❌ ID '{article_id}'에 매칭되는 기사가 없습니다.")
+        return
+    if len(matches) > 1:
+        print(f"⚠️  ID '{article_id}'에 여러 기사가 매칭됩니다:")
+        for m in matches:
+            print(f"  - {m[0]}: {m[1]}")
+        return
+
+    full_id = matches[0][0]
+    title = matches[0][1]
+
+    print(f"\n🔗 유사 기사 검색: {title[:50]}")
+    print(f"   기준 ID: {full_id}")
+    print("-" * 70)
+
+    results = vector_db.find_similar(full_id, n=n)
+    if not results:
+        print("유사 기사가 없습니다.")
+        return
+
+    for i, r in enumerate(results, 1):
+        sim = f"{r['similarity']:.2%}" if r['similarity'] is not None else "N/A"
+        print(f"{i}. [{sim}] {r['title'][:50]}")
+        print(f"   상태: {r['status']}  |  카테고리: {r['category']}  |  날짜: {r['collected_at']}")
+        print(f"   ID: {r['article_id']}")
+        print()
+
+
+def vector_index():
+    """전체 기사 벡터 인덱싱"""
+    try:
+        from . import vector_db
+    except ImportError as e:
+        print(f"❌ 벡터 검색 패키지가 설치되지 않았습니다: {e}")
+        print("   pip install chromadb sentence-transformers")
+        return
+
+    print("🔄 전체 기사 벡터 인덱싱 시작...")
+    print("   (최초 실행 시 모델 다운로드에 수 분 소요될 수 있습니다)")
+
+    result = vector_db.index_all()
+
+    print(f"\n✅ 인덱싱 완료!")
+    print(f"   전체 기사: {result['total']}건")
+    print(f"   인덱싱 성공: {result['indexed']}건")
+    print(f"   건너뜀: {result['skipped']}건")
+
+    stats = vector_db.get_index_stats()
+    print(f"   ChromaDB 총 벡터: {stats['indexed']}건")
+
+
 def main():
     parser = argparse.ArgumentParser(description="뉴스 파이프라인")
     parser.add_argument("--show", action="store_true", help="대기열 표시")
@@ -550,10 +660,19 @@ def main():
     parser.add_argument("--status", type=str, metavar="STATUS", help="상태 필터 (--db와 함께 사용)")
     parser.add_argument("--limit", type=int, default=50, help="목록 표시 개수 (--db와 함께 사용)")
     parser.add_argument("--migrate", action="store_true", help="기존 데이터 DB 마이그레이션")
+    parser.add_argument("--search", type=str, metavar="QUERY", help="의미 기반 기사 검색 (ChromaDB)")
+    parser.add_argument("--similar", type=str, metavar="ID", help="유사 기사 검색")
+    parser.add_argument("--index", action="store_true", help="전체 기사 벡터 인덱싱")
 
     args = parser.parse_args()
 
-    if args.migrate:
+    if args.index:
+        vector_index()
+    elif args.search:
+        vector_search(args.search, n=args.limit)
+    elif args.similar:
+        vector_similar(args.similar, n=args.limit)
+    elif args.migrate:
         migrate_existing_data()
     elif args.db:
         show_db(article_id=args.id, status=args.status, limit=args.limit)
