@@ -1,0 +1,40 @@
+{
+  "topic": "Netflix Walks Away from Warner Bros Discovery Deal",
+  "date": "2026-02-27",
+  "sources": [
+    {"url": "https://www.cnbc.com/2026/02/26/warner-bros-discovery-paramount-skydance-deal-superior-netflix.html", "title": "CNBC", "type": "original"},
+    {"url": "https://variety.com/2026/tv/news/netflix-declines-raise-bid-warner-bros-discovery-1236674149/", "title": "Variety", "type": "additional"},
+    {"url": "https://about.netflix.com/en/news/netflix-declines-to-raise-offer-for-warner-bros", "title": "Netflix Official", "type": "original"},
+    {"url": "https://thedesk.net/2026/02/netflix-pulls-deal-for-warner-bros-paramount/", "title": "The Desk", "type": "additional"}
+  ],
+  "key_facts": [
+    "넷플릭스가 워너브라더스디스커버리(WBD) 인수를 포기하고 철수",
+    "WBD 이사회가 파라마운트 스카이댄스의 제안을 '우월한 제안(Superior Proposal)'으로 결정",
+    "파라마운트 스카이댄스: 주당 31달러(기존 30달러에서 인상), 전액 현금 인수 제안",
+    "넷플릭스 기존 합의: 주당 27.75달러, 스트리밍+스튜디오 부문만 인수, 총 기업가치 827억 달러",
+    "넷플릭스 CEO 테드 사란도스+그렉 피터스: '거래는 주주가치를 창출했겠지만, 매칭 가격에서는 더 이상 재무적 매력이 없다'",
+    "파라마운트는 WBD 전체(CNN, TBS, TNT 포함) 인수 제안",
+    "파라마운트: 70억 달러 해약금(규제 미승인 시) + 28억 달러 WBD-넷플릭스 해약금 부담 약속",
+    "3월 20일 WBD 주주 투표 예정",
+    "시장 반응: 넷플릭스 +10%, 파라마운트 +5%, WBD -2%",
+    "HBO 맥스, 해리포터, DC코믹스, CNN이 파라마운트 산하로 이동 가능"
+  ],
+  "numerical_data": [
+    "넷플릭스 기존 제안: 주당 27.75달러, 총 827억 달러(720억 달러 지분+107억 달러 부채 인수)",
+    "파라마운트 제안: 주당 31달러, 전액 현금",
+    "파라마운트 해약금: 70억 달러(약 10조 1,500억 원)",
+    "WBD-넷플릭스 해약금: 28억 달러(약 4조 600억 원)",
+    "넷플릭스 주가 +10%, 파라마운트 +5%, WBD -2%",
+    "3월 20일 주주 투표"
+  ],
+  "quotes": [
+    {"speaker": "테드 사란도스·그렉 피터스(넷플릭스 공동 CEO)", "quote": "The transaction we negotiated would have created shareholder value with a clear path to regulatory approval. However, we've always been disciplined, and at the price required to match Paramount Skydance's latest offer, the deal is no longer financially attractive."}
+  ],
+  "korean_implications": [
+    "한국 OTT 시장(웨이브, 티빙, 쿠팡플레이)에 대한 영향",
+    "넷플릭스 한국 콘텐츠 투자 전략 변화 가능성",
+    "HBO 맥스의 한국 서비스 향방(현재 웨이브와 제휴)",
+    "글로벌 미디어 재편이 한국 콘텐츠 수출에 미치는 영향"
+  ],
+  "analysis": "넷플릭스의 WBD 인수 포기는 미디어 산업 대형 재편의 분기점이다. 파라마운트가 WBD 전체를 인수할 경우, HBO+파라마운트+로 결합된 초대형 미디어 그룹이 탄생하며 넷플릭스·디즈니와의 3강 구도가 형성된다. 넷플릭스는 '규율 있는 인수' 원칙을 지켰지만, DC코믹스·해리포터·HBO 등 프리미엄 IP를 놓치게 되었다."
+}

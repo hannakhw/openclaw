@@ -1,0 +1,56 @@
+{
+  "article_id": "c8f0ac4d0f84",
+  "topic": "Samsung Ventures invests €12M in GridBeyond for grid management",
+  "research_date": "2026-03-23",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/03/16/samsung-bets-this-island-startup-can-tame-the-grid-with-software-and-batteries/",
+      "title": "TechCrunch - Samsung bets this island startup can tame the grid",
+      "type": "original",
+      "author": "Tim De Chant"
+    },
+    {
+      "url": "https://www.siliconrepublic.com/machines/samsung-ventures-gridbeyond-energy-investment-ireland",
+      "title": "Silicon Republic - Samsung's VC arm backs Ireland's GridBeyond in €12m equity round",
+      "type": "additional"
+    },
+    {
+      "url": "https://investingnews.com/samsung-ventures-funds-gridbeyond/",
+      "title": "Investing News - GridBeyond Lands US$13.8 Million Investment From Samsung Ventures",
+      "type": "additional"
+    },
+    {
+      "url": "https://news.fyself.com/samsung-is-betting-that-the-island-startup-can-control-the-power-grid-with-software-and-batteries/",
+      "title": "Fyself News - Samsung GridBeyond coverage",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.thinkbusiness.ie/articles/samsung-invests-in-gridbeyond-energy-ai/",
+      "title": "ThinkBusiness - Samsung invests in GridBeyond energy AI",
+      "type": "additional"
+    }
+  ],
+  "key_data": {
+    "investment_amount": "€12 million (약 $13.8 million / 약 200억 원)",
+    "investor": "Samsung Ventures (삼성벤처스)",
+    "company": "GridBeyond (그리드비욘드)",
+    "hq": "Dublin, Ireland",
+    "ceo": "Michael Phelan",
+    "deputy_ceo": "Richard O'Loughlin",
+    "cto": "Padraig Curran",
+    "founded": "2010",
+    "employees": "160+명, 4개 대륙",
+    "supply_side_capacity": "약 1GW (태양광, 배터리, 풍력, 수력)",
+    "demand_side_capacity": "수 GW (상업·산업 시설)",
+    "california_battery": "200MW 배터리 시설",
+    "operations": ["호주", "아일랜드", "일본", "영국", "미국"],
+    "previous_funding": "Series C €52M (2024)",
+    "co_investors": ["ABB", "Act Venture Capital", "Alantra Energy Transition Fund", "Constellation Technology Ventures", "EDP", "Energy Impact Partners", "Enterprise Ireland", "Klima", "Mirova", "Yokogawa"]
+  },
+  "quotes": {
+    "samsung_ventures": "GridBeyond has demonstrated exceptional technical expertise...positioning them as a key enabler of smarter energy systems.",
+    "oloughlin": "Samsung's expertise in renewable assets...accelerates our ability to deliver highly reliable, market-ready solutions at global scale.",
+    "phelan_partnership": "This partnership will deliver world-leading products for renewable and battery developers, enabling greater asset value, improved grid stability, and faster progress toward decarbonised energy.",
+    "phelan_peak": "The power grid problem is a peak problem. Most of the time it's fine and there's plenty of power."
+  }
+}

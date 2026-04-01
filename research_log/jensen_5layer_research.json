@@ -1,0 +1,110 @@
+{
+  "topic": "Jensen Huang AI 5-Layer Cake Framework - GTC 2026 Preview",
+  "research_date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://fortune.com/2026/03/12/nvidia-gtc-preview-the-real-march-madness-jensen-huang/",
+      "title": "What to expect at Nvidia GTC 2026 as Jensen Huang outlines the next phase of AI | Fortune",
+      "type": "original",
+      "key_facts": [
+        "GTC 2026: March 16-19, SAP Center, San Jose, ~20,000 attendees",
+        "5 Layer Cake: Energy → Chips → Infrastructure → Models → Applications",
+        "Nebius AI cloud: $2 billion investment",
+        "Thinking Machines (Mira Murati): over 1 GW in Nvidia chips",
+        "NemoClaw: open-source AI agent platform for enterprises",
+        "Autonomous drive demo: 2.5-hour drive across San Francisco in Mercedes (Alpamayo system)",
+        "Three-hour pre-game show featuring CEO partners"
+      ]
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/ai-5-layer-cake/",
+      "title": "AI Is a 5-Layer Cake | NVIDIA Blog",
+      "type": "original",
+      "key_facts": [
+        "Quote: 'Intelligence generated in real time requires power generated in real time.'",
+        "Quote: 'Progress at the chip layer determines how fast AI can scale and how affordable intelligence becomes.'",
+        "Infrastructure investment to date: 'a few hundred billion dollars'",
+        "Future investment needed: 'Trillions of dollars of infrastructure still need to be built'",
+        "Described as 'the largest infrastructure buildout in human history'",
+        "AI factories require electricians, plumbers, pipefitters, steelworkers, network technicians",
+        "2025 improvements: reasoning improved, hallucinations dropped, grounding improved dramatically",
+        "DeepSeek-R1 accelerated adoption"
+      ]
+    },
+    {
+      "url": "https://markets.financialcontent.com/stocks/article/marketminute-2026-3-11-nvidia-gtc-2026-the-world-surprising-chip-and-the-dawn-of-the-agentic-ai-era",
+      "title": "Nvidia GTC 2026: The 'World-Surprising' Chip and the Dawn of the Agentic AI Era",
+      "type": "additional",
+      "key_facts": [
+        "Nvidia market cap: ~$4.6 trillion",
+        "Vera Rubin: custom Olympus Armv9 CPU cores + HBM4 memory",
+        "VR200 NVL72: 3.3x inference performance vs Blackwell Ultra GB300 NVL72",
+        "336 billion transistors",
+        "5x leap in inference performance over previous generation",
+        "10x cost reduction per token",
+        "Bandwidth: 200TB/s+",
+        "Feynman architecture: 2028, TSMC 1.6nm process",
+        "N1X AI PC Superchip: joint venture with MediaTek, 20 custom cores",
+        "Intel: $5 billion Nvidia investment for custom x86 CPUs",
+        "Silicon photonics: replaces copper interconnects with light-based data transmission",
+        "NemoClaw: software orchestration layer for agents"
+      ]
+    },
+    {
+      "url": "https://www.axios.com/2026/03/10/jensen-huang-ais-biggest-buildout-is-still-ahead",
+      "title": "5 takeaways from Nvidia CEO Jensen Huang's rare insider blog post on AI | Axios",
+      "type": "additional"
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-ceo-jensen-huang-and-global-technology-leaders-to-showcase-age-of-ai-at-gtc-2026",
+      "title": "NVIDIA CEO Jensen Huang and Global Technology Leaders to Showcase Age of AI at GTC 2026 | NVIDIA Newsroom",
+      "type": "additional",
+      "key_facts": [
+        "30,000+ attendees from 190+ countries",
+        "Q4 FY2026 revenue: $68.1 billion (73% YoY surge)",
+        "Keynote: March 16, 11 AM PT, SAP Center"
+      ]
+    }
+  ],
+  "key_quotes": {
+    "jensen_huang": [
+      "Intelligence generated in real time requires power generated in real time.",
+      "Progress at the chip layer determines how fast AI can scale and how affordable intelligence becomes.",
+      "We have only just begun this buildout. We are a few hundred billion dollars into it. Trillions of dollars of infrastructure still need to be built.",
+      "Energy is the first principle of AI infrastructure and the binding constraint on how much intelligence the system can produce.",
+      "Every successful application pulls on every layer beneath it, all the way down to the power plant that keeps it alive."
+    ]
+  },
+  "key_data_points": {
+    "gtc_2026": {
+      "dates": "March 16-19, 2026",
+      "location": "SAP Center, San Jose, California",
+      "attendees": "30,000+ from 190+ countries",
+      "keynote": "March 16, 11 AM PT"
+    },
+    "nvidia_financials": {
+      "market_cap": "$4.6 trillion",
+      "q4_fy2026_revenue": "$68.1 billion",
+      "yoy_revenue_growth": "73%"
+    },
+    "investments": {
+      "nebius": "$2 billion",
+      "intel_custom_cpus": "$5 billion",
+      "open_source_models": "up to $26 billion"
+    },
+    "vera_rubin_chip": {
+      "transistors": "336 billion",
+      "inference_improvement": "3.3x vs Blackwell Ultra",
+      "performance_leap": "5x over previous gen",
+      "token_cost_reduction": "10x",
+      "bandwidth": "200TB/s+",
+      "memory": "HBM4",
+      "cpu": "Custom Olympus Armv9 cores"
+    },
+    "feynman_architecture": {
+      "timeline": "2028",
+      "process": "TSMC 1.6nm (A16)",
+      "features": "Silicon photonics, inference-first design"
+    }
+  }
+}

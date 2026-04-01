@@ -1,0 +1,202 @@
+{
+  "topic": "Hyundai bucks the trend as IONIQ 5 EV sales surge 33% in record month",
+  "research_date": "2026-03-04",
+  "source_url": "https://electrek.co/2026/03/03/hyundai-bucks-trend-ioniq-5-ev-sales-surge-33/",
+
+  "main_facts": [
+    {
+      "fact": "현대차 미국 2월 총 판매량 65,677대, 전년 동기(62,032대) 대비 +5.9% 증가. 3개월 연속 월간 최고 기록 경신 (2025년 12월 이후)",
+      "source": "PR Newswire / Electrek"
+    },
+    {
+      "fact": "아이오닉 5: 2월 3,239대 판매, 전년 동기(2,442대) 대비 +33% 급증. 2월 기준 역대 최고 기록",
+      "source": "Hyundai Motor America 공식 보도자료"
+    },
+    {
+      "fact": "아이오닉 5 연초 누적(1~2월): 5,365대 판매, 전년 동기(4,692대) 대비 +14% 증가",
+      "source": "Hyundai Motor America 공식 보도자료"
+    },
+    {
+      "fact": "아이오닉 9(신규 모델): 2월 505대, 연초 누적 1,085대 판매",
+      "source": "PR Newswire"
+    },
+    {
+      "fact": "아이오닉 6: 2월 229대, 전년 동기(1,012대) 대비 -77% 급감",
+      "source": "PR Newswire"
+    },
+    {
+      "fact": "현대차 전동화 차량(HEV/PHEV/EV) 합계: 22,357대 판매, 전년 대비 +56% 증가. 전체 판매의 약 1/3 차지",
+      "source": "InsideEVs / PR Newswire"
+    },
+    {
+      "fact": "순수 전기차(BEV) 판매 전년 대비 +6% 성장, 하이브리드(HEV) 판매 +79% 급증",
+      "source": "Electrek"
+    },
+    {
+      "fact": "기아 미국 2월 판매량 66,005대, 전년 대비 +4.3%. 기아도 2월 역대 최다 판매 기록",
+      "source": "헤럴드경제"
+    },
+    {
+      "fact": "현대·기아·제네시스 합계 2월 미국 판매 약 137,000대",
+      "source": "헤럴드경제"
+    },
+    {
+      "fact": "현대·기아 하이브리드 합계: 29,279대, 전년 대비 +56.4%",
+      "source": "헤럴드경제"
+    },
+    {
+      "fact": "2026년형 아이오닉 5 가격: SE RWD 스탠다드 레인지 35,000달러(약 5,075만 원)부터 시작. 2025년형 대비 최대 9,800달러(약 1,421만 원) 인하",
+      "source": "Electrek / 글로벌이코노믹"
+    },
+    {
+      "fact": "프로모션: 2026 아이오닉 5에 10,000달러 할인 또는 72개월 0% APR 금리 + 추가 5,000달러 할인",
+      "source": "Electrek"
+    },
+    {
+      "fact": "2025년 9월 말 연방 세액공제(7,500달러) 만료 이후 미국 전기차 시장 BEV 점유율 약 5.6~6%로 하락",
+      "source": "S&P Global / JD Power"
+    },
+    {
+      "fact": "2026년 2월 미국 전체 신차 판매 전망: 약 1,183,000대, 전년 대비 -3.8%",
+      "source": "JD Power / S&P Global"
+    },
+    {
+      "fact": "2025년 미국 전기차 시장 전체 -2% 역성장 (10년 만에 첫 감소), 총 127.5만 대",
+      "source": "News-wa / CleanTechnica"
+    }
+  ],
+
+  "quotes": [
+    {
+      "quote": "Record-setting performances from IONIQ 5 and hybrid models show how powerfully customers are responding to Hyundai's technology, design, and value.",
+      "speaker": "Randy Parker",
+      "title": "President and CEO, Hyundai Motor America",
+      "source": "PR Newswire 공식 보도자료"
+    },
+    {
+      "quote": "Our electrified products continue to shine, with pure EV sales up 6%.",
+      "speaker": "Randy Parker",
+      "title": "President and CEO, Hyundai Motor America",
+      "source": "Electrek"
+    }
+  ],
+
+  "sources": [
+    {
+      "url": "https://electrek.co/2026/03/03/hyundai-bucks-trend-ioniq-5-ev-sales-surge-33/",
+      "title": "Electrek - Hyundai bucks the trend as IONIQ 5 EV sales surge 33% in record-setting February",
+      "type": "original"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-february-2026-sales-302702203.html",
+      "title": "PR Newswire - Hyundai Motor America Reports Record-Breaking February 2026 Sales",
+      "type": "official_press_release"
+    },
+    {
+      "url": "https://insideevs.com/news/788854/hyundai-kia-february-sales-ioniq-5/",
+      "title": "InsideEVs - The Sales Numbers Are In: The Hyundai Ioniq 5 Is Cooking Again",
+      "type": "additional"
+    },
+    {
+      "url": "https://biz.heraldcorp.com/article/10686444",
+      "title": "헤럴드경제 - 현대차·기아, 2월 美서 13.7만대 판매…나란히 최다 판매 기록 경신",
+      "type": "korean_coverage"
+    },
+    {
+      "url": "https://www.carscoops.com/2026/02/hyundai-ev-sales-usa/",
+      "title": "Carscoops - One Hyundai EV Is Falling Off A Cliff, The Other Just Shrugged It Off",
+      "type": "additional"
+    },
+    {
+      "url": "https://electrek.co/2026/02/18/hyundai-cuts-ev-prices-in-response-to-byd-tesla/",
+      "title": "Electrek - Hyundai cuts EV prices in response to BYD and Tesla",
+      "type": "background"
+    },
+    {
+      "url": "https://cleantechnica.com/2026/02/04/tesla-had-46-of-us-ev-market-in-2025-down-from-49-in-2024-gm-13-ford-7/",
+      "title": "CleanTechnica - Tesla Had 46% of US EV Market in 2025, GM 13%, Ford 7%",
+      "type": "competitive_context"
+    },
+    {
+      "url": "https://www.news-wa.com/article/automobiles/2026/02/20/20260220500020",
+      "title": "뉴스와 - 까다로운 미국 시장에서 GM·BMW 제치고 2위 오른 한국차",
+      "type": "korean_coverage"
+    },
+    {
+      "url": "https://www.g-enews.com/article/Global-Biz/2026/01/2026011110020827110c8c1c064d_1",
+      "title": "글로벌이코노믹 - 현대차, 美 전기차 시장에 '역대급 가격표' 던졌다",
+      "type": "korean_coverage"
+    },
+    {
+      "url": "https://www.spglobal.com/automotive-insights/en/blogs/us-auto-sales",
+      "title": "S&P Global - February 2026 US auto sales forecast",
+      "type": "market_data"
+    },
+    {
+      "url": "https://techcrunch.com/2026/01/02/tesla-annual-sales-decline-9-as-its-overtaken-by-byd-as-global-ev-leader/",
+      "title": "TechCrunch - Tesla annual sales decline 9% as overtaken by BYD",
+      "type": "competitive_context"
+    },
+    {
+      "url": "https://eletric-vehicles.com/tesla/tesla-us-sales-fall-for-fourth-straight-month-in-january/",
+      "title": "Electric Vehicles - Tesla US Sales Fall for Fourth Straight Month in January",
+      "type": "competitive_context"
+    }
+  ],
+
+  "korean_angle": {
+    "significance": "현대차가 미국 전기차 시장 세액공제 만료라는 역풍 속에서 '가격 경쟁력'과 '제품 다각화'로 역대 2월 최고 판매를 달성한 점은 한국 자동차 산업에 중대한 시사점을 갖는다.",
+    "key_points": [
+      "현대·기아 그룹은 2025년 미국 전기차 시장에서 테슬라(46%)에 이어 2위(8.1%)를 차지하며 약 10만 대 판매. GM(13.2%)이 그룹 기준 2위이나, 현대·기아는 개별 브랜드 합산으로 경쟁",
+      "세액공제 7,500달러 만료에도 불구하고 최대 9,800달러 자체 인하로 사실상 보조금 이상의 혜택을 소비자에게 직접 제공하는 전략 시행",
+      "아이오닉 5가 35,000달러(약 5,075만 원)부터 시작하며 미국 시장에서 가장 합리적인 전기차 중 하나로 자리매김",
+      "아이오닉 9(3열 SUV) 신규 투입으로 라인업 확대. 1~2월 누적 1,085대로 순조로운 출발",
+      "하이브리드 판매 +79% 폭증은 전동화 전환기에 현대차의 '투트랙 전략'(BEV+HEV)이 효과적임을 입증",
+      "아이오닉 6(세단)은 -77% 급감해 세단 시장 침체 확인. 크로스오버/SUV 중심 전략 강화 필요",
+      "BYD 돌핀이 한국에서 2,450만 원에 출시되며 가격 전쟁 심화. 현대차의 아이오닉 3(약 3,000만 원대 예상) 출시가 핵심 과제"
+    ],
+    "economic_impact": "현대·기아의 미국 내 전기차+하이브리드 판매 호조는 한국 자동차 부품 공급망(LG에너지솔루션, SK온, 삼성SDI 등 배터리 제조사 포함)에 긍정적 신호이며, 조지아주 메타플랜트 아메리카(HMGMA) 공장 가동률 제고에도 기여할 전망이다."
+  },
+
+  "competitive_landscape": {
+    "us_ev_market_share_2025": {
+      "Tesla": "46% (약 589,000대, 전년 49%에서 하락. 2025년 글로벌 판매 -9%로 BYD에 1위 자리 상실)",
+      "GM": "13.2% (약 169,793대, 전년 8.8%에서 급등. 쉐보레+캐딜락 성장)",
+      "Hyundai-Kia": "8.1% (약 99,553~104,000대, 전년 9.5%에서 하락하나 그룹 기준 2위)",
+      "Ford": "6.6% (약 84,000대, 전년 7.5%에서 하락)",
+      "VW Group": "5.6% (약 72,000대, 전년 3.7%에서 급등)"
+    },
+    "global_context": {
+      "BYD": "2025년 226만 대 판매로 테슬라(163만 대) 제치고 글로벌 EV 판매 1위 등극",
+      "Hyundai_Motor_Group_global": "글로벌 EV 시장 점유율 약 3.7% (6위권), 약 19만 대 판매로 전년 대비 +11% 성장",
+      "BYD_pricing_threat": "BYD 돌핀 한국 출시 2,450만 원($17,000), 유럽 판매 +272% 급증"
+    },
+    "february_2026_comparison": {
+      "Hyundai_total": "65,677대 (+5.9% YoY), 아이오닉 5 3,239대 (+33%)",
+      "Kia_total": "66,005대 (+4.3% YoY), EV6 600대, EV9 819대",
+      "Tesla_estimate": "1월 기준 약 40,100대 (-17% YoY), 4개월 연속 하락 (2월 데이터 미발표)",
+      "overall_market": "2월 총 신차 판매 약 118.3만 대(-3.8% YoY), BEV 점유율 약 5.6%"
+    },
+    "key_insight": "테슬라가 브랜드 이미지 훼손과 정치적 논란으로 4개월 연속 미국 판매 하락세를 보이는 가운데, 현대차는 공격적 가격 인하와 아이오닉 5·9 투트랙으로 '반사이익'을 극대화하고 있다. GM이 쉐보레 에퀴녹스 EV 등으로 빠르게 점유율을 확대(8.8%→13.2%)하고 있어, 현대·기아 그룹은 가격 경쟁력과 신차(아이오닉 3) 투입 속도가 중장기 점유율 방어의 핵심 변수가 될 것이다."
+  },
+
+  "model_breakdown_february_2026": {
+    "ioniq_5": {"units": 3239, "yoy_change": "+33%", "ytd_units": 5365, "ytd_change": "+14%", "note": "2월 역대 최고 기록, 직전 5개월 최고 실적"},
+    "ioniq_6": {"units": 229, "yoy_change": "-77%", "ytd_units": 573, "ytd_change": "-70%", "note": "세단 시장 침체로 급감"},
+    "ioniq_9": {"units": 505, "yoy_change": "신규", "ytd_units": 1085, "ytd_change": "신규", "note": "3열 대형 SUV, 2026년 신규 투입"},
+    "palisade": {"units": 10025, "yoy_change": "+28%"},
+    "santa_fe": {"units": 11344, "yoy_change": "+19%"},
+    "tucson": {"units": 17277, "yoy_change": "+6%"},
+    "elantra": {"units": 10089, "yoy_change": "-1%"},
+    "kona": {"units": 5646, "yoy_change": "0%"},
+    "sonata": {"units": 3909, "yoy_change": "-27%"}
+  },
+
+  "pricing_strategy": {
+    "us_ioniq5_2026_start_price": "$35,000 (약 5,075만 원)",
+    "price_cut_from_2025": "최대 $9,800 (약 1,421만 원) 인하",
+    "incentives": "$10,000 할인 또는 72개월 0% APR + 추가 $5,000 할인",
+    "context": "연방 세액공제 $7,500 만료를 상회하는 자체 할인으로 가격 경쟁력 확보",
+    "korea_pricing": "한국 아이오닉 5 최대 550만 원 할인, 금리 5.4%→2.8% 인하"
+  }
+}

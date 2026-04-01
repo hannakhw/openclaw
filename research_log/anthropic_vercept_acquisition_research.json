@@ -1,0 +1,252 @@
+{
+  "topic": "앤스로픽 Vercept 인수",
+  "research_date": "2026-02-26",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/02/25/anthropic-acquires-vercept-ai-startup-agents-computer-use-founders-investors/",
+      "title": "TechCrunch - Anthropic acquires computer-use AI startup Vercept after Meta poached one of its founders",
+      "type": "original"
+    },
+    {
+      "url": "https://www.anthropic.com/news/acquires-vercept",
+      "title": "Anthropic 공식 블로그 - Anthropic acquires Vercept",
+      "type": "original"
+    },
+    {
+      "url": "https://www.geekwire.com/2026/anthropic-acquires-vercept-in-early-exit-for-one-of-seattles-standout-ai-startups/",
+      "title": "GeekWire - Anthropic acquires Vercept in early exit for one of Seattle's standout AI startups",
+      "type": "additional"
+    },
+    {
+      "url": "https://siliconangle.com/2026/02/25/anthropic-acquires-ai-startup-vercept-enhance-claudes-computer-use-features/",
+      "title": "SiliconANGLE - Anthropic acquires AI startup Vercept to enhance Claude's computer use features",
+      "type": "additional"
+    },
+    {
+      "url": "https://officechai.com/ai/anthropic-acquires-computer-use-startup-vercept-ai/",
+      "title": "OfficeChai - Anthropic Acquires Computer Use Startup Vercept.ai",
+      "type": "additional"
+    },
+    {
+      "url": "https://mlq.ai/news/anthropic-acquires-vercept-to-boost-claudes-computer-interaction-features/",
+      "title": "MLQ.ai - Anthropic Acquires Vercept to Boost Claude's Computer Interaction Features",
+      "type": "additional"
+    },
+    {
+      "url": "https://finance.yahoo.com/news/anthropic-acquires-computer-ai-startup-234919425.html",
+      "title": "Yahoo Finance - Anthropic acquires computer-use AI startup Vercept",
+      "type": "additional"
+    },
+    {
+      "url": "https://ca.investing.com/news/stock-market-news/uipath-stock-falls-amid-anthropics-vercept-acquisition-news-93CH-4478413",
+      "title": "Investing.com - UiPath stock falls amid Anthropic's Vercept acquisition news",
+      "type": "additional"
+    },
+    {
+      "url": "https://techcrunch.com/2026/02/24/anthropic-launches-new-push-for-enterprise-agents-with-plugins-for-finance-engineering-and-design/",
+      "title": "TechCrunch - Anthropic launches new push for enterprise agents",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=37812",
+      "title": "AI타임스 - AI 에이전트, 2026년 업무 방식 근본적으로 바꾼다",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=35947",
+      "title": "AI타임스 - 국내 기업 90% 이상, 1년 내 AI 에이전트 도입 예정",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.axios.com/pro/all-deals/2026/02/12/anthropic-valuation-mergers-acquisitions",
+      "title": "Axios - Anthropic on M&A watch after $380B valuation",
+      "type": "additional"
+    }
+  ],
+  "key_facts": [
+    "앤스로픽이 시애틀 기반 AI 스타트업 Vercept를 인수, 컴퓨터 사용(computer use) 역량 강화 목적",
+    "Vercept 9인 팀 전원이 앤스로픽에 합류, 공동창업자 키아나 에사니(Kiana Ehsani), 루카 바이스(Luca Weihs), 로스 기르시크(Ross Girshick) 포함",
+    "Vercept는 총 5,000만 달러(약 725억 원) 투자 유치, 시드라운드에서 1,600만 달러 확보(2025년 1월, 기업가치 6,700만 달러)",
+    "공동창업자 맷 다이키(Matt Deitke)가 2025년 중반 메타에 4년간 2억 5,000만 달러(약 3,625억 원) 조건으로 이적, 메타의 초지능연구소(Superintelligence Lab) 합류",
+    "Vercept의 제품 Vy는 맥 기반 컴퓨터 사용 에이전트로, API나 스크립트 대신 컴퓨터 비전 AI로 화면을 인식하고 조작하는 기술 보유",
+    "Vercept는 투게더AI(Together AI)와의 파트너십에서 컴퓨터 자동화 벤치마크 92% 정확도 달성(오픈AI 18.3% 대비)",
+    "클로드 소네 4.6이 OSWorld 벤치마크에서 72.5% 달성(2024년 말 15% 미만에서 대폭 향상), 인간 수준에 근접",
+    "Vercept 외부 제품은 3월 25일부로 종료, 클로드 대안으로 전환 안내",
+    "앤스로픽의 두 번째 인수(첫 번째는 2025년 12월 Bun 인수, 클로드 코드 강화 목적)",
+    "앤스로픽은 시리즈G에서 300억 달러 조달, 기업가치 3,800억 달러(약 551조 원), IPO 준비 중",
+    "투자자 간 갈등: 공동창업자 겸 투자자 오렌 에치오니(Oren Etzioni, AI2 창립 디렉터)가 리드 투자자 세스 배넌(Seth Bannon, A12)을 비난, 적절한 비즈니스 인력 채용 실패 책임 공방"
+  ],
+  "deal_details": {
+    "acquirer": "앤스로픽(Anthropic)",
+    "target": "Vercept (Vercept.ai)",
+    "announced_date": "2026-02-25",
+    "deal_price": "비공개",
+    "target_total_funding": "5,000만 달러(약 725억 원)",
+    "target_seed_round": "1,600만 달러(기업가치 6,700만 달러 포스트머니, 2025년 1월)",
+    "seed_lead_investor": "피프티이어스(Fifty Years), 포인트나인캐피탈(Point Nine Capital), A12 인큐베이터",
+    "board_member_lead": "세스 배넌(Seth Bannon, A12)",
+    "angel_investors": [
+      "에릭 슈미트(Eric Schmidt, 전 구글 CEO)",
+      "제프 딘(Jeff Dean, 구글 딥마인드 수석과학자)",
+      "카일 보그트(Kyle Vogt, 크루즈 창업자)",
+      "아라시 페르도시(Arash Ferdowsi, 드롭박스 공동창업자)"
+    ],
+    "team_size": 9,
+    "joining_anthropic": ["키아나 에사니(Kiana Ehsani, CEO)", "루카 바이스(Luca Weihs)", "로스 기르시크(Ross Girshick)"],
+    "not_joining": ["오렌 에치오니(Oren Etzioni, 공동창업자 겸 투자자)"],
+    "departed_before_deal": "맷 다이키(Matt Deitke) → 메타 초지능연구소(2025년 중반, 4년간 2억 5,000만 달러 조건)",
+    "product_shutdown_date": "2026-03-25",
+    "vercept_origin": "시애틀 AI2(앨런인공지능연구소) 인큐베이터 A12 졸업, 공동창업자 전원 AI2 출신 연구원"
+  },
+  "company_profile": {
+    "name": "Vercept (Vercept.ai)",
+    "headquarters": "시애틀, 워싱턴",
+    "founded_context": "AI2(앨런인공지능연구소) 인큐베이터 A12에서 탄생",
+    "product": "Vy - 맥(Mac) 기반 컴퓨터 사용 AI 에이전트",
+    "technology": "컴퓨터 비전 AI를 활용한 화면 인식 및 조작, API나 스크립트 없이 자연어 명령으로 컴퓨터 제어",
+    "benchmark_performance": "컴퓨터 자동화 벤치마크 92% 정확도(투게더AI 파트너십), 5배 성능 향상, 30% 비용 절감 달성",
+    "differentiator": "기존 RPA 도구가 API, 커넥터, 사전 작성 스크립트에 의존하는 반면, Vy는 컴퓨터 비전으로 화면을 직접 '보고' 해석하여 조작",
+    "founders": {
+      "kiana_ehsani": "CEO, AI2 시니어 연구원 출신, 로보틱스·체화된 AI(embodied AI) 전문가. 환경을 보고 학습하고 상호작용하는 에이전트 훈련 연구 주도",
+      "luca_weihs": "AI2 연구 매니저 출신, AI 에이전트·강화학습 전문",
+      "ross_girshick": "비전 AI 분야 선구자, 메타·AI2 경력. 컴퓨터 비전 분야 핵심 연구자",
+      "matt_deitke": "(전 공동창업자) AI2의 Molmo, Objaverse 프로젝트 리더. 2025년 중반 메타의 초지능연구소로 이적",
+      "oren_etzioni": "공동창업자 겸 투자자, AI2 창립 디렉터. 시애틀 AI 커뮤니티 주요 인사. 앤스로픽에 합류하지 않음"
+    }
+  },
+  "meta_poaching": {
+    "who": "맷 다이키(Matt Deitke), Vercept 공동창업자",
+    "when": "2025년 중반",
+    "destination": "메타 초지능연구소(Superintelligence Lab)",
+    "reported_compensation": "4년간 2억 5,000만 달러(약 3,625억 원)",
+    "background": "AI2에서 Molmo(다국어 비전-언어 모델), Objaverse(3D 오브젝트 데이터셋) 등 주요 프로젝트 리더",
+    "impact": "핵심 창업자 이탈로 Vercept의 독자 운영 어려워져, 앤스로픽의 인수 촉발 요인으로 작용. 지적재산권과 팀 결속력 유지를 위한 방어적 인수 성격"
+  },
+  "anthropic_strategy": {
+    "computer_use_vision": "AI가 실제 소프트웨어 애플리케이션 내에서 인간처럼 멀티스텝 작업을 수행하는 것이 목표",
+    "claude_cowork": "2026년 1월 출시된 데스크톱 앱, 로컬 파일 접근·웹 브라우징·플러그인 생태계 지원. 비개발자 지식노동자를 위한 범용 AI 에이전트 도구",
+    "enterprise_plugins": "2026년 2월 24일 13개 MCP 커넥터 추가(구글 워크스페이스, 도큐사인, 워드프레스 등), HR·금융·법무·디자인·엔지니어링 플러그인 확대",
+    "osworld_benchmark": "클로드 소네 모델 OSWorld 점수: 2024년 말 15% 미만 → 2026년 현재 72.5%(소네 4.6), 인간 수준 근접",
+    "acquisition_history": [
+      "2025년 12월: Bun(자바스크립트 런타임) 인수 → 클로드 코드 확장",
+      "2026년 2월: Vercept 인수 → 컴퓨터 사용 역량 강화"
+    ],
+    "fundraising": "시리즈G 300억 달러 조달, 기업가치 3,800억 달러(약 551조 원, GIC·코아튜 리드), IPO 준비 중",
+    "partnerships": [
+      "스노우플레이크: 다년간 2억 달러 계약, 12,600개 글로벌 고객사 대상 클로드 모델 제공",
+      "인포시스: 규제산업(금융·통신·제조) AI 에이전트 공동 개발",
+      "인튜이트: 맞춤형 AI 에이전트 다년간 파트너십",
+      "톰슨로이터: 엔터프라이즈 에이전트 고객사"
+    ]
+  },
+  "market_context": [
+    "글로벌 AI 에이전트 시장 규모: 2025년 76억~80억 달러 → 2026년 109억~118억 달러(전년 대비 43~47% 성장)",
+    "2033년까지 1,830억~2,510억 달러 규모로 성장 전망(연평균 성장률 46~50%)",
+    "가트너: 2026년 말까지 기업 애플리케이션의 40%가 AI 에이전트 내장 전망(2025년 5% 미만에서 8배 증가)",
+    "IDC: 2026년까지 기업 업무 애플리케이션의 80%에 AI 코파일럿 탑재 전망",
+    "딜로이트: 2027년까지 생성형 AI 활용 기업의 50%가 자율 AI 에이전트 배포 전망(2025년 25%에서 2배)",
+    "앤스로픽의 엔터프라이즈 에이전트 발표 후 소프트웨어 산업 ETF 하루 6% 하락, 톰슨로이터 16% 급락, 리걸줌 20% 하락, 팩트셋 10% 이상 하락",
+    "유아이패스(UiPath) 주가: 2026년 1월 23.2% 하락, Vercept 인수 발표 후 추가 3.6% 하락",
+    "오픈AI의 오픈클로(OpenClaw), 퍼플렉시티 컴퓨터(Perplexity Computer) 등 경쟁 제품 출시로 AI 에이전트 시장 경쟁 격화",
+    "컴퓨터 사용 AI가 기존 RPA(로봇 프로세스 자동화) 시장을 근본적으로 위협하는 구도 형성"
+  ],
+  "numerical_data": [
+    {"figure": "5,000만 달러(약 725억 원)", "context": "Vercept 총 투자유치 금액"},
+    {"figure": "1,600만 달러", "context": "Vercept 시드라운드(2025년 1월, 기업가치 6,700만 달러)"},
+    {"figure": "2억 5,000만 달러(약 3,625억 원)", "context": "메타가 맷 다이키에게 4년간 제시한 보상 패키지"},
+    {"figure": "92%", "context": "Vercept의 컴퓨터 자동화 벤치마크 정확도(투게더AI 파트너십)"},
+    {"figure": "18.3%", "context": "오픈AI의 유사 벤치마크 정확도(비교 수치)"},
+    {"figure": "72.5%", "context": "클로드 소네 4.6의 OSWorld 벤치마크 점수(2024년 말 15% 미만에서 향상)"},
+    {"figure": "300억 달러(약 43조 5,000억 원)", "context": "앤스로픽 시리즈G 조달 금액"},
+    {"figure": "3,800억 달러(약 551조 원)", "context": "앤스로픽 포스트머니 기업가치"},
+    {"figure": "9명", "context": "Vercept 팀 규모"},
+    {"figure": "5배 성능 향상, 30% 비용 절감", "context": "Vercept가 주장한 기술 성과"},
+    {"figure": "40%", "context": "2026년 말까지 AI 에이전트를 내장할 기업 앱 비율(가트너 전망)"},
+    {"figure": "109억~118억 달러", "context": "2026년 글로벌 AI 에이전트 시장 규모 전망"},
+    {"figure": "23.2%", "context": "유아이패스 주가 2026년 1월 하락률"},
+    {"figure": "16%", "context": "톰슨로이터 주가 역대 최대 일일 하락률(앤스로픽 엔터프라이즈 에이전트 발표 후)"},
+    {"figure": "13개", "context": "클로드 코워크에 추가된 MCP 커넥터 수(2026년 2월)"}
+  ],
+  "quotes": [
+    {
+      "speaker": "앤스로픽 공식 블로그",
+      "quote": "AI를 복잡한 작업 완수에 진정으로 유용하게 만들려면 기계가 소프트웨어를 인지하고 상호작용하는 방식에서 어려운 문제를 해결해야 한다(Making AI genuinely useful for completing complex tasks requires solving hard perception and interaction problems)",
+      "context": "Vercept 인수 공식 발표"
+    },
+    {
+      "speaker": "앤스로픽 공식 블로그",
+      "quote": "우리는 기술적 야망이 우리와 일치하고, 작업이 역량을 발전시키며, AI 구축 접근 방식에 안전성과 엄격함의 원칙이 반영된 팀을 찾는다",
+      "context": "인수 기준 설명"
+    },
+    {
+      "speaker": "케이트 젠슨(Kate Jensen), 앤스로픽",
+      "quote": "2025년은 에이전트가 기업을 변혁하는 해가 될 예정이었지만, 대부분 시기상조의 과대광고로 밝혀졌다. 노력의 실패가 아니라 접근법의 실패였다(2025 was meant to be the year agents transformed the enterprise, but the hype turned out to be mostly premature. It wasn't a failure of effort. It was a failure of approach)",
+      "context": "엔터프라이즈 에이전트 이벤트"
+    },
+    {
+      "speaker": "케이트 젠슨(Kate Jensen), 앤스로픽",
+      "quote": "엔지니어들이 클로드 코드를 없이는 살 수 없는 도구로 생각하듯, 모든 지식노동자가 코워크에 대해 그렇게 느끼게 될 것으로 기대한다(Engineers think about Claude Code as a tool that they just couldn't live without anymore. We expect that every knowledge worker will feel that way about Cowork)",
+      "context": "클로드 코워크 비전"
+    },
+    {
+      "speaker": "맷 피콜렐라(Matt Piccolella), 앤스로픽 프로덕트 오피서",
+      "quote": "업무의 미래는 모든 사람이 자신만의 맞춤형 에이전트를 갖는 것이라고 믿는다(We believe that the future of work means everybody having their own custom agent)",
+      "context": "엔터프라이즈 에이전트 전략"
+    },
+    {
+      "speaker": "스리다르 마삼(Sridhar Masam), 뉴욕증권거래소(NYSE) CTO",
+      "quote": "NYSE는 클로드 코드를 사용해 코딩, 테스트 작성, 레거시 코드베이스 리팩토링 문서화를 통해 엔지니어링 프로세스를 재구성하고 있다",
+      "context": "앤스로픽 엔터프라이즈 에이전트 이벤트 고객 증언"
+    },
+    {
+      "speaker": "키아나 에사니(Kiana Ehsani), Vercept CEO",
+      "quote": "링크드인을 통해 앤스로픽 인수를 발표하며 Vercept가 총 5,000만 달러를 투자받았다고 밝힘",
+      "context": "인수 발표 링크드인 포스트"
+    },
+    {
+      "speaker": "오렌 에치오니(Oren Etzioni), Vercept 공동창업자 겸 투자자",
+      "quote": "리드 투자자 배넌이 Vercept가 적절한 비즈니스 인력을 고용하지 못한 것에 '부분적으로 책임이 있다'고 비난",
+      "context": "링크드인 투자자 공방"
+    }
+  ],
+  "investor_drama": {
+    "summary": "Vercept 공동창업자이자 투자자인 오렌 에치오니(AI2 창립 디렉터)가 링크드인에서 리드 투자자 세스 배넌(A12)을 공개 비난",
+    "etzioni_claim": "배넌이 Vercept의 적절한 비즈니스 인력 채용 실패에 '부분적 책임'이 있다고 주장",
+    "bannon_response": "에치오니의 발언을 비난하며 반박",
+    "escalation": "양측이 거짓말과 법적 위협 등 상호 비난 교환",
+    "etzioni_return": "에치오니는 투자 원금 이상의 수익을 얻었다고 밝힘",
+    "etzioni_not_joining": "에치오니는 앤스로픽에 합류하지 않음"
+  },
+  "competitive_landscape": {
+    "anthropic_claude_cowork": "2026년 1월 출시, 비개발자 지식노동자 대상, 13개 엔터프라이즈 플러그인 확대",
+    "openai_openclaw": "오픈AI의 컴퓨터 사용 도구, Vercept 인수의 경쟁 배경",
+    "perplexity_computer": "퍼플렉시티AI의 컴퓨터 사용 제품, 최근 출시",
+    "uipath_rpa": "전통 RPA 시장 리더, AI 에이전트 위협으로 주가 급락(1월 23.2%), 마에스트로(Maestro) 플랫폼으로 AI+RPA 오케스트레이션 대응",
+    "benchmark_comparison": {
+      "vercept": "92% (컴퓨터 자동화 벤치마크)",
+      "claude_sonnet_4_6": "72.5% (OSWorld)",
+      "claude_2024_late": "15% 미만 (OSWorld, 2024년 말)",
+      "openai": "18.3% (유사 벤치마크)"
+    }
+  },
+  "korea_implications": [
+    "한국 AI 에이전트 시장 급성장: 에이전틱 AI 시장이 2025년 2조 원에서 2030년 61조 원으로 연평균 175% 성장 전망. 국내 기업 90% 이상이 1년 내 AI 에이전트 도입 예정",
+    "RPA→AI 에이전트 전환 가속: 삼성SDS 브리티 RPA, 솔트룩스, 그리드원 등 국내 기업이 기존 RPA에서 AI 에이전트로 전환 중. 앤스로픽의 Vercept 인수는 컴퓨터 비전 기반 AI가 API 의존 RPA를 대체하는 흐름을 보여줌",
+    "AI 인재 쟁탈전 시사점: 메타가 단일 연구원에게 4년간 3,625억 원을 제시한 사례는 글로벌 AI 인재 전쟁의 극단을 보여줌. 한국 AI 인재 유출 방지 및 유치 전략의 시급성 재확인",
+    "엔터프라이즈 소프트웨어 산업 재편: 클로드 코워크의 플러그인 확장으로 톰슨로이터(-16%), 팩트셋(-10%) 등 전통 소프트웨어 기업 주가 급락. 한국의 엔터프라이즈 소프트웨어 기업(더존비즈온, 한글과컴퓨터 등)도 AI 에이전트 대응 전략 수립 필요",
+    "스타트업 생태계 교훈: Vercept는 투자자 간 갈등, 핵심 창업자 이탈 등으로 독자 성장이 어려워져 인수됨. 초기 스타트업의 거버넌스와 핵심 인력 유지 전략의 중요성을 보여주는 사례",
+    "AI 에이전트 플랫폼 종속 리스크: 앤스로픽·오픈AI·구글 등 대형 AI 기업이 에이전트 플랫폼을 장악하면서, 한국 기업이 특정 AI 플랫폼에 종속될 위험. 멀티플랫폼 전략 및 국내 AI 에이전트 역량 확보 필요",
+    "컴퓨터 사용 AI의 한국어 지원 과제: Vercept의 Vy 같은 컴퓨터 비전 기반 에이전트가 한국어 UI를 얼마나 잘 지원하느냐가 국내 기업 도입의 핵심 변수"
+  ],
+  "timeline": [
+    {"date": "2024년 10월", "event": "앤스로픽, 컴퓨터 사용(computer use) 기능 최초 공개, OSWorld 15% 미만"},
+    {"date": "2025년 1월", "event": "Vercept 시드라운드 1,600만 달러 클로징(기업가치 6,700만 달러)"},
+    {"date": "2025년 중반", "event": "맷 다이키, 메타 초지능연구소로 이적(4년간 2억 5,000만 달러)"},
+    {"date": "2025년 12월", "event": "앤스로픽, Bun 인수(클로드 코드 강화)"},
+    {"date": "2026년 1월", "event": "앤스로픽, 클로드 코워크(Cowork) 출시 및 플러그인 시스템 공개"},
+    {"date": "2026년 2월 12일", "event": "앤스로픽 시리즈G 300억 달러 조달, 기업가치 3,800억 달러"},
+    {"date": "2026년 2월 24일", "event": "앤스로픽, 엔터프라이즈 에이전트 이벤트 개최, 13개 코워크 플러그인 추가"},
+    {"date": "2026년 2월 25일", "event": "앤스로픽, Vercept 인수 발표"},
+    {"date": "2026년 3월 25일", "event": "Vercept 외부 제품(Vy) 서비스 종료 예정"}
+  ]
+}

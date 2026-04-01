@@ -1,0 +1,94 @@
+{
+  "article_id": "6992b21cad52",
+  "topic": "Wispr Flow Android App Launch",
+  "original_url": "https://techcrunch.com/2026/02/23/wispr-flow-launches-an-android-app-for-ai-powered-dictation/",
+  "research_date": "2026-02-23",
+  "key_facts": [
+    "위스퍼 플로우(Wispr Flow)가 2026년 2월 23일 안드로이드 앱을 공식 출시했다",
+    "기존에 맥(Mac), 윈도우(Windows), iOS 앱을 순차 출시했으며 안드로이드가 마지막 주요 플랫폼이다",
+    "iOS에서는 전용 키보드 인터페이스를 사용하지만, 안드로이드에서는 플로팅 버블(floating bubble) UI를 채택해 어디서든 탭하여 사용 가능하다",
+    "안드로이드 앱은 모든 앱에서 자동으로 작동하며 텍스트 필드를 감지하고 키보드 전환이 필요 없다",
+    "AI가 자동으로 '음', '어' 등 추임새를 제거하고 문법을 교정하며 문장 구조를 정리한다",
+    "104개 이상의 언어를 지원하며, 힌글리시(Hinglish, 힌디어+영어 혼합) 전용 모델도 새로 출시했다",
+    "인프라 재작성을 통해 받아쓰기 속도를 기존 대비 30% 향상시켰다",
+    "안드로이드 AI 받아쓰기 앱 시장에서 타이플리스(Typeless)에 이어 두 번째 주요 진출자이다",
+    "공동 창업자 겸 CEO 타네이 코타리(Tanay Kothari)는 11세에 시리(Siri)와 알렉사(Alexa) 이전 세계 최초 음성 비서 중 하나를 만들어 250만 사용자를 달성한 바 있다",
+    "위스퍼 플로우 출력의 90%는 편집이 필요 없으며, 시리(Siri) 등 기존 받아쓰기 도구는 약 10%만 편집 불필요하다"
+  ],
+  "numerical_data": [
+    "총 누적 투자금: 8,100만 달러(약 1,175억 원)",
+    "시리즈 A: 3,000만 달러(약 435억 원, 멘로벤처스 주도, 2025년 6월)",
+    "시리즈 A 확장 라운드: 2,500만 달러(약 363억 원, 노터블캐피탈 주도, 2025년 11월)",
+    "기업가치: 7억 달러(약 1조 150억 원) 포스트 머니 밸류에이션",
+    "월간 사용자 및 ARR 성장률: 40% (월 대비)",
+    "전년 대비 사용자 수 100배 증가",
+    "12개월 사용자 유지율: 70%",
+    "포춘 500대 기업 중 270개사에서 사용 중",
+    "주간 신규 기업 고객: 125개",
+    "일일 사용자 수: 수십만 명",
+    "일일 사용 앱/웹사이트: 25,000개 이상",
+    "6개월 사용 시 평균 72%의 문자를 음성으로 작성",
+    "타이핑 대비 5배 빠른 속도",
+    "지원 언어: 104개 이상",
+    "무료 플랜: 주 2,000단어, 프로 플랜: 월 15달러(연간 결제 시 월 12달러)",
+    "팀 플랜: 사용자당 월 10달러(연간 결제), 학생 플랜: 월 10달러",
+    "팀원 수: 18명 이상",
+    "설립연도: 2021년(샌프란시스코)",
+    "안드로이드 인프라 재작성으로 받아쓰기 속도 30% 향상",
+    "90% 워드마우스(word-of-mouth) 유기적 성장",
+    "활성 사용자의 20%가 유료 결제"
+  ],
+  "quotes": [
+    {
+      "speaker": "타네이 코타리(Tanay Kothari), 위스퍼 플로우 공동 창업자 겸 CEO",
+      "quote": "Voice never reached its potential because the industry treated it as a feature instead of an interface.",
+      "translation": "음성이 잠재력을 발휘하지 못한 것은 업계가 음성을 인터페이스가 아닌 단순한 기능으로 취급했기 때문이다.",
+      "context": "2,500만 달러 추가 투자 발표 시"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/02/23/wispr-flow-launches-an-android-app-for-ai-powered-dictation/",
+      "title": "TechCrunch - Wispr Flow launches an Android app for AI-powered dictation",
+      "type": "original"
+    },
+    {
+      "url": "https://techcrunch.com/2025/11/20/as-its-voice-dectation-app-takes-off-wispr-secures-25m-from-notable-capital/",
+      "title": "TechCrunch - As its voice dictation app takes off, Wispr secures $25M from Notable Capital",
+      "type": "additional"
+    },
+    {
+      "url": "https://wisprflow.ai/new-funding",
+      "title": "Wispr Flow - Raises new funding to Build the Voice OS",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/wispr-raises-25m-to-build-its-voice-operating-system-302621858.html",
+      "title": "PRNewswire - Wispr Raises $25M To Build Its Voice Operating System",
+      "type": "additional"
+    },
+    {
+      "url": "https://wisprflow.ai/post/best-voice-typing-app-android",
+      "title": "Wispr Flow - Best voice typing app for Android 2026",
+      "type": "additional"
+    },
+    {
+      "url": "https://droidcrunch.com/wispr-flow-review/",
+      "title": "DroidCrunch - Wispr Flow Review 2026: Features, Pricing, Pros & Cons",
+      "type": "additional"
+    },
+    {
+      "url": "https://wisprflow.ai/pricing",
+      "title": "Wispr Flow - Pricing",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.getvoibe.com/blog/wispr-flow-alternatives/",
+      "title": "Voibe - 9 Best Wispr Flow Alternatives in 2026",
+      "type": "additional"
+    }
+  ],
+  "korean_implications": "한국 시장에서의 시사점은 다음과 같다. 첫째, 위스퍼 플로우는 104개 이상 언어를 지원하며 한국어도 포함되어 있어 한국 사용자도 활용 가능하다. 둘째, 한국에는 네이버 클로바노트(164만 사용자), 다글로, 티로 등 토종 AI 음성인식 서비스가 활성화되어 있으나, 이들은 주로 회의록 전사(transcription)에 특화되어 있고 위스퍼 플로우처럼 실시간 텍스트 편집과 문맥 인식 기반 자동 포맷팅을 제공하는 서비스는 아직 부족하다. 셋째, 안드로이드 점유율이 높은 한국 시장(약 70~75%)에서 안드로이드 앱 출시는 접근성을 크게 높일 수 있다. 넷째, 위스퍼 플로우의 '음성 OS' 비전은 삼성 갤럭시 AI, 네이버 클로바 등 한국 빅테크의 음성 AI 전략과 정면 경쟁하게 될 수 있다. 다섯째, 클라우드 의존형 서비스라는 점에서 한국의 데이터 주권 및 개인정보보호 규정(PIPA)과의 충돌 가능성도 고려해야 한다.",
+  "competitive_landscape": "AI 음성 받아쓰기 시장은 빠르게 성장 중이며 주요 경쟁자는 다음과 같다. (1) 드래곤 프로페셔널(Dragon Professional): 99% 정확도로 업계 최고 수준이나 고가이며 윈도우/맥 전용. (2) 오터AI(Otter.ai): 회의 전사 특화, G2 평점 4.4/5, 정확도 90-95%이나 실시간 편집 기능 약함. (3) 구글 독스 음성 입력: 무료이나 구글 생태계에 한정. (4) 애플 받아쓰기: 애플 기기 내장이나 위스퍼 플로우보다 기능 부족. (5) 아쿠아 보이스(Aqua Voice): 98.5% 정확도. (6) 슈퍼위스퍼(SuperWhisper): 95-98% 정확도, 로컬 처리로 프라이버시 강점. (7) 타이플리스(Typeless): 지난달 안드로이드 앱 출시, 안드로이드 AI 받아쓰기 시장의 직접 경쟁자. 위스퍼 플로우의 차별점은 단순 전사가 아닌 '문맥 인식 자동 편집'으로, 출력의 90%가 편집 불필요하다는 점과, 모든 앱에서 작동하는 범용성이다. 시장 규모는 2031년까지 207억 달러(CAGR 30.7%)로 성장 전망된다.",
+  "background": "위스퍼(Wispr)는 2021년 샌프란시스코에서 설립된 음성 AI 스타트업이다. 공동 창업자 타네이 코타리(Tanay Kothari) CEO와 사하즈 가그(Sahaj Garg)가 이끌고 있다. 코타리는 11세에 아이언맨 영화에서 영감을 받아 친구와 함께 시리(Siri)와 알렉사(Alexa) 이전에 세계 최초 음성 비서 중 하나를 개발해 250만 사용자를 유기적으로 달성했으나 구글에 의해 종료된 경험이 있다. 위스퍼 플로우는 단순 음성 전사(transcription)를 넘어 '음성 네이티브 컴퓨팅 시스템(Voice-Native Computing System)'을 목표로 한다. 자체 파운데이션 모델을 개발하고 있으며, 음성을 컴퓨터와 상호작용하는 주요 인터페이스로 만드는 '음성 OS' 비전을 추구한다. 주요 투자자로는 멘로벤처스(Menlo Ventures), 노터블캐피탈(Notable Capital), NEA, 8VC, AIX벤처스 등이 있으며, 노터블캐피탈의 한스 퉁(Hans Tung) 매니징 파트너가 이사회 옵서버로 참여하고 있다. 한스 퉁은 어펌(Affirm), 에어비앤비(Airbnb), 슬랙(Slack), 코인베이스(Coinbase), 앤스로픽(Anthropic), 틱톡(TikTok)의 초기 투자자로 포브스 마이더스 리스트에 13회 선정된 인물이다. 위스퍼 플로우는 스티븐 바틀렛(Steven Bartlett)의 팟캐스트 '더 다이어리 오브 어 CEO(The Diary of a CEO, 3,500만 구독자)'와 1년간 파트너십을 체결해 음성 생산성 활용을 홍보하고 있다."
+}

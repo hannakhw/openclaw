@@ -1,0 +1,50 @@
+{
+  "topic": "Block 4000 Layoffs and eBay 800 Layoffs - AI Workforce Restructuring",
+  "date": "2026-02-27",
+  "sources": [
+    {"url": "https://techcrunch.com/2026/02/26/jack-dorsey-block-layoffs-4000-halved-employees-your-company-is-next/", "title": "TechCrunch - Block", "type": "original"},
+    {"url": "https://www.cnbc.com/2026/02/26/block-laying-off-about-4000-employees-nearly-half-of-its-workforce.html", "title": "CNBC - Block", "type": "additional"},
+    {"url": "https://techcrunch.com/2026/02/26/ebay-to-lay-off-800-staff/", "title": "TechCrunch - eBay", "type": "original"},
+    {"url": "https://www.cnbc.com/2026/02/26/ebay-layoffs-800-workforce.html", "title": "CNBC - eBay", "type": "additional"},
+    {"url": "https://edition.cnn.com/2026/02/26/business/block-layoffs-ai-jack-dorsey", "title": "CNN - Block AI", "type": "additional"}
+  ],
+  "key_facts": [
+    "블록(Block): 4,000명 이상 해고, 전체 직원의 절반(10,000명→6,000명 미만)",
+    "잭 도시 CEO: 'AI가 노동 생산성을 근본적으로 바꾸고 있다'",
+    "도시: '1년 내 대다수 기업이 같은 결론에 도달하고 유사한 구조조정을 할 것'",
+    "도시: '수개월에 걸친 반복적 감원보다 지금 단행하는 것이 낫다'",
+    "블록 자체 AI 도구 'Goose' 개발하여 업무 자동화",
+    "퇴직금: 급여 20주분 + 근속 1년당 1주 추가, 5월 말까지 지분 베스팅, 의료보험 6개월, 5,000달러 전환 지원금",
+    "구조조정 비용: 4.5억~5억 달러 예상",
+    "블록 주가: 시간외 22% 급등",
+    "이베이: 800명 해고, 전체 직원의 6%(12,300명 중)",
+    "이베이: '전략적 우선순위에 맞춰 구조 재정비'",
+    "이베이: 인도·아일랜드로 역할 이전, AI 고객 지원 자동화",
+    "이베이: 디팝(Depop) 12억 달러에 인수 직후 감원",
+    "이베이: 3년 연속 구조조정(2023년 500명, 2024년 1,000명, 2026년 800명)"
+  ],
+  "numerical_data": [
+    "블록: 10,000명→6,000명 미만(약 4,000명, 절반 감원)",
+    "블록 구조조정 비용: 4.5억~5억 달러(약 6,525억~7,250억 원)",
+    "블록 퇴직금: 급여 20주분 + 근속 연수당 1주, 5,000달러 전환 지원금",
+    "블록 주가 시간외 +22%",
+    "이베이: 12,300명 중 800명(6%) 해고",
+    "이베이: 3년간 3회 구조조정(500명→1,000명→800명)",
+    "이베이 디팝 인수: 12억 달러(약 1조 7,400억 원)"
+  ],
+  "quotes": [
+    {"speaker": "잭 도시(블록 CEO)", "quote": "We're reducing Block by nearly half, from over 10,000 people to just under 6,000."},
+    {"speaker": "잭 도시", "quote": "Within the next year, I believe the majority of companies will reach the same conclusion and make similar structural changes."},
+    {"speaker": "잭 도시", "quote": "I'd rather get there honestly and on our own terms than be forced into it reactively."},
+    {"speaker": "잭 도시", "quote": "Repeated rounds of cuts are destructive to morale, to focus, and to the trust that customers and shareholders place in our ability to lead."},
+    {"speaker": "아므리타 아후자(블록 CFO)", "quote": "The cuts will position the company to move faster with smaller, highly talented teams using AI to automate more work."},
+    {"speaker": "이베이", "quote": "We are taking steps to reinvest across our business and align our structure with our strategic priorities."}
+  ],
+  "korean_implications": [
+    "한국 IT 기업의 AI 기반 구조조정 가능성",
+    "카카오, 네이버 등 플랫폼 기업의 AI 자동화와 인력 효율화",
+    "한국 노동 시장에서의 AI 대체 우려",
+    "핀테크(토스, 카카오페이 등)와 이커머스(쿠팡, SSG 등) 산업 시사점"
+  ],
+  "analysis": "블록의 절반 감원과 이베이의 연속 감원은 AI가 실제로 대규모 일자리를 대체하기 시작했음을 보여주는 신호탄이다. 특히 잭 도시의 '1년 내 대다수 기업이 같은 결론에 도달할 것'이라는 경고는 AI 시대 고용 패러다임 전환을 예고한다. 주가가 22% 급등한 것은 시장이 AI 기반 비용 절감을 긍정적으로 평가한다는 뜻이며, 이는 다른 기업의 유사 결정을 촉진할 수 있다."
+}

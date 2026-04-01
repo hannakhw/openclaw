@@ -1,0 +1,302 @@
+{
+  "topic": "2026년 로봇 스타트업 메가 펀딩 붐 - Q1 2026 종합 분석",
+  "research_date": "2026-03-31",
+  "researcher": "Claude Agent",
+
+  "summary": "2026년 1분기 로봇 산업에 역대급 투자 붐이 일어나고 있다. 3월 둘째 주에만 Mind Robotics($5억), Rhoda AI($4.5억), Sunday($1.65억) 등이 동시에 대형 펀딩을 발표했고, 아마존은 Fauna Robotics를 인수했다. 중국 Agibot은 휴머노이드 로봇 1만 대 양산 달성을 선언했다. Q1 2026 로봇 분야 총 투자액은 200억 달러 이상으로 추산되며, 이는 2025년 전체의 85억 달러를 이미 크게 초과한다.",
+
+  "companies": {
+    "mind_robotics": {
+      "company_name": "Mind Robotics (마인드 로보틱스)",
+      "funding_amount": "$500 million (약 7,250억 원)",
+      "funding_round": "Series A",
+      "valuation": "약 $2 billion (약 2조 9,000억 원, WSJ 추산)",
+      "total_raised": "$615 million (시드 $115M + 시리즈A $500M)",
+      "lead_investors": ["Accel", "Andreessen Horowitz (a16z)"],
+      "other_investors": ["Eclipse Capital (시드 라운드 리드)"],
+      "board_addition": "Sameer Gandhi (Accel 파트너)",
+      "founded": "2025년 11월 (Rivian에서 스핀아웃)",
+      "headquarters": "Palo Alto, California",
+      "founder_ceo": "RJ Scaringe (Rivian CEO 겸 창업자, 마인드 로보틱스 회장)",
+      "what_they_build": "AI 기반 산업용 로봇 시스템 - 제조 공정에서 민첩성, 적응력, 실시간 의사결정이 필요한 복잡한 작업 자동화",
+      "key_technology": "Rivian 공장 데이터 기반 AI 훈련, 기존 산업용 로봇이 못하는 비정형 제조 작업 타겟",
+      "partnership": "Rivian이 주요 주주로서 제조 환경과 실제 생산 데이터 제공",
+      "use_of_funds": "AI 모델, 로봇 하드웨어, 배치 인프라 개발 + 파일럿 프로그램 확대 + 엔지니어링·제조 팀 확대",
+      "quotes": {
+        "rj_scaringe": "As AI enters the physical world, we believe the largest, at-scale application for advanced robotics will be across the industrial sector. Advanced robotics are going to be critical for global competitiveness, as well as addressing the substantial industrial labor shortages that exist today."
+      },
+      "sources": [
+        {"url": "https://techcrunch.com/2026/03/11/rivian-mind-robotics-series-a-500m-fund-raise-industrial-ai-powered-robots/", "title": "TechCrunch", "type": "original"},
+        {"url": "https://theaiinsider.tech/2026/03/12/mind-robotics-raises-500m-in-series-a-funding-for-ai-powered-industrial-robots/", "title": "The AI Insider", "type": "additional"},
+        {"url": "https://www.businesswire.com/news/home/20260311414783/en/", "title": "BusinessWire (공식 보도자료)", "type": "press_release"}
+      ]
+    },
+
+    "rhoda_ai": {
+      "company_name": "Rhoda AI (로다 AI)",
+      "funding_amount": "$450 million (약 6,525억 원)",
+      "funding_round": "Series A (스텔스 모드에서 첫 공개)",
+      "valuation": "$1.7 billion (약 2조 4,650억 원)",
+      "lead_investors": ["Premji Invest"],
+      "other_investors": ["Khosla Ventures", "Temasek Holdings (싱가포르 국부펀드)", "Capricorn Investment Group", "Leitmotif", "Matter Venture Partners", "Mayfield", "Prelude Ventures", "Xora", "John Doerr (개인투자)"],
+      "founded": "비공개 (2026년 3월 10일 스텔스 탈출)",
+      "headquarters": "Palo Alto, California",
+      "founder_ceo": "Jagdeep Singh (CEO, 시리얼 딥테크 창업가)",
+      "co_founders": ["Eric Ryan Chan (CSO, 스탠퍼드 컴퓨터 비전·생성모델링 연구자)", "Gordon Wetzstein (스탠퍼드 Computational Imaging Lab 교수)"],
+      "what_they_build": "로봇 파운데이션 모델 + FutureVision 로보틱스 인텔리전스 플랫폼",
+      "key_technology": "Direct Video Action - 수억 개의 인터넷 비디오로 사전훈련 + 폐쇄루프 비디오 예측 제어(video-predictive control). 텔레오퍼레이션 데이터 한계를 인터넷 동영상으로 보완하여 다양한 방향·실패 상태·엣지 케이스에 대한 일반화 능력 확보",
+      "business_model": "AI 모델을 고객사에 라이선스 + 자체 휴머노이드 스타일 로봇 개발",
+      "deployment": "자동차 업체와 파일럿 테스트 성공 (기성 부품 활용)",
+      "use_of_funds": "모델 개발 가속화 + 산업 현장 배치 확대 + 고객 파일럿 지원",
+      "quotes": {
+        "jagdeep_singh": "In the case of teleoperation, if the phone orientation changes, that might be enough to cause the model to fail. Whereas in our case, the model it's seen so many other examples of objects that are at different orientations, it's able to generalize."
+      },
+      "sources": [
+        {"url": "https://siliconangle.com/2026/03/10/rhoda-ai-raises-450m-build-foundational-robotics-models-learn-internet-videos/", "title": "SiliconANGLE", "type": "original"},
+        {"url": "https://www.bloomberg.com/news/articles/2026-03-10/ai-robotics-startup-rhoda-valued-at-1-7-billion-in-new-funding", "title": "Bloomberg", "type": "additional"},
+        {"url": "https://robohorizon.com/en-us/news/2026/03/rhoda-ai-unveils-video-trained-robots-nabs-450m-at-17b-valuation/", "title": "RoboHorizon", "type": "additional"}
+      ]
+    },
+
+    "sunday_robotics": {
+      "company_name": "Sunday (선데이)",
+      "funding_amount": "$165 million (약 2,393억 원)",
+      "funding_round": "Series B",
+      "valuation": "$1.15 billion (약 1조 6,675억 원) - 유니콘 달성",
+      "lead_investors": ["Coatue Management"],
+      "other_investors": ["Tiger Global", "Benchmark", "Bain Capital Ventures"],
+      "founded": "2025년 말 스텔스 탈출",
+      "headquarters": "미국 (추정 San Francisco 지역)",
+      "founders": ["Tony Zhao", "Cheng Chi"],
+      "what_they_build": "가정용 휴머노이드 로봇 'Memo' - 빨래, 식탁 정리 등 가사 자동화",
+      "key_technology": "Skill Capture Glove 시스템 - 500가구 이상의 실제 가정 데이터로 AI 모델 훈련, 실험실 시뮬레이션 한계 극복",
+      "price_target": "$5,000~$10,000 (소매 가격 목표)",
+      "launch_timeline": "2026년 추수감사절(Thanksgiving)까지 첫 배치 출하",
+      "waitlist": "1,000명 이상 사전 등록",
+      "team_size": "70명 이상 엔지니어·연구원 (Stanford, Tesla, DeepMind, Waymo, Meta, OpenAI, Apple 출신)",
+      "quotes": {},
+      "sources": [
+        {"url": "https://techcrunch.com/2026/03/12/humanoid-robotics-maker-sunday-reaches-1-15b-valuation-to-build-household-robots/", "title": "TechCrunch", "type": "original"},
+        {"url": "https://ventureburn.com/sunday-raises-165m-to-automate-household-chores/", "title": "VentureBurn", "type": "additional"},
+        {"url": "https://finance.yahoo.com/news/sunday-raises-165m-launch-first-150000078.html", "title": "Yahoo Finance/GlobeNewsWire", "type": "press_release"}
+      ]
+    },
+
+    "oxa": {
+      "company_name": "Oxa (옥사)",
+      "funding_amount": "$103 million (약 1,494억 원) - Series D 1차 클로징",
+      "funding_round": "Series D (1st close, 2차 클로징 2026 상반기 예정)",
+      "valuation": "비공개",
+      "total_raised": "$250 million 이상 (누적)",
+      "lead_investors": ["UK National Wealth Fund ($50M)"],
+      "other_investors": ["NVentures (엔비디아)", "IP Group", "Hostplus", "bp Ventures"],
+      "founded": "2014년",
+      "headquarters": "Oxford, UK",
+      "ceo": "Gavin Jackson",
+      "founder": "Paul Newman",
+      "what_they_build": "산업용 자율주행 소프트웨어 - 항만, 공항, 창고, 제조 시설용",
+      "key_technology": "Oxa Driver (자율주행 소프트웨어) + Oxa Foundry (툴체인). 대형 항만 트럭을 하루 만에 자율주행으로 전환 가능",
+      "key_customers": ["DHL", "bp", "Vantec"],
+      "geographic_focus": "UK, 유럽, 중동",
+      "quotes": {
+        "paul_newman": "We think trying to do that in the passenger car space is super, super hard. [In the industrial space is where the opportunity lies.]"
+      },
+      "sources": [
+        {"url": "https://tech.eu/2026/03/04/uk-self-driving-startup-oxa-raises-103m-to-scale-industrial-deployments/", "title": "Tech.eu", "type": "original"},
+        {"url": "https://thenextweb.com/news/oxa-secures-103m-series-d-first-close-to-scale-autonomous-vehicles-for-industrial-logistics", "title": "The Next Web", "type": "additional"},
+        {"url": "https://www.ipgroupplc.com/news-and-events/ip-group-news/2026/2026-03-04", "title": "IP Group", "type": "investor_announcement"}
+      ]
+    },
+
+    "amazon_fauna_robotics": {
+      "company_name": "Fauna Robotics (파우나 로보틱스) → Amazon 인수",
+      "deal_type": "인수 (acquisition)",
+      "acquisition_price": "비공개",
+      "announcement_date": "2026년 3월 24일",
+      "acquirer": "Amazon",
+      "founded": "2024년",
+      "founders": "전 Meta·Google 엔지니어 출신 (이름 비공개)",
+      "ceo": "Rob Cochran",
+      "headquarters": "New York",
+      "employee_count": "약 50명 (전원 Amazon 합류)",
+      "robot_name": "Sprout",
+      "robot_specs": {
+        "height": "3피트 6인치 (약 107cm)",
+        "weight": "50파운드 (약 23kg)",
+        "price": "$50,000 (약 7,250만 원)",
+        "design": "사각형 머리의 이족 보행 로봇, '친근하고 인간 친화적' 설계",
+        "capabilities": "춤(트위스트, 플로스), 장난감 집기, 의자에서 일어나 걷기"
+      },
+      "target_market": "학술·기업 연구소, 가정용 로봇 탐구용 소프트웨어 개발 플랫폼",
+      "early_customers": ["Disney", "Hyundai's Boston Dynamics"],
+      "amazon_context": "Amazon은 이미 100만 대 이상의 창고 로봇 운영. 2024년 iRobot 인수 실패(규제) 후 소비자 로봇 시장 재진입. 3월에만 두 번째 로봇 인수(이전에 스위스 배달 로봇 기업 Rivr 인수)",
+      "post_acquisition": "Fauna Robotics, an Amazon company로 운영. Amazon Personal Robotics Group 합류",
+      "quotes": {
+        "rob_cochran": "Incredibly excited to share that Fauna Robotics has officially joined the Amazon family."
+      },
+      "sources": [
+        {"url": "https://fortune.com/2026/03/29/amazon-acquisition-fauna-robotics-sprout-humanoid-robot-homes-schools-disney/", "title": "Fortune", "type": "original"},
+        {"url": "https://techcrunch.com/2026/03/24/amazon-just-bought-a-startup-making-kid-size-humanoid-robots/", "title": "TechCrunch", "type": "additional"},
+        {"url": "https://www.cnbc.com/2026/03/24/amazon-humanoid-maker-fauna-robotics-sprout.html", "title": "CNBC", "type": "additional"}
+      ]
+    },
+
+    "agibot": {
+      "company_name": "AGIBOT (에이지봇)",
+      "country": "중국",
+      "milestone": "휴머노이드 로봇 1만 대 양산 달성",
+      "announcement_date": "2026년 3월 30일",
+      "production_timeline": {
+        "0_to_1000": "약 2년",
+        "1000_to_5000": "약 1년",
+        "5000_to_10000": "3개월 (4배 가속)"
+      },
+      "cto": "Peng Zhihui (펑즈후이)",
+      "key_technology": "'1 Robotic Body + 3 Intelligence' 프레임워크 (상호작용, 조작, 이동 지능) + 체화 지능(Embodied AI)",
+      "deployment_sectors": ["물류", "쇼룸 내비게이션", "소매", "호스피탈리티", "교육", "제조 생산라인"],
+      "geographic_presence": ["중국", "유럽", "북미", "일본", "한국", "동남아시아", "중동"],
+      "industry_ranking": "2025년 휴머노이드 로봇 출하량 세계 1위 (업계 분석)",
+      "quotes": {
+        "peng_zhihui": "Reaching 10,000 units reflects a fundamental shift in our ability to scale...the widespread deployment of AGIBOT's robots is no longer about seeking technical viability, but about delivering scalable value and driving the adoption of embodied AI."
+      },
+      "sources": [
+        {"url": "https://www.prnewswire.com/news-releases/agibot-reaches-10-000-units-as-real-world-demand-for-robots-accelerates-302728501.html", "title": "PR Newswire (공식 보도자료)", "type": "press_release"},
+        {"url": "https://interestingengineering.com/ai-robotics/china-agibot-10000th-humanoid-robots", "title": "Interesting Engineering", "type": "additional"},
+        {"url": "https://roboticsandautomationnews.com/2026/03/30/agibot-reaches-10000-humanoid-units-built-as-real-world-demand-for-robots-accelerates/100218/", "title": "Robotics & Automation News", "type": "additional"}
+      ]
+    }
+  },
+
+  "major_context_deals": {
+    "figure_ai": {
+      "company": "Figure AI",
+      "funding": "$1 billion+ Series C",
+      "valuation": "$39 billion",
+      "lead_investor": "Parkway Venture Capital",
+      "other_investors": ["Brookfield Asset Management", "NVIDIA", "Macquarie Capital", "Intel Capital", "LG Technology Ventures", "Salesforce", "T-Mobile Ventures", "Qualcomm Ventures"],
+      "founder": "Brett Adcock (2022년 설립)",
+      "product": "Figure 02 범용 휴머노이드 로봇, Helix AI 플랫폼",
+      "production_target": "향후 4년간 10만 대 출하 목표",
+      "capabilities": "세탁기 로딩, 택배 분류, 빨래 접기"
+    },
+    "apptronik": {
+      "company": "Apptronik (앱트로닉)",
+      "funding": "$520 million Series A Extension (2026년 2월)",
+      "total_raised": "$935 million",
+      "valuation": "$5.5 billion (초기 시리즈A $1.75B 대비 3배 증가)",
+      "investors": ["Google", "Mercedes-Benz", "B Capital", "AT&T Ventures", "John Deere", "Qatar Investment Authority"],
+      "ceo": "Jeff Cardenas",
+      "product": "Apollo 휴머노이드 로봇",
+      "customers": ["Mercedes-Benz (공장 테스트)", "GXO Logistics (창고 테스트)"],
+      "headquarters": "Austin, Texas"
+    },
+    "skild_ai": {
+      "company": "Skild AI (스킬드 AI)",
+      "funding": "$1.4 billion Series C (2026년 1월)",
+      "total_raised": "$2 billion 이상",
+      "valuation": "$14 billion (7개월 전 $4.5B 대비 3배)",
+      "lead_investor": "SoftBank",
+      "other_investors": ["NVIDIA", "Macquarie Group", "1789 Capital", "Bezos Expeditions (제프 베이조스)"],
+      "ceo": "Deepak Pathak",
+      "product": "Skild Brain - 범용 로보틱스 파운데이션 모델. 다양한 로봇·작업에 적용 가능한 통합 AI 소프트웨어",
+      "founded": "2023년"
+    }
+  },
+
+  "industry_context": {
+    "q1_2026_total_funding": {
+      "jan_feb_alone": "$19.3 billion (약 28조 원) - 자율주행 포함",
+      "autonomous_mobility_share": "$18 billion 이상 (Waymo $16B, Waabi $1B, Wayve $1.2B 등)",
+      "humanoid_and_industrial_robotics": "약 $5 billion+ (Skild $1.4B, Apptronik $520M, Mind $500M, Rhoda $450M, Bedrock $270M, Sunday $165M, AI2 Robotics $145M, Oxa $103M, RobCo $100M 등)",
+      "projected_2026_annual": "$20 billion+ 로봇 분야 투자 전망"
+    },
+    "comparison_to_2025": {
+      "2025_total": "$8.5 billion 이상 (로봇 스타트업 전체, 2021년 이후 최대)",
+      "2025_humanoid_vc": "2024년 처음으로 $1B 돌파, Figure AI $1B가 2025년 최대 단일 딜",
+      "2026_vs_2025": "Q1 2026만으로 이미 2025년 전체 투자액을 2배 이상 초과. 역대 최대 투자 붐"
+    },
+    "why_the_surge": [
+      "AI 파운데이션 모델(GPT-4, Gemini 등)이 로봇 제어에 적용 가능한 수준으로 발전 → '체화 지능(Embodied AI)' 시대 도래",
+      "비디오 기반 훈련(Rhoda AI), 실제 가정 데이터 훈련(Sunday) 등 새로운 학습 패러다임 등장으로 로봇 일반화 능력 급향상",
+      "산업 노동력 부족 심화 - 미국·유럽·일본 등에서 제조업 인력난이 로봇 수요 가속",
+      "소프트뱅크(Skild AI), 구글(Apptronik), 엔비디아(다수 투자) 등 빅테크·대형 기관의 적극적 참여",
+      "Figure AI $39B, Apptronik $5.5B 등 기업가치 폭등이 FOMO(투자 놓칠까 두려움) 유발",
+      "중국 Agibot의 1만 대 양산 성공이 상용화 가능성 입증 → 글로벌 투자 경쟁 심화"
+    ],
+    "connection_to_ai_improvements": [
+      "로봇 파운데이션 모델: Skild Brain, Rhoda FutureVision 등 대규모 사전훈련 모델이 로봇에 범용 지능 부여",
+      "비전-언어-행동(VLA) 모델: 인터넷 비디오와 텍스트 데이터로 로봇 행동을 학습하는 새 패러다임",
+      "시뮬레이션→실세계 전이(Sim-to-Real): AI 모델 성능 향상으로 시뮬레이션 훈련 결과가 실제 환경에서도 작동",
+      "엔비디아 Cosmos·Isaac 플랫폼: 로봇 AI 개발 인프라가 성숙하여 스타트업 진입장벽 하락"
+    ],
+    "market_pattern": "바이모달(bimodal) 분포 - $10M 미만 시드와 $270M+ 메가라운드가 양극단에 집중, $10-100M 중간 구간은 공백. 대형 전략적 투자자(자동차·산업) 참여 활발"
+  },
+
+  "key_data_table": {
+    "description": "2026년 Q1 주요 로봇 메가 펀딩 라운드",
+    "entries": [
+      {"company": "Waymo (자율주행)", "amount": "$16B", "round": "Investment", "valuation": "-", "date": "2026-02"},
+      {"company": "Skild AI (로봇 파운데이션 모델)", "amount": "$1.4B", "round": "Series C", "valuation": "$14B", "date": "2026-01"},
+      {"company": "Wayve (체화 AI)", "amount": "$1.2B", "round": "Series D", "valuation": "-", "date": "2026-02"},
+      {"company": "Waabi (자율주행 트럭)", "amount": "$1B", "round": "Series C", "valuation": "-", "date": "2026-01"},
+      {"company": "Apptronik (휴머노이드)", "amount": "$520M", "round": "Series A Ext.", "valuation": "$5.5B", "date": "2026-02"},
+      {"company": "Mind Robotics (산업용 AI 로봇)", "amount": "$500M", "round": "Series A", "valuation": "~$2B", "date": "2026-03"},
+      {"company": "Rhoda AI (로봇 비전 모델)", "amount": "$450M", "round": "Series A", "valuation": "$1.7B", "date": "2026-03"},
+      {"company": "Bedrock Robotics (건설)", "amount": "$270M", "round": "Series B", "valuation": "-", "date": "2026-02"},
+      {"company": "Sunday (가정용 휴머노이드)", "amount": "$165M", "round": "Series B", "valuation": "$1.15B", "date": "2026-03"},
+      {"company": "AI2 Robotics (체화 AI)", "amount": "$145M", "round": "Series B", "valuation": "-", "date": "2026-02"},
+      {"company": "Oxa (산업용 자율주행)", "amount": "$103M", "round": "Series D", "valuation": "-", "date": "2026-03"},
+      {"company": "RobCo (산업용 코봇)", "amount": "$100M", "round": "Series C", "valuation": "-", "date": "2026-01"}
+    ]
+  },
+
+  "acquisition_deals_q1_2026": [
+    {
+      "acquirer": "Amazon",
+      "target": "Fauna Robotics",
+      "product": "Sprout 휴머노이드 로봇 ($50K, 3.5피트)",
+      "date": "2026-03-24",
+      "price": "비공개"
+    },
+    {
+      "acquirer": "Amazon",
+      "target": "Rivr (스위스 배달 로봇)",
+      "date": "2026-03 초",
+      "price": "비공개"
+    }
+  ],
+
+  "production_milestones": {
+    "agibot_china": {
+      "milestone": "휴머노이드 로봇 1만 대 양산 달성 (세계 최초 규모)",
+      "production_acceleration": "5,000→10,000대를 3개월 만에 달성 (이전 대비 4배 가속)",
+      "global_presence": "중국, 유럽, 북미, 일본, 한국, 동남아, 중동"
+    },
+    "figure_ai_target": {
+      "target": "향후 4년간 10만 대 휴머노이드 출하 목표",
+      "manufacturing": "BotQ 제조 시설 확장 중"
+    }
+  },
+
+  "all_sources": [
+    {"url": "https://techcrunch.com/2026/03/11/rivian-mind-robotics-series-a-500m-fund-raise-industrial-ai-powered-robots/", "title": "TechCrunch - Mind Robotics $500M", "type": "original"},
+    {"url": "https://theaiinsider.tech/2026/03/12/mind-robotics-raises-500m-in-series-a-funding-for-ai-powered-industrial-robots/", "title": "AI Insider - Mind Robotics", "type": "additional"},
+    {"url": "https://siliconangle.com/2026/03/10/rhoda-ai-raises-450m-build-foundational-robotics-models-learn-internet-videos/", "title": "SiliconANGLE - Rhoda AI $450M", "type": "original"},
+    {"url": "https://www.bloomberg.com/news/articles/2026-03-10/ai-robotics-startup-rhoda-valued-at-1-7-billion-in-new-funding", "title": "Bloomberg - Rhoda AI Valuation", "type": "additional"},
+    {"url": "https://robohorizon.com/en-us/news/2026/03/rhoda-ai-unveils-video-trained-robots-nabs-450m-at-17b-valuation/", "title": "RoboHorizon - Rhoda AI", "type": "additional"},
+    {"url": "https://techcrunch.com/2026/03/12/humanoid-robotics-maker-sunday-reaches-1-15b-valuation-to-build-household-robots/", "title": "TechCrunch - Sunday $165M Unicorn", "type": "original"},
+    {"url": "https://finance.yahoo.com/news/sunday-raises-165m-launch-first-150000078.html", "title": "Yahoo Finance - Sunday Robotics", "type": "additional"},
+    {"url": "https://tech.eu/2026/03/04/uk-self-driving-startup-oxa-raises-103m-to-scale-industrial-deployments/", "title": "Tech.eu - Oxa $103M", "type": "original"},
+    {"url": "https://thenextweb.com/news/oxa-secures-103m-series-d-first-close-to-scale-autonomous-vehicles-for-industrial-logistics", "title": "TNW - Oxa NVIDIA backing", "type": "additional"},
+    {"url": "https://fortune.com/2026/03/29/amazon-acquisition-fauna-robotics-sprout-humanoid-robot-homes-schools-disney/", "title": "Fortune - Amazon Fauna Acquisition", "type": "original"},
+    {"url": "https://techcrunch.com/2026/03/24/amazon-just-bought-a-startup-making-kid-size-humanoid-robots/", "title": "TechCrunch - Amazon Fauna", "type": "additional"},
+    {"url": "https://www.cnbc.com/2026/03/24/amazon-humanoid-maker-fauna-robotics-sprout.html", "title": "CNBC - Amazon Fauna", "type": "additional"},
+    {"url": "https://www.prnewswire.com/news-releases/agibot-reaches-10-000-units-as-real-world-demand-for-robots-accelerates-302728501.html", "title": "PR Newswire - AGIBOT 10K Units", "type": "press_release"},
+    {"url": "https://interestingengineering.com/ai-robotics/china-agibot-10000th-humanoid-robots", "title": "Interesting Engineering - AGIBOT", "type": "additional"},
+    {"url": "https://news.crunchbase.com/robotics/ai-funding-high-figure-raise-data/", "title": "Crunchbase - Robotics Funding Overview", "type": "analysis"},
+    {"url": "https://newmarketpitch.com/blogs/news/robotics-funding-news", "title": "New Market Pitch - March 2026 Robotics Funding", "type": "analysis"},
+    {"url": "https://techcrunch.com/2026/02/11/humanoid-robot-startup-apptronik-has-now-raised-935m-at-a-5b-valuation/", "title": "TechCrunch - Apptronik $935M", "type": "context"},
+    {"url": "https://news.crunchbase.com/venture/robotics-startup-skild-ai-triples-valuation/", "title": "Crunchbase - Skild AI $1.4B", "type": "context"},
+    {"url": "https://www.therobotreport.com/figure-ai-raises-1b-in-series-c-funding-toward-humanoid-robot-development/", "title": "Robot Report - Figure AI $1B", "type": "context"}
+  ]
+}

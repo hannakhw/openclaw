@@ -1,0 +1,17 @@
+{
+  "title": "디스코드, 연령 인증 글로벌 롤아웃 하반기로 연기",
+  "date": "2026-02-25",
+  "category": "소프트웨어",
+  "tags": ["디스코드", "연령인증", "개인정보", "청소년보호"],
+  "요약": "디스코드가 대규모 사용자 반발과 파트너사 보안 논란으로 3월 예정이던 글로벌 연령 인증 시스템 출시를 하반기로 연기하고, 피터 틸 투자사가 지원한 인증 업체 퍼소나와의 계약을 해지했다.",
+  "sources": [
+    "https://techcrunch.com/2026/02/24/discord-delays-global-rollout-of-age-verification-after-backlash/",
+    "https://discord.com/blog/getting-global-age-assurance-right-what-we-got-wrong-and-whats-changing",
+    "https://www.eff.org/deeplinks/2026/02/discord-voluntarily-pushes-mandatory-age-verification-despite-recent-data-breach",
+    "https://fortune.com/2026/02/24/discord-peter-thiel-backed-persona-identity-verification-breach/",
+    "https://www.pcgamer.com/software/platforms/discord-delays-its-global-age-verification-rollout-and-cuts-ties-with-peter-thiel-backed-verification-vendor-after-upsetting-almost-everyone-on-earth-weve-made-mistakes/",
+    "https://www.technobezz.com/news/discord-delays-global-age-verification-rollout-to-late-2026-after-user-backlash",
+    "https://zdnet.co.kr/view/?no=20260210093020"
+  ],
+  "article_ids": ["c8bb3872d44d"]
+}

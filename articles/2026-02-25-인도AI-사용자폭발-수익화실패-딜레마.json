@@ -1,0 +1,15 @@
+{
+  "title": "인도 AI 사용자 폭발, 그런데 돈은 안 번다 -- 글로벌 기업들의 딜레마",
+  "category": "인공지능",
+  "tags": ["인도", "AI", "수익화", "오픈AI", "챗GPT", "구글", "퍼플렉시티", "생성형AI", "LLM", "인도스타트업"],
+  "요약": "인도가 생성형 AI 앱 다운로드 세계 1위(전년 대비 207% 증가)로 부상했지만, 글로벌 다운로드의 20%를 차지하면서도 인앱 매출은 1%에 불과한 심각한 수익화 갭에 직면했다. 오픈AI, 구글, 퍼플렉시티 등 주요 기업들은 14억 인구 시장 선점을 위해 단기 매출을 포기하고 사용자 확보에 집중하고 있으며, 퍼플렉시티의 에어텔 무료 프로 종료와 오픈AI의 릴라이언스 지오 파트너십 검토 등 유료 전환 실험이 본격화되고 있다.",
+  "sources": [
+    "https://techcrunch.com/2026/02/24/india-ai-boom-pushes-firms-to-trade-near-term-revenue-for-users/",
+    "https://www.news9live.com/technology/artificial-intelligence/indias-ai-boom-faces-revenue-test-as-openai-google-end-free-offers-2935738",
+    "https://www.techloy.com/chatgpts-usage-is-blowing-up-in-india-but-revenue-isnt/",
+    "https://www.marketreportanalytics.com/news/article/chatgpt-in-india-explosive-adoption-monetization-challenges-13846",
+    "https://www.business-standard.com/companies/start-ups/indian-startups-ai-applications-2026-missing-infra-boom-126010701039_1.html",
+    "https://inc42.com/startups/indian-ai-startup-tracker/",
+    "https://bestmediainfo.com/mediainfo/mediainfo-digital/rising-use-of-chatgpt-gemini-and-perplexity-makes-india-largest-llm-market-globally-report-10919817"
+  ]
+}

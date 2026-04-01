@@ -1,0 +1,100 @@
+{
+  "topic": "앤스로픽 Claude 메모리 기능 대폭 강화 - 무료 플랜 개방 및 타사 AI 메모리 가져오기",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/887885/anthropic-claude-memory-upgrades-importing",
+  "research_date": "2026-03-03",
+  "additional_sources": [
+    {
+      "url": "https://9to5mac.com/2026/03/02/free-claude-users-can-now-use-memory-and-import-context-from-rivals/",
+      "title": "9to5Mac - Free Claude users can now use memory and import context from rivals"
+    },
+    {
+      "url": "https://awesomeagents.ai/news/claude-import-memory-switch-providers/",
+      "title": "Awesome Agents - Claude Now Lets You Import Memories From Any AI Provider"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Mar/1/claude-import-memory/",
+      "title": "Simon Willison - A quote from claude.com/import-memory"
+    },
+    {
+      "url": "https://www.storyboard18.com/digital/anthropic-lets-users-import-chatbot-memories-to-claude-as-cancel-chatgpt-trend-gains-steam-91078.htm",
+      "title": "Storyboard18 - Anthropic lets users import chatbot memories as Cancel ChatGPT trend gains steam"
+    },
+    {
+      "url": "https://officechai.com/ai/anthropic-urges-users-to-switch-from-other-providers-with-import-memories-feature-after-us-govt-standoff/",
+      "title": "OfficeChai - Anthropic urges users to switch with Import Memories feature"
+    },
+    {
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=207432",
+      "title": "AI타임스 - 클로드에 타사 AI 설정·맥락 불러오는 메모리 가져오기 기능 추가"
+    },
+    {
+      "url": "https://backlinko.com/claude-users",
+      "title": "Backlinko - Claude Statistics 2026: How Many People Use Claude?"
+    },
+    {
+      "url": "https://www.axios.com/2026/03/01/anthropic-claude-chatgpt-app-downloads-pentagon",
+      "title": "Axios - Anthropic got blacklisted by the Pentagon. Then Claude hit No. 1 in the app store."
+    }
+  ],
+  "key_data": [
+    "Claude 앱이 애플 앱스토어 무료 앱 1위 등극 — 2개월 전 42위에서 급등(ChatGPT 2위, Gemini 3위로 밀려남)",
+    "2026년 2월 28일 하루 다운로드 503,424건 기록 — 역대 최다 일일 설치 수",
+    "1월 대비 Claude 무료 사용자 60% 이상 증가, 일일 가입자 수 11월 대비 3배 증가(매일 신기록 경신 중)",
+    "Claude 월간 활성 사용자(MAU) 1,890만 명, 앱 사용자 290만 명",
+    "앤스로픽 연간 매출 8억 5,000만 달러(약 1조 2,325억 원), 매출 80%가 기업·개발자 워크로드에서 발생",
+    "Claude Pro 월 20달러(약 2만 9,000원), Max 월 100달러(약 14만 5,000원)/200달러(약 29만 원), Team 월 25달러(약 3만 6,250원)/인(연간 결제 기준)",
+    "QuitGPT 캠페인 참여자 150만 명 이상 — 구독 해지·SNS 보이콧 메시지 공유·서명 포함",
+    "가져온 메모리 완전 반영까지 최대 24시간 소요(일일 합성 주기 기반 처리)",
+    "메모리 가져오기(Import Memory) 기능으로 타사 AI에서 1분 이내 이전 가능"
+  ],
+  "quotes": [
+    {
+      "speaker": "앤스로픽 공식 발표",
+      "quote": "Memory is now available on the free plan. We've also made it easier to import saved memories into Claude. You can export them whenever you want.",
+      "source": "9to5Mac / Anthropic official Threads post"
+    },
+    {
+      "speaker": "앤스로픽 공식 안내(claude.com/import-memory)",
+      "quote": "Switch to Claude without starting over. Bring your preferences and context from other AI providers to Claude. With one copy-paste, Claude updates its memory and picks up right where you left off.",
+      "source": "claude.com/import-memory via OfficeChai"
+    },
+    {
+      "speaker": "다리오 아모데이(Dario Amodei), 앤스로픽 CEO",
+      "quote": "I cannot in good conscience accede to the Pentagon's request. I believe deeply in the existential importance of using AI to defend the United States and other democracies, and to defeat our autocratic adversaries.",
+      "source": "Fortune / CNN Business / Washington Post (2026년 2월 27일 블로그 포스트)"
+    },
+    {
+      "speaker": "앤스로픽 공식 성명",
+      "quote": "New contract language received from the Defense Department made virtually no progress on preventing Claude's use for mass surveillance of Americans or in fully autonomous weapons.",
+      "source": "Fortune / 앤스로픽 공식 성명"
+    }
+  ],
+  "feature_details": {
+    "import_process": "claude.com/import-memory에서 프롬프트 복사 → 기존 AI(ChatGPT, Gemini 등)에 붙여넣기 → 출력된 메모리 텍스트를 Claude 메모리 설정에 붙여넣기",
+    "chatgpt_alternative": "ChatGPT 사용자는 Settings → Personalization → Manage Memories에서 직접 메모리 항목 복사 가능",
+    "what_transfers": [
+      "개인 정보(이름, 위치, 시간대, 언어 선호)",
+      "업무 맥락(직무, 회사, 산업, 프로젝트)",
+      "기술 선호(프로그래밍 언어, 프레임워크, 코딩 스타일)",
+      "커뮤니케이션 스타일(격식 수준, 응답 길이 선호)",
+      "반복 작업 패턴"
+    ],
+    "what_doesnt_transfer": "대화 기록, 파일 첨부, Custom GPTs/Gems 설정, 제공자별 특화 기능",
+    "processing_time": "최대 24시간(일일 합성 주기)",
+    "merge_behavior": "기존 Claude 메모리를 덮어쓰지 않고 병합(merge) 방식",
+    "privacy": "메모리 암호화 저장, 모델 학습에 미사용, 언제든 내보내기(export) 가능",
+    "availability": {
+      "free_plan": "메모리 기능 신규 개방(2025년 여름 유료 전용 출시 → 2026년 3월 무료 확장)",
+      "paid_plans": "Pro($20/월), Max($100-200/월), Team($25/인/월), Enterprise(문의)"
+    },
+    "competitive_difference": "구글 Gemini의 가져오기 기능은 대화 로그를 학습용으로 전송하는 반면, 앤스로픽은 큐레이션된 메모리만 이전하여 더 강력한 프라이버시 보호 제공"
+  },
+  "background_context": {
+    "cancel_chatgpt_movement": "오픈AI가 미 국방부(펜타곤)와 군사 AI 계약을 체결한 후 #CancelChatGPT, QuitGPT 운동이 확산. 150만 명 이상 참여. 오픈AI의 대량 감시·자율무기 허용 우려가 핵심 불만",
+    "anthropic_pentagon_standoff": "앤스로픽은 펜타곤의 Claude 군사 무제한 사용 요구를 거부. 미국인 대량 감시 금지·완전자율무기 금지 두 조건 고수. 이로 인해 블랙리스트에 올랐으나 오히려 소비자 지지 폭증",
+    "app_store_surge": "Claude가 42위→1위로 급등(2개월간). 2월 28일 하루 50만 3천 건 다운로드. 무료 사용자 60% 이상 증가",
+    "google_competition": "구글도 유사한 Gemini 메모리 가져오기 기능 개발 중이었으나, 앤스로픽이 먼저 공개 출시"
+  },
+  "korean_implications": "이번 Claude 메모리 가져오기 기능은 한국 AI 시장에 여러 시사점을 제공한다. 첫째, AI 챗봇 간 '전환 비용(switching cost)' 개념이 본격화되면서, 네이버 클로바X·카카오브레인 등 국내 AI 서비스도 메모리 이전 도구를 제공해야 사용자 이탈을 방지할 수 있다. 둘째, Claude 무료 플랜에 메모리 기능이 개방되면서 한국 무료 사용자 유입이 가속화될 전망이다. 셋째, 앤스로픽의 '프라이버시 우선' 전략(메모리 암호화, 학습 미사용, 내보내기 보장)은 개인정보보호법이 엄격한 한국 시장에서 강력한 차별화 포인트가 된다. 넷째, #CancelChatGPT 운동이 한국에서도 확산되면 국내 오픈AI 유료 구독자(특히 기업 고객)의 Claude 전환이 가속될 수 있다. 다섯째, 앤스로픽의 군사 AI 거부 입장은 한국의 국방 AI 도입 논의에도 참고 사례가 될 수 있으며, AI 윤리 기준에 대한 한국 사회적 논의를 촉발할 수 있다.",
+  "summary": "앤스로픽이 Claude의 메모리 기능을 무료 플랜까지 확대하고, 경쟁 AI(ChatGPT, Gemini, Copilot 등)에서 저장된 사용자 메모리를 1분 이내에 가져올 수 있는 '메모리 가져오기(Import Memory)' 기능을 출시했다. claude.com/import-memory에서 제공하는 프롬프트를 기존 AI에 붙여넣으면 개인 설정·업무 맥락·기술 선호 등이 텍스트로 추출되고, 이를 Claude에 붙여넣으면 기존 메모리와 병합(덮어쓰기 아님)된다. 이 기능은 오픈AI의 펜타곤 군사 AI 계약에 반발한 #CancelChatGPT 운동(150만 명 이상 참여)과 맞물려 전략적 시너지를 발휘 중이다. Claude 앱은 앱스토어 1위를 차지했고(42위에서 급등), 하루 50만 건 이상 다운로드를 기록했으며, 무료 사용자가 60% 이상 증가했다. 앤스로픽은 메모리를 암호화 저장하고 모델 학습에 사용하지 않으며 언제든 내보낼 수 있다고 강조해, 구글 Gemini의 학습용 대화 로그 전송 방식과 차별화했다. 다리오 아모데이 CEO의 '양심에 따른 군사 AI 거부' 입장이 소비자 신뢰로 이어지면서, AI 시장의 충성도 경쟁이 모델 성능을 넘어 윤리·프라이버시 영역으로 확장되고 있다."
+}

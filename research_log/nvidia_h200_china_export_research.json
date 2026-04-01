@@ -1,0 +1,74 @@
+{
+  "topic": "엔비디아 H200 중국 수출 재개 - GTC 2026 발표",
+  "research_date": "2026-03-18",
+  "sources": [
+    {
+      "url": "https://www.cnbc.com/2026/03/17/nvidia-ceo-jensen-huang-says-chipmaker-has-received-orders-from-china.html",
+      "title": "CNBC - Jensen Huang says Nvidia has received orders from China",
+      "type": "original"
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/nvidia-has-received-pos-from-chinese-customers",
+      "title": "Tom's Hardware - Nvidia H200 orders from Chinese customers",
+      "type": "original"
+    },
+    {
+      "url": "https://www.semafor.com/article/03/17/2026/nvidia-is-restarting-h200-chip-manufacturing-for-china",
+      "title": "Semafor - Nvidia restarting H200 chip manufacturing for China",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.theregister.com/2026/03/17/nvidia_h200_china_sales_resume/",
+      "title": "The Register - Nvidia H200 back on in China",
+      "type": "additional"
+    },
+    {
+      "url": "https://finance.yahoo.com/news/nvidia-restarts-china-ai-chip-212419388.html",
+      "title": "Yahoo Finance - Nvidia restarts China AI chip manufacturing",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.datacenterdynamics.com/en/news/china-approves-nvidia-h200-purchases-for-bytedance-alibaba-and-tencent-report/",
+      "title": "DCD - China approves H200 purchases for ByteDance, Alibaba, Tencent",
+      "type": "additional"
+    },
+    {
+      "url": "https://sherwood.news/markets/nvidia-rises-reports-china-approved-sale-400000-h200-chips-bytedance-alibaba-tencent-chinese-tech-firms/",
+      "title": "Sherwood News - 400,000 H200 chips approved",
+      "type": "data"
+    },
+    {
+      "url": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202512100002",
+      "title": "KED Global - Samsung SK Hynix win big from H200 China approval",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china",
+      "title": "BIS - License review policy revision",
+      "type": "official"
+    },
+    {
+      "url": "https://www.trendforce.com/news/2025/12/24/news-samsung-sk-hynix-reportedly-plan-20-hbm3e-price-hike-for-2026-as-nvidia-h200-asic-demand-rises/",
+      "title": "TrendForce - HBM3E price hike 20%",
+      "type": "data"
+    }
+  ],
+  "key_data_points": {
+    "chinese_companies_approved": ["ByteDance", "Alibaba", "Tencent"],
+    "approved_units": "400,000+",
+    "price_per_unit": "$27,000",
+    "estimated_total_value": "$10.8 billion",
+    "us_gov_revenue_share": "25%",
+    "volume_cap": "50% of US domestic sales",
+    "policy_change_date": "January 15, 2026",
+    "h200_memory": "141GB HBM3e",
+    "h200_bandwidth": "4.8 TB/s",
+    "nvidia_2027_order_forecast": "$1 trillion",
+    "hbm3e_price_hike": "~20% for 2026"
+  },
+  "jensen_huang_quotes": [
+    "We've been licensed for many customers in China for H200. We have received purchase orders from many customers and we are in the process of restarting our manufacturing.",
+    "President Trump's intention is that the United States should have a leadership position and access to Nvidia's best technology. However, he would like us to compete worldwide and not concede those markets unnecessarily.",
+    "That's our condition today. Our supply chain is getting fired up."
+  ]
+}

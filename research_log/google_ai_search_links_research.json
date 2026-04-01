@@ -1,0 +1,310 @@
+{
+  "article_info": {
+    "id": "google_ai_search_links_2026",
+    "url": "https://www.theverge.com/tech/880475/google-ai-overviews-ai-mode-links-update",
+    "title": "Google's AI search results will make links more obvious",
+    "source": "The Verge",
+    "category": "인공지능",
+    "keywords": [
+      "Google",
+      "AI Overviews",
+      "AI Mode",
+      "search",
+      "links",
+      "publishers",
+      "SEO",
+      "traffic",
+      "Perplexity"
+    ]
+  },
+  "original_content": "Title: Google's AI search results will make links more obvious\n\nURL Source: https://www.theverge.com/tech/880475/google-ai-overviews-ai-mode-links-update\n\nNote: Original article could not be directly fetched from The Verge. Content reconstructed from multiple corroborating sources.\n\nGoogle is making links more visible and prominent in its AI Overviews and AI Mode search features. Robby Stein, vice president of Google Search, announced the changes on X (formerly Twitter) on Tuesday, February 18, 2026. The update introduces hover-based link pop-ups on desktop and more descriptive, prominent link icons across both desktop and mobile. Google says its testing shows the new UI is more engaging, making it easier for users to access content across the web. The move comes amid growing publisher concerns about AI search features cannibalizing website traffic.",
+  "additional_sources": [
+    {
+      "url": "https://searchengineland.com/google-launches-more-visibile-links-in-ai-overviews-and-ai-mode-469441",
+      "title": "Google launches more visible links in AI Overviews and AI Mode",
+      "content": "Google is rolling out new, more visible links within AI Overviews and AI Mode. Robby Stein announced hover link pop-ups on desktop and more prominent link icons across desktop and mobile. Google is increasing the number of inline links in AI Mode and updating the design to make them more useful. Short contextual introductions are being added to embedded links in AI Mode responses explaining why a link might be worth clicking.",
+      "is_trusted": true
+    },
+    {
+      "url": "https://www.searchenginejournal.com/google-says-links-will-be-more-visible-in-ai-overviews/567719/",
+      "title": "Google Says Links Will Be More Visible In AI Overviews",
+      "content": "Google announces more visible links in AI Overviews and AI Mode. Robby Stein, VP of Google Search, shared the update. The company is adding hover pop-ups showing article headlines, descriptions, and preview images when users mouse over citations on desktop. More prominent link icons will appear across both desktop and mobile.",
+      "is_trusted": true
+    },
+    {
+      "url": "https://x.com/rmstein/status/2023865995908313531",
+      "title": "Robby Stein on X - Original announcement",
+      "content": "Robby Stein posted: 'New on Search: In AI Overviews and AI Mode, groups of links will automatically appear in a pop-up as you hover over them on desktop, so you can jump right into a website to learn more. And we'll show more descriptive and prominent link icons within the response across both [desktop and mobile].'",
+      "is_trusted": true
+    },
+    {
+      "url": "https://www.newsbytesapp.com/news/science/google-updates-ai-overviews-to-highlight-website-links/story",
+      "title": "Google updates AI Overviews to highlight website links",
+      "content": "Google updates AI Overviews and AI Mode with more prominent links. The hover pop-up includes site names, favicons, and short descriptions. Testing shows new UI is more engaging.",
+      "is_trusted": true
+    },
+    {
+      "url": "https://pressgazette.co.uk/media-audience-and-business-data/google-traffic-down-2025-trends-report-2026/",
+      "title": "Global publisher Google traffic dropped by a third in 2025 - Press Gazette",
+      "content": "Google organic search traffic to publishers fell by 33% globally and 38% in the US between November 2024 and November 2025. Google Discover referrals down 29%. Publishers increasingly concerned about AI search features reducing click-throughs.",
+      "is_trusted": true
+    },
+    {
+      "url": "https://www.dataslayer.ai/blog/google-ai-overviews-the-end-of-traditional-ctr-and-how-to-adapt-in-2025",
+      "title": "AI Overviews Killed CTR 61%: 9 Strategies to Show Up (2026)",
+      "content": "AI Overviews reduce CTR by up to 61%. Searches displaying AI Overviews saw click-through rates of just 8%, compared to 15% for traditional results without AI summaries. 58% of Google searches in early 2026 result in zero clicks.",
+      "is_trusted": true
+    },
+    {
+      "url": "https://searchengineland.com/news-publishers-search-referrals-drop-report-467408",
+      "title": "News publishers expect search traffic to drop 43% by 2029",
+      "content": "Publishers expect significant continued decline in search referral traffic. Some predict losses of over 75%. Most publishers now expect to put less effort into traditional Google search optimization in 2026.",
+      "is_trusted": true
+    },
+    {
+      "url": "https://en.sedaily.com/technology/2026/01/05/naver-tops-60-percent-search-share-in-korea-widens-gap-over",
+      "title": "Naver Tops 60% Search Share in Korea, Widens Gap Over Google",
+      "content": "Naver's domestic search market share averaged 62.86% in 2024, up from 58.14% in 2023. Google's share fell to 29.55%. Naver's AI Briefing now accounts for over 20% of all queries.",
+      "is_trusted": true
+    },
+    {
+      "url": "https://www.theegg.com/seo/korea/how-naver-ai-search-is-reshaping-the-korean-digital-landscape/",
+      "title": "How Naver's AI Search Is Reshaping the Korean Digital Landscape",
+      "content": "Naver AI Briefing prominently features links to original creator content with large visuals and clear attribution. Unlike Google, Naver reinforces symbiotic relationship with content creators. For brands, being cited by AI Briefing is the ultimate form of organic visibility.",
+      "is_trusted": true
+    }
+  ],
+  "search_results_count": 9,
+  "trusted_sources_count": 9,
+  "extracted_info": {
+    "background": "Google은 2024년 5월 Google I/O에서 AI Overviews를 출시한 이후, AI 기반 검색 결과가 퍼블리셔 트래픽에 미치는 영향에 대한 우려가 지속적으로 제기되어 왔습니다. 2025년 11월 기준 글로벌 퍼블리셔 Google 트래픽은 전년 대비 33% 감소했으며, 미국에서는 38% 감소했습니다. 2025년 3월에는 AI Mode가 테스트되기 시작했고, 2025년 5월 기준 AI Overviews는 200개 이상의 국가와 40개 이상의 언어로 확대되었습니다. 이런 배경에서 Google은 AI 검색 결과 내 링크의 가시성을 높이는 업데이트를 발표했습니다.",
+    "current_situation": "2026년 2월 18일, Google Search 부사장 Robby Stein이 X(구 트위터)를 통해 AI Overviews와 AI Mode에서 링크를 더 눈에 띄게 만드는 업데이트를 발표했습니다. 주요 변경 사항은 두 가지입니다: (1) 데스크톱에서 AI Overviews와 AI Mode의 인용 출처에 마우스를 올리면 기사 제목, 설명, 미리보기 이미지가 포함된 팝업이 자동으로 나타나, 사용자가 바로 해당 웹사이트로 이동할 수 있습니다. (2) 데스크톱과 모바일 모두에서 응답 내 링크 아이콘이 더 설명적이고 눈에 띄게 재설계됩니다. 또한 AI Mode에서는 인라인 링크의 수를 늘리고 디자인을 업데이트하며, 임베디드 링크에 짧은 맥락적 소개문을 추가하여 왜 클릭할 가치가 있는지 설명합니다.",
+    "outlook": "Google은 AI 검색 기능을 계속 확대할 계획이며, 음성 활성화 AI 대화와 멀티턴 쿼리 정제 등 향상된 대화형 기능을 로드맵에 포함하고 있습니다. 그러나 Gartner는 2026년 말까지 전통적 검색 볼륨이 25% 감소할 것으로 예측하고 있어, 이번 링크 가시성 개선만으로는 퍼블리셔 트래픽 감소 추세를 완전히 상쇄하기 어려울 수 있습니다. 한국 시장에서는 네이버가 62.86%의 검색 점유율로 AI 브리핑 기능을 통해 콘텐츠 제작자와의 공생 관계를 강화하고 있어, Google의 접근 방식과 대조를 이루고 있습니다.",
+    "data_points": [
+      {
+        "value": "33% 감소",
+        "context": "2024년 11월~2025년 11월 글로벌 퍼블리셔 Google 유기적 검색 트래픽 감소율",
+        "source": "https://pressgazette.co.uk/media-audience-and-business-data/google-traffic-down-2025-trends-report-2026/"
+      },
+      {
+        "value": "38% 감소",
+        "context": "같은 기간 미국 내 Google 유기적 검색 트래픽 감소율",
+        "source": "https://pressgazette.co.uk/media-audience-and-business-data/google-traffic-down-2025-trends-report-2026/"
+      },
+      {
+        "value": "29% 감소",
+        "context": "Google Discover 리퍼럴 트래픽 감소율",
+        "source": "https://pressgazette.co.uk/media-audience-and-business-data/google-traffic-down-2025-trends-report-2026/"
+      },
+      {
+        "value": "58%",
+        "context": "2026년 초 기준 제로 클릭으로 끝나는 Google 검색 비율",
+        "source": "https://www.dataslayer.ai/blog/google-ai-overviews-the-end-of-traditional-ctr-and-how-to-adapt-in-2025"
+      },
+      {
+        "value": "8% vs 15%",
+        "context": "AI Overviews가 표시된 검색의 CTR(8%)과 표시되지 않은 검색의 CTR(15%) 비교",
+        "source": "https://www.dataslayer.ai/blog/google-ai-overviews-the-end-of-traditional-ctr-and-how-to-adapt-in-2025"
+      },
+      {
+        "value": "61% 감소",
+        "context": "AI Overviews로 인한 전통적 CTR 감소율",
+        "source": "https://www.dataslayer.ai/blog/google-ai-overviews-the-end-of-traditional-ctr-and-how-to-adapt-in-2025"
+      },
+      {
+        "value": "43% 감소 예상",
+        "context": "뉴스 퍼블리셔들이 2029년까지 예상하는 검색 트래픽 감소율",
+        "source": "https://searchengineland.com/news-publishers-search-referrals-drop-report-467408"
+      },
+      {
+        "value": "95-96% 적은 리퍼럴 트래픽",
+        "context": "ChatGPT, Perplexity 등 AI 챗봇이 전통적 Google 검색 대비 퍼블리셔에 보내는 리퍼럴 트래픽 비율",
+        "source": "https://www.arcintermedia.com/shoptalk/case-study-impact-of-ai-search-on-user-behavior-ctr-in-2026/"
+      },
+      {
+        "value": "50% 미만",
+        "context": "AI Mode와 전통적 유기적 검색 결과 간 평균 도메인 겹침률",
+        "source": "https://www.semrush.com/blog/google-ai-mode/"
+      },
+      {
+        "value": "30% 미만",
+        "context": "AI Mode와 전통적 검색 결과 간 정확한 URL 겹침률",
+        "source": "https://www.semrush.com/blog/google-ai-mode/"
+      },
+      {
+        "value": "62.86%",
+        "context": "2024년 네이버의 한국 국내 검색 시장 점유율",
+        "source": "https://en.sedaily.com/technology/2026/01/05/naver-tops-60-percent-search-share-in-korea-widens-gap-over"
+      },
+      {
+        "value": "29.55%",
+        "context": "2024년 Google의 한국 검색 시장 점유율",
+        "source": "https://en.sedaily.com/technology/2026/01/05/naver-tops-60-percent-search-share-in-korea-widens-gap-over"
+      },
+      {
+        "value": "20% 이상",
+        "context": "네이버 전체 쿼리 중 AI 브리핑이 차지하는 비율",
+        "source": "https://www.theegg.com/seo/korea/how-naver-ai-search-is-reshaping-the-korean-digital-landscape/"
+      },
+      {
+        "value": "1억 4,800만",
+        "context": "Perplexity AI의 월간 방문 수",
+        "source": "https://www.trysight.ai/blog/how-to-optimize-for-perplexity-search"
+      },
+      {
+        "value": "25% 감소 예측",
+        "context": "Gartner의 2026년 말까지 전통적 검색 볼륨 감소 예측",
+        "source": "https://www.dmcockpit.com/articles/seo-for-ai-overviews-in-2026"
+      },
+      {
+        "value": "200개 이상 국가/40개 이상 언어",
+        "context": "2025년 5월 기준 AI Overviews 가용 범위",
+        "source": "https://blog.google/products/search/ai-overview-expansion-may-2025-update/"
+      }
+    ],
+    "quotes": [
+      {
+        "speaker": "Robby Stein",
+        "position": "VP of Product, Google Search",
+        "quote": "New on Search: In AI Overviews and AI Mode, groups of links will automatically appear in a pop-up as you hover over them on desktop, so you can jump right into a website to learn more. And we'll show more descriptive and prominent link icons within the response across both [desktop and mobile].",
+        "source": "https://x.com/rmstein/status/2023865995908313531"
+      },
+      {
+        "speaker": "Robby Stein",
+        "position": "VP of Product, Google Search",
+        "quote": "Our testing shows this new UI is more engaging, making it easier to get to great content across the web.",
+        "source": "https://x.com/rmstein/status/2023865995908313531"
+      },
+      {
+        "speaker": "Sundar Pichai",
+        "position": "CEO, Google",
+        "quote": "Content and links featured inside an AI Overview get higher CTRs than if they were only in the regular results.",
+        "source": "https://www.arcintermedia.com/shoptalk/case-study-impact-of-ai-search-on-user-behavior-ctr-in-2026/"
+      }
+    ],
+    "entities": [
+      {
+        "name": "Google",
+        "role": "검색 엔진 운영사",
+        "details": "AI Overviews와 AI Mode에서 링크의 가시성을 높이는 UI 업데이트를 발표. 데스크톱 호버 팝업과 재설계된 링크 아이콘 도입."
+      },
+      {
+        "name": "Robby Stein",
+        "role": "VP of Product, Google Search",
+        "details": "2026년 2월 18일 X에서 링크 가시성 업데이트를 발표. 2025년 8월부터 '북극성'으로 인라인 링크 확대를 추진해옴."
+      },
+      {
+        "name": "Perplexity AI",
+        "role": "AI 검색 경쟁사",
+        "details": "최초로 생성형 AI 응답에 인용을 추가한 도구. 월 1억 4,800만 방문. 3-7개 출처를 선택하며 3계층 재순위 시스템 사용. 그러나 전통적 Google 검색 대비 95-96% 적은 리퍼럴 트래픽을 퍼블리셔에 전달."
+      },
+      {
+        "name": "Naver",
+        "role": "한국 최대 검색 엔진",
+        "details": "한국 검색 시장 62.86% 점유. AI 브리핑 기능이 전체 쿼리의 20% 이상 차지. 콘텐츠 제작자와의 공생 관계를 강화하며, 원본 크리에이터 콘텐츠에 큰 비주얼과 명확한 출처 표시를 함께 제공."
+      },
+      {
+        "name": "Kakao",
+        "role": "한국 IT 기업",
+        "details": "2026년 에이전틱 AI 시대를 대비하여 AI 기능 강화 준비 중."
+      }
+    ],
+    "key_facts": [
+      "Google이 2026년 2월 18일 AI Overviews와 AI Mode에서 링크를 더 눈에 띄게 만드는 업데이트를 발표했다.",
+      "데스크톱에서 인용 출처에 마우스를 올리면 기사 제목, 설명, 미리보기 이미지가 포함된 팝업이 자동으로 나타난다.",
+      "데스크톱과 모바일 모두에서 링크 아이콘이 더 설명적이고 눈에 띄게 재설계된다.",
+      "AI Mode에서 인라인 링크 수를 늘리고, 임베디드 링크에 짧은 맥락적 소개문을 추가한다.",
+      "Google은 테스트 결과 새 UI가 더 높은 참여도를 보인다고 주장하지만, 구체적인 CTR 수치는 공개하지 않았다.",
+      "글로벌 퍼블리셔 Google 유기적 검색 트래픽이 1년 만에 33% 감소했다(미국 38%).",
+      "AI Overviews가 표시된 검색의 CTR은 8%로, 표시되지 않은 검색(15%)의 절반 수준이다.",
+      "2026년 초 기준 Google 검색의 58%가 제로 클릭으로 끝난다.",
+      "AI Mode와 전통적 검색 결과의 도메인 겹침률은 50% 미만, URL 겹침률은 30% 미만이다.",
+      "Perplexity 등 AI 챗봇은 전통 Google 검색 대비 95-96% 적은 리퍼럴 트래픽을 제공한다.",
+      "뉴스 퍼블리셔들은 2029년까지 검색 트래픽이 43% 감소할 것으로 예상한다.",
+      "Google Search Console은 아직 AI Mode나 AI Overviews에서의 트래픽을 별도로 보여주지 않는다.",
+      "한국에서는 네이버가 62.86%의 검색 점유율을 차지하며, AI 브리핑 기능으로 콘텐츠 제작자와의 관계를 강화하고 있다.",
+      "네이버 AI 브리핑은 전체 쿼리의 20% 이상을 차지하며, 원본 출처에 대한 명확한 귀속과 큰 비주얼을 제공한다.",
+      "Robby Stein은 2025년 8월부터 인라인 링크 확대를 '북극성(north star)'으로 삼고 추진해 왔다."
+    ],
+    "what_is_changing": {
+      "summary": "Google이 AI Overviews와 AI Mode 내에서 링크의 가시성과 접근성을 대폭 개선하는 UI 업데이트를 발표",
+      "desktop_changes": [
+        "AI Overviews와 AI Mode에서 인용 출처에 마우스를 올리면 팝업이 자동 표시",
+        "팝업에는 사이트 이름, 파비콘, 기사 제목, 짧은 설명, 미리보기 이미지 포함",
+        "사용자가 팝업에서 바로 해당 웹사이트로 이동 가능",
+        "링크 아이콘이 더 설명적이고 눈에 띄게 재설계"
+      ],
+      "mobile_changes": [
+        "링크 아이콘이 더 설명적이고 눈에 띄게 재설계"
+      ],
+      "ai_mode_specific": [
+        "인라인 링크 수 증가",
+        "링크 디자인을 더 유용하게 업데이트",
+        "임베디드 링크에 짧은 맥락적 소개문 추가 (왜 클릭할 가치가 있는지 설명)"
+      ]
+    },
+    "comparison_with_competitors": {
+      "perplexity": {
+        "approach": "최초로 생성형 AI 응답에 인용(citation)을 추가. 3계층 재순위 시스템으로 출처 선택. 답변당 3-7개 출처 제공. Wikipedia, 학술기관, 주요 뉴스매체에 권위 편향(authority bias) 적용.",
+        "traffic_impact": "전통 Google 검색 대비 95-96% 적은 리퍼럴 트래픽을 퍼블리셔에 전달",
+        "scale": "월 1억 4,800만 방문"
+      },
+      "chatgpt": {
+        "approach": "정적 학습 데이터를 사용하며 인용 없이 응답. 최근 웹 검색 기능 추가.",
+        "traffic_impact": "Perplexity와 마찬가지로 전통 검색 대비 극히 적은 리퍼럴 트래픽"
+      },
+      "naver_ai_briefing": {
+        "approach": "원본 크리에이터 콘텐츠(블로그, 비디오, 뉴스, 공식 소스)를 큰 비주얼과 명확한 귀속으로 눈에 띄게 제공. 콘텐츠 제작자와의 공생 관계 강조.",
+        "traffic_impact": "Google과 달리 콘텐츠 제작자에게 더 우호적인 접근. AI 브리핑에서 인용되는 것이 한국 시장에서 최고의 유기적 가시성.",
+        "market_context": "한국 검색 시장 62.86% 점유, 전체 쿼리의 20% 이상이 AI 브리핑"
+      }
+    },
+    "korean_market_implications": {
+      "naver_dominance": "네이버가 한국 검색 시장 62.86%를 점유하며 Google(29.55%)과의 격차를 벌리고 있음",
+      "naver_ai_strategy": "2026년 1분기 AI 쇼핑 에이전트, 2분기 검색 결과 내 AI 탭 출시 예정. 에이전틱 AI 시대 대비.",
+      "content_creator_impact": "네이버의 AI 브리핑은 Google과 달리 원본 콘텐츠에 대한 명확한 귀속과 큰 비주얼을 제공하여 콘텐츠 제작자와의 관계를 강화. 한국 퍼블리셔들은 네이버 중심으로 AI 최적화 전략을 수립할 필요.",
+      "google_korea_impact": "Google의 한국 시장 점유율이 29.55%로 하락했으나, AI Overviews 링크 가시성 개선은 한국 사용자에게도 적용될 예정(200개 이상 국가에서 가용).",
+      "chatgpt_competition": "ChatGPT가 한국에서 네이버의 검색 점유율을 잠식하기 시작"
+    },
+    "publisher_media_reaction": {
+      "traffic_decline_data": "글로벌 퍼블리셔 Google 유기적 검색 트래픽 33% 감소(미국 38%), Google Discover 29% 감소",
+      "ctr_impact": "AI Overviews 표시 시 CTR이 8%로 하락(미표시 시 15%), 최대 61% CTR 감소",
+      "zero_click_crisis": "Google 검색의 58%가 제로 클릭으로 종료",
+      "publisher_expectations": "뉴스 퍼블리셔 대다수가 2026년 전통적 Google 검색에 대한 노력을 줄일 계획. 일부는 75% 이상의 트래픽 손실을 예상. 전체적으로 2029년까지 43% 감소 예측.",
+      "blocking_response": "퍼블리셔의 약 1/3이 Google AI Overviews를 차단할 계획",
+      "measurement_gap": "Google Search Console이 AI Mode/AI Overviews 트래픽을 별도 표시하지 않아 효과 측정 어려움",
+      "google_counter_claim": "Sundar Pichai CEO는 AI Overview 내 콘텐츠와 링크가 일반 검색 결과에만 있는 경우보다 높은 CTR을 기록한다고 주장"
+    },
+    "timeline": {
+      "2024_05": "AI Overviews 미국 출시 (Google I/O 2024)",
+      "2024_08": "AI Overviews 영국, 인도, 일본, 브라질, 멕시코, 인도네시아 등으로 확대",
+      "2024_10": "AI Overviews 100개 이상 국가로 글로벌 확대",
+      "2025_03": "AI Mode 테스트 시작",
+      "2025_05": "AI Overviews 200개 이상 국가/40개 이상 언어로 확대",
+      "2025_08": "Robby Stein이 인라인 링크 확대를 '북극성'으로 선언, 데스크톱에서 임베디드 링크 캐러셀 출시",
+      "2026_01_27": "AI Overviews Gemini 3 업그레이드, AI Overviews에서 AI Mode로의 원활한 전환 기능 추가",
+      "2026_02_18": "AI Overviews와 AI Mode에서 링크 가시성 개선 업데이트 발표 (호버 팝업, 재설계된 링크 아이콘, 인라인 링크 확대)"
+    },
+    "cross_validation": "The Verge 원문 기사를 직접 가져올 수 없었으나, Search Engine Land, Search Engine Journal, NewsBytesApp, Robby Stein의 X 포스트 등 다수의 신뢰할 수 있는 출처에서 동일한 정보를 확인했습니다. 모든 출처에서 (1) 데스크톱 호버 팝업, (2) 재설계된 링크 아이콘, (3) AI Mode 인라인 링크 확대라는 세 가지 핵심 변경 사항이 일관되게 보고되었습니다. 퍼블리셔 트래픽 감소 데이터는 Press Gazette, Dataslayer, WebProNews 등 독립적 출처들이 유사한 수치를 보고하여 교차 검증되었습니다.",
+    "sources_used": [
+      "https://www.theverge.com/tech/880475/google-ai-overviews-ai-mode-links-update",
+      "https://searchengineland.com/google-launches-more-visibile-links-in-ai-overviews-and-ai-mode-469441",
+      "https://www.searchenginejournal.com/google-says-links-will-be-more-visible-in-ai-overviews/567719/",
+      "https://x.com/rmstein/status/2023865995908313531",
+      "https://www.newsbytesapp.com/news/science/google-updates-ai-overviews-to-highlight-website-links/story",
+      "https://pressgazette.co.uk/media-audience-and-business-data/google-traffic-down-2025-trends-report-2026/",
+      "https://www.dataslayer.ai/blog/google-ai-overviews-the-end-of-traditional-ctr-and-how-to-adapt-in-2025",
+      "https://searchengineland.com/news-publishers-search-referrals-drop-report-467408",
+      "https://en.sedaily.com/technology/2026/01/05/naver-tops-60-percent-search-share-in-korea-widens-gap-over",
+      "https://www.theegg.com/seo/korea/how-naver-ai-search-is-reshaping-the-korean-digital-landscape/",
+      "https://blog.google/products/search/ai-overview-expansion-may-2025-update/",
+      "https://www.koreatimes.co.kr/business/tech-science/20260102/naver-kakao-gear-up-for-agentic-ai-era-in-2026",
+      "https://www.arcintermedia.com/shoptalk/case-study-impact-of-ai-search-on-user-behavior-ctr-in-2026/",
+      "https://www.semrush.com/blog/google-ai-mode/",
+      "https://www.dmcockpit.com/articles/seo-for-ai-overviews-in-2026",
+      "https://www.webpronews.com/ai-search-erodes-organic-traffic-by-30-40-in-2026-publishers-adapt/",
+      "https://www.adexchanger.com/publishers/the-ai-search-reckoning-is-dismantling-open-web-traffic-and-publishers-may-never-recover/"
+    ]
+  },
+  "researched_at": "2026-02-18T00:00:00.000000"
+}

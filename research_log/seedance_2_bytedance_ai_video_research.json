@@ -1,0 +1,54 @@
+{
+  "topic": "바이트댄스 시댄스 2.0, AI 영상 생성의 차세대 주자로 부상...할리우드 저작권 전쟁 촉발",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/883615/seedance-bytedance-tom-cruise-brad-pitt-jia-zhangke",
+  "research_date": "2026-02-25",
+  "sources": [
+    {"url": "https://www.theverge.com/ai-artificial-intelligence/883615/seedance-bytedance-tom-cruise-brad-pitt-jia-zhangke", "title": "The Verge - Seedance 2.0 might be gen AI video's next big hope", "type": "original"},
+    {"url": "https://variety.com/2026/film/news/motion-picture-association-ai-seedance-bytedance-tom-cruise-1236661753/", "title": "Variety - MPA Denounces Massive Infringement on Seedance 2.0", "type": "additional"},
+    {"url": "https://variety.com/2026/film/news/sag-aftra-seedance-ai-infringement-tom-cruise-brad-pitt-fight-1236662695/", "title": "Variety - SAG-AFTRA Slams Blatant Infringement in Seedance AI Videos", "type": "additional"},
+    {"url": "https://variety.com/2026/digital/news/jia-zhangke-ai-video-1236665296/", "title": "Variety - Jia Zhangke Creates AI Video With Seedance 2.0", "type": "additional"},
+    {"url": "https://deadline.com/2026/02/cruise-vs-pitt-seedance-viral-ai-hollywood-videos-1236717127/", "title": "Deadline - Cruise Vs Pitt Deepfake Goes Viral", "type": "additional"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=206577", "title": "AI타임스 - 바이트댄스 시댄스 2.0 공개", "type": "korean_context"}
+  ],
+  "key_data": [
+    {"stat": "15초", "context": "시댄스 2.0이 생성하는 영상 클립의 최대 길이"},
+    {"stat": "네이티브 2K 해상도", "context": "오픈AI 소라2의 1080p 대비 높은 해상도 출력, 최대 4K(2160p)까지 지원"},
+    {"stat": "5초 영상 생성에 약 60초", "context": "소라2의 2~5분 대비 크게 빠른 생성 속도"},
+    {"stat": "클링 3.0 대비 30% 빠른 속도", "context": "같은 중국 AI 영상 모델 클링 대비 속도 우위"},
+    {"stat": "12개 파일 멀티모달 입력", "context": "텍스트, 이미지, 비디오, 오디오를 동시 입력 가능한 멀티모달 아키텍처"},
+    {"stat": "8개 이상 언어 립싱크 지원", "context": "음소(phoneme) 수준 립싱크 동기화, 다국어 지원"},
+    {"stat": "X(트위터)에서 100만 뷰 이상", "context": "톰 크루즈 vs 브래드 피트 AI 격투 영상의 바이럴 조회수"},
+    {"stat": "디즈니, 워너브라더스, 파라마운트, 넷플릭스, 소니 등 5대 메이저 스튜디오", "context": "바이트댄스에 저작권 침해 중단 통보서(cease-and-desist) 발송"},
+    {"stat": "2026년 2월 12일 공식 출시", "context": "베타 공개는 2월 7일, 정식 출시 2월 12일"},
+    {"stat": "24fps 출력", "context": "시댄스 2.0의 영상 프레임레이트"}
+  ],
+  "quotes": [
+    {
+      "speaker": "미국영화협회(MPA) 대변인",
+      "quote": "The Chinese AI service engaged in unauthorized use of U.S. copyrighted works on a massive scale.",
+      "quote_kr": "이 중국 AI 서비스는 미국 저작물을 대규모로 무단 사용했다."
+    },
+    {
+      "speaker": "미국배우조합(SAG-AFTRA)",
+      "quote": "This is unacceptable and undercuts the ability of human talent to earn a livelihood. It disregards law, ethics, industry standards and basic principles of consent.",
+      "quote_kr": "이는 용납할 수 없으며 인간 배우의 생계 능력을 약화시킨다. 법률, 윤리, 업계 기준, 동의의 기본 원칙을 무시한 것이다."
+    },
+    {
+      "speaker": "렛 리스(Rhett Reese), 데드풀 각본가",
+      "quote": "One person is going to be able to sit at a computer and create a movie indistinguishable from what Hollywood now releases.",
+      "quote_kr": "한 사람이 컴퓨터 앞에 앉아 할리우드가 현재 내놓는 것과 구별할 수 없는 영화를 만들 수 있게 될 것이다."
+    },
+    {
+      "speaker": "일론 머스크(Elon Musk)",
+      "quote": "It's happening fast.",
+      "quote_kr": "(AI 영상 기술의 발전이) 빠르게 진행되고 있다."
+    }
+  ],
+  "jia_zhangke": {
+    "film_title": "자쯔커의 춤(Jia Zhangke's Dance)",
+    "description": "중국 거장 감독 자쯔커(贾樟柯)가 시댄스 2.0으로 제작한 AI 단편영화. 두 명의 '자쯔커'가 화면에 등장해 저작권, 기술, 예술적 통제에 대해 메타적 대화를 나눈다.",
+    "detail": "AI가 생성한 자쯔커와 실제 자쯔커처럼 보이는 AI가 동시에 등장. AI가 낙관적 대사를 삽입하자 자쯔커가 반발하고, AI는 '작품이 관객에게 도달하면 해석은 더 이상 창작자만의 것이 아니다'라고 반론하는 구성"
+  },
+  "korean_implications": "시댄스 2.0은 한국 콘텐츠 산업에 복합적 시사점을 제공한다. 첫째, K-콘텐츠 제작 비용 절감 도구로서의 가능성이 높다. 15초 영상을 60초 만에 생성하는 속도는 광고, 뮤직비디오, 숏폼 콘텐츠 제작에 혁신적이다. 둘째, 한국 배우·연기자의 초상권 보호 문제가 대두된다. SAG-AFTRA의 대응은 한국 배우조합에도 AI 딥페이크 대비 가이드라인 마련의 필요성을 시사한다. 셋째, 한국 AI 영상 스타트업(네이버웹툰 AI, 카카오브레인 등)에 경쟁 압력을 줄 수 있다. 넷째, 저작권법 측면에서 한국 콘텐츠가 AI 학습 데이터로 무단 사용될 위험이 있어, 디지털 콘텐츠 보호 체계 강화가 시급하다.",
+  "summary_kr": "틱톡 모회사 바이트댄스가 AI 영상 생성 모델 시댄스 2.0을 출시했다. 네이티브 2K 해상도, 5초 영상 60초 생성, 8개 언어 립싱크 등 기술적 완성도로 '소라 킬러'로 평가받는다. 그러나 톰 크루즈 vs 브래드 피트 AI 격투 영상이 바이럴되면서 디즈니, 워너, 넷플릭스 등 할리우드 5대 스튜디오와 SAG-AFTRA가 저작권 침해를 규탄했고, 바이트댄스는 안전장치 강화를 약속했다."
+}

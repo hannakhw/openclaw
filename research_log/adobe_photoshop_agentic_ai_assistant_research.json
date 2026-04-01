@@ -1,0 +1,153 @@
+{
+  "topic": "Adobe Photoshop AI Assistant (Agentic AI) - 포토샵에 에이전틱 AI 어시스턴트 도입",
+  "research_date": "2026-03-10",
+  "summary": "어도비가 포토샵에 에이전틱 AI 어시스턴트를 도입하여 자연어 명령으로 이미지 편집이 가능해졌다. 파이어플라이 이미지 모델 5 기반 2K 해상도 제너레이티브 필, 구글 제미나이/FLUX 등 서드파티 모델 통합, ChatGPT 내 포토샵 무료 사용 등 크리에이티브 AI 생태계를 대폭 확장했다.",
+
+  "key_facts_and_numbers": [
+    {
+      "fact": "어도비 FY2025 연간 매출 237.7억 달러(약 34조 4,665억 원), Q4 2025 분기 매출 61.9억 달러(약 8조 9,755억 원) 사상 최대",
+      "source": "Adobe Q4 FY2025 earnings / Investing.com"
+    },
+    {
+      "fact": "어도비 FY2026 연간 매출 가이던스 259억~261억 달러(약 37조 5,550억~37조 8,450억 원), ARR 성장률 10.2% 목표",
+      "source": "Adobe FY2026 guidance / Futurum Group"
+    },
+    {
+      "fact": "크리에이티브 클라우드 유료 구독자 4,100만 명 (2025년 말 기준), 전년 대비 424만 명 증가",
+      "source": "ProDesignTools"
+    },
+    {
+      "fact": "어도비 액티브 사용자 7억 5,000만 명 이상, 전년 대비 20% 성장, 모바일 ARR 30% 이상 성장",
+      "source": "Adobe Q4 2025 investor slides"
+    },
+    {
+      "fact": "파이어플라이 이미지 모델 5: 네이티브 4MP(2240x1792 픽셀) 해상도 생성, 이전 모델 대비 해상도 4배 향상",
+      "source": "Adobe MAX 2025 / Medium (CherryZhou)"
+    },
+    {
+      "fact": "제너레이티브 필 & 확장: 2K(2048x2048) 해상도 출력으로 업그레이드, 기존 1K(1024x1024)에서 4배 향상",
+      "source": "Adobe Blog / 9to5Mac"
+    },
+    {
+      "fact": "ChatGPT 내 포토샵 통합: 8억 명 주간 활성 사용자에게 무료 제공 (2025년 12월 10일 출시)",
+      "source": "Adobe press release / TechCrunch"
+    },
+    {
+      "fact": "제너레이티브 크레딧 소비량 분기 대비 3배 증가",
+      "source": "Adobe Q4 2025 earnings"
+    },
+    {
+      "fact": "ADBE 주가 약 283.62달러(2026년 3월 9일), 1년간 약 36.9% 하락, 포워드 P/E 약 16배로 역사적 평균(30~40배) 대비 크게 압축",
+      "source": "MarketBeat / FinancialContent"
+    },
+    {
+      "fact": "파이어플라이 앱에서 무제한 이미지/영상 생성 가능 (프로/프리미엄 플랜, 2026년 3월 16일까지 가입 시)",
+      "source": "Adobe Blog / 9to5Mac"
+    },
+    {
+      "fact": "피그마(Figma) 매출 성장률 38% YoY, ARR 10만 달러 이상 고객 중 30%가 Figma Make 주간 사용, 어도비 대비 4배 빠른 성장",
+      "source": "Motley Fool / VentureBeat"
+    },
+    {
+      "fact": "캔바(Canva) 연간 매출 40억 달러 돌파, LLM 레퍼럴 트래픽 급증",
+      "source": "Previous research (canva_4b_revenue)"
+    }
+  ],
+
+  "executive_quotes": [
+    {
+      "person": "데이비드 와드하니(David Wadhwani), 어도비 디지털 미디어 부문 사장",
+      "quote_en": "As AI reshapes how we can express ideas, our vision is to put creators at the center of two major forces reshaping creativity today: generative tools powered by AI models and conversational interfaces powered by AI agents.",
+      "quote_kr": "AI가 아이디어 표현 방식을 재편함에 따라, 우리의 비전은 오늘날 창의성을 재편하는 두 가지 주요 힘, 즉 AI 모델 기반 생성 도구와 AI 에이전트 기반 대화형 인터페이스의 중심에 크리에이터를 두는 것이다.",
+      "context": "Adobe MAX 2025 기조연설",
+      "source": "Adobe press release"
+    },
+    {
+      "person": "데이비드 와드하니(David Wadhwani)",
+      "quote_en": "Now hundreds of millions of people can edit with Photoshop simply by using their own words, right inside a platform that's already part of their day-to-day.",
+      "quote_kr": "이제 수억 명의 사람들이 이미 일상적으로 사용하는 플랫폼 안에서, 자신의 말만으로 포토샵 편집을 할 수 있다.",
+      "context": "ChatGPT 포토샵 통합 발표",
+      "source": "Adobe press release (Dec 2025)"
+    },
+    {
+      "person": "샨타누 나라옌(Shantanu Narayen), 어도비 CEO",
+      "quote_en": "We are entering a golden age of design. AI empowers everyone from corporate marketers, to line-of-business teams, students, and even hobbyists, to craft compelling content.",
+      "quote_kr": "우리는 디자인의 황금시대에 진입하고 있다. AI는 기업 마케터부터 사업부 팀, 학생, 취미 활동가까지 모든 사람이 매력적인 콘텐츠를 만들 수 있도록 힘을 실어준다.",
+      "context": "Adobe Summit 2025",
+      "source": "ITBrief Asia"
+    },
+    {
+      "person": "샨타누 나라옌(Shantanu Narayen)",
+      "quote_en": "Next unicorns won't be apps—they'll be creators and artists.",
+      "quote_kr": "다음 유니콘은 앱이 아닌 크리에이터와 아티스트가 될 것이다.",
+      "context": "프리랜서 크리에이터 10% 연 성장률 언급하며",
+      "source": "Storyboard18"
+    }
+  ],
+
+  "competitive_context": {
+    "canva": "캔바 매직 스튜디오 - HR 담당자도 5분 만에 빌보드 디자인 가능. 텍스트-투-비디오 생성 등 더 넓은 AI 기능 범위. 템플릿 수 어도비보다 월등. 팀 협업 기능 우위.",
+    "figma": "피그마 메이크(Figma Make) - 단일 프롬프트로 디자인 초안 생성. 38% YoY 매출 성장(어도비 대비 4배). ARR 10만 달러 이상 고객 중 30% 주간 사용. 다만 아직 적자.",
+    "adobe_differentiator": "어도비는 '상업적으로 안전한(commercially safe)' 파이어플라이 모델 + 콘텐츠 인증(Content Authenticity) 전략으로 기업 고객 신뢰 확보. 에이전틱 AI로 전체 크리에이티브 워크플로를 연결하는 접근.",
+    "third_party_models": "포토샵에 구글 제미나이 2.5 플래시(나노 바나나), 블랙포레스트랩 FLUX.1 Kontext [pro], 오픈AI GPT 이미지 생성, 런웨이 Gen-4 Image 등 서드파티 모델 통합"
+  },
+
+  "key_features": {
+    "ai_assistant_photoshop": {
+      "description": "포토샵 AI 어시스턴트 - 에이전틱 AI 기반 대화형 편집",
+      "capabilities": [
+        "자연어로 이미지 편집 지시 (배경 제거, 노출 조정, 효과 적용 등)",
+        "반복 작업 자동화",
+        "개인화된 추천 및 튜토리얼 제공",
+        "복잡한 워크플로 가이드",
+        "대화형 프롬프트와 슬라이더 등 수동 도구 간 자유 전환"
+      ],
+      "availability": "비공개 베타, 포토샵 웹 전용 (데스크톱 미지원)",
+      "status": "2025년 10월 Adobe MAX에서 발표"
+    },
+    "generative_fill_2k": {
+      "description": "제너레이티브 필 & 확장 2K 해상도",
+      "resolution": "2048x2048 픽셀 (기존 1024x1024에서 4배)",
+      "improvements": "아티팩트 감소, 디테일 향상, 프롬프트 매칭 개선, 자연스러운 조명/깊이"
+    },
+    "firefly_image_model_5": {
+      "description": "파이어플라이 이미지 모델 5",
+      "resolution": "네이티브 4MP (2240x1792)",
+      "features": "자동 레이어 분리, 커스텀 모델 파인튜닝, 스타일 킷(Style Kit)"
+    },
+    "chatgpt_integration": {
+      "description": "ChatGPT 내 포토샵 무료 통합",
+      "launch_date": "2025년 12월 10일",
+      "users_reached": "8억 명 주간 활성 사용자",
+      "platforms": "데스크톱, 웹, iOS (안드로이드는 익스프레스만)"
+    },
+    "project_moonlight": {
+      "description": "프로젝트 문라이트 - 멀티앱 오케스트레이션 어시스턴트",
+      "capabilities": "여러 어도비 앱 간 조율, 소셜 채널 인사이트 활용, 컨셉에서 완성까지 에이전트 배포",
+      "status": "비공개 베타"
+    }
+  },
+
+  "agentic_vs_generative_ai": {
+    "generative_ai": "아이디어 탐색, 이미지 생성, 빠른 편집, 개별 작업 가속화에 활용. 단일 출력에 집중.",
+    "agentic_ai": "전체 크리에이티브 프로세스를 연결. 목표를 이해하고 작업 간 컨텍스트를 유지하며 개념에서 완성까지 지원. 사용자의 선택에서 학습하고, 개인 스타일에 적응하며, 시간이 지남에 따라 개선."
+  },
+
+  "sources": [
+    {"url": "https://news.adobe.com/news/2025/10/adobe-max-2025-creative-cloud", "title": "Adobe MAX 2025 Creative Cloud Press Release"},
+    {"url": "https://news.adobe.com/news/2025/12/adobe-photoshop-express-acrobat-chatgpt", "title": "Adobe Photoshop + ChatGPT Integration"},
+    {"url": "https://blog.adobe.com/en/publish/2026/01/27/new-photoshop-innovations-provide-creative-pros-more-control-realism-precision", "title": "Adobe Blog - Photoshop 2026 Innovations"},
+    {"url": "https://blog.adobe.com/en/publish/2025/10/28/our-view-agentic-ai-assistants-that-work-you-in-your-favorite-apps", "title": "Adobe Blog - Agentic AI Vision"},
+    {"url": "https://blog.adobe.com/en/publish/2026/02/02/create-unlimited-generations-adobe-firefly-all-in-one-creative-ai-studio", "title": "Adobe Firefly Unlimited Generations"},
+    {"url": "https://techcrunch.com/2025/12/10/adobe-brings-photoshop-express-and-acrobat-features-to-chatgpt/", "title": "TechCrunch - Adobe ChatGPT Integration"},
+    {"url": "https://www.macrumors.com/2025/10/28/adobe-photoshop-ai-assistant/", "title": "MacRumors - Photoshop AI Assistant"},
+    {"url": "https://www.engadget.com/apps/adobes-new-photoshop-ai-assistant-can-automate-repetitive-tasks-120032017.html", "title": "Engadget - Photoshop AI Assistant"},
+    {"url": "https://cybernews.com/ai-tools/adobe-photoshop-inside-chatgpt-review/", "title": "Cybernews - Photoshop in ChatGPT Review"},
+    {"url": "https://9to5mac.com/2026/01/27/photoshops-ai-tools-now-offer-higher-resolution-output-fewer-artifacts-more-control/", "title": "9to5Mac - Photoshop 2K Resolution"},
+    {"url": "https://medium.com/@CherryZhouTech/adobe-launches-firefly-image-5-native-4mp-and-custom-models-54b4fde6903d", "title": "Medium - Firefly Image 5"},
+    {"url": "https://futurumgroup.com/insights/adobe-q4-fy-2025-record-revenue-ai-adoption-arr-targets/", "title": "Futurum - Adobe Q4 FY2025 Earnings"},
+    {"url": "https://markets.financialcontent.com/franklincredit/article/finterra-2026-3-9-adobe-inc-adbe-navigating-the-generative-ai-frontier-a-2026-stock-analysis", "title": "Adobe 2026 Stock Analysis"},
+    {"url": "https://prodesigntools.com/number-of-creative-cloud-subscribers.html", "title": "ProDesignTools - Creative Cloud Subscribers"},
+    {"url": "https://venturebeat.com/ai/figma-unveils-ai-powered-design-tools-to-rival-adobe", "title": "VentureBeat - Figma AI Tools"}
+  ]
+}

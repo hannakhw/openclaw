@@ -1,0 +1,122 @@
+{
+  "topic": "루시드 모터스 인베스터 데이 2026 - 루나 로보택시, 미드사이즈 EV 플랫폼, Uber 파트너십",
+  "research_date": "2026-03-13",
+  "event_date": "2026-03-12",
+  "event": "Lucid Investor Day 2026, New York City",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/03/12/lucid-motors-shows-off-robotaxi-concept-called-lunar/",
+      "title": "Lucid Motors shows off robotaxi concept called 'Lunar' | TechCrunch",
+      "type": "original",
+      "author": "Sean O'Kane"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/12/lucid-investor-day.html",
+      "title": "EV maker Lucid reveals plans for robotaxi, positive free cash flow late this decade | CNBC",
+      "type": "original"
+    },
+    {
+      "url": "https://electrek.co/2026/03/12/lucid-lcid-reveals-two-new-midsize-evs-starting-under-50000/",
+      "title": "Lucid reveals Cosmos and Earth SUVs as first midsize EVs, starting under $50,000 | Electrek",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/lucid-details-upcoming-midsize-platform-and-announces-new-recurring-revenue-streams-outlining-a-disciplined-path-to-profitable-scale-302712310.html",
+      "title": "Lucid Details Upcoming Midsize Platform (Official Press Release)",
+      "type": "official"
+    },
+    {
+      "url": "https://insideevs.com/news/789809/lucid-cosmos-earth-ev-suv-official/",
+      "title": "Lucid Announces Cosmos And Earth EVs To Battle Tesla Model Y | InsideEVs",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.benzinga.com/markets/equities/26/03/51222585/lucid-reveals-next-gen-ev-tech-ai-autonomous-potential",
+      "title": "Lucid Reveals Next-Gen EV Tech, AI, Autonomous Potential | Benzinga",
+      "type": "financial"
+    },
+    {
+      "url": "https://chargedevs.com/newswire/next-year-your-luxury-uber-robotaxi-may-be-a-lucid-how-it-all-came-together/",
+      "title": "Next year, your luxury Uber robotaxi may be a Lucid | Charged EVs",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnbc.com/2025/07/17/uber-lucid-robotaxi-partnership-300-million-20000-nuro.html",
+      "title": "Uber inks six-year robotaxi deal with Lucid, invests $300 million | CNBC",
+      "type": "background"
+    }
+  ],
+  "key_data": {
+    "lunar_robotaxi": {
+      "name": "루시드 루나(Lucid Lunar)",
+      "type": "2인승 전용 로보택시 콘셉트",
+      "platform": "미드사이즈 플랫폼 기반",
+      "features": "스티어링 휠 없음, 페달 없음, 36인치 센트럴 디스플레이, 라운지형 좌석",
+      "status": "콘셉트 단계 (mid-term target)",
+      "design_philosophy": "효율성·가동률·운영 경제성 극대화"
+    },
+    "midsize_platform": {
+      "models": ["Cosmos", "Earth", "미공개 3번째 모델", "Lunar (로보택시 콘셉트)"],
+      "starting_price": "5만 달러 미만",
+      "battery_architecture": "800V 시스템, 존형(zonal) 아키텍처",
+      "cosmos_battery": "69kWh",
+      "cosmos_range": "300마일(약 483km)",
+      "efficiency": "4.5 mi/kWh (경쟁사 대비 10% 우수)",
+      "drag_coefficient": 0.22,
+      "charging": "14분 충전으로 200마일+ 주행 가능",
+      "bidirectional": ["V2H", "V2L", "V2X", "V2V"],
+      "atlas_drive_unit": {
+        "parts_reduction": "30% 감소 (Zeus 대비)",
+        "cost_reduction": "37% 절감",
+        "weight_reduction": "23% 경량화"
+      },
+      "interior": {
+        "display": "울트라 와이드스크린 4존 디스플레이 (센터 터치스크린 대체)",
+        "door_handles": "기계식 도어 핸들",
+        "second_row_legroom": "+8% (경쟁사 대비)",
+        "couple_distance": "+10%",
+        "passenger_space": "+4%"
+      },
+      "cosmos_launch": "2026년 말 생산 시작",
+      "earth_launch": "코스모스 출시 후 약 1년 뒤",
+      "component_sharing": "코스모스·어스 간 부품 95% 공유"
+    },
+    "uber_partnership": {
+      "existing_deal": {
+        "vehicle": "Gravity",
+        "volume": "6년간 2만 대 이상",
+        "investment": "우버 3억 달러 투자",
+        "autonomy": "Nuro Driver Level 4",
+        "first_market": "샌프란시스코, 2026년 12월 예정"
+      },
+      "new_expansion": {
+        "vehicle": "미드사이즈 플랫폼 차량",
+        "volume": "그래비티와 유사한 규모 (약 2만 대 추가 → 총 4만 대)",
+        "status": "계약 마무리 중(finalizing)"
+      },
+      "uber_ceo_quote": "Lucid's unmatched efficiency...give us confidence in our ability to deliver autonomous mobility together at global scale.",
+      "uber_coo_quote": "We want to go mass market. And to do that, you need to bring the prices down—both of the individual consumer rides, but also the underlying vehicle platform."
+    },
+    "financials": {
+      "stock_price": "$9.98 (2026-03-12, -6.56%)",
+      "12month_performance": "-53.63%",
+      "short_interest": "공매도 비율 52.89%",
+      "revenue_estimate_next_q": "$4.97억",
+      "analyst_rating": "Hold, 평균 목표가 $25",
+      "morgan_stanley": "Underweight, 목표가 $10",
+      "cantor_fitzgerald": "Neutral, 목표가 $14",
+      "profitability_target": "이번 10년대 후반(late this decade) 양의 잉여현금흐름 목표"
+    },
+    "recurring_revenue": ["소프트웨어 및 서비스", "플랫폼 라이선싱", "로보택시 파트너십", "자율주행 기능", "차량 내 AI 어시스턴트"],
+    "executive_quotes": {
+      "marc_winterhoff_acting_ceo": "These vehicles deliver unmistakable Lucid design and driving characteristics, while embracing a radically simpler, more efficient approach.",
+      "marc_winterhoff_on_volume": "20,000-unit commitment will represent just a tiny fraction of Lucid's output within a few years"
+    }
+  },
+  "competitor_context": {
+    "tesla_cybercab": "루나의 직접 경쟁 모델",
+    "tesla_model_y": "코스모스·어스의 주요 경쟁 모델",
+    "gravity_efficiency": "3.6 mi/kWh",
+    "ioniq5_efficiency": "3.4 mi/kWh"
+  }
+}

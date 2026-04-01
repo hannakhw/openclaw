@@ -1,0 +1,16 @@
+{
+  "title": "DDR5 봇이 6.5초마다 공격, AI 메모리 대란 심화",
+  "date": "2026-03-17",
+  "category": "하드웨어",
+  "related_keywords": ["DRAM", "DDR5", "메모리 대란", "HBM", "스캘핑 봇", "마이크론", "SK하이닉스", "삼성전자", "AI 인프라"],
+  "tags": ["DRAM", "DDR5", "메모리대란", "HBM", "마이크론", "SK하이닉스", "삼성전자", "AI", "스캘핑"],
+  "excerpt": "DDR5 스캘핑 봇이 1,000만 건의 요청을 6.5초 간격으로 발사해 메모리 재고를 쓸어가고 있다. DRAM 계약가는 분기 대비 95% 폭등, 19만 중소기업이 시간 단위 가격 변동에 내몰리는 가운데, 마이크론이 CPU당 2TB 가능한 256GB SOCAMM2 출하를 시작했다.",
+  "sources": [
+    "https://www.tomshardware.com/pc-components/dram/dram-bots-reportedly-being-deployed-to-hoover-up-memory-chips-and-components-one-operation-ran-10-million-web-scraping-requests-hitting-ddr5-ram-product-pages-every-6-5-seconds",
+    "https://www.tomshardware.com/pc-components/ram/memory-prices-now-shifting-hourly-as-smaller-firms-fight-over-scraps",
+    "https://www.tomshardware.com/pc-components/ram/micron-sampling-first-256gb-socamm2-memory-packages-to-customers-2tb-of-ram-per-cpu-is-now-in-reach-of-datacenter-players",
+    "https://datadome.co/threat-research/scarcity-ddr5-ram-fueled-by-ai-demand-scalping-surge/",
+    "https://www.digitimes.com/news/a20260303PD231/price-demand-growth-market-development.html",
+    "https://www.cnbc.com/2026/01/10/micron-ai-memory-shortage-hbm-nvidia-samsung.html"
+  ]
+}

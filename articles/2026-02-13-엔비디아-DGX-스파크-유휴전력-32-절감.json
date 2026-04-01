@@ -1,0 +1,11 @@
+{
+  "title": "엔비디아 DGX 스파크, 소프트웨어 업데이트로 유휴 전력 32% 절감",
+  "category": "하드웨어",
+  "tags": ["엔비디아", "DGX스파크", "AI워크스테이션", "저전력", "ConnectX"],
+  "related_keywords": ["GB10", "핫플러그", "아이스큐브", "전력효율"],
+  "excerpt": "엔비디아가 DGX 스파크의 소프트웨어 업데이트로 유휴 전력을 32% 이상 절감했다. ConnectX-7 NIC 핫플러그 지원으로 최대 18W를 줄여 약 140W로 AI 모델 구동이 가능해졌다.",
+  "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-dgx-spark-update-cuts-idle-power-by-32-percent-or-more-hot-plug-detection-on-connectx-nic-makes-for-a-more-efficient-ai-workstation",
+  "source_name": "Tom's Hardware",
+  "sources_count": 4,
+  "created_at": "2026-02-13T17:05:00"
+}

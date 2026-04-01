@@ -1,0 +1,55 @@
+{
+  "topic": "Range Rover Velar EV - 완전 새 디자인 공개",
+  "article_id": "da986c134255",
+  "research_date": "2026-03-23",
+  "primary_source": {
+    "url": "https://electrek.co/2026/03/18/range-rovers-next-ev-bringing-new-look-inside-and-out/",
+    "title": "Electrek - Range Rover's next electric SUV is bringing an entirely new look inside and out"
+  },
+  "additional_sources": [
+    {
+      "url": "https://topelectricsuv.com/news/land-rover/range-rover-velar-electric-2026-launch-what-we-know-expect/",
+      "title": "TopElectricSUV - Range Rover Velar-style Electric SUV",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.carscoops.com/2026/03/rangerover-velar-ev-sedan/",
+      "title": "Carscoops - New Velar Starts Looking More Like A Range Rover Sedan",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.edmunds.com/car-news/2027-land-rover-range-rover-ev-details.html",
+      "title": "Edmunds - 2027 Range Rover EV: Hands-On in the Arctic",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.electrifying.com/blog/article/new-2026-range-rover-velar-to-go-all-electric-with-dramatic-new-look",
+      "title": "Electrifying - New 2026 Range Rover Velar to go all-electric",
+      "type": "additional"
+    }
+  ],
+  "key_data_points": {
+    "platform": "EMA (Electrified Modular Architecture), 800V",
+    "battery": "80-117 kWh options",
+    "range": "Up to 720km",
+    "fast_charging": "350kW DC, 150 miles in 15 min",
+    "estimated_us_price": "$70,000",
+    "unveiling": "Late 2026",
+    "production_start": "Early 2027",
+    "production_location": "Halewood, UK",
+    "competitors": ["Porsche Macan Electric", "Kia EV6", "Hyundai Ioniq 5", "Volvo ES90"],
+    "flagship_rr_electric_specs": {
+      "battery": "117 kWh",
+      "power": "542 hp",
+      "torque": "627 lb-ft",
+      "price_range": "$120,000-$170,000",
+      "waitlist": "62,000 customers"
+    }
+  },
+  "quotes": [
+    {
+      "speaker": "Adrian Mardell (former JLR CEO)",
+      "quote": "We'll first have MLA BEV, with the Range Rover BEV. Then it's the first EMA vehicle."
+    }
+  ]
+}

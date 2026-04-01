@@ -1,0 +1,318 @@
+{
+  "article_id": "7999f4c9fc96",
+  "topic": "Trump Coal Jobs Promise vs Tariff Reality",
+  "original_url": "https://cleantechnica.com/2026/02/22/trump-promises-more-coal-jobs-delivers-tariffs-instead/",
+  "research_date": "2026-02-23",
+  "key_facts": [
+    "트럼프 대통령은 석탄산업 부흥을 약속했으나, 관세 정책이 오히려 미국 석탄 수출을 위축시키고 일자리를 감소시킴",
+    "2025년 2~5월 관세 전쟁 당시 중국은 미국산 야금탄(metallurgical coal)에 누적 140% 관세 부과",
+    "2025년 5월 12일 합의 후에도 중국은 미국산 야금탄에 25% 관세 유지",
+    "2025년 상반기 미국 석탄 수출 전체 11% 감소, 야금탄 감소분의 76%가 중국향",
+    "웨스트버지니아주에서 트럼프 취임 이후 1,062개 석탄 채굴 일자리 소실",
+    "코로나도 글로벌 리소시스 자회사 그린브리어 미네랄스, 웨스트버지니아 남부 7개 광산 폐쇄·530명 해고 발표 (2026년 4월 14일 시행)",
+    "코어 내추럴 리소시스, 이트먼 광산 197명 등 234명 정리해고 (2025년 6월)",
+    "2024년 미국 풍력·태양광이 사상 최초로 석탄을 추월: 풍력+태양광 17% vs 석탄 15%",
+    "미국 석탄 소비는 2007년 정점 대비 64% 감소",
+    "2026년 2월 20일 연방대법원, IEEPA(국제긴급경제권한법)에 의한 관세 부과는 위헌이라고 6대3 판결",
+    "대법원 판결 직후 트럼프, 무역법 122조 기반 전 국가 10% 임시 관세 부과 선언 (2026년 2월 24일 발효, 150일간)"
+  ],
+  "numerical_data": [
+    {
+      "metric": "중국의 미국산 야금탄 관세율 (관세전쟁 최고점)",
+      "value": "140%",
+      "period": "2025년 2~5월",
+      "source": "CleanTechnica / 의회조사국(CRS)"
+    },
+    {
+      "metric": "관세 합의 후 중국의 미국산 야금탄 관세율",
+      "value": "25%",
+      "period": "2025년 5월 이후",
+      "source": "CleanTechnica"
+    },
+    {
+      "metric": "미국 석탄 수출 감소율 (2025년 상반기)",
+      "value": "-11%",
+      "period": "2025년 상반기",
+      "source": "CleanTechnica / ABC News"
+    },
+    {
+      "metric": "미국 야금탄 대중국 수출 감소율",
+      "value": "-19% (2025년 2월 전년동기 대비)",
+      "period": "2025년 2월",
+      "source": "CleanTechnica"
+    },
+    {
+      "metric": "야금탄 수출 감소에서 중국이 차지하는 비중",
+      "value": "76%",
+      "period": "2025년 상반기",
+      "source": "CleanTechnica"
+    },
+    {
+      "metric": "열탄 수출 감소에서 중국이 차지하는 비중",
+      "value": "68%",
+      "period": "2025년 상반기",
+      "source": "CleanTechnica"
+    },
+    {
+      "metric": "웨스트버지니아 석탄 채굴 일자리 감소 (트럼프 취임 이후)",
+      "value": "1,062개",
+      "period": "2025년 1월~2026년 2월",
+      "source": "The Real WV"
+    },
+    {
+      "metric": "그린브리어 미네랄스(코로나도) 해고 인원",
+      "value": "530명",
+      "period": "2026년 4월 14일 시행 예정",
+      "source": "WV MetroNews"
+    },
+    {
+      "metric": "코어 내추럴 리소시스 이트먼 광산 해고 인원",
+      "value": "197명 (총 234명)",
+      "period": "2025년 6~8월",
+      "source": "WV Public Broadcasting"
+    },
+    {
+      "metric": "메티키 석탄 마운틴뷰 광산 해고 인원",
+      "value": "약 200명",
+      "period": "2026년 4월 1일",
+      "source": "WV MetroNews"
+    },
+    {
+      "metric": "미국 석탄 채굴 총 고용자 수 (2024년)",
+      "value": "44,060명",
+      "period": "2024년",
+      "source": "EIA Annual Coal Report 2024"
+    },
+    {
+      "metric": "미국 석탄 채굴 총 고용자 수 (2025년 1월)",
+      "value": "39,500명",
+      "period": "2025년 1월",
+      "source": "BLS"
+    },
+    {
+      "metric": "웨스트버지니아 야금탄 생산 비중 (미국 전체)",
+      "value": "46%",
+      "period": "2023년",
+      "source": "의회조사국(CRS)"
+    },
+    {
+      "metric": "앨라배마 야금탄 생산 비중 (미국 전체)",
+      "value": "12%",
+      "period": "2023년",
+      "source": "의회조사국(CRS)"
+    },
+    {
+      "metric": "미국 야금탄 소비량 (2023년 vs 1980년)",
+      "value": "1980년 대비 25% 미만",
+      "period": "2023년",
+      "source": "의회조사국(CRS)"
+    },
+    {
+      "metric": "미국 풍력+태양광 발전 비중",
+      "value": "17% (사상 최고)",
+      "period": "2024년",
+      "source": "Ember"
+    },
+    {
+      "metric": "미국 석탄 발전 비중",
+      "value": "15% (사상 최저)",
+      "period": "2024년",
+      "source": "Ember"
+    },
+    {
+      "metric": "풍력+태양광 발전량",
+      "value": "757 TWh (전년 대비 +15%, +97 TWh)",
+      "period": "2024년",
+      "source": "Ember"
+    },
+    {
+      "metric": "석탄 발전 감소율 (2007년 정점 대비)",
+      "value": "-68% (-1,364 TWh)",
+      "period": "2007~2024년",
+      "source": "Ember"
+    },
+    {
+      "metric": "석탄 소비 감소율 (2007년 정점 대비)",
+      "value": "-64%",
+      "period": "2007~2024년",
+      "source": "EIA"
+    },
+    {
+      "metric": "2026년 미국 석탄 발전량 예상 감소",
+      "value": "전년 대비 약 7% 감소",
+      "period": "2026년 전망",
+      "source": "EIA STEO"
+    },
+    {
+      "metric": "웨스트버지니아 석탄 발전 비중",
+      "value": "85%",
+      "period": "현재",
+      "source": "CleanTechnica"
+    },
+    {
+      "metric": "미국 석탄 생산량 (2024년)",
+      "value": "5억 1,250만 쇼트톤 (전년 대비 -11.3%)",
+      "period": "2024년",
+      "source": "EIA"
+    },
+    {
+      "metric": "미국 석탄 생산량 전망 (2026년)",
+      "value": "5억 2,000만 쇼트톤 (전년 대비 -2.5%)",
+      "period": "2026년 전망",
+      "source": "EIA STEO"
+    },
+    {
+      "metric": "핵시설 전환 가능한 석탄발전소",
+      "value": "300곳 이상 (운영 중·퇴역 포함)",
+      "period": "현재",
+      "source": "에너지부(DOE)"
+    },
+    {
+      "metric": "IEEPA 관세로 징수된 수입관세 (2025년)",
+      "value": "2,000억 달러 이상",
+      "period": "2025년",
+      "source": "Penn Wharton Budget Model"
+    },
+    {
+      "metric": "한국산 철강에 대한 미국 관세율",
+      "value": "50% (기존 25%에서 인상)",
+      "period": "2025년 상반기~",
+      "source": "한국무역협회"
+    },
+    {
+      "metric": "한국 철강 수출 전망 (2026년)",
+      "value": "290억 달러 (전년 대비 -3.3%)",
+      "period": "2026년 전망",
+      "source": "녹색경제신문"
+    },
+    {
+      "metric": "코어 내추럴 리소시스 1분기 순손실",
+      "value": "-6,930만 달러",
+      "period": "2025년 1분기",
+      "source": "WV Public Broadcasting"
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "의회조사국(Congressional Research Service)",
+      "affiliation": "미국 의회",
+      "quote": "Consumption in 2023 was less than a quarter of consumption in 1980. Met coal produced in the United States is increasingly exported abroad.",
+      "quote_kr": "2023년 야금탄 소비량은 1980년의 4분의 1에 미치지 못한다. 미국에서 생산되는 야금탄은 점점 더 해외로 수출되고 있다.",
+      "context": "미국 야금탄 시장의 구조적 변화 분석"
+    },
+    {
+      "speaker": "의회조사국(Congressional Research Service)",
+      "affiliation": "미국 의회",
+      "quote": "Sustained retaliatory tariffs on met coal could decrease demand for U.S. met coal exports and pose certain market risks.",
+      "quote_kr": "야금탄에 대한 지속적인 보복 관세는 미국 야금탄 수출 수요를 감소시키고 특정 시장 위험을 초래할 수 있다.",
+      "context": "관세 전쟁의 야금탄 수출 리스크 경고"
+    },
+    {
+      "speaker": "브라이언 샌슨(Brian Sanson)",
+      "affiliation": "미국광산노동자연맹(UMWA)",
+      "quote": "Every new gas plant replaces coal generation, and that means fewer coal jobs. That's not a theory, it's a fact. You cannot claim to support coal while building competing power plants and expect workers not to pay the price.",
+      "quote_kr": "새로운 가스발전소가 하나 생길 때마다 석탄 발전이 대체되고, 그것은 석탄 일자리가 줄어든다는 의미다. 이것은 이론이 아니라 사실이다. 경쟁 발전소를 건설하면서 석탄을 지지한다고 주장하고, 노동자들이 대가를 치르지 않을 것이라고 기대할 수는 없다.",
+      "context": "천연가스 발전의 석탄 대체 현실"
+    },
+    {
+      "speaker": "마이크 필리피(Mike Phillippi)",
+      "affiliation": "미국광산노동자연맹(UMWA)",
+      "quote": "These projects are sold as job creators, but the math doesn't work. Gas plants operate with a skeleton crew. Coal plants and coal mines support entire local economies.",
+      "quote_kr": "이 프로젝트들은 일자리 창출로 포장되지만, 계산이 맞지 않는다. 가스발전소는 소수 인원으로 운영된다. 석탄발전소와 석탄광산은 지역 경제 전체를 지탱한다.",
+      "context": "가스발전소가 석탄광산 지역사회의 고용을 대체하지 못하는 현실"
+    },
+    {
+      "speaker": "닉 메신저(Nick Messenger)",
+      "affiliation": "오하이오강유역연구소(Ohio River Valley Institute)",
+      "quote": "Trump's policies would reduce the number of places coal producers can sell to through tariffs. That's especially damaging for metallurgical coal, which relies on export markets.",
+      "quote_kr": "트럼프의 정책은 관세를 통해 석탄 생산업체가 판매할 수 있는 시장을 줄인다. 이는 수출 시장에 의존하는 야금탄에 특히 치명적이다.",
+      "context": "관세 정책이 야금탄 수출에 미치는 영향 분석"
+    },
+    {
+      "speaker": "마이크 푸시킨(Mike Pushkin)",
+      "affiliation": "웨스트버지니아 민주당 의장",
+      "quote": "We were promised a coal comeback and lower costs for working families.",
+      "quote_kr": "우리는 석탄 부활과 근로 가정의 비용 절감을 약속받았다.",
+      "context": "트럼프 공약 불이행 비판"
+    },
+    {
+      "speaker": "존 로버츠(John Roberts) 대법원장",
+      "affiliation": "미국 연방대법원",
+      "quote": "The President asserts the independent power to impose tariffs on imports from any country, of any product, at any rate, for any amount of time based on two words—'regulate' and 'importation'—but those words cannot bear such weight.",
+      "quote_kr": "대통령은 '규제'와 '수입'이라는 두 단어를 근거로 어떤 국가의 어떤 상품에든, 어떤 세율로든, 어떤 기간이든 관세를 부과할 독립적 권한을 주장하지만, 그 단어들이 그러한 무게를 감당할 수는 없다.",
+      "context": "IEEPA 기반 관세 위헌 판결문"
+    },
+    {
+      "speaker": "그린브리어 미네랄스(Greenbrier Minerals)",
+      "affiliation": "코로나도 글로벌 리소시스 자회사",
+      "quote": "Sustained weakness in the U.S. High-Vol markets has caused realized pricing at our Logan facility to remain below cash operating cost, and the complex is now operating at a loss.",
+      "quote_kr": "미국 고휘발성 석탄 시장의 지속적인 약세로 로건 시설의 실현 가격이 현금 운영비용 이하로 유지되고 있으며, 해당 시설군은 현재 적자 운영 중이다.",
+      "context": "530명 해고 및 7개 광산 폐쇄 이유 설명"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://cleantechnica.com/2026/02/22/trump-promises-more-coal-jobs-delivers-tariffs-instead/",
+      "title": "CleanTechnica - Trump Promises More Coal Jobs, Delivers Tariffs Instead",
+      "type": "original"
+    },
+    {
+      "url": "https://therealwv.com/2026/02/18/wv-dems-blame-coal-job-losses-on-trump-tariffs/",
+      "title": "The Real WV - WV Dems Blame Coal Job Losses on Trump Tariffs",
+      "type": "additional"
+    },
+    {
+      "url": "https://wvmetronews.com/2026/02/13/seven-mining-operations-in-southern-west-virginia-to-close-530-to-be-laid-off/",
+      "title": "WV MetroNews - Seven Mining Operations in Southern WV to Close, 530 to Lose Jobs",
+      "type": "additional"
+    },
+    {
+      "url": "https://abcnews.go.com/US/wireStory/trump-efforts-us-coal-undercut-export-drop-trade-127076971",
+      "title": "ABC News - Trump Efforts to Help US Coal Undercut by Export Drop During Trade War",
+      "type": "additional"
+    },
+    {
+      "url": "https://ember-energy.org/latest-insights/us-electricity-2025-special-report/insight-1-wind-and-solar-overtake-coal-in-historic/",
+      "title": "Ember - Wind and Solar Overtake Coal in Historic US Clean Electricity Shift",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.congress.gov/crs-product/R48587",
+      "title": "Congressional Research Service - U.S. Coal Industry Trends",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.eia.gov/outlooks/steo/report/elec_coal_renew.php",
+      "title": "EIA Short-Term Energy Outlook - Coal",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.scotusblog.com/2026/02/supreme-court-strikes-down-tariffs/",
+      "title": "SCOTUSblog - Supreme Court Strikes Down Tariffs",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.greened.kr/news/articleView.html?idxno=335210",
+      "title": "녹색경제신문 - 철강업계 관세·탄소 규제 겹악재 2026년 구조적 부진 전망",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.seoul.co.kr/news/economy/2026/02/12/20260212500020",
+      "title": "서울신문 - 트럼프 한국 등과 미 석탄수출 확대 합의 주장",
+      "type": "additional"
+    },
+    {
+      "url": "https://wvpublic.org/core-natural-resources-lays-off-200-coal-miners-in-wyoming-county/",
+      "title": "WV Public Broadcasting - Core Natural Resources Lays Off 200 Coal Miners",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.iea.org/reports/coal-mid-year-update-2025/overview",
+      "title": "IEA - Coal Mid-Year Update 2025",
+      "type": "additional"
+    }
+  ],
+  "korean_implications": "1. 한국 철강산업 직격탄: 미국의 한국산 철강에 대한 관세가 25%에서 50%로 인상되면서 2026년 한국 철강 수출은 290억 달러로 전년 대비 3.3% 감소 전망. 트럼프의 관세 정책은 석탄 수출국뿐 아니라 철강 수출국인 한국에도 직접적 타격.\n2. 한국산 석탄 수입 논란: 트럼프 대통령이 한국과 미국산 석탄 수출 확대 합의를 했다고 주장(2026년 2월 12일)했으나, 한국 통상당국은 별도 합의가 없다는 입장. 미국 야금탄 시장 불안이 글로벌 석탄 교역 구조에 영향.\n3. 에너지 전환 시사점: 미국에서 풍력·태양광이 석탄을 추월한 역사적 전환이 한국의 에너지 정책에도 시사하는 바가 큼. 한국도 2024년 기준 석탄 소비가 전년 대비 17% 감소하는 추세.\n4. EU CBAM(탄소국경조정제도) 본격 시행(2026년): 한국 철강·시멘트 업계에 추가 부담. 미국과 EU의 관세·탄소 규제가 동시에 강화되는 복합 악재.\n5. 석탄발전소 원자력 전환: 미국에서 300곳 이상의 석탄발전소가 원자력 시설로 전환 가능하다는 분석은 한국의 탈석탄·원전 정책 논의에 참고 가능.",
+  "competitive_landscape": "미국 에너지 시장의 석탄 vs 청정에너지 경쟁 구도가 결정적 전환점을 맞았다. 2024년 풍력+태양광(17%)이 사상 최초로 석탄(15%)을 추월했으며, 석탄 발전은 2007년 정점 대비 68% 감소했다. 천연가스는 석탄의 주요 대체재로 부상해 968 TWh를 추가 공급했고, 풍력+태양광은 20배 성장하며 722 TWh를 추가했다. 야금탄(철강 제조용)은 미국 내 수요 감소로 수출 의존도가 높아졌으나, 트럼프 관세전쟁으로 중국 등 주요 수출 시장이 축소되면서 이중고에 빠졌다. 웨스트버지니아는 미국 야금탄 생산의 46%를 차지하지만, 석탄 발전 의존도가 85%에 달해 에너지 전환에서 가장 취약한 지역이다. 석탄산업의 기계화와 생산성 향상도 일자리 감소를 가속화하고 있어, 정치적 약속만으로는 구조적 쇠퇴를 막을 수 없는 상황이다.",
+  "background": "트럼프 대통령은 2024년 대선에서 석탄산업 부흥과 일자리 창출을 핵심 공약으로 내세웠으나, 취임 후 시행한 광범위한 관세 정책이 오히려 석탄 수출을 위축시키는 역설적 결과를 낳고 있다. 미국 석탄산업은 크게 두 가지로 나뉜다: 발전용 열탄(thermal coal)과 철강 제조용 야금탄(metallurgical/coking coal). 열탄은 천연가스와 재생에너지에 밀려 국내 수요가 급감하고 있고, 야금탄은 국내 소비 감소로 수출에 의존하는 구조다. 트럼프의 관세 정책은 특히 야금탄 수출에 치명적이었다. 2025년 초 시작된 미중 관세전쟁에서 중국이 미국산 야금탄에 최대 140% 보복관세를 부과하면서 수출이 급감했다. 2025년 5월 합의 이후에도 25% 관세가 유지됐다. 한편 2026년 2월 20일 연방대법원이 IEEPA 기반 관세를 위헌으로 판결하면서 트럼프의 관세 정책 전반이 법적 위기에 직면했다. 트럼프는 즉각 무역법 122조 기반 10% 임시 관세로 전환했으나, 석탄산업의 구조적 쇠퇴를 되돌리기 어렵다는 것이 전문가들의 대체적 견해다."
+}

@@ -1,0 +1,350 @@
+{
+  "research_date": "2026-02-22",
+  "topic": "AMD Zen 6 및 인텔 노바레이크 데스크톱 CPU 2027년 지연 + 인텔 바틀렛레이크-S 소비자 미출시",
+  "articles_researched": [
+    "AMD Zen 6 and Intel Nova Lake CPUs reportedly arriving late, delayed to CES 2027",
+    "Intel Bartlett Lake-S CPUs reportedly wield 12 blazing P-cores and 5.8 GHz boost — turbocharged chips that will not make it to retail"
+  ],
+
+  "numerical_data": {
+    "intel_nova_lake": {
+      "max_cores": 52,
+      "core_types": "Coyote Cove P-cores + Arctic Wolf E-cores",
+      "process_node": "Intel 18A (일부 타일 TSMC N2 혼합)",
+      "socket": "LGA 1954",
+      "gpu": "Xe3",
+      "cache_bLLC_max": "288MB (듀얼 타일 디자인)",
+      "sku_flavors": "4종 (52코어, 42코어, 28코어, 24코어)",
+      "ipc_uplift_p_cores": "15% 이상",
+      "original_launch_target": "2026년 말",
+      "delayed_launch": "CES 2027 (2027년 1월)",
+      "peak_power_52_core": "700W 이상 (유출 정보)"
+    },
+    "amd_zen6_olympic_ridge": {
+      "max_cores": 24,
+      "core_config": "12+12 (듀얼 CCD)",
+      "cores_per_ccd": 12,
+      "threads_per_ccd": 24,
+      "l3_cache_per_ccd": "48MB",
+      "ccd_die_size": "76mm2",
+      "zen5_ccd_die_size": "71mm2",
+      "zen4_ccd_die_size": "72mm2",
+      "process_ccd": "TSMC N2P (2nm)",
+      "process_iod": "TSMC N3P (3nm)",
+      "target_clock_speed": "7.0GHz",
+      "internal_test_clock": "6.5GHz",
+      "socket": "AM5 (호환 유지)",
+      "sku_configs": "6코어, 8코어, 10코어, 12코어, 16코어, 20코어, 24코어 (7종)",
+      "core_count_increase_vs_zen5": "50% (CCD당 8→12코어)",
+      "cache_increase_vs_zen5": "50% (CCD당 32MB→48MB)",
+      "original_launch_target": "2026년 하반기",
+      "delayed_launch": "2027년 초 (CES 2027)"
+    },
+    "intel_bartlett_lake_s": {
+      "codename": "Bartlett Lake-S (Core 200E 시리즈)",
+      "max_p_cores": 12,
+      "max_threads": 24,
+      "core_type": "Raptor Cove P-cores only (E-core 없음)",
+      "flagship_model": "Core 9 273PQE",
+      "flagship_base_clock": "3.40GHz",
+      "flagship_boost_clock": "5.90GHz",
+      "flagship_l3_cache": "36MB",
+      "flagship_tdp": "125W",
+      "igpu_eus": 32,
+      "total_skus": 12,
+      "socket": "LGA 1700",
+      "target_market": "엣지/산업용/임베디드",
+      "consumer_retail": false,
+      "sku_tiers": {
+        "core_9_273PQE": {"cores": 12, "boost": "5.9GHz", "tdp": "125W"},
+        "core_9_273PE": {"cores": 12, "boost": "5.7GHz", "tdp": "65W"},
+        "core_9_273PTE": {"cores": 12, "boost": "5.5GHz", "tdp": "45W"},
+        "core_7_253PE_253PTE": {"cores": 10, "boost": "~5.5GHz"},
+        "core_5_223PQE": {"cores": "미확인", "boost": "5.5GHz"},
+        "core_5_223PE_223PTE": {"cores": "미확인", "boost": "5.4GHz"},
+        "core_5_213PE_213PTE_213PEF": {"cores": "미확인", "boost": "5.2GHz"}
+      },
+      "benchmark_10core_vs_i5_14400": "멀티스레드 26% 빠름 (14코어 i5-14400 대비 10코어)"
+    },
+    "intel_arrow_lake_refresh": {
+      "launch": "2026년 상반기",
+      "role": "노바레이크 전 임시 보강용(stopgap)",
+      "improvements": "더 높은 클럭, 개선된 메모리 호환성"
+    },
+    "tsmc_2nm_capacity": {
+      "initial_capacity_late_2025": "40,000 wafers/month",
+      "capacity_2026": "100,000 wafers/month",
+      "capacity_2027": "200,000 wafers/month",
+      "apple_share": "초기 용량의 50% 이상",
+      "booked_through": "2026년 말까지 전량 예약",
+      "first_clients": ["Apple", "AMD", "Broadcom", "Intel", "MediaTek", "Qualcomm"],
+      "2027_additions": ["Nvidia"]
+    },
+    "memory_market": {
+      "ddr5_32gb_price_increase": "149달러 → 239달러 (60% 인상)",
+      "ddr5_contract_price_surge": "100% 이상 급등",
+      "dram_price_forecast_2026": "70% 상승 전망",
+      "shortage_expected_until": "2027년",
+      "samsung_p5_pyeongtaek_operational": "2028년",
+      "sk_hynix_m15x_operational": "2027년 중반"
+    }
+  },
+
+  "quotes": [
+    {
+      "speaker": "립부 탄(Lip-Bu Tan)",
+      "title": "인텔 CEO",
+      "quote": "Along with our next-generation Nova Lake coming at the end of 2026, we now have a client road map that combines best-in-class performance with cost-optimized solutions.",
+      "quote_kr": "2026년 말에 출시될 차세대 노바레이크와 함께, 최고 수준의 성능과 비용 최적화 솔루션을 결합한 클라이언트 로드맵을 갖추게 되었다.",
+      "context": "인텔 2025년 4분기 실적 발표 컨퍼런스콜",
+      "source": "https://www.pcgamer.com/hardware/processors/intel-nova-lake-cpus-on-track-for-late-2026-as-exec-downplays-shuffling-capacity-to-meet-datacenter-demand-we-have-important-customers-in-both-datacenter-and-client-and-that-needs-to-be-our-priority/"
+    },
+    {
+      "speaker": "인텔 경영진",
+      "title": "인텔",
+      "quote": "We have important customers in both datacenter and client and that needs to be our priority.",
+      "quote_kr": "데이터센터와 클라이언트 양쪽 모두 중요한 고객이 있으며, 이것이 우리의 우선순위가 되어야 한다.",
+      "context": "인텔 18A 용량 배분 관련",
+      "source": "https://www.pcgamer.com/hardware/processors/intel-nova-lake-cpus-on-track-for-late-2026-as-exec-downplays-shuffling-capacity-to-meet-datacenter-demand-we-have-important-customers-in-both-datacenter-and-client-and-that-needs-to-be-our-priority/"
+    },
+    {
+      "speaker": "인텔",
+      "title": "인텔 공식 성명",
+      "quote": "There are holes to fill on the desktop front.",
+      "quote_kr": "데스크톱 부문에서 채워야 할 공백이 있다.",
+      "context": "Arrow Lake 리프레시 및 데스크톱 로드맵 관련",
+      "source": "https://www.tomshardware.com/pc-components/cpus/intel-confirms-arrow-lake-refresh-set-for-2026-nova-lake-later-that-year-company-admits-there-are-holes-to-fill-on-the-desktop-front-says-it-is-confident-in-the-roadmap"
+    },
+    {
+      "speaker": "골든 피그 업그레이드(Golden Pig Upgrade)",
+      "title": "웨이보 유출자/리커",
+      "quote": "Nova Lake won't launch anytime soon; the timeline has been pushed to 2027.",
+      "quote_kr": "노바레이크는 곧 출시되지 않을 것이며, 일정이 2027년으로 밀렸다.",
+      "context": "2026년 2월 웨이보 유출",
+      "source": "https://wccftech.com/even-cpu-arent-safe-from-delayed-launches-anymore-with-intel-nova-lake-pushed-to-2027/"
+    }
+  ],
+
+  "source_urls": {
+    "primary_articles": [
+      {
+        "title": "AMD Zen 6 and Intel Nova Lake CPUs reportedly arriving late, delayed to CES 2027",
+        "url": "https://www.tomshardware.com/pc-components/cpus/amd-zen-6-and-intel-nova-lake-cpus-reportedly-arriving-late-delayed-to-ces-2027-next-gen-chips-rocked-by-industry-turmoil",
+        "publisher": "Tom's Hardware"
+      },
+      {
+        "title": "Intel Bartlett Lake-S CPUs reportedly wield 12 blazing P-cores and 5.8 GHz boost",
+        "url": "https://www.tomshardware.com/pc-components/cpus/intel-bartlett-lake-s-cpus-reportedly-wield-12-blazing-p-cores-and-5-8-ghz-boost-turbocharged-chips-that-will-not-make-it-to-retail",
+        "publisher": "Tom's Hardware"
+      }
+    ],
+    "additional_sources": [
+      {
+        "title": "Even CPUs Aren't Safe from Delayed Launches Anymore - Intel Nova Lake Pushed to 2027",
+        "url": "https://wccftech.com/even-cpu-arent-safe-from-delayed-launches-anymore-with-intel-nova-lake-pushed-to-2027/",
+        "publisher": "WCCFTech"
+      },
+      {
+        "title": "Intel Core Ultra 400 Nova Lake-S desktop reportedly arrives at CES 2027",
+        "url": "https://videocardz.com/newz/intel-core-ultra-400-nova-lake-s-desktop-reportedly-arrives-at-ces-2027",
+        "publisher": "VideoCardz"
+      },
+      {
+        "title": "Intel Core 200E Bartlett Lake-S CPU series specs leaked",
+        "url": "https://videocardz.com/newz/intel-core-200e-bartlett-lake-s-cpu-series-specs-have-been-leaked-up-to-12-p-cores-and-5-9-ghz-boost",
+        "publisher": "VideoCardz"
+      },
+      {
+        "title": "Intel Bartlett Lake-S CPUs with 10 and 12 P-Cores - not coming to consumer market",
+        "url": "https://videocardz.com/newz/intel-bartlett-lake-s-cpus-with-10-and-12-p-cores-leak-out-but-they-are-not-coming-to-consumer-market",
+        "publisher": "VideoCardz"
+      },
+      {
+        "title": "AMD Zen 6 may be delayed due to TSMC's N2X node timeline change",
+        "url": "https://www.club386.com/amd-zen-6-may-be-delayed-due-to-tsmcs-n2x-node-timeline-change/",
+        "publisher": "Club386"
+      },
+      {
+        "title": "TSMC Node Delay May Postpone AMD Zen 6 Launch to 2027",
+        "url": "https://hwbusters.com/news/tsmc-node-delay-may-postpone-amd-zen-6-launch-to-2027/",
+        "publisher": "Hardware Busters"
+      },
+      {
+        "title": "AMD Zen 6 CCD Reportedly Measures 76mm2 - 50% More Cores & Cache",
+        "url": "https://wccftech.com/amd-zen-6-ccd-slightly-bigger-than-zen-5-50-percent-more-cores-cache-tsmc-n2/",
+        "publisher": "WCCFTech"
+      },
+      {
+        "title": "AMD's Zen 6 Ryzen Olympic Ridge Desktop CPUs - 7 configs up to 24 cores",
+        "url": "https://videocardz.com/newz/amd-zen-6-olympic-ridge-ryzen-desktop-cpus-may-come-in-in-6-8-10-12-16-20-and-24-core-configs",
+        "publisher": "VideoCardz"
+      },
+      {
+        "title": "Intel confirms Arrow Lake refresh 2026, Nova Lake later that year",
+        "url": "https://www.tomshardware.com/pc-components/cpus/intel-confirms-arrow-lake-refresh-set-for-2026-nova-lake-later-that-year-company-admits-there-are-holes-to-fill-on-the-desktop-front-says-it-is-confident-in-the-roadmap",
+        "publisher": "Tom's Hardware"
+      },
+      {
+        "title": "Intel Nova Lake CPUs on track for late 2026 - PC Gamer",
+        "url": "https://www.pcgamer.com/hardware/processors/intel-nova-lake-cpus-on-track-for-late-2026-as-exec-downplays-shuffling-capacity-to-meet-datacenter-demand-we-have-important-customers-in-both-datacenter-and-client-and-that-needs-to-be-our-priority/",
+        "publisher": "PC Gamer"
+      },
+      {
+        "title": "TSMC's 2nm Capacity Fully Booked for 2026",
+        "url": "https://wccftech.com/tsmc-2nm-capacity-fully-booked-for-2026-gaa-architecture-major-selling-point/",
+        "publisher": "WCCFTech"
+      },
+      {
+        "title": "Apple taking half of TSMC's 2nm chip capacity",
+        "url": "https://appleinsider.com/articles/25/08/27/apple-taking-half-of-tsmcs-2nm-chip-capacity-when-production-hits-full-speed",
+        "publisher": "Apple Insider"
+      },
+      {
+        "title": "Samsung and Intel explore foundry alliance",
+        "url": "https://semiwiki.com/forum/threads/samsung-electronics-and-intel-explore-a-foundry-alliance-joining-forces-on-everything-from-packaging-to-glass-substrates-to-catch-up-with-tsmc.23494/",
+        "publisher": "SemiWiki"
+      },
+      {
+        "title": "Intel and Samsung Foundry Alliance - Sharing Production Facilities",
+        "url": "https://wccftech.com/intel-samsung-are-reportedly-inking-a-foundry-alliance-sharing-production-facilities-along-with-process-tech/",
+        "publisher": "WCCFTech"
+      },
+      {
+        "title": "Samsung and SK Hynix warn memory chip crunch to continue until 2027",
+        "url": "https://www.networkworld.com/article/4113772/samsung-warns-of-memory-shortages-driving-industry-wide-price-surge-in-2026.html",
+        "publisher": "Network World"
+      },
+      {
+        "title": "Exorbitant Intel Nova Lake price and monstrous specs leak with 52 cores",
+        "url": "https://www.notebookcheck.net/Exorbitant-Intel-Nova-Lake-price-and-monstrous-specs-leak-with-52-cores-288-MB-bLLC-and-15-IPC-uplift-for-P-cores.1190609.0.html",
+        "publisher": "NotebookCheck"
+      }
+    ]
+  },
+
+  "korean_implications": {
+    "samsung_foundry": {
+      "impact": "삼성전자 파운드리 사업에 긍정적 기회",
+      "details": [
+        "삼성전자와 인텔이 파운드리 동맹 탐색 중 - 패키징, 유리 기판(glass substrate) 등 협력 가능",
+        "TSMC 2nm 용량이 2026년 말까지 전량 예약된 상황에서, 삼성 파운드리가 대안으로 부상할 가능성",
+        "인텔 18A와 삼성 2nm GAA 기술 간 협력 시 TSMC 독주 체제에 도전 가능",
+        "삼성-인텔 파운드리 동맹은 미국-한국 반도체 협력 모델로 주목"
+      ]
+    },
+    "samsung_memory": {
+      "impact": "DDR5 메모리 수요 지연 우려와 HBM 호조 병존",
+      "details": [
+        "CPU 출시 지연으로 DDR5 신규 플랫폼 수요 지연 가능 - 데스크톱 DDR5 전환 속도 둔화",
+        "그러나 AI 인프라향 HBM 수요는 계속 폭증 중이며, 삼성 평택 P5 팹 2028년 가동 예정",
+        "DDR5 32GB 모듈 가격 60% 상승(149달러→239달러)으로 메모리 매출에는 긍정적",
+        "DRAM 가격 2026년 70% 상승 전망 - 삼성 메모리 실적에 호재"
+      ]
+    },
+    "sk_hynix": {
+      "impact": "AI 메모리 수요 지속으로 HBM 사업 호조 전망",
+      "details": [
+        "CPU 지연과 무관하게 AI 가속기(GPU)용 HBM 수요는 지속 증가",
+        "SK하이닉스 M15X 팹 2027년 중반 가동 예정",
+        "메모리 부족 사태 2027년까지 지속 전망 - SK하이닉스 실적 호재",
+        "범용 DRAM에서 프리미엄 HBM으로의 생산 전환 가속화"
+      ]
+    },
+    "pc_market_korea": {
+      "impact": "한국 PC 시장 업그레이드 사이클 지연",
+      "details": [
+        "차세대 CPU 출시 지연으로 국내 PC 조립/유통 업체 매출에 부정적 영향 가능",
+        "DDR5 메모리 가격 급등으로 DIY PC 조립 비용 상승 - DDR4 플랫폼 수명 연장",
+        "인텔 애로우레이크 리프레시가 2026년 상반기 임시 보강용으로 출시 예정",
+        "소비자 PC 시장 '제품 겨울(product winter)' 진입 우려"
+      ]
+    },
+    "overall_assessment": "CPU 업계의 AI 우선 전략이 소비자 데스크톱 시장을 위축시키는 구조적 변화. 한국 반도체 기업에는 메모리(HBM/DDR5) 가격 상승으로 수익성 개선 기회이나, 파운드리 경쟁에서 삼성의 기회와 도전이 공존하는 국면."
+  },
+
+  "key_facts": {
+    "delay_summary": {
+      "fact": "AMD Zen 6(올림픽 릿지)과 인텔 노바레이크-S 모두 CES 2027(2027년 1월)로 데스크톱 출시 연기",
+      "original_plan_intel": "2026년 말 (인텔 CEO 립부 탄 컨퍼런스콜 발언)",
+      "original_plan_amd": "2026년 하반기",
+      "leak_source": "중국 웨이보 유출자 'Golden Pig Upgrade'"
+    },
+    "reasons_for_delay": [
+      "AI 인프라 투자 우선 - GPU/데이터센터 칩에 생산 용량 집중",
+      "TSMC 2nm(N2) 용량 부족 - 2026년 말까지 전량 예약, 애플이 50% 이상 확보",
+      "TSMC N2X 노드 일정 변경 - 당초 2026년 중반에서 2027년 말~2028년 초로 밀림",
+      "DDR5 메모리 가격 급등으로 소비자 PC 업그레이드 수요 위축",
+      "PC 업계 '제품 겨울(product winter)' 진입 - 제조사들이 로드맵 수정",
+      "인텔 18A 공정 용량의 데이터센터 vs 클라이언트 배분 문제"
+    ],
+    "bartlett_lake_key_facts": {
+      "fact": "인텔 바틀렛레이크-S(Core 200E)는 P-core 전용 최대 12코어/5.9GHz CPU이나, 소비자 소매 시장이 아닌 엣지/산업용 전용",
+      "why_not_retail": [
+        "임베디드/엣지/산업용 전용 라인업으로 기획",
+        "ASRock 등 메인보드 제조사가 지원 거부 표명",
+        "오버클러킹 미지원(언락 SKU 없음)",
+        "소비자용 박스 SKU나 파트너 메시지 없음"
+      ],
+      "notable": "10코어 모델이 14코어 i5-14400 대비 멀티스레드 26% 빠른 벤치마크 결과 - P-core 전용의 성능 잠재력 입증"
+    },
+    "cpu_roadmap_timeline": {
+      "2026_H1": "인텔 애로우레이크-S 리프레시 (임시 보강용)",
+      "2026_H2": "AMD Zen 6 모바일(메두사 포인트), 인텔 팬서레이크 노트북",
+      "2026_late": "인텔 노바레이크 초기 변형(노트북/일부)",
+      "2027_CES": "인텔 노바레이크-S 데스크톱 + AMD Zen 6 올림픽 릿지 데스크톱",
+      "2027_ongoing": "인텔 바틀렛레이크-S는 엣지/산업용으로 일부 DIY 채널 유통"
+    },
+    "technical_comparison": {
+      "table": [
+        {
+          "spec": "아키텍처",
+          "intel_nova_lake": "Coyote Cove + Arctic Wolf",
+          "amd_zen6": "Zen 6",
+          "intel_bartlett_lake": "Raptor Cove (P-core 전용)"
+        },
+        {
+          "spec": "최대 코어 수",
+          "intel_nova_lake": "52코어",
+          "amd_zen6": "24코어",
+          "intel_bartlett_lake": "12코어"
+        },
+        {
+          "spec": "공정",
+          "intel_nova_lake": "Intel 18A + TSMC N2",
+          "amd_zen6": "TSMC N2P(CCD) + N3P(IOD)",
+          "intel_bartlett_lake": "Intel 7 (기존)"
+        },
+        {
+          "spec": "소켓",
+          "intel_nova_lake": "LGA 1954 (신규)",
+          "amd_zen6": "AM5 (기존 호환)",
+          "intel_bartlett_lake": "LGA 1700 (기존)"
+        },
+        {
+          "spec": "최대 부스트 클럭",
+          "intel_nova_lake": "미공개",
+          "amd_zen6": "7.0GHz 목표",
+          "intel_bartlett_lake": "5.9GHz"
+        },
+        {
+          "spec": "최대 캐시",
+          "intel_nova_lake": "288MB bLLC",
+          "amd_zen6": "96MB L3 (48MB x 2 CCD)",
+          "intel_bartlett_lake": "36MB L3"
+        },
+        {
+          "spec": "출시 예정",
+          "intel_nova_lake": "CES 2027 (데스크톱)",
+          "amd_zen6": "CES 2027 (데스크톱)",
+          "intel_bartlett_lake": "엣지/산업용 유통 중"
+        },
+        {
+          "spec": "소비자 소매",
+          "intel_nova_lake": "예 (K-시리즈)",
+          "amd_zen6": "예 (AM5)",
+          "intel_bartlett_lake": "아니오 (엣지 전용)"
+        }
+      ]
+    }
+  }
+}

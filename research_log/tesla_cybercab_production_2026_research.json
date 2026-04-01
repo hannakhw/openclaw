@@ -1,0 +1,220 @@
+{
+  "research_topic": "Tesla Cybercab Production 2026 - 사이버캡 양산 시작과 미해결 과제",
+  "research_date": "2026-02-22",
+  "original_article": {
+    "title": "The Tesla Cybercab Is Here. Now What?",
+    "url": "https://cleantechnica.com/2026/02/21/the-tesla-cybercab-is-here-now-what/",
+    "summary": "테슬라 사이버캡 양산이 시작되었지만, 자율주행 안전성, 책임 소재, 사업 모델 등 많은 미해결 과제가 남아 있다"
+  },
+  "numerical_data": {
+    "price": "3만 달러(약 4,350만 원) 미만, 생산 원가 2만~2만 5,000달러(약 2,900만~3,625만 원) 목표",
+    "battery_capacity": "35kWh",
+    "range": "200마일(약 322km)",
+    "passengers": "2인승",
+    "wireless_charging_power": "25kW",
+    "wireless_charging_efficiency": "90% 이상 목표",
+    "production_cycle_time": "10초당 1대 목표",
+    "production_start": "2026년 2월 18일 첫 생산 차량 출고, 4월 본격 양산 시작",
+    "fsd_data_threshold": "안전한 무감독 자율주행 달성에 약 100억 마일 데이터 필요, 2026년 7월경 도달 전망",
+    "austin_robotaxi_crashes": "8개월간 14건 사고 보고 (약 5만 7,000마일당 1건)",
+    "human_crash_rate": "미국 평균 약 50만 마일당 1건 (사이버캡 대비 약 8~9배 안전)",
+    "waymo_disengagement": "웨이모 약 1만 4,000마일당 1회 개입, 테슬라 약 500마일당 1회",
+    "waymo_trips": "1,400만 건 이상 무인 주행 완료",
+    "waymo_revenue": "2억 8,600만 달러(약 4,147억 원)",
+    "tesla_robotaxi_operating_cost": "마일당 약 0.30달러(약 435원)",
+    "tesla_robotaxi_fleet_size_austin": "약 12대로 제한적 운영",
+    "analyst_price_targets": {
+      "low": "125달러",
+      "median": "473달러",
+      "high": "600달러",
+      "bull_case": "800달러"
+    },
+    "tesla_robotaxi_expansion": "2026년 상반기 9개 도시, 연내 30개 이상 도시 확장 목표",
+    "cameras": "차량 외부 8대 카메라"
+  },
+  "quotes": [
+    {
+      "speaker": "일론 머스크(Elon Musk), 테슬라 CEO",
+      "quote": "사이버캡은 자율주행이 가능하거나, 아예 움직이지 않거나 둘 중 하나인 구조로, 수동 운전을 위한 후퇴 기제가 전혀 없다",
+      "context": "사이버캡의 핸들/페달 없는 설계 철학에 대해"
+    },
+    {
+      "speaker": "일론 머스크(Elon Musk), 테슬라 CEO",
+      "quote": "사이버캡과 옵티머스 출시는 고통스러울 정도로 느릴 것이다(agonizingly slow)",
+      "context": "사이버캡 양산 램프업 속도에 대한 솔직한 경고"
+    },
+    {
+      "speaker": "일론 머스크(Elon Musk), 테슬라 CEO",
+      "quote": "10초 미만의 사이클 타임, 즉 기본적으로 10초마다 1대를 생산할 수 있어야 한다",
+      "context": "사이버캡 제조 공정이 자동차보다 소비자 가전 제품에 가까운 방식이 될 것"
+    },
+    {
+      "speaker": "일론 머스크(Elon Musk), 테슬라 CEO",
+      "quote": "안전한 무감독 자율주행을 위해 약 100억 마일의 데이터가 필요하며, 2026년 7월경 그 기준을 넘을 것으로 예상한다",
+      "context": "FSD 완전 자율주행 달성을 위한 데이터 축적 목표"
+    }
+  ],
+  "source_urls": [
+    {
+      "title": "CleanTechnica - The Tesla Cybercab Is Here. Now What?",
+      "url": "https://cleantechnica.com/2026/02/21/the-tesla-cybercab-is-here-now-what/"
+    },
+    {
+      "title": "Electrek - Tesla rolls first steering wheel-less Cybercab unit off the line before solving autonomy",
+      "url": "https://electrek.co/2026/02/17/tesla-rolls-first-steering-wheel-less-cybercab-unit-off-the-line-before-solving-autonomy/"
+    },
+    {
+      "title": "CleanTechnica - Tesla Receives FCC Waiver for Cybercab Wireless Charging System",
+      "url": "https://cleantechnica.com/2026/02/20/tesla-receives-fcc-waiver-for-cybercab-wireless-charging-system/"
+    },
+    {
+      "title": "InsideEVs - Tesla Cybercab Production Will Begin In April 2026",
+      "url": "https://insideevs.com/news/778232/tesla-cybercab-production-april-2026/"
+    },
+    {
+      "title": "Autoblog - Tesla's $30,000 Cybercab Begins Production With No Steering Wheel",
+      "url": "https://www.autoblog.com/electric/tesla-builds-first-production-cybercab"
+    },
+    {
+      "title": "Electrek - Tesla Robotaxi adds 5 more crashes in Austin",
+      "url": "https://electrek.co/2026/02/17/tesla-robotaxi-adds-5-more-crashes-austin-month-4x-worse-than-humans/"
+    },
+    {
+      "title": "Bloomberg - Tesla's Austin Robotaxis Report 14 Crashes in First Eight Months",
+      "url": "https://www.bloomberg.com/news/articles/2026-02-17/tesla-s-austin-robotaxis-report-14-crashes-in-first-eight-months"
+    },
+    {
+      "title": "Teslarati - First Tesla Cybercab rolls off Giga Texas production line",
+      "url": "https://www.teslarati.com/tesla-cybercab-first-unit-giga-texas-photo/"
+    },
+    {
+      "title": "electrive - Tesla unveils first Cybercab built in Texas",
+      "url": "https://www.electrive.com/2026/02/18/tesla-unveils-first-cybercab-built-in-texas/"
+    },
+    {
+      "title": "Teslarati - Tesla launches public Robotaxi rides in Austin with no Safety Monitor",
+      "url": "https://www.teslarati.com/tesla-launches-robotaxi-rides-in-austin-with-no-safety-monitor/"
+    },
+    {
+      "title": "TechCrunch - Tesla launches robotaxi rides in Austin with no human safety driver",
+      "url": "https://techcrunch.com/2026/01/22/tesla-launches-robotaxi-rides-in-austin-with-no-human-safety-driver/"
+    },
+    {
+      "title": "Korea Herald - Tesla's vague robotaxi vision may let Hyundai-Waymo narrow gap",
+      "url": "https://www.koreaherald.com/article/3830509"
+    },
+    {
+      "title": "InsideEVs - Hyundai Is Launching Its Own Robotaxi Service",
+      "url": "https://insideevs.com/news/784109/hyundai-motional-las-vegas-launch-2026/"
+    },
+    {
+      "title": "뉴데일리 - 테슬라, 핸들 없는 사이버캡 쏟아내는데 규제에 걸음마도 못 뗀 K-자율주행",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/02/19/2026021900125.html"
+    },
+    {
+      "title": "전자신문 - K-자율주행 로드맵은 실증 도시 구축 영상 데이터 전면 허용",
+      "url": "https://www.etnews.com/20251126000211"
+    },
+    {
+      "title": "KED Global - Hyundai-backed Motional to roll out IONIQ 5 robotaxis in Las Vegas in late 2026",
+      "url": "https://www.kedglobal.com/future-mobility/newsView/ked202601120004"
+    },
+    {
+      "title": "Gizmodo - Tesla Robotaxis Reportedly Crashing at a Rate That's 4x Higher Than Humans",
+      "url": "https://gizmodo.com/tesla-robotaxis-reportedly-crashing-at-a-rate-thats-4x-higher-than-humans-2000722989"
+    },
+    {
+      "title": "The Car Guide - Tesla Starts Cybercab Production Despite Robotaxi Crashes Piling Up",
+      "url": "https://www.guideautoweb.com/en/articles/81193/tesla-starts-cybercab-production-despite-robotaxi-crashes-piling-up/"
+    }
+  ],
+  "korean_implications": {
+    "regulatory_gap": "한국 도로교통법은 자율주행 레벨2까지만 허용. 핸즈오프(hands-off) 및 시스템 주도 차선 변경 명시적 금지. 사이버캡처럼 핸들/페달 없는 차량의 국내 운행은 현행법상 불가능",
+    "government_roadmap": {
+      "2026": "R&D 목적 원본 영상데이터 활용 전면 허용, 핸들/페달 없는 B·C형 차량 신속허가(Fast-track) 적용, 자율주행 실증 도시 구축",
+      "2027": "레벨4 자율주행차 상용화 목표, SDV 런칭 및 자율주행 레벨2++ 내재화",
+      "2030": "자율주행 대중화 목표, 규제혁신 로드맵 2.0"
+    },
+    "hyundai_kia_response": {
+      "motional": "현대차그룹 자율주행 합작법인 모셔널(Motional), 아이오닉5 기반 레벨4 무인 로보택시를 2026년 말 라스베이거스에서 상용 서비스 개시 목표",
+      "waymo_partnership": "현대차-웨이모 파트너십으로 아이오닉5에 웨이모 기술 탑재, 핸들과 페달 유지하는 보수적 접근",
+      "regulatory_disadvantage": "한국산 차량은 한국의 더 엄격한 안전 프레임워크(전자제어장치, 기능안전 검증) 준수 필요. 미국 안전기준 수입차 5만대 상한 철폐로 테슬라가 규제 역차별 혜택"
+    },
+    "liability_framework": "레벨4 차량 사고 시 책임 주체 명확화를 위해 '운행 관리 의무자' 개념 도입, 사고 책임 배분 TF 구성 예정",
+    "tesla_fsd_korea": "테슬라 FSD(감독형)가 한국에 7번째 시장으로 출시. 단 현행법상 운전자 감독 필수인 '부분 자율주행' 단계만 허용"
+  },
+  "key_facts": [
+    "테슬라 사이버캡 첫 생산 차량이 2026년 2월 18일 기가팩토리 텍사스에서 출고 - 예정된 4월 양산보다 앞서 달성",
+    "2인승, 핸들/페달 없음, 버터플라이 도어, 35kWh 배터리, 200마일 주행거리",
+    "가격 3만 달러(약 4,350만 원) 미만, 제조 원가 2만~2만 5,000달러 목표",
+    "FCC가 사이버캡 무선 충전 시스템(UWB 기반)에 대한 규제 면제 승인(2026년 2월 20일)",
+    "25kW 무선 충전, UWB 기술로 센티미터 수준 위치 정밀도 달성",
+    "오스틴 로보택시 서비스: 2025년 6월 감독자 탑승 상태로 시작, 2026년 1월 무감독 공개 서비스 전환",
+    "그러나 '무감독'이라고 하면서도 실제로는 뒤따르는 별도 차량에 안전 모니터 탑승",
+    "오스틴 로보택시 8개월간 14건 사고 - 인간 운전자 대비 약 8~9배 높은 사고율",
+    "테슬라는 NHTSA 데이터베이스에서 사고 내역을 '기밀 사업 정보'로 비공개 처리(웨이모, 주스와 달리)",
+    "자율주행 소프트웨어가 작동하지 않으면 차량 자체가 운행 불가 - 핸들/페달 없기 때문",
+    "머스크: 사이버캡 및 옵티머스 롤아웃은 '고통스러울 정도로 느릴 것'",
+    "웨이모 대비: 웨이모 1만 4,000마일당 1회 개입 vs 테슬라 500마일당 1회 개입",
+    "텍사스 이후 캘리포니아, 네바다 초기 배치, 2027년 유럽 진출 목표"
+  ],
+  "unanswered_questions": [
+    "사이버캡의 자율주행이 과연 안전하고 신뢰할 수 있는 수준에 도달할 수 있는가?",
+    "사고 발생 시 누가 책임지는가? 차량 소유자? 테슬라? 보험 구조는?",
+    "핸들/페달 없는 차량이 미국 각 주에서 합법적으로 도로 주행 허가를 받을 수 있는가?",
+    "개인 소비자가 3만 달러짜리 2인승 자율주행 전용 차량을 왜 구매하는가? 사업 모델이 불분명",
+    "FSD 소프트웨어가 완성되지 않은 상태에서 핸들 없는 차량을 양산하는 것이 적절한가?",
+    "소프트웨어 작동 실패 시 차량이 완전히 멈추는 상황의 안전성은?",
+    "2026년 7월 목표인 100억 마일 데이터 축적이 실제로 완전 자율주행을 보장하는가?",
+    "오스틴 로보택시 사고율(인간 대비 8~9배)이 서비스 확장에 걸림돌이 되지 않는가?",
+    "웨이모 대비 기술 격차(개입 빈도 28배 차이)를 어떻게 극복할 것인가?",
+    "무선 충전 인프라 구축 비용과 일정은?",
+    "소비자 판매와 로보택시 플릿 운영, 두 가지 사업 모델 중 무엇에 집중하는가?"
+  ],
+  "competitive_landscape": {
+    "waymo": {
+      "status": "레벨4 자율주행 상용 서비스 운영 중 (피닉스, 샌프란시스코, LA)",
+      "technology": "라이다(LiDAR) + 레이더 + 카메라 멀티센서 융합 방식",
+      "performance": "1만 4,000마일당 1회 개입, 1,400만 건 이상 무인 주행 완료",
+      "revenue": "2억 8,600만 달러(약 4,147억 원)",
+      "vehicle": "재규어 I-PACE(약 7만 달러) → 지커(Zeekr) RT 기반 신형 로보택시로 전환 중(약 4만 달러)",
+      "advantage": "수년간 축적된 규제 관계, 검증된 안전 실적"
+    },
+    "hyundai_motional": {
+      "status": "2026년 말 라스베이거스에서 레벨4 무인 로보택시 상용 서비스 개시 목표",
+      "technology": "규칙 기반 소프트웨어 + 엔드투엔드 AI 하이브리드 접근법",
+      "vehicle": "아이오닉5(IONIQ 5) 기반, 핸들/페달 유지, 미국 연방 차량 안전 인증 획득",
+      "partnership": "주요 라이드헤일링 네트워크와 파트너십 예정"
+    },
+    "tesla_cybercab": {
+      "technology": "비전 온리(Vision-Only) - 카메라 8대만 사용, 라이다/레이더 없음",
+      "advantage": "저렴한 하드웨어 비용, 대량 생산 가능한 제조 방식, 방대한 FSD 데이터",
+      "disadvantage": "기술 미완성 상태에서 양산 시작, 높은 사고율, 악천후 취약성",
+      "operating_cost": "마일당 약 0.30달러로 라이드셰어 시장 침투 가능"
+    },
+    "chinese_competitors": "BYD 등 중국 업체들이 저렴한 전기차로 시장 공략. 테슬라가 사이버캡에 '올인'하는 동안 경쟁사들은 합리적 가격의 전기차 출시에 집중",
+    "other": "현대·기아, 르노, 폭스바겐 등 글로벌 완성차 업체들이 합리적 가격의 양산형 전기차에 주력하는 반면, 테슬라는 자율주행 전용 차량에 집중"
+  },
+  "liability_and_regulatory": {
+    "us_liability": "자율주행 수준이 높아질수록 책임이 운전자에서 제조사/소프트웨어 개발사로 이동. FSD 오작동으로 인한 사고 시 제품책임법에 따라 테슬라에 책임 가능",
+    "insurance_challenges": "많은 주에서 자율주행차와 일반 차량의 보험 요건을 구분하지 않아 법적 공백 존재",
+    "nhtsa_reporting": "테슬라는 웨이모·주스와 달리 사고 내역을 NHTSA 데이터베이스에서 '기밀 사업 정보'로 비공개 처리",
+    "steering_wheel_regulation": "현재 미국 연방법상 핸들 없는 차량의 도로 주행은 허용되지 않으며, 규제 면제가 필요",
+    "korean_regulation": "한국은 레벨2까지만 허용, 2026년 B·C형 차량 신속허가 적용 예정, 2027년 레벨4 상용화 목표"
+  },
+  "timeline": {
+    "2024-10": "사이버캡 공개 이벤트 'We, Robot' - 3만 달러 미만 가격 및 2026년 양산 발표",
+    "2025-06": "오스틴 텍사스에서 로보택시 서비스 시작 (감독자 탑승)",
+    "2025-11": "연례 주주총회에서 2026년 Q2 양산 개시 공식 발표",
+    "2026-01-22": "오스틴에서 무감독 로보택시 공개 서비스 전환 (단, 추적 차량에 안전 모니터 탑승)",
+    "2026-02-17": "오스틴 로보택시 8개월간 14건 사고 보고 공개",
+    "2026-02-18": "기가팩토리 텍사스에서 첫 사이버캡 생산 차량 출고",
+    "2026-02-20": "FCC, 사이버캡 무선 충전 시스템(UWB) 규제 면제 승인",
+    "2026-04": "사이버캡 본격 양산 시작 예정",
+    "2026-07": "FSD 100억 마일 데이터 축적 예상 시점",
+    "2026-H1": "9개 도시로 로보택시 서비스 확장 목표",
+    "2026-연내": "30개 이상 도시 확장 및 소비자 판매 개시 목표",
+    "2026-말": "현대 모셔널, 라스베이거스 레벨4 로보택시 상용 서비스 개시",
+    "2027": "유럽 진출 목표, 한국 레벨4 자율주행차 상용화 목표"
+  }
+}

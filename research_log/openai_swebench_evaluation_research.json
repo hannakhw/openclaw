@@ -1,0 +1,277 @@
+{
+  "article_id": "3817c9dbb9b7",
+  "research_date": "2026-02-24",
+  "topic": "OpenAI, SWE-bench Verified 평가 중단 선언 - 벤치마크 오염과 SWE-bench Pro 전환",
+  "original_url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified",
+  "key_findings": {
+    "main_story": "오픈AI가 AI 코딩 능력 측정의 업계 표준이던 SWE-bench Verified 벤치마크 평가를 공식 중단했다. 테스트의 59.4%가 결함이 있고, 주요 모델들의 학습 데이터에 벤치마크 문제가 유출(오염)되어 실제 코딩 실력이 아닌 암기력을 측정하게 됐다는 판단이다. 대안으로 SWE-bench Pro를 권장한다.",
+    "publication_date": "2026-02-23",
+    "key_people": [
+      {
+        "name": "Mia Glaese",
+        "title": "VP Research, Frontier Evals/Human Data/Alignment teams",
+        "org": "OpenAI"
+      },
+      {
+        "name": "Olivia Watkins",
+        "title": "Frontier Evals Researcher",
+        "org": "OpenAI"
+      }
+    ],
+    "organizations": ["OpenAI", "Scale AI", "Princeton University", "Anthropic", "Google", "Alibaba", "DeepSeek", "MiniMax", "Moonshot AI", "Meta", "Mistral"]
+  },
+  "numerical_data": [
+    {
+      "metric": "SWE-bench Verified 결함 비율",
+      "value": "59.4%",
+      "context": "벤치마크 작업의 59.4%가 결함 보유 - 정확한 솔루션도 거부하는 설계 오류"
+    },
+    {
+      "metric": "SWE-bench Verified 총 문제 수",
+      "value": "500개",
+      "context": "수동 큐레이션으로 선별된 500개 작업으로 구성"
+    },
+    {
+      "metric": "오픈AI 심층 검토 대상",
+      "value": "138개 문제",
+      "context": "오픈AI가 전문 엔지니어 투입하여 138개 문제를 정밀 분석"
+    },
+    {
+      "metric": "과도하게 좁은 테스트",
+      "value": "49개",
+      "context": "기능적으로 올바른 제출도 거부하는 지나치게 좁은 테스트 사양"
+    },
+    {
+      "metric": "과도하게 넓은 테스트",
+      "value": "26개",
+      "context": "문제 설명에 없는 추가 기능을 요구하는 테스트"
+    },
+    {
+      "metric": "GPT-5.2가 '불가능한' 문제 해결",
+      "value": "31개",
+      "context": "오염 없이는 풀 수 없는 문제 31개를 GPT-5.2가 해결 - 학습 데이터 유출 증거"
+    },
+    {
+      "metric": "모델 간 축어적 일치율",
+      "value": "11.7%~31.6%",
+      "context": "평가 대상 모델들의 인스턴스 수준 축어적 일치 비율 범위"
+    },
+    {
+      "metric": "Claude Opus 4의 축어적 재생산율",
+      "value": "약 31.6%",
+      "context": "클로드 오퍼스 4가 전체 테스트 인스턴스의 거의 3분의 1에서 축어적 생성 시연"
+    },
+    {
+      "metric": "SWE-bench Verified 프론티어 성능 상한",
+      "value": "약 80%",
+      "context": "대부분 프론티어 모델이 70~80% 범위에 밀집"
+    },
+    {
+      "metric": "SWE-bench Verified 1위 (클로드 오퍼스 4.5)",
+      "value": "76.8%",
+      "context": "2026년 2월 기준 SWE-bench Verified 리더보드 1위"
+    },
+    {
+      "metric": "SWE-bench Verified 2위 (제미나이 3 플래시)",
+      "value": "75.8%",
+      "context": "구글 제미나이 3 플래시의 Verified 점수"
+    },
+    {
+      "metric": "SWE-bench Verified GPT-5.2 점수",
+      "value": "72.8%",
+      "context": "오픈AI GPT-5.2의 Verified 점수 (6위)"
+    },
+    {
+      "metric": "SWE-bench Pro 1위 (클로드 오퍼스 4.5)",
+      "value": "45.89%",
+      "context": "SWE-bench Pro 공개 데이터셋 리더보드 1위 (Anthropic)"
+    },
+    {
+      "metric": "SWE-bench Pro GPT-5 점수",
+      "value": "41.78%",
+      "context": "오픈AI GPT-5의 SWE-bench Pro 점수 (5위권)"
+    },
+    {
+      "metric": "SWE-bench Pro GPT-5.2-codex 점수",
+      "value": "41.04%",
+      "context": "오픈AI GPT-5.2-codex의 SWE-bench Pro 점수"
+    },
+    {
+      "metric": "SWE-bench Pro 비공개 세트 성능 하락 (클로드 오퍼스 4.1)",
+      "value": "22.7% → 17.8%",
+      "context": "공개→비공개 세트 전환 시 해상률(resolution rate) 하락"
+    },
+    {
+      "metric": "SWE-bench Pro 비공개 세트 성능 하락 (GPT-5)",
+      "value": "23.1% → 14.9%",
+      "context": "공개→비공개 세트 전환 시 해상률 하락"
+    },
+    {
+      "metric": "SWE-bench Pro 총 문제 수",
+      "value": "1,865개",
+      "context": "41개 활성 소프트웨어 엔지니어링 리포지토리에서 소싱, 123개 프로그래밍 언어"
+    },
+    {
+      "metric": "SWE-bench Verified 문제 난이도",
+      "value": "약 90%가 60분 이내",
+      "context": "Verified 문제의 약 90%를 전문 엔지니어가 1시간 내 해결 가능"
+    },
+    {
+      "metric": "SWE-bench Pro 문제 난이도",
+      "value": "1~4시간 이상",
+      "context": "Pro 문제는 전문 엔지니어 기준 1~4시간 이상 소요되는 복잡한 과제"
+    },
+    {
+      "metric": "원래 SWE-bench 초기 성공률",
+      "value": "2%",
+      "context": "2023년 SWE-bench 최초 도입 시 AI 성공률"
+    },
+    {
+      "metric": "SWE-bench 이론적 포화 상한 (원저자 주장)",
+      "value": "87~95%",
+      "context": "SWE-bench 원저자(Ofir Press)가 주장하는 이론적 성능 상한"
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "Olivia Watkins",
+      "title": "OpenAI Frontier Evals Researcher",
+      "quote": "Progress has kind of stalled. The eval is effectively saturated and also highly contaminated.",
+      "quote_kr": "진전이 정체됐다. 이 평가는 사실상 포화 상태이며 동시에 고도로 오염돼 있다."
+    },
+    {
+      "speaker": "Olivia Watkins",
+      "title": "OpenAI Frontier Evals Researcher",
+      "quote": "Tests looking for specific argument naming, but if you chose another reasonable name, the test would fail.",
+      "quote_kr": "테스트가 특정 인자 이름을 요구하지만, 다른 합리적인 이름을 선택하면 테스트가 실패한다."
+    },
+    {
+      "speaker": "Mia Glaese",
+      "title": "OpenAI VP Research",
+      "quote": "It was literally many expert software engineers reviewing the problems like differentially multiple times.",
+      "quote_kr": "말 그대로 다수의 전문 소프트웨어 엔지니어가 문제를 차별적으로 여러 번 검토한 것이다."
+    },
+    {
+      "speaker": "Mia Glaese",
+      "title": "OpenAI VP Research",
+      "quote": "Benchmarks go through like an evolution...when they hit very high performance, additional 0.1% improvements become sort of meaningless.",
+      "quote_kr": "벤치마크는 진화를 거친다. 매우 높은 성능에 도달하면, 추가적인 0.1% 개선은 무의미해진다."
+    },
+    {
+      "speaker": "OpenAI (공식 성명)",
+      "title": "블로그 포스트",
+      "quote": "Scores increasingly reflect what a model has seen, not how well it codes.",
+      "quote_kr": "점수는 점점 더 모델이 얼마나 잘 코딩하는지가 아니라, 무엇을 봤는지를 반영하게 됐다."
+    }
+  ],
+  "competitive_analysis": {
+    "swebench_verified_rankings": {
+      "1st": "Claude Opus 4.5 (Anthropic) - 76.8%",
+      "2nd": "Gemini 3 Flash (Google) - 75.8%",
+      "3rd_to_6th": "중국 모델들(MiniMax, GLM-5, Kimi K2.5, DeepSeek V3.2)이 톱10 중 4개 차지",
+      "openai_best": "GPT-5.2 - 72.8% (6위)"
+    },
+    "swebench_pro_rankings": {
+      "1st": "Claude Opus 4.5 (Anthropic) - 45.89%",
+      "2nd": "Claude 4.5 Sonnet (Anthropic) - 43.60%",
+      "3rd": "Gemini 3 Pro Preview (Google) - 43.30%",
+      "4th": "Claude 4 Sonnet (Anthropic) - 42.70%",
+      "5th": "GPT-5 High (OpenAI) - 41.78%",
+      "6th": "GPT-5.2-codex (OpenAI) - 41.04%",
+      "7th": "Claude 4.5 Haiku (Anthropic) - 39.45%",
+      "8th": "Qwen3-coder-480B (Alibaba) - 38.70%"
+    },
+    "key_implication": "오픈AI가 자사 모델이 1위가 아닌 벤치마크(SWE-bench Pro)를 권장한다는 점이 주목할 만하다. 앤트로픽 클로드가 Verified와 Pro 양쪽에서 모두 1위를 차지하고 있어, 오픈AI의 결정이 단순한 유리한 벤치마크 선택이 아님을 시사한다."
+  },
+  "contamination_details": {
+    "mechanism": "SWE-bench 문제는 Django, SymPy 등 오픈소스 리포지토리에서 가져온 실제 이슈. 이 리포지토리들이 모델 학습 데이터에 광범위하게 포함되어 있고, SWE-bench의 인기로 인해 다른 코퍼스에도 유출됨.",
+    "evidence": [
+      "GPT-5.2가 풀 수 없어야 할 31개 문제를 해결 - chain-of-thought에서 릴리스 노트 등 비공개 정보 인용",
+      "django__django-14725 사례: 문제 설명에 없는 'edit_only' 파라미터를 GPT-5.2가 Django 4.1 릴리스 노트에서 알고 있다고 chain-of-thought에서 언급",
+      "GPT-5.2, Claude Opus 4.5, Gemini 3 Flash Preview 모두 task ID만으로 원래 패치를 축어적으로 재생산 가능",
+      "모델 간 축어적 일치율 11.7%~31.6%"
+    ],
+    "django_dominance": "SWE-bench Verified 500개 문제 중 Django가 231개(46.2%)로 압도적. Django의 학습 데이터 편재가 오염 심화의 핵심 원인"
+  },
+  "swebench_pro_details": {
+    "creator": "Scale AI",
+    "total_problems": 1865,
+    "repositories": 41,
+    "languages": 123,
+    "problem_categories": 4,
+    "public_repos": 11,
+    "private_repos": 12,
+    "contamination_mitigation": [
+      "강한 카피레프트 라이선스(GPL) 리포지토리만 선택하여 법적 보호",
+      "실제 스타트업의 상업용 코드베이스 확보 - 접근 제한으로 오염 방지",
+      "공개/비공개 세트 분리 - 비공개 세트에서의 성능 하락이 진정한 일반화 능력 측정",
+      "현재까지 오염 증거 매우 미미 - 1~2개 소스 리포지토리에만 '매우 가벼운 증거'"
+    ],
+    "difficulty": "전문 엔지니어 기준 1~4시간 이상 소요 (Verified는 90%가 60분 이내)"
+  },
+  "korean_implications": {
+    "summary": "AI 벤치마크 오염 문제는 한국 AI 생태계에 세 가지 시사점을 던진다.",
+    "points": [
+      {
+        "topic": "한국 AI 기업의 벤치마크 전략 재검토 필요",
+        "detail": "네이버, 카카오, 삼성 등 한국 AI 기업들이 모델 성능을 홍보할 때 SWE-bench Verified를 인용해왔다면, 이제 SWE-bench Pro 등 오염에 강한 벤치마크로 전환해야 신뢰성을 확보할 수 있다."
+      },
+      {
+        "topic": "코딩 AI 에이전트 도입 기업의 평가 기준 변화",
+        "detail": "국내 기업들이 코딩 AI 에이전트를 도입할 때 벤치마크 점수만으로 판단하면 안 된다는 경고. 실제 업무 환경에서의 성능(SWE-bench Pro 비공개 세트 결과가 시사하듯)은 벤치마크 점수의 절반 이하일 수 있다."
+      },
+      {
+        "topic": "SK하이닉스 등 반도체 기업에 간접 영향",
+        "detail": "벤치마크 오염 문제는 AI 칩 수요 판단에도 영향. 벤치마크 성능 개선이 실제 능력 향상이 아니라 암기에 의한 것이라면, AI 컴퓨팅 수요 예측의 기초가 흔들릴 수 있다."
+      },
+      {
+        "topic": "한국어 코딩 벤치마크 부재",
+        "detail": "SWE-bench는 영어권 리포지토리 중심. 한국어 코드 주석, 문서화가 포함된 코딩 벤치마크가 없어 한국 개발 환경에서의 실제 AI 코딩 능력을 독립적으로 검증하기 어려운 상황이다."
+      }
+    ]
+  },
+  "industry_context": {
+    "artificial_analysis_reaction": "AI 분석 전문 기관 Artificial Analysis는 이미 수개월 전부터 SWE-bench 인덱싱을 중단",
+    "original_authors_response": "SWE-bench 원저자인 Ofir Press(프린스턴대)는 87~95% 포화 상한에 아직 도달하지 않았다고 반박",
+    "community_discussion": "SWE-bench 포화에 대한 커뮤니티 논의가 1년 이상 지속돼 옴",
+    "broader_trend": "LiveBench 등 정기적으로 새 문제 세트를 공개하는 동적 벤치마크로의 전환 추세"
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified",
+      "title": "Why we no longer evaluate SWE-bench Verified (OpenAI Blog)",
+      "type": "original",
+      "date": "2026-02-23"
+    },
+    {
+      "url": "https://the-decoder.com/openai-wants-to-retire-the-ai-coding-benchmark-that-everyone-has-been-competing-on/",
+      "title": "OpenAI wants to retire the AI coding benchmark - The Decoder",
+      "type": "additional",
+      "date": "2026-02-23"
+    },
+    {
+      "url": "https://www.latent.space/p/swe-bench-dead",
+      "title": "The End of SWE-Bench Verified - Latent Space (Mia Glaese & Olivia Watkins interview)",
+      "type": "additional",
+      "date": "2026-02-23"
+    },
+    {
+      "url": "https://scale.com/leaderboard/swe_bench_pro_public",
+      "title": "SWE-Bench Pro Public Leaderboard - Scale AI",
+      "type": "additional",
+      "date": "2026-02-24"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Feb/19/swe-bench/",
+      "title": "SWE-bench February 2026 leaderboard update - Simon Willison",
+      "type": "additional",
+      "date": "2026-02-19"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2509.16941",
+      "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks? (arXiv)",
+      "type": "academic",
+      "date": "2025-11"
+    }
+  ]
+}

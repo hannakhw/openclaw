@@ -1,0 +1,14 @@
+{
+  "title": "구글 나노바나나2 출시, 프로급 4K 이미지 생성을 무료로 개방하다",
+  "date": "2026-02-27",
+  "category": "인공지능",
+  "tags": ["구글", "나노바나나2", "AI이미지생성", "제미나이"],
+  "related_keywords": ["구글", "나노바나나2", "이미지생성", "제미나이", "4K", "바나나SDK", "LoRA"],
+  "excerpt": "구글이 18억 파라미터 이미지 생성 모델 나노바나나2를 출시했다. 500밀리초 미만 속도로 4K 이미지를 생성하며, 유료 구독 없이 모든 제미나이 사용자에게 무료 제공된다. 141개국 구글 검색에 기본 적용되어 미드저니, DALL-E 등 유료 서비스에 대한 전면적 가격 압박이 시작됐다.",
+  "sources": [
+    "https://techcrunch.com/2026/02/26/google-launches-nano-banana-2-model-with-faster-image-generation/",
+    "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/",
+    "https://www.marktechpost.com/2026/02/26/google-ai-just-released-nano-banana-2-the-new-ai-model-featuring-advanced-subject-consistency-and-sub-second-4k-image-synthesis-performance/",
+    "https://www.androidcentral.com/apps-software/google-announces-nano-banana-2"
+  ]
+}

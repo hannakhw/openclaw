@@ -1,0 +1,298 @@
+{
+  "topic": "AMD 라이젠 AI 400 데스크톱 APU",
+  "research_date": "2026-03-02",
+  "summary": "AMD가 MWC 2026에서 라이젠 AI 400 시리즈 데스크톱 프로세서를 공식 발표했다. 젠5 CPU 코어, RDNA 3.5 내장 그래픽, XDNA 2 NPU(50 TOPS)를 탑재한 AM5 소켓 APU로, 마이크로소프트 코파일럿+ PC 인증을 받은 최초의 데스크톱 프로세서이다. 65W/35W 두 가지 TDP 버전으로 총 6개 SKU가 출시되며, HP와 레노버 OEM 시스템 전용으로 2026년 2분기 출시 예정이다. 박스 리테일 판매는 없다.",
+  "sources": [
+    {
+      "url": "https://www.tomshardware.com/pc-components/cpus/amd-details-ryzen-ai-400-desktop-with-up-to-8-cores-radeon-860m-graphics-apus-wont-be-available-as-boxed-units-only-in-oem-systems",
+      "title": "Tom's Hardware - AMD details Ryzen AI 400 desktop with up to 8 cores, Radeon 860M graphics",
+      "type": "original",
+      "author": "Jake Roach",
+      "date": "2026-03-02"
+    },
+    {
+      "url": "https://www.globenewswire.com/news-release/2026/03/02/3247061/0/en/AMD-Gives-Consumers-and-Businesses-More-AI-PC-Options-with-Expanded-Ryzen-AI-400-Series-Portfolio.html",
+      "title": "GlobeNewsWire - AMD Gives Consumers and Businesses More AI PC Options with Expanded Ryzen AI 400 Series Portfolio",
+      "type": "additional",
+      "date": "2026-03-02"
+    },
+    {
+      "url": "https://www.amd.com/en/newsroom/press-releases/2026-3-2-amd-gives-consumers-and-businesses-more-ai-pc-opti.html",
+      "title": "AMD Press Release - AMD Gives Consumers and Businesses More AI PC Options",
+      "type": "additional",
+      "date": "2026-03-02"
+    },
+    {
+      "url": "https://www.xpertpick.com/mobile/amd-expands-ryzen-ai-400-series-portfolio-with-new-desktop-and-pro-processors-at-mwc-2026/",
+      "title": "XpertPick - AMD expands Ryzen AI 400 Series portfolio with new desktop and PRO processors at MWC 2026",
+      "type": "additional",
+      "date": "2026-03-02"
+    },
+    {
+      "url": "https://www.pcworld.com/article/3021699/amds-ryzen-ai-400-processors-play-it-safe-but-add-desktops-too.html",
+      "title": "PCWorld - AMD's Ryzen AI 400 processors play it safe, but add desktops too",
+      "type": "additional",
+      "date": "2026-03-02"
+    },
+    {
+      "url": "https://www.engadget.com/computing/amds-ryzen-ai-400-chips-are-a-big-boost-for-laptops-and-desktops-alike-033000635.html",
+      "title": "Engadget - AMD's Ryzen AI 400 chips are a big boost for laptops and desktops alike",
+      "type": "additional",
+      "date": "2026-03-02"
+    },
+    {
+      "url": "https://wccftech.com/amd-confirms-ryzen-ai-400-ryzen-ai-pro-400-apus-for-am5-desktops/",
+      "title": "WCCFTech - AMD Confirms Ryzen AI 400 & Ryzen AI PRO 400 APUs Are Coming To AM5 Desktops",
+      "type": "additional",
+      "date": "2026-01-05"
+    },
+    {
+      "url": "https://www.tweaktown.com/news/109525/amds-new-ryzen-ai-400-series-includes-the-first-desktop-copilot-plus-processor/index.html",
+      "title": "TweakTown - AMD's new Ryzen AI 400 Series includes the first desktop Copilot+ processor",
+      "type": "additional",
+      "date": "2026-01-05"
+    }
+  ],
+  "key_data": [
+    {
+      "fact": "데스크톱 SKU 총 개수",
+      "value": "6개 (3개 모델 x 65W/35W 두 가지 TDP 버전). PRO 시리즈까지 합치면 12개",
+      "source": "AMD Press Release / Tom's Hardware"
+    },
+    {
+      "fact": "NPU 성능 (XDNA 2)",
+      "value": "50 TOPS (데스크톱), 최대 60 TOPS (모바일 상위 모델). 코파일럿+ PC 인증 기준(40 TOPS) 초과",
+      "source": "AMD Press Release"
+    },
+    {
+      "fact": "이전 세대(라이젠 8000G) 대비 NPU 성능 향상",
+      "value": "XDNA 1의 16 TOPS → XDNA 2의 50 TOPS (약 3.1배 향상)",
+      "source": "WCCFTech / AMD Press Release"
+    },
+    {
+      "fact": "최대 코어/스레드 구성 (데스크톱)",
+      "value": "8코어/16스레드 (Ryzen AI 7 450G), 최대 부스트 클럭 5.1GHz",
+      "source": "AMD Press Release"
+    },
+    {
+      "fact": "멀티스레드 성능 비교 (모바일 PRO)",
+      "value": "인텔 코어 울트라 X7 358H 대비 30% 빠른 멀티스레드 성능 (Ryzen AI 9 HX PRO 470 기준)",
+      "source": "AMD Press Release / XpertPick"
+    },
+    {
+      "fact": "콘텐츠 제작 성능 비교",
+      "value": "인텔 코어 울트라 9 288V(30W) 대비 70% 빠른 콘텐츠 제작 성능 (같은 TDP 기준)",
+      "source": "NotebookCheck / Engadget"
+    },
+    {
+      "fact": "게이밍 성능 비교",
+      "value": "인텔 코어 울트라 9 288V 대비 1080p 로우 세팅에서 평균 12% 높은 FPS",
+      "source": "NotebookCheck"
+    },
+    {
+      "fact": "멀티태스킹 성능",
+      "value": "이전 세대 대비 30% 빠른 멀티태스킹",
+      "source": "Engadget"
+    },
+    {
+      "fact": "메모리 지원",
+      "value": "DDR5-8533 MT/s (최대)",
+      "source": "AMD Press Release / PCWorld"
+    },
+    {
+      "fact": "소켓 및 플랫폼",
+      "value": "AM5 소켓, 800 시리즈 칩셋",
+      "source": "Multiple sources"
+    },
+    {
+      "fact": "공정",
+      "value": "4nm",
+      "source": "PCWorld / WCCFTech"
+    },
+    {
+      "fact": "OEM 파트너 (데스크톱)",
+      "value": "HP, 레노버 (2026년 2분기)",
+      "source": "AMD Press Release"
+    },
+    {
+      "fact": "OEM 파트너 (모바일 워크스테이션)",
+      "value": "Dell Technologies, HP, 레노버 (2026년 2분기)",
+      "source": "AMD Press Release"
+    },
+    {
+      "fact": "판매 방식",
+      "value": "OEM 시스템 전용, 박스 리테일(개별 판매) 없음",
+      "source": "Tom's Hardware"
+    },
+    {
+      "fact": "코파일럿+ PC 인증",
+      "value": "데스크톱 최초의 마이크로소프트 코파일럿+ PC 인증 프로세서",
+      "source": "AMD Press Release / TweakTown"
+    },
+    {
+      "fact": "한국 국내 PC 시장 AI PC 비중 전망",
+      "value": "2026년 전체 PC의 50% 이상이 AI PC가 될 전망 (현재 약 25%)",
+      "source": "한국 PC시장 보도 종합"
+    },
+    {
+      "fact": "한국 PC 시장 삼성/LG 점유율",
+      "value": "삼성전자 약 50%, LG전자 약 20%대 (국내 기준)",
+      "source": "시사저널e / 디지털투데이"
+    }
+  ],
+  "quotes": [
+    {
+      "person": "Jack Huynh",
+      "role": "Senior Vice President and General Manager, AMD Computing and Graphics Group",
+      "quote": "The desktop PC is evolving from a tool you use to an intelligent assistant that works alongside you.",
+      "source": "AMD Press Release (MWC 2026)",
+      "context": "라이젠 AI 400 데스크톱 시리즈 발표 시"
+    },
+    {
+      "person": "Jack Huynh",
+      "role": "Senior Vice President and General Manager, AMD Computing and Graphics Group",
+      "quote": "The PC is being redefined by AI, and AMD is leading that transformation.",
+      "source": "AMD CES 2026 Press Release",
+      "context": "CES 2026에서 라이젠 AI 400 시리즈 최초 공개 시"
+    },
+    {
+      "person": "Jack Huynh",
+      "role": "Senior Vice President and General Manager, AMD Computing and Graphics Group",
+      "quote": "Across consumer, commercial, and enthusiast systems, we're delivering platforms that bring high-performance computing, leadership AI, immersive graphics, and a growing software ecosystem that empowers developers and creators, so intelligence is built in, performance and efficiency scale seamlessly, and innovation extends to every form factor.",
+      "source": "AMD CES 2026 Press Release",
+      "context": "AMD의 전체 AI PC 전략 설명"
+    },
+    {
+      "person": "Rahul Tikoo",
+      "role": "SVP, AMD",
+      "quote": "Leadership performance across the CPU, the GPU, and the NPU, plus multi-day mobility.",
+      "source": "PCWorld",
+      "context": "라이젠 AI 400 시리즈의 핵심 장점 설명"
+    },
+    {
+      "person": "Rahul Tikoo",
+      "role": "SVP, AMD",
+      "quote": "OEMs can deliver AI PCs tailored to specific needs with best performance and robust on-device AI.",
+      "source": "PCWorld",
+      "context": "OEM 파트너십 전략 설명"
+    }
+  ],
+  "korean_implications": "AMD 라이젠 AI 400 데스크톱 APU 출시는 한국 PC 시장에 여러 시사점을 던진다.\n\n1. **삼성·LG OEM PC에 미치는 영향**: 현재 데스크톱 OEM 파트너로 HP와 레노버만 발표됐으나, 한국 국내 PC 시장에서 삼성전자(약 50%)와 LG전자(약 20%)가 압도적 점유율을 차지하고 있어, 양사의 라이젠 AI 400 탑재 여부가 국내 시장 핵심 변수이다. 삼성전자의 경우 기존에 라이젠 프로세서를 탑재한 노트북(갤럭시 북 시리즈)을 출시한 바 있어 데스크톱 확대 가능성이 있다.\n\n2. **AI PC 시장 전환 가속**: 2026년 국내 전체 PC의 50% 이상이 AI PC가 될 전망인 가운데, 데스크톱 최초의 코파일럿+ 인증 프로세서인 라이젠 AI 400은 노트북 중심이던 AI PC 트렌드를 데스크톱으로 확장하는 계기가 될 수 있다.\n\n3. **기업 시장 공략**: PRO 시리즈 동시 출시로 기업용 AI PC 수요를 겨냥하고 있으며, 온디바이스 AI를 통한 데이터 프라이버시 강화가 한국 기업들의 보안 요구사항과 맞물려 수요를 견인할 수 있다.\n\n4. **AMD vs 인텔 한국 시장 경쟁**: AMD가 2025년 3분기 기준 글로벌 데스크톱 CPU 점유율을 꾸준히 확대하고 있는 가운데, NPU 50 TOPS로 인텔 대비 AI 성능 우위를 확보한 라이젠 AI 400은 한국 DIY 시장이 아닌 OEM 시장에서 점유율 확대의 무기가 될 수 있다. 다만 박스 리테일이 없어 한국 조립PC 시장(용산, 온라인)에서는 당분간 영향이 제한적이다.\n\n5. **윈도우 10 지원 종료 수요**: 2025년 10월 윈도우 10 지원이 종료되면서 발생한 PC 교체 수요가 2026년까지 이어지고 있어, AI PC로의 전환과 맞물려 라이젠 AI 400 탑재 OEM 데스크톱의 수요 확대가 예상된다.\n\n6. **가격 경쟁력**: 아직 가격이 공개되지 않았으나, 외장 GPU 없이 내장 그래픽(라데온 860M/840M)으로 일상적인 AI 작업과 가벼운 게이밍이 가능해 기업 및 일반 소비자용 가성비 AI PC의 핵심 옵션이 될 전망이다.",
+  "technical_details": "AMD 라이젠 AI 400 데스크톱 시리즈(코드명: 고르곤 포인트)는 젠5 CPU 코어, RDNA 3.5 내장 그래픽, XDNA 2 NPU를 하나의 칩에 통합한 4nm 공정 APU이다.\n\n**아키텍처 구성:**\n- CPU: Zen 5 코어 (최대 8코어/16스레드)\n- GPU: RDNA 3.5 (최대 8 CU, Radeon 860M)\n- NPU: XDNA 2 (50 TOPS)\n- 공정: 4nm\n- 소켓: AM5 (800 시리즈 칩셋)\n- 메모리: DDR5-8533 MT/s 지원\n\n**이전 세대(라이젠 8000G) 대비 주요 변화:**\n- CPU: Zen 4 → Zen 5 (IPC 향상)\n- GPU: RDNA 3 (최대 12 CU) → RDNA 3.5 (최대 8 CU, 그러나 아키텍처 효율 개선)\n- NPU: XDNA 1 (16 TOPS) → XDNA 2 (50 TOPS, 약 3.1배 향상)\n- 코파일럿+ PC 인증: 불가 → 가능 (40 TOPS 기준 초과)\n\n**주요 제한 사항:**\n- 데스크톱 최대 8코어(모바일은 최대 12코어)\n- 데스크톱 NPU 50 TOPS(모바일 상위 모델은 60 TOPS)\n- GPU CU 수는 최대 8개(모바일 상위 모델은 16 CU)\n- OEM 전용 판매, 박스 리테일 없음\n- 노트북 대비 데스크톱이 사양이 다소 낮음(코어 수, NPU TOPS, GPU CU 모두 제한적)\n\n**경쟁 구도:**\n- 인텔 코어 울트라(Arrow Lake/Panther Lake) 대비 NPU 성능 우위\n- 퀄컴 스냅드래곤 X2 엘리트 대비 x86 호환성 이점\n- 모바일에서는 인텔과 초접전, ARM 기반 스냅드래곤이 일부 영역에서 앞서는 상황",
+  "specs_table": [
+    {
+      "model": "Ryzen AI 7 450G",
+      "cores": "8",
+      "threads": "16",
+      "base_clock": "2.0 GHz",
+      "boost_clock": "5.1 GHz",
+      "total_cache": "24 MB",
+      "tdp": "65W",
+      "gpu": "Radeon 860M (8 RDNA 3.5 CU)",
+      "npu_tops": "50",
+      "memory": "DDR5-8533 MT/s",
+      "socket": "AM5"
+    },
+    {
+      "model": "Ryzen AI 7 450GE",
+      "cores": "8",
+      "threads": "16",
+      "base_clock": "2.0 GHz",
+      "boost_clock": "5.1 GHz",
+      "total_cache": "24 MB",
+      "tdp": "35W",
+      "gpu": "Radeon 860M (8 RDNA 3.5 CU)",
+      "npu_tops": "50",
+      "memory": "DDR5-8533 MT/s",
+      "socket": "AM5"
+    },
+    {
+      "model": "Ryzen AI 5 440G",
+      "cores": "6",
+      "threads": "12",
+      "base_clock": "2.0 GHz",
+      "boost_clock": "4.8 GHz",
+      "total_cache": "22 MB",
+      "tdp": "65W",
+      "gpu": "Radeon 840M (4 RDNA 3.5 CU)",
+      "npu_tops": "50",
+      "memory": "DDR5-8533 MT/s",
+      "socket": "AM5"
+    },
+    {
+      "model": "Ryzen AI 5 440GE",
+      "cores": "6",
+      "threads": "12",
+      "base_clock": "2.0 GHz",
+      "boost_clock": "4.8 GHz",
+      "total_cache": "22 MB",
+      "tdp": "35W",
+      "gpu": "Radeon 840M (4 RDNA 3.5 CU)",
+      "npu_tops": "50",
+      "memory": "DDR5-8533 MT/s",
+      "socket": "AM5"
+    },
+    {
+      "model": "Ryzen AI 5 435G",
+      "cores": "6",
+      "threads": "12",
+      "base_clock": "2.0 GHz",
+      "boost_clock": "4.5 GHz",
+      "total_cache": "14 MB",
+      "tdp": "65W",
+      "gpu": "Radeon 840M (4 RDNA 3.5 CU)",
+      "npu_tops": "50",
+      "memory": "DDR5-8533 MT/s",
+      "socket": "AM5"
+    },
+    {
+      "model": "Ryzen AI 5 435GE",
+      "cores": "6",
+      "threads": "12",
+      "base_clock": "2.0 GHz",
+      "boost_clock": "4.5 GHz",
+      "total_cache": "14 MB",
+      "tdp": "35W",
+      "gpu": "Radeon 840M (4 RDNA 3.5 CU)",
+      "npu_tops": "50",
+      "memory": "DDR5-8533 MT/s",
+      "socket": "AM5"
+    }
+  ],
+  "specs_comparison_previous_gen": {
+    "ryzen_8000g_top": {
+      "model": "Ryzen 7 8700G (이전 세대 최상위)",
+      "cores": "8",
+      "threads": "16",
+      "architecture": "Zen 4",
+      "gpu": "Radeon 780M (12 RDNA 3 CU)",
+      "npu_tops": "16 (XDNA 1)",
+      "copilot_plus": "불가 (40 TOPS 미달)"
+    },
+    "ryzen_ai_400_top_desktop": {
+      "model": "Ryzen AI 7 450G (신규 최상위)",
+      "cores": "8",
+      "threads": "16",
+      "architecture": "Zen 5",
+      "gpu": "Radeon 860M (8 RDNA 3.5 CU)",
+      "npu_tops": "50 (XDNA 2)",
+      "copilot_plus": "가능"
+    }
+  },
+  "availability": {
+    "announcement_event": "MWC 2026 (바르셀로나)",
+    "announcement_date": "2026-03-02",
+    "desktop_availability": "2026년 2분기",
+    "desktop_oem_partners": ["HP", "Lenovo"],
+    "mobile_workstation_availability": "2026년 2분기",
+    "mobile_workstation_oem_partners": ["Dell Technologies", "HP", "Lenovo"],
+    "commercial_notebooks": "2026년 3월 말",
+    "retail_boxed": "없음 (OEM 전용)",
+    "pricing": "미공개"
+  },
+  "competitor_context": {
+    "intel": "인텔 코어 울트라(Arrow Lake/Panther Lake)가 경쟁 제품. 데스크톱 코파일럿+ PC 시장에서 AMD가 선수를 칠 수 있는 기회.",
+    "qualcomm": "퀄컴 스냅드래곤 X2 엘리트가 ARM 기반 경쟁자. 일부 벤치마크에서 앞서나 x86 호환성에서 AMD 유리.",
+    "apple": "애플 M 시리즈 칩과는 직접 경쟁하지 않으나, AI PC 시장 전체의 트렌드를 형성하는 경쟁자."
+  }
+}

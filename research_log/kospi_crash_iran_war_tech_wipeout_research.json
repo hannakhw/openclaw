@@ -1,0 +1,393 @@
+{
+  "topic": "KOSPI 7.24% 폭락, 삼성전자/SK하이닉스 10% 급락, 이란 전쟁발 글로벌 테크주 6,000억 달러 증발 (2026년 3월)",
+  "research_date": "2026-03-04",
+  "event_date": "2026-03-03",
+  "key_facts": [
+    "KOSPI가 2026년 3월 3일 7.24%(452.22포인트) 폭락해 5,791.91로 마감, 19개월 만 최대 낙폭 기록",
+    "KOSPI 시가총액 376조 9,400억 원 증발, 달러 기준 약 2,700억 달러(270B) 소멸",
+    "삼성전자 9.88% 하락, 종가 195,100원으로 심리적 지지선인 20만 원선 붕괴, 시가총액 139조 원 증발",
+    "SK하이닉스 11.5% 폭락, 종가 939,000원으로 100만 원 선 이탈, 시가총액 87조 원 증발",
+    "외국인 단일일 순매도 5조 1,800억 원(역대 두 번째), 삼성전자·SK하이닉스 단독 매도 4조 2,100억 원",
+    "이틀 누적 외국인 매도 12조 2,600억 원",
+    "글로벌 테크·반도체주에서 6,000억 달러(약 870조 원) 이상 시가총액 증발",
+    "TSMC -8.7%(시총 1,018억 달러 증발), 엔비디아 -6.2%(851억 달러), 알파벳 -4.8%(856억 달러), 테슬라 -7.4%(458억 달러), 아마존 -5.6%(431억 달러), 애플 -3.9%(354억 달러), 마이크론 -9.2%(287억 달러), 브로드컴 -6.8%(281억 달러)",
+    "브렌트유 배럴당 84.13달러까지 급등(전일 대비 8% 상승), 2024년 7월 이후 최고치",
+    "WTI 77.05달러(8% 상승), 연초 61달러 대비 26% 상승",
+    "원·달러 환율 1,505.8원까지 치솟아 2009년 3월 이후 17년 만에 1,500원 돌파",
+    "코스피 매도 사이드카 연이틀 발동, 코스닥은 서킷브레이커까지 발동",
+    "코스닥 55.08포인트(4.62%) 하락해 1,137.70 마감",
+    "S&P 500은 장중 2.5% 하락 후 0.94% 하락 마감(6,816.63), 나스닥은 장중 2.7% 하락 후 1.02% 하락 마감(22,516.69)",
+    "다우존스 장중 902포인트 급락",
+    "VIX 변동성 지수 30% 급등",
+    "반도체 ETF(SOXX) 4.4% 하락",
+    "한국은 원유의 70.7%를 중동에서 수입하며, 그 물량의 95%가 호르무즈 해협을 통과",
+    "호르무즈 해협은 전 세계 석유 물동량의 20%와 글로벌 LNG 수출의 22%를 담당",
+    "이란 혁명수비대(IRGC)의 해협 통과 금지 경고 후 유조선 통행량 약 70% 급감, 150척 이상 해협 밖에 정박",
+    "중동→중국 원유 운송비 하루 423,736달러로 94% 급등해 사상 최고치",
+    "한국 전략비축유 약 2억 배럴(정부 1억 + 민간 1억), 전면 수입 중단 시 약 7개월분",
+    "KOSPI는 2월 25일 사상 처음 6,000 돌파 후 2월 말 6,347까지 올라 연초 대비 45~50% 상승 상태였음",
+    "한화에어로스페이스 +19.75%(143만4,000원), LIG넥스원 +29.86% 상한가(66만1,000원), 현대로템 +16.05%, 한화시스템 +25.18%, 풍산 +11.83%, 한국항공우주 +5.48%",
+    "에쓰오일 상한가 기록",
+    "개인 투자자 5조 8,200억 원 순매수(외국인 매물 방어)",
+    "미국 메모리 관련주: 마이크론 -7.03%, 샌디스크 -6.77%, 웨스턴디지털 -6.51%, 램리서치 -5.0%, 시게이트 -4.58%"
+  ],
+  "quotes": [
+    {
+      "speaker": "모하메드 엘-에리안 (Mohamed El-Erian), 알리안츠 수석경제고문",
+      "quote": "분쟁의 지속 기간과 확산 범위에 많은 것이 달려 있다. 분쟁이 확산될수록 세계 경제에 대한 스태그플레이션 압력은 더 커진다(The more it spreads, the more stagflationary it is for the global economy).",
+      "context": "Fortune 인터뷰, 이란 분쟁의 글로벌 경제 영향 분석"
+    },
+    {
+      "speaker": "모하메드 엘-에리안 (Mohamed El-Erian)",
+      "quote": "이러한 교란의 누적 효과는 글로벌 경제를 관통하는 새로운 스태그플레이션 파고다(The cumulative effect of these disruptions is a fresh potential bout of stagflation blowing through the global economy).",
+      "context": "연준의 제한적 정책 유연성과 함께 스태그플레이션 리스크 경고"
+    },
+    {
+      "speaker": "밥 맥낼리 (Bob McNally), 전 백악관 에너지 고문",
+      "quote": "호르무즈 해협의 장기 폐쇄는 보장된 글로벌 경기침체(guaranteed global recession)로 이어질 것이다.",
+      "context": "각국이 대체 에너지원 확보에 사활을 걸게 될 것이라는 경고"
+    },
+    {
+      "speaker": "재닛 옐런 (Janet Yellen), 전 미 재무장관",
+      "quote": "최근 이란 상황은 연준을 더욱 관망 모드에 놓이게 하고, 이전보다 금리 인하에 더 소극적으로 만들고 있다고 본다.",
+      "context": "이란 분쟁이 연준 통화정책에 미치는 영향 분석"
+    },
+    {
+      "speaker": "이진우, 메리츠증권 애널리스트",
+      "quote": "국내 주식시장은 현재 높은 변동성(volatility)을 겪고 있으나, 이란 사태가 장기화되면 기업 실적과 금리 등 실물경제 전반에 영향을 줄 것이다.",
+      "context": "서울경제 보도, KOSPI 7.24% 폭락 당일 분석"
+    }
+  ],
+  "data_points": [
+    {
+      "metric": "KOSPI 하락률",
+      "value": "-7.24% (452.22포인트)",
+      "date": "2026-03-03",
+      "source": "Seoul Economic Daily"
+    },
+    {
+      "metric": "KOSPI 종가",
+      "value": "5,791.91",
+      "date": "2026-03-03",
+      "source": "Seoul Economic Daily"
+    },
+    {
+      "metric": "KOSPI 시가총액 증발",
+      "value": "376조 9,400억 원 (약 2,700억 달러)",
+      "date": "2026-03-03",
+      "source": "Disruption Banking"
+    },
+    {
+      "metric": "삼성전자 하락률",
+      "value": "-9.88%, 종가 195,100원",
+      "date": "2026-03-03",
+      "source": "Seoul Economic Daily"
+    },
+    {
+      "metric": "삼성전자 시가총액 증발",
+      "value": "139조 원 (약 966억 달러)",
+      "date": "2026-03-03",
+      "source": "Benzinga"
+    },
+    {
+      "metric": "SK하이닉스 하락률",
+      "value": "-11.5%, 종가 939,000원",
+      "date": "2026-03-03",
+      "source": "Seoul Economic Daily"
+    },
+    {
+      "metric": "SK하이닉스 시가총액 증발",
+      "value": "87조 원 (약 569억 달러)",
+      "date": "2026-03-03",
+      "source": "Benzinga"
+    },
+    {
+      "metric": "외국인 순매도 (1일)",
+      "value": "5조 1,800억 원 (역대 두 번째)",
+      "date": "2026-03-03",
+      "source": "Seoul Economic Daily"
+    },
+    {
+      "metric": "외국인 삼성+하이닉스 매도",
+      "value": "4조 2,100억 원",
+      "date": "2026-03-03",
+      "source": "IT AI Totality"
+    },
+    {
+      "metric": "외국인 이틀 누적 매도",
+      "value": "12조 2,600억 원",
+      "date": "2026-03-03~04",
+      "source": "Bloomberg"
+    },
+    {
+      "metric": "글로벌 테크주 시총 증발",
+      "value": "6,000억 달러 이상 (약 870조 원)",
+      "date": "2026-03-03",
+      "source": "Benzinga"
+    },
+    {
+      "metric": "TSMC 시총 증발",
+      "value": "-1,018억 달러 (-8.7%)",
+      "date": "2026-03-03",
+      "source": "Benzinga"
+    },
+    {
+      "metric": "엔비디아 시총 증발",
+      "value": "-851억 달러 (-6.2%)",
+      "date": "2026-03-03",
+      "source": "Benzinga"
+    },
+    {
+      "metric": "브렌트유",
+      "value": "배럴당 84.13달러 (8% 상승), 장중 82.80달러 기록",
+      "date": "2026-03-03",
+      "source": "CNBC"
+    },
+    {
+      "metric": "WTI 원유",
+      "value": "배럴당 77.05달러 (8% 상승)",
+      "date": "2026-03-03",
+      "source": "CNBC"
+    },
+    {
+      "metric": "원·달러 환율",
+      "value": "1,505.8원 (2009년 이후 17년 만에 1,500원 돌파)",
+      "date": "2026-03-03",
+      "source": "MarketScreener"
+    },
+    {
+      "metric": "한국 중동 원유 의존도",
+      "value": "70.7% (호르무즈 해협 경유 95%)",
+      "date": "2026",
+      "source": "CNBC, Korea Times"
+    },
+    {
+      "metric": "한국 전략비축유",
+      "value": "약 2억 배럴 (정부 1억 + 민간 1억, 약 7개월분)",
+      "date": "2026-03",
+      "source": "EBN뉴스센터"
+    },
+    {
+      "metric": "호르무즈 해협 유조선 통행량 감소",
+      "value": "약 70% 급감, 150척 이상 해협 밖 정박",
+      "date": "2026-03-02~03",
+      "source": "Wikipedia (Strait of Hormuz crisis)"
+    },
+    {
+      "metric": "중동→중국 원유 운송비",
+      "value": "하루 423,736달러 (94% 급등, 사상 최고치)",
+      "date": "2026-03-03",
+      "source": "CNBC"
+    },
+    {
+      "metric": "한화에어로스페이스 상승률",
+      "value": "+19.75% (143만4,000원)",
+      "date": "2026-03-03",
+      "source": "Herald Economy"
+    },
+    {
+      "metric": "LIG넥스원 상승률",
+      "value": "+29.86% 상한가 (66만1,000원)",
+      "date": "2026-03-03",
+      "source": "Herald Economy"
+    },
+    {
+      "metric": "S&P 500",
+      "value": "-0.94% (6,816.63), 장중 -2.5%",
+      "date": "2026-03-03",
+      "source": "CNBC"
+    },
+    {
+      "metric": "나스닥",
+      "value": "-1.02% (22,516.69), 장중 -2.7%",
+      "date": "2026-03-03",
+      "source": "CNBC"
+    },
+    {
+      "metric": "VIX 변동성 지수",
+      "value": "30% 급등",
+      "date": "2026-03-03",
+      "source": "Benzinga"
+    },
+    {
+      "metric": "SOXX 반도체 ETF",
+      "value": "-4.4%",
+      "date": "2026-03-03",
+      "source": "Benzinga"
+    },
+    {
+      "metric": "마이크론 하락률",
+      "value": "-7.03% (프리마켓), -9.2% (시총 287억 달러 증발)",
+      "date": "2026-03-03",
+      "source": "24/7 Wall St, Benzinga"
+    },
+    {
+      "metric": "유가 10% 상승 시 한국 GDP 영향",
+      "value": "-0.2%p, 물가 +0.3%p",
+      "date": "2026",
+      "source": "Oxford Economics"
+    },
+    {
+      "metric": "석유공급 5% 감소 시 한국 GDP 영향",
+      "value": "실질 GDP -0.6%p",
+      "date": "2026",
+      "source": "국회예산정책처"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.sedaily.com/news/2026/03/03/war-fears-trigger-record-foreign-sell-off-kospi-plunges-72",
+      "title": "Seoul Economic Daily - War Fears Trigger Record Foreign Sell-Off; KOSPI Plunges 7.2%",
+      "type": "original"
+    },
+    {
+      "url": "https://www.disruptionbanking.com/2026/03/03/south-korea-market-crash-kospi-plunges-7-270b-wiped-out-in-iran-war-shock/",
+      "title": "Disruption Banking - South Korea Market Crash: KOSPI Plunges 7%, $270B Wiped Out",
+      "type": "original"
+    },
+    {
+      "url": "https://www.benzinga.com/markets/tech/26/03/51006149/iran-energy-shock-600-billion-tech-wipeout-ai-stocks-selloff",
+      "title": "Benzinga - The $600B Tech Wipeout: 10 Stocks Under Pressure As Energy Prices Surge",
+      "type": "original"
+    },
+    {
+      "url": "https://fortune.com/2026/03/03/el-erian-stagflation-if-iran-conflict-lasts-long-spreads/",
+      "title": "Fortune - El-Erian warns war in Iran could lead to global stagflation",
+      "type": "original"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/03/strait-of-hormuz-closure-which-countries-will-be-hit-the-most.html",
+      "title": "CNBC - The Strait of Hormuz is facing a blockade. These countries will be most impacted",
+      "type": "original"
+    },
+    {
+      "url": "https://blog.ai.dmomo.co.kr/news/21246",
+      "title": "IT AI Totality - 외국인, 삼전·닉스 4.4조 '매도 폭격'… 방산·정유株는 급등",
+      "type": "original"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-03-04/korean-stock-gauge-poised-for-correction-on-iran-war-selloff",
+      "title": "Bloomberg - Panic Sweeps South Korea Stocks in Biggest Two-Day Crash Since 2008",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/02/stock-market-today-live-updates.html",
+      "title": "CNBC - Stock market news for March 3, 2026",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnn.com/2026/03/03/investing/us-stocks-iran",
+      "title": "CNN Business - Stocks sink as Wall Street fears a prolonged war with Iran",
+      "type": "additional"
+    },
+    {
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-trim-losses-but-end-sharply-lower-as-wall-street-assesses-iran-war-worries-210028258.html",
+      "title": "Yahoo Finance - Dow, S&P 500, Nasdaq trim losses but end sharply lower",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/03/south-korea-defense-stocks-soar-hanwha-aerospace-iran-us-israel-war.html",
+      "title": "CNBC - South Korea defense stocks soar with Hanwha Aerospace surging 20%",
+      "type": "additional"
+    },
+    {
+      "url": "https://biz.heraldcorp.com/article/10685491",
+      "title": "헤럴드경제 - 이란 사태에 방산주 '불기둥'…한화에어로 20%·LIG넥스원 30%·현대로템 16% 급등",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.aljazeera.com/economy/2026/3/3/shutdown-of-hormuz-strait-raises-fears-of-soaring-oil-prices",
+      "title": "Al Jazeera - Shutdown of Hormuz Strait raises fears of soaring oil prices",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/03/middle-east-crisis-iran-us-shipping-oil-tankers-strait-of-hormuz.html",
+      "title": "CNBC - Oil supertanker rates hit all-time high as insurers drop war risk protection",
+      "type": "additional"
+    },
+    {
+      "url": "https://247wallst.com/investing/2026/03/03/why-micron-sandisk-memory-stocks-are-crashing-today/",
+      "title": "24/7 Wall St - Why Micron, SanDisk & Memory Stocks Are Crashing Today",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.al-monitor.com/originals/2026/03/mideast-war-risks-sending-global-economy-stagflation",
+      "title": "Al-Monitor - Mideast war risks sending global economy into stagflation",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.oxfordeconomics.com/resource/the-2026-iran-war-an-initial-take-and-implications/",
+      "title": "Oxford Economics - The 2026 Iran War, An Initial Take and Implications",
+      "type": "additional"
+    },
+    {
+      "url": "https://seekingalpha.com/article/4876777-iran-escalation-shock-triggers-risk-off-move-to-usd-and-gold-oil-defense-and-aerospace-win",
+      "title": "Seeking Alpha - Iran Escalation Triggers Risk-Off Move To USD And Gold",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.euronews.com/business/2026/03/03/the-market-winners-which-stocks-are-boosted-by-the-iran-war-so-far",
+      "title": "Euronews - The market winners: Which stocks are 'boosted' by the Iran war so far?",
+      "type": "additional"
+    },
+    {
+      "url": "https://stocksdownunder.com/south-korea/",
+      "title": "Stocks Down Under - South Korea KOSPI Crashes 7.2% as Samsung and SK Hynix Break the Market's Back",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.mt.co.kr/stock/2026/03/03/2026030311223543143",
+      "title": "머니투데이 - 이란 공습에 달아오른 군비경쟁...방산주 줄줄이 '최고가'",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.idc.com/resource-center/blog/global-memory-shortage-crisis-market-analysis-and-the-potential-impact-on-the-smartphone-and-pc-markets-in-2026/",
+      "title": "IDC - Global Memory Shortage Crisis: Market Analysis and Impact on Smartphone and PC Markets in 2026",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.koreatimes.co.kr/business/companies/20260301/iran-crisis-leaves-koreas-oil-gas-supplies-unthreatened-for-now",
+      "title": "Korea Times - Iran crisis leaves Korea's oil, gas supplies unthreatened — for now",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=264253",
+      "title": "BusinessKorea - Korea Faces Triple Export Threat by Iran-Triggered Crisis",
+      "type": "additional"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-02-25",
+      "event": "KOSPI 사상 첫 6,000 돌파, 이후 6,347까지 상승 (연초 대비 +45~50%)"
+    },
+    {
+      "date": "2026-02-28",
+      "event": "미국·이스라엘 공동 이란 공습 개시 ('에픽 퓨리 작전', Operation Epic Fury). 동부시간 01:15 시작. 테헤란·이스파한·콤·카라즈·케르만샤 타격. 12시간 내 미군 900회, 이스라엘 500회 공습. 하메네이 사망 확인."
+    },
+    {
+      "date": "2026-03-01",
+      "event": "브렌트유 9% 급등해 79.45달러. 이란 혁명수비대 호르무즈 해협 통과 금지 경고. 유조선 통행량 70% 급감. 이란 이스라엘에 162발, UAE에 167발 미사일 보복 발사. S&P 500 및 나스닥 소폭 하락 후 반등 마감."
+    },
+    {
+      "date": "2026-03-02",
+      "event": "브렌트유 장중 82달러 터치. 중동→중국 원유 운송비 하루 423,736달러로 94% 급등, 사상 최고. 150척 이상 유조선 해협 밖 정박. 48시간 내 1,250개 이상 이란 표적 타격."
+    },
+    {
+      "date": "2026-03-03 (한국 '블랙 튜즈데이')",
+      "event": "KOSPI 7.24% 폭락(5,791.91). 삼성전자 -9.88%(195,100원), SK하이닉스 -11.5%(939,000원). 외국인 5.18조 원 순매도. 사이드카 연이틀 발동. 원·달러 1,505.8원(17년 만에 1,500원 돌파). 방산주 급등(한화에어로 +20%, LIG넥스원 +30% 상한가). 에쓰오일 상한가. 브렌트유 84.13달러(+8%), WTI 77.05달러(+8%). 글로벌 테크주 6,000억 달러 증발. S&P 500 -0.94%, 나스닥 -1.02% 마감(장중 각각 -2.5%, -2.7%). VIX 30% 급등."
+    },
+    {
+      "date": "2026-03-04",
+      "event": "KOSPI 추가 10% 이상 하락 조짐, 코스피·코스닥 모두 서킷브레이커 발동. 이틀 누적 외국인 매도 12.26조 원. 블룸버그 '2008년 이후 최대 이틀간 낙폭' 보도."
+    }
+  ],
+  "korean_angle": "한국은 이번 이란 전쟁으로 '3중 타격(Triple Threat)'을 받고 있다. 첫째, 원유의 70.7%를 중동에서 수입하고 그 95%가 호르무즈 해협을 경유하는 구조적 에너지 취약성. 브렌트유가 100달러를 돌파할 경우 경상수지 적자 전환과 물가 3%대 재진입이 불가피하다. 국회예산정책처는 석유공급 5% 감소만으로도 실질 GDP가 0.6%p 하락할 수 있다고 분석했다. 둘째, 반도체 수출국으로서의 타격. 삼성전자·SK하이닉스는 24시간 가동되는 반도체 팹의 전력 상당 부분을 LNG 발전에 의존하며, LNG 가격 급등은 생산원가 상승으로 직결된다. 글로벌 AI 수요 둔화와 겹치면 메모리 반도체 슈퍼사이클의 조기 종료 리스크도 있다. 셋째, 중동 수출시장 손실. 한국의 대중동 수출은 건설 플랜트, 방산, 자동차 등 핵심 품목이 집중되어 있으며, 분쟁 장기화 시 현지 프로젝트 지연과 수출 차질이 불가피하다. 다만 전략비축유 2억 배럴(약 7개월분)이 당장의 에너지 안보를 뒷받침하고, 방산주(한화에어로 +20%, LIG넥스원 +30%)와 정유주(에쓰오일 상한가)는 오히려 급등하며 '공포 속 수혜주'로 부상했다. 원·달러 환율이 1,505원으로 17년 만에 1,500원을 돌파한 것은 외국인 자금 이탈의 심각성을 보여주며, KOSPI가 2월 말 6,347 사상 최고치에서 불과 1주일 만에 5,791까지 급락한 것은 한국 시장의 지정학적 리스크 프리미엄이 구조적으로 높다는 점을 재확인시켰다.",
+  "analysis_notes": {
+    "market_context": "KOSPI는 2월 25일 사상 최초 6,000 돌파 후 AI·반도체 랠리로 6,347까지 올랐으나, 연초 대비 45~50% 급등에 따른 차익실현 압력이 잠재되어 있었음. 이란 전쟁은 이 과열된 시장에 '지정학적 핀(pin)'으로 작용.",
+    "global_tech_impact": "6,000억 달러 테크 시총 증발은 2024년 엔캐리 트레이드 청산 이후 최대 규모. TSMC(-8.7%), 삼성(-9.9%), 엔비디아(-6.2%) 등 AI 인프라 대장주가 집중 타격. 에너지 비용 상승 → 데이터센터 운영비 증가 → AI 투자 재검토 연쇄 우려.",
+    "stagflation_risk": "엘-에리안 등 주요 이코노미스트들이 스태그플레이션 경고. 유가 상승 → 인플레이션 재점화 + 성장 둔화의 조합. 연준의 금리 인하 여력 제한으로 정책 대응 공간 축소.",
+    "memory_chip_specific": "삼성·SK하이닉스 합산 226조 원 시총 증발. LNG 의존적 반도체 팹 전력구조가 약점으로 부각. IDC는 메모리 공급 위기가 2026년 스마트폰 출하량 13% 감소를 초래할 것으로 전망. AI용 HBM 수요는 견조하나 소비자 전자기기용 메모리는 이중 압박(공급 이슈 + 수요 둔화).",
+    "defense_energy_winners": "한화에어로(+20%), LIG넥스원(+30% 상한가), 현대로템(+16%), 한화시스템(+25%), 풍산(+12%). 이란의 탄도미사일·드론 보복 공격으로 요격 미사일 수요 급증 전망. 정유주는 에쓰오일 상한가 등 유가 급등 수혜."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "topic": "세미파이브, 삼성파운드리 4nm AI NPU 180억 원 턴키 설계 수주",
+  "research_date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://www.manilatimes.net/2026/03/13/tmt-newswire/pr-newswire/semifive-pulls-ahead-in-ai-asic-market-expanding-lead-with-successive-npu-project-wins/2299446",
+      "title": "Manila Times - SEMIFIVE Pulls Ahead in AI ASIC Market",
+      "type": "original"
+    },
+    {
+      "url": "https://semifive.com/company/newsroom/press-releases/semifive-strengthens-ai-asic-market-position-through-ipo-targeting-global-markets-with-advanced-nodes-large-die-designs-and-3d-ic-technologies/",
+      "title": "SEMIFIVE IPO Press Release",
+      "type": "additional"
+    },
+    {
+      "url": "https://semifive.com/ko/company/newsroom/press-releases/%EC%84%B8%EB%AF%B8%ED%8C%8C%EC%9D%B4%EB%B8%8C-%EC%B0%BD%EB%A6%BD-5%EB%85%84-%EB%A7%8C%EC%97%90-1000%EC%96%B5-%EC%9B%90-%EC%9D%B4%EC%83%81-%EB%A7%A4%EC%B6%9C-%EB%8B%AC%EC%84%B1-%EC%BE%8C%EA%B1%B0/",
+      "title": "세미파이브 창립 5년 매출 1000억 달성",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.bloomberg.com/company/press/ai-accelerator-market-looks-set-to-exceed-600-billion-by-2033-driven-by-hyperscale-spending-and-asic-adoption-according-to-bloomberg-intelligence/",
+      "title": "Bloomberg - AI Accelerator Market $600B by 2033",
+      "type": "additional"
+    }
+  ],
+  "key_data": {
+    "contract_value": "180억 원 (약 1,240만 달러)",
+    "process_node": "삼성파운드리 4nm SF4X",
+    "application": "차세대 AI NPU, 온프레미스 환경 최적화, 비전AI·LLM 추론",
+    "prior_projects": ["XCENA (CXL 기반 4nm)", "HyperAccel (LPU 기반 4nm LLM 추론)"],
+    "company_revenue_2024": "1,118억 원 (전년 대비 57% 성장)",
+    "new_orders_2024": "1,238억 원",
+    "total_investment": "2,400억 원",
+    "ipo_offering_price": "24,000원 (상단 확정)",
+    "large_die_capability": "800mm² HPC 칩 개발 중",
+    "global_customers": 14,
+    "prospective_customers": 59,
+    "overseas_revenue_ratio_q3_2025": "59.8%",
+    "asic_market_forecast": "2033년까지 1,180억 달러, CAGR 27%"
+  },
+  "quotes": {
+    "ceo_brandon_cho": "TSMC가 반도체 제조를 플랫폼화한 것처럼, 세미파이브는 설계를 플랫폼화하여 누구나 AI 반도체를 빠르고 쉽게 개발할 수 있도록 하고 있다",
+    "ceo_revenue_milestone": "단 5년 만에 매출 1,000억 원을 돌파한 것은 이례적이고 주목할 만한 성과"
+  }
+}

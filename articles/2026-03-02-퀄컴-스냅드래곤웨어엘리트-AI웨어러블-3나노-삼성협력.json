@@ -1,0 +1,56 @@
+{
+  "title": "퀄컴, 스냅드래곤 웨어 엘리트 공개...손목 위의 AI 시대 선언",
+  "slug": "qualcomm-snapdragon-wear-elite-ai-wearable-3nm-samsung",
+  "date": "2026-03-02",
+  "category": "하드웨어",
+  "tags": [
+    "퀄컴",
+    "스냅드래곤",
+    "웨어러블",
+    "AI칩",
+    "삼성전자",
+    "갤럭시워치",
+    "MWC2026",
+    "3나노",
+    "NPU",
+    "온디바이스AI",
+    "5G레드캡",
+    "위성통신"
+  ],
+  "요약": "퀄컴이 MWC 2026에서 웨어러블 최초 '엘리트' 칩 스냅드래곤 웨어 엘리트를 공개했다. 3nm 공정에 전용 헥사곤 NPU를 탑재해 20억 파라미터 AI 모델을 온디바이스로 구동하며, 삼성전자 갤럭시 워치 울트라 2에 첫 탑재가 확정되었다. 6중 연결성(5G 레드캡, 위성통신 등)과 30% 향상된 배터리 수명으로 2026년 하반기 웨어러블 AI 시대의 개막을 알린다.",
+  "sources": [
+    {
+      "title": "The Verge - Qualcomm's new chip is geared toward wearable AI gadgets",
+      "url": "https://www.theverge.com/tech/886434/qualcomm-snapdragon-wear-elite-wearables"
+    },
+    {
+      "title": "9to5Google - Qualcomm announces Snapdragon Wear Elite for next gen of Wear OS, Galaxy Watch",
+      "url": "https://9to5google.com/2026/03/01/qualcomm-snapdragon-wear-elite/"
+    },
+    {
+      "title": "NotebookCheck - Qualcomm unveils Snapdragon Wear Elite with on-device NPU, 5G RedCap and satellite connectivity",
+      "url": "https://www.notebookcheck.net/Qualcomm-unveils-Snapdragon-Wear-Elite-with-on-device-NPU-5G-RedCap-and-satellite-connectivity.1232735.0.html"
+    },
+    {
+      "title": "Android Authority - Snapdragon Wear Elite is here: The first Elite chip for watches and AI gadgets",
+      "url": "https://www.androidauthority.com/snapdragon-wear-elite-smartwatch-chip-3643432/"
+    },
+    {
+      "title": "SamMobile - Next Samsung Galaxy Watch Ultra will use the Snapdragon Wear Elite chip",
+      "url": "https://www.sammobile.com/news/next-galaxy-watch-ultra-will-use-the-snapdragon-wear-elite-chip/"
+    },
+    {
+      "title": "Deccan Herald - Snapdragon Wear Elite at MWC 2026: 10 key features",
+      "url": "https://www.deccanherald.com/technology/snapdragon-wear-elite-at-mwc-2026-10-key-features-you-should-know-about-qualcomms-new-chipset-for-ai-wearables-3917136"
+    },
+    {
+      "title": "Qualcomm Press Release - Qualcomm Powers the Rise of Personal AI with New Snapdragon Wear Elite Platform",
+      "url": "https://www.qualcomm.com/news/releases/2026/03/qualcomm-powers-the-rise-of-personal-ai-with-new-snapdragon-wear"
+    },
+    {
+      "title": "TechRadar - Qualcomm's Snapdragon Wear Elite aims to power the next wave of AI wearables",
+      "url": "https://www.techradar.com/health-fitness/smartwatches/qualcomms-snapdragon-wear-elite-aims-to-power-the-next-wave-of-ai-wearables-not-just-smartwatches"
+    }
+  ],
+  "article_id": "dae8a2c9fd3b"
+}

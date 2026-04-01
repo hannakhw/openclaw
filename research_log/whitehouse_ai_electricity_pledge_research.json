@@ -1,0 +1,46 @@
+{
+  "topic": "White House AI Electricity Pledge",
+  "date": "2026-02-26",
+  "sources": [
+    {"url": "https://www.cnbc.com/2026/02/25/trump-tech-ai-data-center-electricity-price-pledge.html", "title": "CNBC - Trump Tech AI Data Center Electricity Pledge", "type": "original"},
+    {"url": "https://techcrunch.com/2026/02/25/the-white-house-wants-ai-companies-to-cover-rate-hikes-most-have-already-said-they-would/", "title": "TechCrunch - White House wants AI companies to cover rate hikes", "type": "original"},
+    {"url": "https://www.nextgov.com/artificial-intelligence/2026/02/trump-unveils-big-tech-pledge-offset-rising-data-center-energy-costs/411668/", "title": "Nextgov - Trump unveils Big Tech pledge", "type": "additional"},
+    {"url": "https://www.axios.com/2026/02/25/trump-data-center-electricity-ratepayer-protection-pledge", "title": "Axios - Trump data center electricity pledge", "type": "additional"},
+    {"url": "https://seekingalpha.com/news/4556455-trump-orders-tech-giants-to-power-their-own-ai-data-centers-under-rate-protection-pledge", "title": "Seeking Alpha - Trump rate protection pledge", "type": "additional"}
+  ],
+  "key_facts": [
+    "트럼프 대통령이 2월 24일 국정연설에서 '요금납부자 보호 서약(Rate Payer Protection Pledge)' 발표",
+    "3월 4일 백악관에서 7대 빅테크 기업이 서약서에 서명 예정",
+    "서명 기업: 아마존, 구글, 메타, 마이크로소프트, xAI, 오라클, 오픈AI",
+    "핵심 내용: 신규 AI 데이터센터용 전력을 자체 건설·구매·조달하여 일반 가정 전기요금 인상 방지",
+    "MS(1월 11일), 오픈AI(1월 26일), 앤스로픽(2월 11일) 등 이미 개별 서약 완료",
+    "앤스로픽: '데이터센터로 인한 전기요금 인상분 100%를 부담하겠다'",
+    "미국 소매 전기요금 kWh당 17.24센트(12월 기준) - 전년 대비 6% 인상",
+    "트럼프는 2024년 대선에서 전기요금 절반 인하 공약했으나 오히려 상승",
+    "비판: 마크 켈리 상원의원 '빅테크와의 악수 합의로는 충분하지 않다'",
+    "서약 세부 텍스트 미공개 - 법적 구속력 여부 불분명",
+    "대부분의 신규 데이터센터 전력은 초기에 화석연료 기반 예상"
+  ],
+  "numerical_data": [
+    "7개 빅테크 기업 서명 예정",
+    "3월 4일 백악관 서명식",
+    "미국 소매 전기요금 kWh당 17.24센트(2025년 12월)",
+    "전년 대비 전기요금 6% 인상",
+    "빅테크 2026년 AI 인프라 투자 약 7,000억 달러",
+    "아마존 2,000억 달러, 구글 1,850억 달러, MS 1,450억 달러, 메타 1,350억 달러"
+  ],
+  "quotes": [
+    {"speaker": "트럼프 대통령", "quote": "These companies will build, bring, or buy their own power supply for new AI data centers, ensuring that Americans' electricity bills will not increase as demand grows."},
+    {"speaker": "앤스로픽 외부업무 책임자", "quote": "Our company has committed to covering 100% of electricity price increases that consumers face from data centers."},
+    {"speaker": "마크 켈리 상원의원(D-AZ)", "quote": "A handshake agreement with Big Tech over data center costs isn't good enough."}
+  ],
+  "korean_implications": [
+    "한전(KEPCO) 전기요금 문제와 직결 - 데이터센터 전력 비용 전가 논란",
+    "한국 일반용 전기요금 4년간 35% 인상(kWh당 128.47원→172.99원)",
+    "수도권 데이터센터 150곳 신청 전력 9.36GW - 기존 운영 161곳 2.57GW의 3.6배",
+    "한국도 AI 데이터센터의 전력 비용 부담 주체에 대한 논의 필요",
+    "국내 AI 특별법 논의에 전기요금 보호 조항 포함 여부가 관건",
+    "시흥 국가AI컴퓨팅센터 등 전력 부족 이슈와 연결"
+  ],
+  "analysis": "트럼프의 요금납부자 보호 서약은 데이터센터 님비(NIMBY) 여론에 대한 정치적 대응이다. 24개 주에서 92조 원 규모 프로젝트가 차단된 상황에서, 빅테크에 전력 자체 조달을 요구하는 것은 정치적으로 효과적이다. 그러나 법적 구속력이 없는 '서약' 수준이며, 대부분 기업이 이미 개별 약속한 내용의 종합판에 가깝다. 한국도 데이터센터 전력 비용 전가 문제가 사회적 쟁점으로 부상하고 있어, 미국의 서약 모델이 정책 참고 사례가 될 수 있다."
+}

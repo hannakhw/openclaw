@@ -1,0 +1,171 @@
+{
+  "topic": "AI 설계 단백질 센서로 암 조기 진단 — MIT·마이크로소프트 공동 연구",
+  "url": "https://www.technologyreview.com/2026/02/24/1132083/a-i-designed-proteins-may-help-spot-cancer/",
+  "date_researched": "2026-02-25",
+  "sources": [
+    {
+      "url": "https://www.technologyreview.com/2026/02/24/1132083/a-i-designed-proteins-may-help-spot-cancer/",
+      "title": "MIT Technology Review — AI-designed proteins may help spot cancer",
+      "type": "original"
+    },
+    {
+      "url": "https://news.mit.edu/2026/ai-generated-sensors-open-new-paths-early-cancer-detection-0106",
+      "title": "MIT News — AI-generated sensors open new paths for early cancer detection",
+      "type": "primary_source"
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-025-67226-1",
+      "title": "Nature Communications — Deep learning guided design of protease substrates",
+      "type": "academic_paper"
+    },
+    {
+      "url": "https://phys.org/news/2026-01-nanoparticles-ai-crafted-sensors-paths.html",
+      "title": "Phys.org — Nanoparticles with AI-crafted sensors open paths to at-home cancer screening",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.news-medical.net/news/20260106/AI-designed-molecular-sensors-could-enable-early-detection-of-cancer.aspx",
+      "title": "News-Medical.net — AI-designed molecular sensors could enable early detection of cancer",
+      "type": "additional"
+    },
+    {
+      "url": "https://arpa-h.gov/explore-funding/programs/poseidon",
+      "title": "ARPA-H POSEIDON Program — 가정용 다중암 조기 검진 키트 개발",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.kukinews.com/article/view/kuk202505130252",
+      "title": "쿠키뉴스 — 한국재료연구원, 초고감도 바이오센서 개발 빛과 AI로 암 조기진단",
+      "type": "korean_context"
+    }
+  ],
+  "key_data": [
+    {
+      "stat": "10조 개(10 trillion)",
+      "context": "10개 아미노산으로 구성된 펩타이드의 가능한 조합 수. 클리브넷(CleaveNet) AI가 이 방대한 탐색 공간에서 최적 서열을 찾아냄"
+    },
+    {
+      "stat": "약 2만 건(~20,000)",
+      "context": "클리브넷 학습에 사용된 펩타이드-프로테아제 상호작용 데이터 건수 (매트릭스 메탈로프로테이나제(MMP) 계열)"
+    },
+    {
+      "stat": "약 600종",
+      "context": "인간 게놈에 코딩된 프로테아제(단백질 분해효소) 총 수. 암세포에서 과활성화되는 효소를 표적으로 삼음"
+    },
+    {
+      "stat": "30종 이상의 암 유형",
+      "context": "ARPA-H POSEIDON 프로그램이 목표로 하는 조기(1기) 감지 대상 고형암 종류 수"
+    },
+    {
+      "stat": "1억 4,700만 달러(약 2,132억 원)",
+      "context": "ARPA-H가 POSEIDON 프로그램에 5년간 투입하는 총 예산. 4개 연구팀에 배분"
+    },
+    {
+      "stat": "2,100만 달러(약 305억 원)",
+      "context": "POSEIDON 참여 기업 2곳이 약속한 자원 공유(리소스 셰어링) 규모"
+    },
+    {
+      "stat": "100달러(약 14만 5,000원)",
+      "context": "ARPA-H가 목표로 하는 가정용 암 검진 키트의 소비자 판매가 상한선"
+    },
+    {
+      "stat": "2,670만 달러(약 387억 원)",
+      "context": "카네기멜론대학교가 ARPA-H로부터 받은 POSEIDON 개별 팀 지원금"
+    },
+    {
+      "stat": "99% 정확도",
+      "context": "한국재료연구원이 개발한 빛·AI 기반 초고감도 바이오센서의 대장암 환자 60명 대상 임상 진단 정확도"
+    },
+    {
+      "stat": "20분",
+      "context": "한국재료연구원 바이오센서의 암 유무 진단 소요 시간 (전처리 불필요)"
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "산지타 바티아(Sangeeta Bhatia), MIT 건강과학기술·전기공학 석좌교수",
+      "quote": "We're focused on ultra-sensitive detection in diseases like the early stages of cancer, when the tumor burden is small, or early on in recurrence after surgery.",
+      "quote_kr": "우리는 종양 부담이 작은 암 초기 단계나 수술 후 재발 초기처럼 초고감도 감지가 필요한 질환에 집중하고 있다."
+    },
+    {
+      "speaker": "산지타 바티아(Sangeeta Bhatia)",
+      "quote": "If you can make a sensor out of these proteases and multiplex them, then you find signatures of where these proteases were active.",
+      "quote_kr": "이 프로테아제들로 센서를 만들어 다중화하면, 어디서 프로테아제가 활성화되었는지의 시그니처를 찾을 수 있다."
+    },
+    {
+      "speaker": "아바 아미니(Ava Amini), 마이크로소프트 리서치 수석연구원·전 MIT 대학원생",
+      "quote": "If we know that a particular protease is really key to a certain cancer, and we can optimize the sensor to be highly sensitive and specific to that protease, then that gives us a great diagnostic signal.",
+      "quote_kr": "특정 프로테아제가 특정 암의 핵심 역할을 한다는 것을 알고, 해당 프로테아제에 고감도·고특이성으로 최적화된 센서를 만들 수 있다면 훌륭한 진단 신호를 얻게 된다."
+    },
+    {
+      "speaker": "카르멘 마르틴-알론소(Carmen Martin-Alonso), 앰플리파이어 바이오 창립 과학자·논문 제1저자",
+      "quote": "These novel sequences did turn out to be both efficient and selective. That was very exciting to see.",
+      "quote_kr": "이 새로운 서열들은 실제로 효율적이면서도 선택적인 것으로 확인되었다. 매우 흥미로운 결과였다."
+    }
+  ],
+  "technology_details": {
+    "system_name": "클리브넷(CleaveNet)",
+    "type": "단백질 언어 모델(Protein Language Model)",
+    "mechanism": "대형 언어모델(LLM)이 텍스트 시퀀스를 예측하듯, 아미노산 시퀀스를 예측하여 표적 프로테아제에 최적화된 펩타이드 설계",
+    "target_enzyme_family": "매트릭스 메탈로프로테이나제(MMP), 특히 MMP13에 높은 선택성과 효율성 입증",
+    "detection_method": "나노입자에 AI 설계 펩타이드를 코팅 → 체내 암 관련 프로테아제가 펩타이드 절단 → 소변으로 신호 배출 → 임신테스트기와 유사한 종이 스트립으로 판독",
+    "novelty": "기존에 관찰되지 않은 완전히 새로운 절단 프로파일(cleavage profile)을 가진 펩타이드 설계 성공",
+    "prior_applications": "폐암, 난소암, 대장암에서 이전 연구를 통해 가능성 입증"
+  },
+  "researchers": {
+    "senior_authors": [
+      {
+        "name": "산지타 바티아(Sangeeta Bhatia)",
+        "affiliation": "MIT 존 앤드 도로시 윌슨 석좌교수, 코흐 통합암연구소(Koch Institute) 소속",
+        "role": "수석 저자"
+      },
+      {
+        "name": "아바 아미니(Ava Amini)",
+        "affiliation": "마이크로소프트 리서치 수석연구원, 전 MIT 대학원생",
+        "role": "수석 저자"
+      }
+    ],
+    "lead_authors": [
+      {
+        "name": "카르멘 마르틴-알론소(Carmen Martin-Alonso)",
+        "affiliation": "앰플리파이어 바이오(Amplifyer Bio) 창립 과학자, MIT 박사(2023)",
+        "role": "제1저자"
+      },
+      {
+        "name": "사라 알람다리(Sarah Alamdari)",
+        "affiliation": "마이크로소프트 리서치 시니어 응용과학자",
+        "role": "제1저자"
+      }
+    ]
+  },
+  "publication": {
+    "journal": "네이처 커뮤니케이션즈(Nature Communications)",
+    "date": "2026-01-06",
+    "title": "Deep learning guided design of protease substrates",
+    "doi": "10.1038/s41467-025-67226-1"
+  },
+  "funding": [
+    "ARPA-H (POSEIDON 프로그램, 총 1억 4,700만 달러 / 5년)",
+    "라카이사 재단(La Caixa Foundation)",
+    "MIT 루드비히 암연구센터(Ludwig Center at MIT)",
+    "MIT 마블 암나노의학센터(Marble Center for Cancer Nanomedicine)"
+  ],
+  "arpa_h_poseidon": {
+    "full_name": "Platform Optimizing SynBio for Early Intervention and Detection in Oncology",
+    "total_budget": "1억 4,700만 달러(약 2,132억 원) / 5년",
+    "corporate_commitment": "2,100만 달러(약 305억 원) 자원 공유",
+    "target": "30종 이상 고형암 1기 조기 검진",
+    "method": "소변 또는 호흡 샘플 기반 가정용 키트",
+    "target_price": "100달러(약 14만 5,000원) 이하",
+    "teams": [
+      "오울스톤 메디컬(Owlstone Medical) 팀 — MIT, 보스턴대, 조지아텍 등 파트너",
+      "그래프턴 바이오사이언스(Grafton Biosciences) 팀",
+      "SRI 인터내셔널 팀 — 최대 3,400만 달러 지원",
+      "카네기멜론대·징코 바이오웍스(Ginkgo Bioworks) 팀 — 최대 2,670만 달러 지원"
+    ],
+    "program_manager": "로스 우리치(Ross Uhrich) DMD, MBA",
+    "clinical_partner": "미국 국립암연구소(NCI) 암 검진 연구 네트워크"
+  },
+  "korean_implications": "이번 연구는 한국 바이오·헬스케어 산업에 다각적 시사점을 제공한다. 첫째, 한국재료연구원이 이미 빛·AI 기반 초고감도 바이오센서로 대장암 환자 60명 대상 99% 정확도를 달성한 바 있어, MIT의 클리브넷 기술과 상호 보완적 협력 가능성이 높다. 둘째, 글로벌 AI 암 진단 시장이 2030년까지 약 67억 달러(약 9조 7,000억 원) 규모로 성장할 것으로 전망되는 가운데, 한국의 HLB파나진·아론티어 등이 AI 기반 차세대 암 진단 모델을 공동 개발 중이다. 셋째, ARPA-H POSEIDON 프로그램이 100달러 가정용 암 검진 키트 상용화를 목표로 하고 있어, 한국의 K-바이오 기업들도 소변·호흡 기반 비침습적 암 검진 분야에서 경쟁력을 확보해야 한다. 넷째, 2026년 K-바이오 핵심 트렌드로 'AI 신약개발'과 '바이오 빅데이터'가 부상하면서, 단백질 언어모델 기반 진단 기술은 국내 대학·연구기관의 AI 바이오 인재 수요를 더욱 증가시킬 전망이다. 다섯째, 삼성서울병원·서울대병원 등 대형 의료기관의 AI 진단 도입 확대 추세와 맞물려, 프로테아제 활성 기반 다중암 조기 검진은 한국 정밀의료 생태계의 새로운 축이 될 수 있다.",
+  "summary_kr": "MIT와 마이크로소프트 연구팀이 AI 단백질 언어모델 '클리브넷(CleaveNet)'을 개발해, 10조 개에 달하는 아미노산 조합 중에서 암세포 프로테아제에 최적 반응하는 펩타이드 센서를 설계하는 데 성공했다. 이 나노입자 기반 센서는 소변 검사만으로 암을 조기 감지할 수 있으며, 미국 ARPA-H는 이 기술을 활용해 30종 이상의 암을 1기에 가정에서 검진하는 100달러짜리 키트 개발에 5년간 1억 4,700만 달러(약 2,132억 원)를 투자한다. 연구 결과는 2026년 1월 네이처 커뮤니케이션즈(Nature Communications)에 게재되었다."
+}

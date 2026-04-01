@@ -1,0 +1,245 @@
+{
+  "topic": "엔비디아 분기 실적 신기록, AI capex 지출 급증",
+  "research_date": "2026-02-26",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/02/25/nvidia-earnings-record-capex-spend-ai/",
+      "title": "TechCrunch - Nvidia has another record quarter amid record capex spends",
+      "type": "original"
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
+      "title": "NVIDIA Newsroom - 공식 실적 발표",
+      "type": "additional"
+    },
+    {
+      "url": "https://fortune.com/2026/02/25/nvidia-nvda-earnings-q4-results-jensen-huang/",
+      "title": "Fortune - Nvidia smashes Q4 26 with $68 billion in revenue",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/02/25/nvidia-nvda-earnings-report-q4-2026.html",
+      "title": "CNBC - Nvidia (NVDA) earnings report Q4 2026",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/02/25/nvidia-nvda-q4-2026-earnings-call-transcript/",
+      "title": "Motley Fool - NVIDIA (NVDA) Q4 2026 Earnings Call Transcript",
+      "type": "additional"
+    },
+    {
+      "url": "https://sherwood.news/markets/nvidia-q4-2026-earnings-report-ai-boom-bubble-gpus-blackwell/",
+      "title": "Sherwood News - Nvidia rises after better-than-expected Q4 results",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.investing.com/news/company-news/nvidia-q4-fy26-slides-record-68b-revenue-on-blackwell-strength-93CH-4526251",
+      "title": "Investing.com - NVIDIA Q4 FY26 slides: record $68B revenue on Blackwell strength",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.trendforce.com/news/2026/01/28/news-sk-hynix-reportedly-to-supply-about-two-thirds-of-nvidia-hbm4-samsung-targets-early-delivery/",
+      "title": "TrendForce - SK hynix to supply about two-thirds of NVIDIA HBM4",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/01/29/sk-hynix-beats-samsung-2025-profit-ai-memory-hbm.html",
+      "title": "CNBC - SK Hynix overtakes Samsung in annual profit",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=286331",
+      "title": "포인트데일리 - 삼성·SK, 2월 HBM4 세계 첫 양산",
+      "type": "additional"
+    }
+  ],
+  "key_facts": [
+    "엔비디아 Q4 FY2026(2026년 1월 25일 종료 분기) 매출 681억 달러(약 98조 7,450억 원) 기록, 전년 동기 대비 73% 증가, 전분기 대비 20% 증가",
+    "FY2026 전체 매출 2,159억 달러(약 31조 3,055억 원), 전년 대비 65% 성장",
+    "데이터센터 부문 매출 623억 달러(약 90조 3,350억 원), 전년 동기 대비 75% 성장으로 전체 매출의 91% 이상 차지",
+    "Q1 FY2027 매출 가이던스 780억 달러(약 113조 1,000억 원), 월가 예상치 726억 달러 대폭 상회",
+    "빅테크 기업들의 2026년 AI capex 지출 약 7,000억 달러(약 1,015조 원) 전망 — 아마존 2,000억, 알파벳 1,850억, MS 1,450억, 메타 1,350억 달러",
+    "CFO 콜레트 크레스, 블랙웰·루빈 칩에서 5,000억 달러 매출 가시성 확보 언급, 이를 초과할 것으로 전망",
+    "공급 관련 약정 규모 Q3 503억 달러에서 Q4 952억 달러로 거의 2배 급증",
+    "2029~2030년까지 전 세계 AI 인프라 투자 연간 3~4조 달러 도달 전망",
+    "루빈(Rubin) 플랫폼 발표 — 블랙웰 대비 추론 비용 10분의 1, 하반기 출하 시작",
+    "챗GPT 등장 이후 데이터센터 매출 약 13배 성장",
+    "FY2026 자사주 매입·배당으로 411억 달러 주주 환원, 585억 달러 자사주 매입 잔여 한도",
+    "프로페셔널 비주얼라이제이션 매출 13.2억 달러(전년 대비 159% 급증), 게이밍 매출 37억 달러(전년 대비 47% 증가)"
+  ],
+  "financial_data": {
+    "q4_fy2026": {
+      "revenue": "681억 달러(약 98조 7,450억 원)",
+      "revenue_yoy_growth": "73%",
+      "revenue_qoq_growth": "20%",
+      "gaap_net_income": "429.6억 달러(약 62조 2,920억 원)",
+      "gaap_operating_income": "442.99억 달러(약 64조 2,336억 원)",
+      "gaap_eps": "1.76달러",
+      "non_gaap_eps": "1.62달러(예상치 1.53달러 상회)",
+      "gaap_gross_margin": "75.0%",
+      "non_gaap_gross_margin": "75.2%",
+      "data_center_revenue": "623억 달러(약 90조 3,350억 원)",
+      "data_center_yoy_growth": "75%",
+      "data_center_qoq_growth": "22%",
+      "data_center_compute_revenue": "510억 달러",
+      "data_center_networking_revenue": "110억 달러(전년 대비 3.5배 이상)",
+      "gaming_revenue": "37억 달러(전년 대비 +47%, 전분기 대비 -13%)",
+      "professional_visualization_revenue": "13.2억 달러(전년 대비 +159%)",
+      "automotive_revenue": "6.04억 달러(전년 대비 +6%)"
+    },
+    "full_year_fy2026": {
+      "revenue": "2,159억 달러(약 31조 3,055억 원)",
+      "revenue_yoy_growth": "65%",
+      "gaap_net_income": "1,200.67억 달러",
+      "gaap_operating_income": "1,303.87억 달러",
+      "gaap_eps": "4.90달러",
+      "non_gaap_eps": "4.77달러",
+      "gaap_gross_margin": "71.1%",
+      "non_gaap_gross_margin": "71.3%",
+      "data_center_full_year_revenue": "1,937억 달러(전년 1,152억 달러 대비 68% 성장)",
+      "networking_full_year_revenue": "310억 달러 이상(멜라녹스 인수 당시 FY2021 대비 10배 이상)",
+      "operating_cash_flow": "1,027.18억 달러",
+      "free_cash_flow": "965.75억 달러",
+      "shareholder_returns": "411억 달러(자사주 매입 + 배당)"
+    },
+    "q1_fy2027_guidance": {
+      "revenue": "780억 달러(±2%)",
+      "analyst_estimate": "726억 달러",
+      "guidance_beat": "약 54억 달러(7.4% 상회)",
+      "gaap_gross_margin": "74.9%(±50bps)",
+      "non_gaap_gross_margin": "75.0%(±50bps)",
+      "gaap_opex": "약 77억 달러",
+      "non_gaap_opex": "약 75억 달러",
+      "china_revenue_assumption": "중국향 데이터센터 컴퓨팅 매출 없음 가정"
+    },
+    "supply_commitments": {
+      "q3_end": "503억 달러",
+      "q4_end": "952억 달러",
+      "note": "역대 최대 규모, 향후 수 분기 이상 수요 대응 가능한 재고·공급 약정 확보"
+    },
+    "analyst_estimates_vs_actual": {
+      "revenue_estimate": "662.1억 달러",
+      "revenue_actual": "681.3억 달러",
+      "eps_estimate": "1.53달러(Non-GAAP)",
+      "eps_actual": "1.62달러(Non-GAAP)",
+      "data_center_estimate": "606.9억 달러",
+      "data_center_actual": "623억 달러"
+    },
+    "big_tech_ai_capex_2026": {
+      "total_estimated": "약 7,000억 달러(약 1,015조 원)",
+      "amazon": "2,000억 달러",
+      "alphabet": "1,850억 달러",
+      "microsoft": "1,450억 달러",
+      "meta": "1,350억 달러",
+      "oracle": "500억 달러",
+      "combined_four_hyperscalers": "약 6,500억 달러",
+      "hyperscaler_off_balance_sheet_leases": "6,620억 달러(무디스 경고)",
+      "ai_infra_share_of_capex": "약 75%(크레딧사이츠 추정)",
+      "ai_specific_spending_2026": "약 5,250억 달러",
+      "ai_revenue_vs_spending_ratio": "AI 매출 1달러당 약 28달러 투자(2025년 기준)",
+      "long_term_ai_infra_forecast": "2029~2030년 연간 3~4조 달러"
+    }
+  },
+  "quotes": [
+    {
+      "speaker": "젠슨 황(Jensen Huang), 엔비디아 CEO",
+      "quote": "The demand for tokens in the world has gone completely exponential.",
+      "translation": "전 세계의 토큰 수요가 완전히 기하급수적으로 증가하고 있다.",
+      "context": "어닝콜에서 AI 수요 급증에 대해"
+    },
+    {
+      "speaker": "젠슨 황(Jensen Huang), 엔비디아 CEO",
+      "quote": "Computing demand is growing exponentially. Enterprise adoption of agents is skyrocketing. Our customers are racing to invest in AI compute—the factories powering the AI industrial revolution and their future growth.",
+      "translation": "컴퓨팅 수요가 기하급수적으로 증가하고 있다. 기업의 에이전트 도입이 급증하고 있다. 우리 고객들은 AI 산업혁명을 이끄는 공장이자 미래 성장의 원천인 AI 컴퓨팅에 투자하기 위해 경쟁하고 있다.",
+      "context": "실적 발표 성명에서"
+    },
+    {
+      "speaker": "젠슨 황(Jensen Huang), 엔비디아 CEO",
+      "quote": "The agentic AI inflection point has arrived. Grace Blackwell with NVLink is the king of inference today.",
+      "translation": "에이전틱 AI의 변곡점이 도래했다. NVLink를 탑재한 그레이스 블랙웰은 오늘날 추론의 왕이다.",
+      "context": "블랙웰 GPU 성과에 대해"
+    },
+    {
+      "speaker": "젠슨 황(Jensen Huang), 엔비디아 CEO",
+      "quote": "In this new world of AI, compute is revenues. Without compute, there's no way to generate tokens. Without tokens, there's no way to grow revenues.",
+      "translation": "AI 신세계에서 컴퓨팅은 곧 매출이다. 컴퓨팅 없이는 토큰을 생성할 수 없고, 토큰 없이는 매출을 늘릴 수 없다.",
+      "context": "AI 투자 과열 우려에 대한 반박"
+    },
+    {
+      "speaker": "젠슨 황(Jensen Huang), 엔비디아 CEO",
+      "quote": "I am confident in their cash flow growing. The reason for that is very simple. We have now seen the inflection of agentic AI and the usefulness of agents across the world and enterprises everywhere.",
+      "translation": "나는 고객들의 현금흐름이 성장할 것이라 확신한다. 이유는 매우 간단하다. 우리는 이제 에이전틱 AI의 변곡점과 전 세계 기업 곳곳에서 에이전트의 유용성을 확인했다.",
+      "context": "빅테크 AI 과잉투자 우려에 대한 답변"
+    },
+    {
+      "speaker": "콜레트 크레스(Colette Kress), 엔비디아 CFO",
+      "quote": "We expect sequential revenue growth throughout calendar 2026, exceeding what was included in the $500 billion Blackwell and Rubin revenue opportunity we shared last year.",
+      "translation": "2026년 전체에 걸쳐 전 분기 대비 매출 성장을 기대하며, 이는 지난해 공유한 블랙웰·루빈 5,000억 달러 매출 기회를 초과할 것이다.",
+      "context": "매출 가이던스 관련"
+    },
+    {
+      "speaker": "콜레트 크레스(Colette Kress), 엔비디아 CFO",
+      "quote": "While small amounts of H200 products for China-based customers were approved by the U.S. government, we have yet to generate any revenue. And we do not know whether any imports will be allowed into China.",
+      "translation": "중국 고객용 H200 제품의 소량 승인이 미국 정부로부터 있었지만 아직 매출은 발생하지 않았으며, 추가 수입이 허용될지 알 수 없다.",
+      "context": "중국 시장 관련 불확실성"
+    },
+    {
+      "speaker": "순다르 피차이(Sundar Pichai), 구글 CEO",
+      "quote": "There are elements of irrationality in the current spending pace.",
+      "translation": "현재의 투자 속도에는 비합리적인 요소가 있다.",
+      "context": "빅테크 AI 과잉투자 우려 관련(별도 인터뷰)"
+    }
+  ],
+  "stock_reaction": {
+    "after_hours_move": "시간외 거래에서 약 2~3% 상승 후 상승폭 대부분 반납",
+    "closing_price_feb25": "약 131달러(정규장 기준)",
+    "after_hours_price": "약 134달러",
+    "ytd_performance_2026": "2026년 들어 약 5% 상승(같은 기간 나스닥 -0.4%)",
+    "market_cap": "4.7조 달러 이상, 세계 시가총액 1위",
+    "note": "시장의 높은 기대치를 충족했으나 이미 주가에 반영된 측면, 시간외 상승폭 제한적"
+  },
+  "product_pipeline": {
+    "blackwell": "현재 주력 AI GPU 플랫폼, 데이터센터 매출의 핵심 동력",
+    "blackwell_ultra": "블랙웰의 업그레이드 버전, 현재 고객 출하 진행 중",
+    "rubin": "차세대 플랫폼, 블랙웰 대비 추론 비용 10분의 1, 샘플 출하 완료, 2026년 하반기 양산 출하 예정",
+    "vera_rubin": "루빈의 후속 모델, 6개 신규 칩 포함",
+    "feynman": "루빈 이후 차세대 플랫폼, TSMC A16 공정 기반으로 알려짐",
+    "nvlink": "네트워킹 매출 분기 110억 달러, 전년 대비 3.5배 이상 성장"
+  },
+  "competitive_landscape": {
+    "revenue_growth_comparison": {
+      "nvidia": "73% YoY",
+      "palantir": "70% YoY",
+      "amd": "34% YoY",
+      "meta": "24% YoY"
+    },
+    "note": "엔비디아가 메가캡 기업 중 가장 높은 매출 성장률 기록"
+  },
+  "korea_implications": [
+    {
+      "topic": "SK하이닉스 HBM4 공급 독점적 지위",
+      "detail": "SK하이닉스는 엔비디아의 차세대 베라 루빈(Vera Rubin) 플랫폼용 HBM4 공급의 약 63~70%를 차지할 전망이다. 삼성전자(24%), 마이크론(17%)을 크게 앞선다. 2026년 2월 HBM4 세계 최초 양산을 시작했으며, 신규 M15X 팹에서 4개월 조기 가동에 들어갔다."
+    },
+    {
+      "topic": "SK하이닉스 실적 수혜 극대화",
+      "detail": "대신증권은 SK하이닉스의 2026년 매출액 165조 9,460억 원(전년 대비 73.6% 증가), 영업이익 100조 7,760억 원(124.7% 증가)으로 전망했다. 2026년 2월 24일 주가가 사상 처음 100만 원을 돌파했으며, 목표주가는 SK증권 150만 원, 대신증권 145만 원으로 상향되었다."
+    },
+    {
+      "topic": "삼성전자 HBM 반격 본격화",
+      "detail": "삼성전자도 2026년 2월 HBM4 양산을 시작했다. HBM 생산능력을 2026년 말까지 월 25만 장으로 50% 확대할 계획이며, HBM 점유율이 16%에서 35%로 상승할 전망이다. 구글 TPU향 ASIC 수주와 엔비디아향 HBM4 비중 확대로 2026년 HBM 매출 126% 증가가 예상된다."
+    },
+    {
+      "topic": "HBM 가격 인상 및 메모리 슈퍼사이클",
+      "detail": "삼성전자와 SK하이닉스는 2026년 HBM3E 공급가를 약 20% 인상했다. 12층 HBM4 제품 가격은 개당 600달러를 초과할 전망이다. 범용 DRAM ASP는 2025년 Q4 Gb당 0.52달러에서 2026년 Q2 0.72달러까지 38% 급등 예상. 노무라증권은 메모리 슈퍼사이클이 최소 2027년까지 지속될 것으로 전망했다."
+    },
+    {
+      "topic": "한국 반도체 양사 합산 영업이익 100조 원 시대",
+      "detail": "노무라증권은 삼성전자 2026년 영업이익 133조 4,000억 원, SK하이닉스 99조 원으로 전망했다. 양사 합산 시 영업이익 200조 원을 넘어설 수 있는 역대급 실적이 예상된다."
+    },
+    {
+      "topic": "리스크 요인",
+      "detail": "빅테크 AI 투자가 정점을 찍고 둔화될 가능성, HBM 생산 확대에 따른 범용 DRAM 공급 감소(제로섬), 중국 CXMT의 DDR5·HBM3 양산 추격(2026~2027년 목표) 등이 리스크 요인이다. AI 매출 1달러당 28달러를 투자하는 현재의 비율이 지속 가능한지에 대한 의문도 제기되고 있다."
+    }
+  ],
+  "analysis_summary": "엔비디아는 Q4 FY2026에서 681억 달러 매출로 또다시 분기 실적 신기록을 경신했다. 데이터센터 부문이 전체 매출의 91%를 차지하며, 블랙웰 GPU의 폭발적 수요가 성장을 견인했다. Q1 FY2027 가이던스 780억 달러는 월가 예상을 54억 달러 상회하며 AI 버블 논란을 잠재웠다. 빅테크의 2026년 AI capex 투자가 약 7,000억 달러에 달하는 가운데, 엔비디아는 AI 인프라 투자의 최대 수혜자 지위를 공고히 했다. 한국 반도체 업계는 HBM4 세계 최초 양산으로 공급망 핵심 위치를 확보했으며, 특히 SK하이닉스는 엔비디아 HBM4 공급의 70% 가까이를 차지하며 역대급 실적이 예상된다."
+}

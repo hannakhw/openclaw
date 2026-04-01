@@ -1,0 +1,392 @@
+{
+  "topic": "삼성 갤럭시 S26 시리즈 출시",
+  "research_date": "2026-02-26",
+  "sources": [
+    {
+      "url": "https://news.samsung.com/global/samsung-unveils-galaxy-s26-series-the-most-intuitive-galaxy-ai-phone-yet",
+      "title": "Samsung Global Newsroom - Galaxy S26 공식 발표",
+      "type": "original"
+    },
+    {
+      "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra_5g-14320.php",
+      "title": "GSMArena - Galaxy S26 Ultra 전체 스펙",
+      "type": "original"
+    },
+    {
+      "url": "https://www.gsmarena.com/samsung_galaxy_s26_5g-14456.php",
+      "title": "GSMArena - Galaxy S26 전체 스펙",
+      "type": "original"
+    },
+    {
+      "url": "https://www.phonearena.com/phones/Samsung-Galaxy-S26+_id12803",
+      "title": "PhoneArena - Galaxy S26+ 전체 스펙",
+      "type": "original"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/platforms/android/samsung-unpacked-2026/",
+      "title": "Google Blog - Android AI on Galaxy S26",
+      "type": "original"
+    },
+    {
+      "url": "https://techcrunch.com/2026/02/25/samsung-shows-off-new-display-tech-that-adds-a-privacy-screen-to-apps-and-notifications/",
+      "title": "TechCrunch - 삼성 프라이버시 디스플레이 기술",
+      "type": "original"
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/884281/samsung-galaxy-s26-plus-ultra-vs-s25-specs-features",
+      "title": "The Verge - S26 vs S25 비교",
+      "type": "original"
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/883829/samsung-galaxy-s26-plus-ultra-how-to-buy-preorder-price-release-date",
+      "title": "The Verge - 사전예약/가격 정보",
+      "type": "original"
+    },
+    {
+      "url": "https://www.theverge.com/gadgets/883733/samsung-galaxy-s26-vs-plus-ultra-specs-features-hardware-comparison",
+      "title": "The Verge - S26 라인업 내부 비교",
+      "type": "original"
+    },
+    {
+      "url": "https://www.theverge.com/tech/884703/google-samsung-galaxy-s26-gemini-apple-siri",
+      "title": "The Verge - 구글+삼성 AI 기능",
+      "type": "original"
+    },
+    {
+      "url": "https://decrypt.co/359150/samsung-galaxy-s26-agentic-ai-phone-gemini-perplexity",
+      "title": "Decrypt - Galaxy S26 에이전틱 AI폰 분석",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.bgr.com/2109898/samsung-galaxy-s26-gemini-circle-to-search-scam-detection/",
+      "title": "BGR - Galaxy S26 제미나이 3가지 AI 신기능",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.sammobile.com/news/galaxy-s26-ultra-privacy-display-explained/",
+      "title": "SamMobile - 프라이버시 디스플레이 기술 상세",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.digitaltrends.com/phones/samsungs-galaxy-s26-ultra-features-a-built-in-privacy-display-and-an-exclusive-snapdragon-chip/",
+      "title": "Digital Trends - S26 Ultra 프라이버시 디스플레이 + 스냅드래곤 칩",
+      "type": "additional"
+    },
+    {
+      "url": "https://9to5google.com/2026/02/25/samsung-galaxy-s26-ultra-privacy-display-demo-hands-on/",
+      "title": "9to5Google - 프라이버시 디스플레이 핸즈온",
+      "type": "additional"
+    },
+    {
+      "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EA%B0%A4%EB%9F%AD%EC%8B%9C-s26-%EC%8B%9C%EB%A6%AC%EC%A6%88-%EC%82%AC%EC%A0%84-%ED%8C%90%EB%A7%A4-%EC%8B%9C%EC%9E%91",
+      "title": "삼성전자 뉴스룸 한국 - 갤럭시 S26 시리즈 사전 판매 시작",
+      "type": "additional"
+    },
+    {
+      "url": "https://9to5google.com/2026/02/25/best-samsung-galaxy-s26-preorder-deals/",
+      "title": "9to5Google - S26 사전예약 딜 정리",
+      "type": "additional"
+    },
+    {
+      "url": "https://biz.heraldcorp.com/article/10682589",
+      "title": "헤럴드경제 - 갤럭시 S26 사전예약 가격 정보",
+      "type": "additional"
+    }
+  ],
+  "key_facts": [
+    "삼성전자는 2026년 2월 25일(미국 시간) 샌프란시스코에서 갤럭시 언팩 2026을 개최하고 갤럭시 S26, S26+, S26 울트라 3종을 공개했다.",
+    "삼성은 갤럭시 S26을 업계 최초의 '에이전틱 AI 폰(Agentic AI Phone)'으로 규정했다.",
+    "갤럭시 S26 울트라에는 세계 최초 스마트폰 내장형 프라이버시 디스플레이(Privacy Display) 기술이 탑재됐다.",
+    "전 모델에 퀄컴 스냅드래곤 8 엘리트 젠 5(3nm) 칩셋이 탑재됐다(미국 기준). 미국 외 일부 지역은 갤럭시 S26/S26+에 엑시노스 2600(2nm) 탑재.",
+    "구글 제미나이가 서드파티 앱에서 자율적 멀티스텝 작업 수행이 가능해졌다(도어대시, 그럽허브, 우버, 크로거, 월마트 등).",
+    "갤럭시 S26 울트라의 200MP 메인 카메라 조리개가 F1.9에서 F1.4로 개선되어 47% 더 많은 빛을 수용한다.",
+    "스냅드래곤 8 엘리트 젠 5는 S25 울트라 대비 CPU 19% 향상, GPU 25% 향상, NPU 39% 향상됐다.",
+    "갤럭시 S26/S26+는 전작 대비 100달러(약 14만 5,000원) 인상됐으나, S26 울트라는 2년 연속 가격 동결이다.",
+    "안드로이드 16 기반 원 UI 8.5를 탑재하며, 7세대 OS 업그레이드와 7년 보안 업데이트를 보장한다.",
+    "갤럭시 S26 기본 저장 용량이 128GB에서 256GB로 상향됐다.",
+    "퍼플렉시티(Perplexity) AI 에이전트가 기본 내장됐으며, 빅스비도 자연어 이해 능력을 대폭 강화했다.",
+    "삼성에 따르면 사용자의 약 80%가 이미 일상에서 2개 이상의 AI 에이전트를 사용하고 있다.",
+    "프라이버시 디스플레이 기술은 5년간 개발됐으며, 삼성 디스플레이의 '플렉스 매직 픽셀(Flex Magic Pixel)' 기술 기반이다.",
+    "출시일은 2026년 3월 11일이며, 한국 사전예약은 2월 27일 0시부터 시작된다.",
+    "구글의 스캠 디텍션(Scam Detection)이 갤럭시 S26 시리즈에 기본 탑재됐다."
+  ],
+  "specs_comparison": {
+    "galaxy_s26": {
+      "display": "6.3인치 FHD+(1080x2340) Dynamic LTPO AMOLED 2X, 120Hz, 2600nit",
+      "processor_us": "퀄컴 스냅드래곤 8 엘리트 젠 5 (3nm)",
+      "processor_global": "삼성 엑시노스 2600 (2nm)",
+      "ram": "12GB LPDDR5X",
+      "storage": "256GB / 512GB (UFS 4.X)",
+      "rear_camera": "50MP(F1.8, OIS) 메인 + 12MP(F2.2) 초광각 120도 + 10MP(F2.4) 3배 망원",
+      "front_camera": "12MP (F2.2, 듀얼 픽셀 PDAF)",
+      "battery": "4,300mAh (정격 4,155mAh)",
+      "charging_wired": "25W (30분 55% 충전)",
+      "charging_wireless": "15W (Qi2 Ready)",
+      "reverse_wireless": "4.5W",
+      "dimensions": "149.6 x 71.7 x 7.2mm",
+      "weight": "167g",
+      "protection": "고릴라 글래스 빅터스 2 (앞/뒤), IP68",
+      "frame": "알루미늄",
+      "os": "안드로이드 16, 원 UI 8.5",
+      "colors": "코발트 바이올렛, 스카이 블루, 블랙, 화이트, 실버 쉐도우, 핑크 골드",
+      "price_us": "$899.99 (256GB) / $1,059.99 (512GB)",
+      "price_kr": "125만 4,000원 (256GB) / 150만 7,000원 (512GB)",
+      "vs_s25_changes": "디스플레이 6.2→6.3인치 확대, 배터리 4000→4300mAh 증가(+7.5%), 기본 저장 128→256GB 상향, 고릴라 아머→고릴라 글래스 빅터스 2, 가격 $100 인상"
+    },
+    "galaxy_s26_plus": {
+      "display": "6.7인치 QHD+(3120x1440, 513ppi) Dynamic AMOLED 2X, 120Hz, 3000nit",
+      "processor_us": "퀄컴 스냅드래곤 8 엘리트 젠 5 (3nm)",
+      "processor_global": "삼성 엑시노스 2600 (2nm)",
+      "ram": "12GB LPDDR5X",
+      "storage": "256GB / 512GB (UFS 4.0)",
+      "rear_camera": "50MP(F1.8, OIS) 메인 + 12MP(F2.2) 초광각 120도 + 10MP(F2.4) 3배 망원",
+      "front_camera": "12MP (F2.2, 듀얼 픽셀 PDAF)",
+      "battery": "4,900mAh (정격 4,755mAh)",
+      "charging_wired": "45W",
+      "charging_wireless": "20W (Qi2)",
+      "reverse_wireless": "4.5W",
+      "dimensions": "158.4 x 75.8 x 7.3mm",
+      "weight": "190g",
+      "protection": "고릴라 글래스 빅터스 2 (앞/뒤), IP68",
+      "frame": "알루미늄",
+      "os": "안드로이드 16, 원 UI 8.5",
+      "colors": "코발트 바이올렛, 스카이 블루, 블랙, 화이트, 실버 쉐도우, 핑크 골드",
+      "price_us": "$1,099.99 (256GB) / $1,299.99 (512GB)",
+      "price_kr": "145만 2,000원 (256GB) / 170만 5,000원 (512GB)",
+      "vs_s25_plus_changes": "무선 충전 15W→20W 향상, 배터리 동일(4900mAh), 카메라 하드웨어 동일, 칩셋 세대 업그레이드, 가격 $100 인상"
+    },
+    "galaxy_s26_ultra": {
+      "display": "6.9인치 QHD+(1440x3120, ~500ppi) Dynamic LTPO AMOLED 2X, 120Hz, 2600nit, 프라이버시 디스플레이 내장",
+      "processor": "퀄컴 스냅드래곤 8 엘리트 젠 5 for Galaxy (3nm) - 전 지역 공통",
+      "cpu_config": "옥타코어 (2x4.74GHz Oryon V3 Phoenix L + 6x3.62GHz Oryon V3 Phoenix M)",
+      "gpu": "아드레노 840",
+      "ram": "12GB (256GB/512GB 모델) / 16GB (1TB 모델) LPDDR5X",
+      "storage": "256GB / 512GB / 1TB (UFS 4.X)",
+      "rear_camera_main": "200MP F1.4 광각 (1/1.3인치 센서, 다방향 PDAF, OIS) - 전작 F1.9 대비 47% 더 많은 빛 수용",
+      "rear_camera_ultrawide": "50MP F1.9 초광각 120도",
+      "rear_camera_tele_3x": "10MP F2.4 3배 광학줌",
+      "rear_camera_tele_5x": "50MP F2.9 5배 광학줌 (전작 대비 37% 더 많은 빛 수용)",
+      "front_camera": "12MP F2.2 (듀얼 픽셀 PDAF)",
+      "video": "8K@24/30fps, 4K@30/60/120fps (10비트 HDR), RAW 촬영, 로그 영상",
+      "battery": "5,000mAh (정격 4,855mAh)",
+      "charging_wired": "60W (PD3.0, 30분 75% 충전)",
+      "charging_wireless": "25W (Qi2.2)",
+      "reverse_wireless": "4.5W",
+      "dimensions": "163.6 x 78.1 x 7.9mm",
+      "weight": "214g",
+      "protection_front": "코닝 고릴라 아머 2 (DX 반사 방지 코팅)",
+      "protection_back": "고릴라 글래스 빅터스 2",
+      "frame": "알루미늄",
+      "os": "안드로이드 16, 원 UI 8.5",
+      "connectivity": "5G (SA/NSA/Sub6), Wi-Fi 6e/7, 블루투스 6.0, NFC",
+      "s_pen": "내장",
+      "colors": "블랙 쉐도우, 화이트 쉐도우, 갤랙티얼 블루, 울트라바이올렛 (+ 온라인 전용: 코발트 바이올렛, 핑크 골드)",
+      "price_us": "$1,299.99 (256GB) / $1,459.99 (512GB) / $1,779.99 (1TB)",
+      "price_kr": "179만 7,400원 (256GB) / 205만 400원 (512GB) / 254만 5,400원 (1TB)",
+      "vs_s25_ultra_changes": "프라이버시 디스플레이 최초 탑재, 메인 카메라 조리개 F1.9→F1.4(47% 광량 증가), 5배 망원 조리개 개선(37% 광량 증가), 두께 8.2→7.9mm 슬림화, 베이퍼 챔버 재설계(열효율 21% 향상), 유선 충전 45W→60W(30분 75%), 무선 충전 15W→25W, CPU 19%·GPU 25%·NPU 39% 향상, 가격 동결(2년 연속)"
+    }
+  },
+  "ai_features": [
+    {
+      "name": "제미나이 멀티스텝 자동화(에이전틱 AI)",
+      "description": "구글 제미나이가 서드파티 앱에서 자율적으로 멀티스텝 작업을 수행한다. 전원 버튼 길게 눌러 요청하면, 제미나이가 보안 가상 창에서 앱을 열고 백그라운드에서 작업을 진행한다. 사용자는 언제든 개입하거나 중단할 수 있으며, 결제나 확인은 반드시 사용자가 최종 탭해야 한다.",
+      "supported_apps": "도어대시(DoorDash), 그럽허브(GrubHub), 우버(Uber), 크로거(Kroger), 월마트(Walmart) 등",
+      "availability": "미국 및 한국에서 베타 출시 (갤럭시 S26, 픽셀 10, 픽셀 10 프로)",
+      "example": "그룹 채팅에서 피자 주문 요청을 읽고 → 도어대시 앱을 열어 → 장바구니 구성 → 사용자 최종 확인 대기"
+    },
+    {
+      "name": "퍼플렉시티(Perplexity) AI 에이전트 내장",
+      "description": "챗봇이 아닌 '답변 엔진'을 표방하는 퍼플렉시티가 기본 내장됐다. 웨이크 프레이즈나 사이드 버튼 단축키로 접근 가능하며, 브라우저 탭과 검색 기록을 동시에 스캔해 리서치 쿼리에 응답한다."
+    },
+    {
+      "name": "빅스비(Bixby) 대폭 강화",
+      "description": "자연어 이해 능력이 대폭 향상됐다. 예를 들어 '화면 보고 눈이 아파'라고 말하면 자동으로 밝기 설정을 연다. 단순 명령 실행을 넘어 문맥 이해 기반 작동으로 진화했다."
+    },
+    {
+      "name": "나우 넛지(Now Nudge)",
+      "description": "앱 전환 없이 맥락에 맞는 정보를 자동으로 띄워준다. 메신저에서 친구가 저녁 약속을 잡자고 하면, 갤럭시 AI가 캘린더를 확인하고 일정 충돌을 감지해 '넛지' 팝업을 표시한다. 관련 사진도 자동으로 추천한다."
+    },
+    {
+      "name": "서클 투 서치(Circle to Search) 강화",
+      "description": "제미나이 3의 멀티스텝 추론을 활용해 사진 내 여러 요소를 동시에 식별하고 병렬 검색한다. 전체 의상을 서클로 감싸면 각 옷에 대한 정보를 한번에 받을 수 있으며, 'Try On' 기술과 연동해 가상 피팅도 가능하다."
+    },
+    {
+      "name": "스캠 디텍션(Scam Detection)",
+      "description": "온디바이스 제미나이 모델로 통화 및 문자의 사기 패턴을 실시간 분석한다. 사기 의심 시 즉시 오디오 및 햅틱 알림을 제공한다. 분석은 전적으로 기기 내에서 처리되어 프라이버시를 보호한다. 구글 보안 시스템은 매월 100억 건 이상의 악성 통화 및 메시지를 차단한다.",
+      "available_regions": "미국, 호주, 캐나다, 인도, 아일랜드, 영국 (메시지 보호는 20개국 이상)"
+    },
+    {
+      "name": "포토 어시스트(Photo Assist)",
+      "description": "사용자가 원하는 변경 사항을 텍스트로 설명하면 사진을 편집한다. 누락된 요소 복원, 객체 제거, 낮→밤 변환, 의상 변경 등이 가능하다."
+    },
+    {
+      "name": "멀티에이전트 AI 스택",
+      "description": "삼성은 제미나이, 퍼플렉시티, 빅스비를 멀티에이전트 스택으로 계층화했다. 사용자의 약 80%가 이미 2개 이상의 AI 에이전트를 일상에서 사용한다는 데이터를 근거로, 하나를 선택하는 대신 복수 에이전트 통합을 택했다."
+    }
+  ],
+  "privacy_display": {
+    "official_name": "프라이버시 디스플레이(Privacy Display)",
+    "availability": "갤럭시 S26 울트라 전용 (S26, S26+에는 미탑재)",
+    "world_first": "세계 최초 스마트폰 내장형 프라이버시 디스플레이",
+    "development_period": "5년간 개발",
+    "core_technology": "삼성 디스플레이의 '플렉스 매직 픽셀(Flex Magic Pixel)' 기술. 두 종류의 픽셀(Narrow 픽셀, Wide 픽셀)을 사용해 빛의 확산 방향을 제어한다.",
+    "architecture": "블랙 매트릭스(Black Matrix) 구조 - 각 픽셀에서 방출되는 빛의 경로를 좁혀 사용자만 볼 수 있도록 제어",
+    "how_it_works": {
+      "privacy_off": "Narrow 픽셀과 Wide 픽셀 모두 완전 활성화되어 모든 방향에서 콘텐츠가 선명하게 보인다.",
+      "privacy_on": "Narrow 픽셀은 활성 상태를 유지하고 Wide 픽셀은 최소 수준으로 작동한다. 측면 시야각 가시성이 크게 제한된다.",
+      "maximum_privacy": "'최대 프라이버시 보호' 모드에서는 측면에서 완전히 검은 화면으로 보인다. 단, 정면 시야각에도 약간 영향이 있을 수 있다."
+    },
+    "viewing_angle_threshold": "약 15도 이상의 각도에서 화면이 어두워지기 시작한다.",
+    "orientation_support": "세로/가로 모드 전환 시에도 원활하게 작동한다.",
+    "granular_control": [
+      "특정 앱별 프라이버시 모드 설정 가능 (예: 뱅킹 앱, 메신저 앱)",
+      "알림 팝업에만 선택적 프라이버시 적용 가능",
+      "PIN, 패턴, 비밀번호 입력 시 자동 활성화 설정 가능",
+      "전체 화면 또는 화면 일부에만 적용 가능 (픽셀 단위 제어)"
+    ],
+    "tradeoffs": "프라이버시 모드 활성화 시 전체 밝기와 색상이 다소 저하된다. 개별 픽셀이 약간 더 보일 수 있으나 실사용에는 큰 영향 없다.",
+    "hardware_independence": "네트워크 연결 없이 작동하며, 비행기 모드에서도 동일하게 작동한다. 디스플레이 하드웨어 자체에 프라이버시 로직이 내장되어 있다.",
+    "future_expansion": "리커 Digital Chat Station에 따르면 2026년 9월경 다른 안드로이드 제조사 플래그십에도 유사 기술이 적용될 수 있다."
+  },
+  "pricing_availability": {
+    "announcement_date": "2026년 2월 25일 (미국 시간) / 2월 26일 오전 3시 (한국 시간)",
+    "event_location": "샌프란시스코, 갤럭시 언팩 2026",
+    "preorder_start": {
+      "us": "2026년 2월 25일",
+      "kr": "2026년 2월 27일 0시 (2월 26일 밤 12시)"
+    },
+    "preorder_period_kr": "2월 27일 ~ 3월 5일 (7일간)",
+    "early_activation_kr": "3월 6일 ~ 3월 10일",
+    "release_date": "2026년 3월 11일 (글로벌 동시 출시)",
+    "us_pricing": {
+      "S26_256GB": "$899.99",
+      "S26_512GB": "$1,059.99",
+      "S26_Plus_256GB": "$1,099.99",
+      "S26_Plus_512GB": "$1,299.99",
+      "S26_Ultra_256GB": "$1,299.99",
+      "S26_Ultra_512GB": "$1,459.99",
+      "S26_Ultra_1TB": "$1,779.99"
+    },
+    "kr_pricing": {
+      "S26_256GB": "125만 4,000원",
+      "S26_512GB": "150만 7,000원",
+      "S26_Plus_256GB": "145만 2,000원",
+      "S26_Plus_512GB": "170만 5,000원",
+      "S26_Ultra_256GB": "179만 7,400원",
+      "S26_Ultra_512GB": "205만 400원",
+      "S26_Ultra_1TB": "254만 5,400원"
+    },
+    "price_change_vs_s25": {
+      "S26_S26_Plus": "100달러(약 14만 5,000원) 인상 / 한국은 256GB 기준 99,000원 인상",
+      "S26_Ultra": "가격 동결 (2년 연속)",
+      "kr_512GB_increase": "512GB 209,000원 인상",
+      "kr_1TB_increase": "1TB 418,000원 인상"
+    },
+    "preorder_deals_us": {
+      "samsung_com": {
+        "trade_in_max": "최대 $900 할인 (갤럭시 Z 폴드 6, S25 울트라 보상판매 시)",
+        "bonus_credits": "$30 크레딧 + 무료 갤럭시 버즈 4 + $150 액세서리 크레딧",
+        "other_trade_values": "S24 울트라 $800, S25 엣지/S25+ $700, S23 울트라 $650, 노트 20 울트라 최대 $500"
+      },
+      "t_mobile": "라인 추가 시 S26 울트라 무료 (Go5G Next/Experience Beyond 요금제, 보상판매 불필요)",
+      "att": "보상판매 시 S26 울트라 최대 $1,300 할인 (기기 상태 무관), 갤럭시 워치8+탭 A11+ 월 $0.99",
+      "verizon": "Unlimited Ultimate 플랜 + 라인 추가 시 S26 울트라 256GB 무료",
+      "amazon": "전 모델 10~24% 할인"
+    },
+    "preorder_deals_kr": {
+      "double_storage": "256GB 모델 사전구매 시 512GB로 무료 업그레이드 (더블 스토리지 혜택)",
+      "samsung_exclusive_colors": "삼성닷컴·삼성 강남에서만 핑크 골드, 실버 쉐도우 자급제 모델 구매 가능",
+      "live_commerce": "2월 27일 0시 삼성닷컴, 쿠팡, 네이버, 11번가, G마켓, CJ온스타일 라이브 커머스",
+      "skt": "New 갤럭시 AI 구독클럽 with T나는 폰교체 3월 가입 시 24개월 이용료 12만원 면제 + 2년 후 OK캐시백 20만 포인트, T다이렉트샵 선착순 3000명 최대 15만원 추가 보상",
+      "kt": "S26 울트라 1TB 단독 출시, 월정액 6만 9,000원 이상 요금제 가입 시 1TB를 512GB 가격에 제공 (용량 업 이벤트)",
+      "lg_uplus": "최대 20만원 쿠폰 + 삼성카드 결제 시 최대 24개월 무이자 + 10만원 캐시백, 구글 AI 프로 요금제(월 2만 9,000원) 연계 구글 원 팩 (제미나이 3 + 2TB 스토리지 기본 제공)"
+    }
+  },
+  "quotes": [
+    {
+      "speaker": "노태문(TM Roh), 삼성전자 DX부문 대표이사 사장",
+      "context": "갤럭시 언팩 2026 기조연설",
+      "quote_en": "We believe AI should be something people can depend on every day, designed to work consistently for everyone and without the need for expertise.",
+      "quote_kr": "우리는 AI가 전문 지식 없이도 모든 사람에게 일관되게 작동하도록 설계되어 사람들이 매일 의존할 수 있는 것이어야 한다고 믿는다."
+    },
+    {
+      "speaker": "노태문(TM Roh), 삼성전자 DX부문 대표이사 사장",
+      "context": "갤럭시 언팩 2026 기조연설",
+      "quote_en": "With the Galaxy S26 series, we focused on making AI feel effortless, working quietly in the background so people can focus on what matters.",
+      "quote_kr": "갤럭시 S26 시리즈에서 우리는 AI가 자연스럽게 느껴지도록, 백그라운드에서 조용히 작동하여 사람들이 중요한 일에 집중할 수 있도록 하는 데 초점을 맞췄다."
+    },
+    {
+      "speaker": "노태문(TM Roh), 삼성전자 DX부문 대표이사 사장",
+      "context": "에이전틱 AI 비전 발표",
+      "quote_en": "There is still a gap between what AI promises and what you actually experience. AI must become a part of our infrastructure... and from there, it evolves into agentic AI.",
+      "quote_kr": "AI가 약속하는 것과 실제로 경험하는 것 사이에는 여전히 격차가 있다. AI는 인프라의 일부가 되어야 하며... 거기서부터 에이전틱 AI로 진화한다."
+    },
+    {
+      "speaker": "노태문(TM Roh), 삼성전자 DX부문 대표이사 사장",
+      "context": "AI 철학 설명",
+      "quote_en": "When AI has wider reach, embraces openness and is built on confidence, it becomes infrastructure.",
+      "quote_kr": "AI가 더 넓은 범위에 도달하고, 개방성을 수용하며, 신뢰 위에 구축될 때 인프라가 된다."
+    },
+    {
+      "speaker": "최원준(Won-Joon Choi), 삼성전자 모바일부문 사장 겸 COO",
+      "context": "갤럭시 언팩 2026",
+      "quote_en": "The strategy builds an open, inclusive AI ecosystem with Galaxy AI as orchestrator.",
+      "quote_kr": "이 전략은 갤럭시 AI를 오케스트레이터로 삼아 개방적이고 포용적인 AI 생태계를 구축하는 것이다."
+    },
+    {
+      "speaker": "구글(Google)",
+      "context": "제미나이 멀티스텝 자동화 설명",
+      "quote_en": "Gemini will run the app it needs in a secure, virtual window on your phone.",
+      "quote_kr": "제미나이는 필요한 앱을 사용자 폰의 보안 가상 창에서 실행할 것이다."
+    }
+  ],
+  "thermal_performance": {
+    "vapor_chamber_redesign": "갤럭시 S26 울트라는 베이퍼 챔버를 재설계하여 열전도 소재(TIM)를 프로세서 측면을 따라 배치함으로써 열을 더 넓은 면적으로 효율적으로 분산시킨다.",
+    "thermal_improvement": "21% 향상된 열 성능",
+    "frame_material": "티타늄에서 알루미늄 프레임으로 변경 - 알루미늄이 티타늄보다 열전도율이 높아 열 방출에 유리"
+  },
+  "additional_products": {
+    "galaxy_buds_4": "갤럭시 버즈 4가 동시 발표됨",
+    "galaxy_buds_4_pro": "갤럭시 버즈 4 프로도 함께 공개"
+  },
+  "software_updates": {
+    "os": "안드로이드 16 기반 원 UI 8.5",
+    "os_upgrades": "7세대 안드로이드 메이저 업그레이드 보장",
+    "security_updates": "7년간 보안 업데이트 제공",
+    "codename": "Miracle (미라클)"
+  },
+  "korea_implications": [
+    "한국은 제미나이 멀티스텝 자동화 베타 서비스가 미국과 함께 최초 출시되는 국가 중 하나로, 에이전틱 AI 기능을 선도적으로 경험할 수 있다.",
+    "한국 사전예약은 2월 27일 0시 시작되며, 가장 인기 혜택인 '더블 스토리지'(256GB→512GB 무료 업그레이드)가 올해도 제공된다. 사전예약 기간에만 제공되므로 공식 출시 후에는 축소/종료된다.",
+    "갤럭시 S26/S26+는 한국 외 일부 지역에서 삼성 자체 엑시노스 2600(2nm) 칩셋을 탑재하나, 미국과 한국을 포함한 주요 시장에서는 스냅드래곤 8 엘리트 젠 5를 사용한다.",
+    "KT가 갤럭시 S26 울트라 1TB 모델을 단독 출시하며, 월정액 6만 9,000원 이상 요금제 가입 시 512GB 가격에 1TB를 제공하는 파격 혜택을 운영한다.",
+    "LG유플러스가 국내 통신사 최초로 '구글 AI 프로' 요금제(월 2만 9,000원)를 갤럭시 S26과 연계 출시하며, 제미나이 3과 2TB 스토리지를 기본 제공한다. AI 에이전트 서비스의 통신사 요금제 연계가 본격화되는 신호이다.",
+    "한국 출고가는 전 모델에서 인상됐다(256GB 기준 99,000원, 512GB 209,000원, 1TB 418,000원 인상). 다만 울트라 모델은 미국에서 2년 연속 가격을 동결한 반면, 한국에서는 인상됐다는 차이가 있다.",
+    "삼성닷컴과 삼성 강남에서만 구매 가능한 핑크 골드, 실버 쉐도우 전용 색상이 자급제로 출시되어 온라인/오프라인 체험형 매장의 차별화 전략이 강화됐다.",
+    "프라이버시 디스플레이는 한국의 지하철, 카페 등 밀집 환경에서 높은 실용성이 기대되며, 삼성 디스플레이의 5년간 개발 성과를 보여주는 혁신 기술이다.",
+    "SKT, KT, LG유플러스 3사 모두 차별화된 사전예약 혜택을 내놓고 있어, 통신사별 조건을 꼼꼼히 비교하는 것이 중요하다."
+  ],
+  "numerical_data_summary": [
+    "S26 울트라 메인 카메라: 200MP, F1.4 조리개 (전작 대비 47% 광량 증가)",
+    "S26 울트라 5배 망원: 50MP, F2.9 (전작 대비 37% 광량 증가)",
+    "스냅드래곤 8 엘리트 젠 5: CPU 19% 향상, GPU 25% 향상, NPU 39% 향상",
+    "S26 울트라 두께: 7.9mm (전작 8.2mm 대비 슬림화)",
+    "S26 울트라 무게: 214g",
+    "S26 울트라 배터리: 5,000mAh, 유선 60W(30분 75%), 무선 25W",
+    "S26 배터리: 4,300mAh (전작 4,000mAh 대비 300mAh 증가)",
+    "S26+ 배터리: 4,900mAh, 무선 충전 15W→20W 향상",
+    "S26 울트라 디스플레이: 6.9인치, QHD+ 2600nit, 프라이버시 디스플레이 약 15도 시야각 제한",
+    "S26+ 디스플레이: 6.7인치, QHD+ 3000nit",
+    "S26 디스플레이: 6.3인치, FHD+ 2600nit (전작 6.2인치 대비 확대)",
+    "프라이버시 디스플레이 개발 기간: 5년",
+    "열 성능 향상: 21% (재설계된 베이퍼 챔버)",
+    "소프트웨어 지원: 7세대 OS 업그레이드 + 7년 보안 업데이트",
+    "미국 가격: S26 $899 / S26+ $1,099 / S26 울트라 $1,299",
+    "한국 가격: S26 125만 4,000원 / S26+ 145만 2,000원 / S26 울트라 179만 7,400원 (256GB 기준)",
+    "사전예약 보상판매: 최대 $900 (삼성닷컴), AT&T 최대 $1,300",
+    "구글 보안: 매월 100억 건 이상 악성 통화·메시지 차단",
+    "사용자의 80%가 2개 이상 AI 에이전트를 일상 사용",
+    "T-모바일: 보상판매 없이 S26 울트라 무료 (특정 요금제)",
+    "배터리 수명 보증: 1,200회 충전 후에도 초기 용량의 80% 유지"
+  ]
+}

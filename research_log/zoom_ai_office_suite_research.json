@@ -1,0 +1,54 @@
+{
+  "topic": "줌(Zoom) AI 오피스 스위트 출시 및 AI 아바타",
+  "research_date": "2026-03-10",
+  "key_facts": {
+    "announcement_date": "2026-03-10",
+    "products": {
+      "ai_office_suite": "AI Docs, Slides, Sheets - 올 봄 프리뷰 제공",
+      "ai_avatars": "포토리얼리스틱/스타일라이즈드 아바타 - 2026년 3월 출시",
+      "ai_companion_3": "에이전틱 AI - 데스크톱에서 사용 가능",
+      "deepfake_detection": "회의 중 음성/영상 위조 감지",
+      "ai_agent_builder": "비기술 직군용 로우코드 AI 에이전트 빌더",
+      "voice_translator": "실시간 음성 번역"
+    },
+    "pricing": "유료 Zoom Workplace 플랜에 포함 (Pro $13.33/user/month~)",
+    "ai_companion_mau": "Q4 FY2026에 MAU 전년 대비 3배 증가"
+  },
+  "financials": {
+    "q4_fy2026_revenue": "12억 4,700만 달러 (+5.3% YoY)",
+    "full_year_fy2026_revenue": "48억 6,900만 달러 (+4.4% YoY)",
+    "fy2027_guidance": "50억 6,500만~50억 7,500만 달러",
+    "q4_operating_margin": "40.4% (Non-GAAP)",
+    "q4_net_income": "4억 3,710만 달러",
+    "enterprise_revenue_share": "61%",
+    "enterprise_growth": "+7.1% YoY",
+    "100k_plus_customers": "4,468명 (+9.3% YoY)",
+    "cash_position": "79억 달러 (무차입)",
+    "annual_fcf": "약 20억 달러",
+    "market_cap": "약 274억 달러"
+  },
+  "competition": {
+    "microsoft_365_copilot": "월 30달러 추가 or E7 번들 99달러/월, 1,500만 유료 사용자 (전체 3억의 3%)",
+    "google_workspace_gemini": "Business Standard+에 추가비용 없이 번들",
+    "zoom_strategy": "System of Engagement → System of Action 전환"
+  },
+  "market_data": {
+    "enterprise_collaboration_market_2026": "192억 달러",
+    "enterprise_collaboration_market_2032": "1,443억 달러 (CAGR 13.1%)",
+    "ai_enterprise_comm_market_2025": "229억 달러",
+    "ai_enterprise_comm_market_2035": "929억 달러 (CAGR 15.05%)"
+  },
+  "quotes": {
+    "eric_yuan": "Each of Zoom's top 10 deals in the quarter included paid AI; 7 represented competitive displacements",
+    "eric_yuan_2": "We expect to surpass the $5 billion revenue milestone",
+    "lijuan_qin": "AI is no longer just a tool -- it's a trusted collaborator that helps users analyze, act, and deliver with greater intent."
+  },
+  "sources": [
+    {"url": "https://techcrunch.com/2026/03/10/zoom-launches-an-ai-powered-office-suite-says-ai-avatars-for-meetings-are-coming-soon/", "title": "TechCrunch", "type": "original"},
+    {"url": "https://news.zoom.com/zooms-new-agentic-ai-capabilities-supercharge-focus-and-productivity/", "title": "Zoom Newsroom", "type": "original"},
+    {"url": "https://news.zoom.com/ai-companion-3-0-and-zoom-workplace/", "title": "Zoom AI Companion 3.0", "type": "additional"},
+    {"url": "https://www.nojitter.com/digital-workplace/zoom-posts-strong-q4-2026-results-powered-by-ai", "title": "No Jitter", "type": "additional"},
+    {"url": "https://www.uctoday.com/unified-communications/zoom-earnings-system-of-action-growth/", "title": "UC Today", "type": "additional"},
+    {"url": "https://www.cnbc.com/2026/03/09/microsoft-office-365-e7-copilot-ai.html", "title": "CNBC MS Copilot", "type": "additional"}
+  ]
+}

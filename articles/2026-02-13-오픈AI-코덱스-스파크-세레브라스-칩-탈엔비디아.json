@@ -1,0 +1,11 @@
+{
+  "title": "오픈AI, 엔비디아 아닌 세레브라스 칩으로 '초고속 코딩 AI' 출시",
+  "category": "인공지능",
+  "tags": ["오픈AI", "코덱스", "세레브라스", "AI칩", "엔비디아", "GPT"],
+  "related_keywords": ["Codex-Spark", "웨이퍼스케일", "저지연", "추론", "코딩AI"],
+  "excerpt": "오픈AI가 세레브라스 칩 기반 경량 코딩 모델 '코덱스-스파크'를 출시했다. 초당 1,000토큰 이상의 속도를 구현하며, 100억 달러 규모 파트너십의 첫 결실로 엔비디아 독점 체제에 균열을 예고한다.",
+  "source_url": "https://techcrunch.com/2026/02/12/a-new-version-of-openais-codex-is-powered-by-a-new-dedicated-chip/",
+  "source_name": "TechCrunch",
+  "sources_count": 6,
+  "created_at": "2026-02-13T10:40:00"
+}

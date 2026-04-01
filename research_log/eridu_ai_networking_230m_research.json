@@ -1,0 +1,131 @@
+{
+  "topic": "Eridu AI Networking Startup - $230M from Stealth",
+  "research_date": "2026-03-10",
+  "summary": "AI 네트워킹 스타트업 에리두(Eridu)가 2억 달러 규모의 시리즈A 라운드와 함께 스텔스 모드에서 공식 출범. 총 2억 3,000만 달러 조달. 고방사(high-radix) 스위치로 기존 30개 저방사 스위치를 1개로 대체하는 혁신적 네트워킹 칩 개발.",
+
+  "key_facts": {
+    "company": {
+      "name": "Eridu (에리두)",
+      "website": "eridu.ai",
+      "founded": "2024",
+      "headquarters": "Saratoga, California (새러토가, 캘리포니아)",
+      "employees": "약 70~100명 (성장 중)",
+      "ceo": "Drew Perkins (드류 퍼킨스)",
+      "co_founder": "Omar Hassen (오마르 하센)"
+    },
+    "funding": {
+      "series_a": "2억 달러 (약 2,900억 원) - 초과 모집(oversubscribed)",
+      "total_raised": "2억 3,000만 달러 (약 3,335억 원)",
+      "lead_investors": [
+        "Socratic Partners",
+        "John Doerr (존 도어, 클라이너 퍼킨스 회장)",
+        "Hudson River Trading",
+        "Capricorn Investment Group",
+        "Matter Venture Partners"
+      ],
+      "participation_investors": [
+        "SBVA",
+        "MediaTek (미디어텍)",
+        "Bosch Ventures (보쉬 벤처스)",
+        "TDK Ventures",
+        "Eclipse Capital",
+        "VentureTech Alliance (TSMC 투자 기구)",
+        "Fusion Fund",
+        "Osage University Partners",
+        "Zelda Ventures",
+        "Black Opal Ventures",
+        "Catapult Ventures",
+        "Chamaeleon",
+        "Fathom Fund",
+        "Modi Ventures",
+        "Struck Capital",
+        "Triple Point Capital",
+        "Rice Management",
+        "Ohio Innovation",
+        "Open Field Capital",
+        "Pierre Lamond"
+      ]
+    },
+    "technology": {
+      "product": "고방사(High-Radix) AI 네트워킹 스위치",
+      "key_innovation": "1개 스위치가 기존 30개 저방사(low-radix) 스위치를 대체",
+      "design_approach": "실리콘, 시스템, 소프트웨어를 처음부터 새로 설계(clean-sheet design)",
+      "scale_up": "싱글홉(single-hop) 스케일업 도메인으로 수천 개 GPU 지원",
+      "scale_out": "스케일아웃 도메인으로 수백만 개 GPU 지원",
+      "capex_savings": "최대 40% 자본 비용 절감",
+      "power_reduction": "최대 70% 네트워킹 전력 소비 감소",
+      "latency": "지연 시간 및 네트워크 지터(jitter) 감소",
+      "chip_integration": "더 많은 기능을 칩 자체에 통합, 광학 연결 필요성 감소"
+    },
+    "market": {
+      "target_market_size": "AI 네트워킹 시장 약 2,000억 달러(약 290조 원, 2030년 전망)",
+      "data_center_networking_market": "2025년 458억 달러 → 2030년 1,030억 달러 (CAGR 17.6%)",
+      "target_customers": "하이퍼스케일러, 네오클라우드, 소버린 클라우드, 엔터프라이즈 AI 데이터센터"
+    },
+    "problem_statement": {
+      "network_wall": "GPU 컴퓨트와 메모리 대역폭은 연간 약 10배 향상되는 반면, 브로드컴/마벨/시스코 등 기존 데이터센터 스위치는 2~3년에 2~3배만 개선",
+      "gpu_waste": "조직들은 통상 GPU 예산의 60~70%를 유휴 자원에 낭비",
+      "billions_wasted": "AI 데이터센터에 대한 수십억 달러 투자가 네트워크 병목 때문에 낭비되고 있음"
+    }
+  },
+
+  "founder_backgrounds": {
+    "drew_perkins": {
+      "career_start": "1980년대",
+      "ppp_protocol": "인터넷의 핵심 프로토콜 TCP/IP의 일부인 PPP(Point-to-Point Protocol) 공동 개발 - 초기 인터넷 성장의 핵심 기여",
+      "fore_systems": "패킷 스위치 인터넷 기술 혁신 기업 FORE Systems에서 시니어 엔지니어링 및 매니지먼트 역할",
+      "lightera_networks": "1998년 공동 창업 → 1999년 시에나(Ciena)에 5억 달러 이상에 매각",
+      "infinera": "2001년 공동 창업, CTO 역임. 세계 최초 대규모 광자 집적회로(PIC) 개발. IPO 후 2025년 2월 28일 노키아(Nokia)에 23억 달러에 인수 완료",
+      "total_exit_value": "30억 달러 이상의 기업 매각 실적"
+    },
+    "omar_hassen": {
+      "background": "브로드컴(Broadcom)과 마벨(Marvell)에서 네트워킹 칩 설계 경력",
+      "meeting": "2023년 말 드류 퍼킨스와 만남",
+      "expertise": "네트워킹 ASIC 칩 설계 전문가"
+    }
+  },
+
+  "quotes": {
+    "drew_perkins_ceo": [
+      "수십억 달러의 AI 데이터센터 투자가 네트워크 벽(network wall) 때문에 낭비되고 있다 (Billions of dollars of investment in AI data centers are being wasted because of the network wall)",
+      "기존 업계 벤더들이 약속하는 더딘 개선 속도로는 문제를 해결하기에 전혀 부족하다 (The plodding pace of improvement promised by the existing industry vendors is simply inadequate to solve the problem)"
+    ],
+    "gregory_waters_socratic_partners": "에리두의 혁신적 아키텍처는 처리량을 극적으로 향상시키며, 차세대 AI 대부분이 의존할 플랫폼이다 (Eridu's novel architecture dramatically improves throughput and is a platform that nearly all next generation AI will depend on)",
+    "john_doerr_kleiner_perkins": "에리두의 업계 베테랑 팀은 검증되었다. 이전 회사들에서 수십억 달러의 네트워킹 혁신을 이뤄냈다 (Eridu's team of industry veterans is proven – in prior companies they have delivered billions in networking innovation)",
+    "dylan_patel_semianalysis": "에리두는 차세대 인터커넥트 규모를 구현할 팀과 비전을 갖춘 첫 번째 회사다 (Eridu is the first company I've seen with the team and vision to deliver the next interconnect scale required)"
+  },
+
+  "competitive_landscape": {
+    "broadcom": {
+      "market_share": "클라우드 데이터센터 스위치 시장 약 90%, 이더넷 환경 약 70% 점유",
+      "latest_product": "Tomahawk 6 (102.4 Tbps 스위칭 용량)",
+      "ai_switch_backlog": "100억 달러 이상의 AI 스위치 수주 잔량"
+    },
+    "cisco": {
+      "latest_product": "Silicon One G300 AI 네트워킹 칩 (102.4 Tbps)",
+      "availability": "2026년 하반기 고객 공급 예정"
+    },
+    "marvell": {
+      "role": "데이터센터 스위치 ASIC 공급"
+    },
+    "nvidia": {
+      "role": "InfiniBand 및 NVLink를 통한 GPU 인터커넥트 시장 지배"
+    },
+    "ethernet_vs_infiniband": {
+      "trend": "2025년 중반부터 이더넷이 AI 백엔드 네트워크에서 주도권 확보",
+      "cost_difference": "InfiniBand는 포트당 1.5~2.5배 높은 비용 (512 GPU 클러스터 기준 128개 GPU 추가 구매 가능한 비용 차이)"
+    }
+  },
+
+  "sources": [
+    {"url": "https://techcrunch.com/2026/03/10/ai-network-startup-eridu-emerges-from-stealth-with-hefty-200m-series-a/", "title": "TechCrunch - AI network startup Eridu emerges from stealth", "type": "original"},
+    {"url": "https://markets.financialcontent.com/stocks/article/bizwire-2026-3-10-eridu-emerges-from-stealth-with-over-200m-in-funding-to-break-through-the-network-wall-and-unlock-faster-ai", "title": "BusinessWire Press Release - Eridu emerges from stealth", "type": "press_release"},
+    {"url": "https://finance.yahoo.com/news/ai-network-startup-eridu-emerges-120000060.html", "title": "Yahoo Finance - Eridu Series A coverage", "type": "additional"},
+    {"url": "https://eridu.ai/", "title": "Eridu Official Website", "type": "official"},
+    {"url": "https://www.builtinsf.com/company/eridu-ai", "title": "Built In SF - Eridu Company Profile", "type": "additional"},
+    {"url": "https://www.nokia.com/newsroom/nokia-completes-acquisition-of-infinera-to-create-innovation-powerhouse-in-optical-networks-with-the-scale-to-power-the-data-center-revolution/", "title": "Nokia - Infinera Acquisition Completion", "type": "additional"},
+    {"url": "https://alejandrocremades.com/drew-perkins/", "title": "Drew Perkins Founder Profile", "type": "additional"},
+    {"url": "https://www.globenewswire.com/news-release/2026/02/13/3238149/0/en/Data-Center-Networking-Market-to-Expand-at-17-6-CAGR-Through-2030.html", "title": "Data Center Networking Market Forecast", "type": "market_data"},
+    {"url": "https://techblog.comsoc.org/2026/02/11/ciscos-silicon-one-g300-as-the-dominant-ai-networking-fabric-competing-with-broadcoms-tomahawk-6-series/", "title": "IEEE ComSoc - Cisco vs Broadcom AI networking", "type": "competitive"}
+  ]
+}

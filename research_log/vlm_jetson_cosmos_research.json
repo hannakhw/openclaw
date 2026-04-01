@@ -1,0 +1,346 @@
+{
+  "article_id": "c40e46cb801b",
+  "research_date": "2026-02-24",
+  "topic": "NVIDIA Cosmos Reasoning 2B VLM을 Jetson 엣지 디바이스에 배포하는 방법",
+  "original_url": "https://huggingface.co/blog/nvidia/cosmos-on-jetson",
+  "source": "HuggingFace Blog (NVIDIA 공식)",
+
+  "core_summary": "엔비디아가 허깅페이스 블로그를 통해 오픈소스 비전-언어 모델(VLM) '코스모스 리즈닝 2B(Cosmos Reasoning 2B)'를 젯슨(Jetson) 엣지 디바이스에 배포하는 튜토리얼을 공개했다. FP8 양자화를 적용한 20억 파라미터 모델로, vLLM 프레임워크를 활용해 젯슨 AGX 소르(Thor), 젯슨 AGX 오린(Orin), 젯슨 오린 슈퍼 나노(Super Nano) 등 전 라인업에서 구동 가능하다. 실시간 웹캠 기반 물리 AI 추론이 가능하며, 로봇 제조·자율주행·영상 분석 등 엣지 AI 분야에 활용할 수 있다.",
+
+  "key_model_info": {
+    "model_name": "NVIDIA Cosmos Reasoning 2B (Cosmos-Reason2-2B)",
+    "parameter_count": "20억(2B) 파라미터",
+    "larger_variant": "80억(8B) 파라미터 모델도 존재",
+    "quantization": "FP8 정적 양자화 (FP8 static KV cache)",
+    "model_weight_size": "약 5GB (FP8 양자화 후)",
+    "container_image_size": "약 8GB (vLLM 컨테이너)",
+    "total_storage": "약 13GB",
+    "context_window": "256K 입력 토큰 (이전 세대 대비 16배 확대)",
+    "release_date": "2025년 12월 19일",
+    "license": "NVIDIA Open Model License (상업적 사용 가능, 파생 모델 배포 허용)",
+    "framework": "vLLM",
+    "reasoning_parser": "qwen3 (체인-오브-소트 추론)"
+  },
+
+  "supported_hardware": [
+    {
+      "device": "Jetson AGX Thor",
+      "jetpack": "JetPack 7 (L4T r38.x)",
+      "max_model_len": 8192,
+      "gpu_memory_utilization": 0.8,
+      "notes": "최신 블랙웰 아키텍처 기반, 최대 1,200 FP4 TFLOPS"
+    },
+    {
+      "device": "Jetson AGX Orin (64GB/32GB)",
+      "jetpack": "JetPack 6 (L4T r36.x)",
+      "max_model_len": 8192,
+      "gpu_memory_utilization": 0.8,
+      "notes": "최대 275 TOPS AI 추론 성능"
+    },
+    {
+      "device": "Jetson Orin Super Nano",
+      "jetpack": "JetPack 6 (L4T r36.x)",
+      "max_model_len": 256,
+      "gpu_memory_utilization": 0.65,
+      "max_sequences": 1,
+      "notes": "메모리 제약 환경, 속도보다 메모리 최적화 우선"
+    }
+  ],
+
+  "cosmos_reason2_capabilities": [
+    "물리적 상식 추론 (Physical common sense reasoning)",
+    "시공간 이해 (Spatio-temporal understanding)",
+    "2D/3D 포인트 로컬라이제이션",
+    "바운딩 박스 좌표 추출",
+    "궤적(Trajectory) 데이터 출력",
+    "OCR 지원 (v2부터 신규)",
+    "다중 프레임레이트/해상도 비디오 분석",
+    "체인-오브-소트 장문 추론",
+    "로봇 행동 계획 (Embodied decision making)"
+  ],
+
+  "numerical_data": [
+    {
+      "metric": "코스모스 리즈닝 2B 모델 크기",
+      "value": "20억(2B) 파라미터",
+      "source": "HuggingFace"
+    },
+    {
+      "metric": "FP8 양자화 후 모델 가중치 크기",
+      "value": "약 5GB",
+      "source": "HuggingFace blog"
+    },
+    {
+      "metric": "총 스토리지 요구량",
+      "value": "약 13GB (모델 5GB + 컨테이너 8GB)",
+      "source": "HuggingFace blog"
+    },
+    {
+      "metric": "컨텍스트 윈도우",
+      "value": "256K 토큰 (이전 16K 대비 16배 확대)",
+      "source": "NVIDIA Cosmos Reason 2 블로그"
+    },
+    {
+      "metric": "젯슨 T4000 AI 연산 성능",
+      "value": "1,200 FP4 TFLOPS",
+      "source": "NVIDIA"
+    },
+    {
+      "metric": "젯슨 T4000 메모리",
+      "value": "64GB",
+      "source": "NVIDIA"
+    },
+    {
+      "metric": "젯슨 T4000 가격",
+      "value": "1,999달러 (1K 수량 기준)",
+      "source": "NVIDIA Newsroom"
+    },
+    {
+      "metric": "젯슨 T4000 전력",
+      "value": "40~70W 구성 가능",
+      "source": "NVIDIA"
+    },
+    {
+      "metric": "젯슨 AGX 오린 대비 성능 향상",
+      "value": "4배 이상 AI 연산, 4배 에너지 효율",
+      "source": "NVIDIA"
+    },
+    {
+      "metric": "젯슨 AGX 오린 최대 성능",
+      "value": "275 TOPS",
+      "source": "NVIDIA"
+    },
+    {
+      "metric": "엣지 AI 시장 규모(2025)",
+      "value": "약 249억 달러",
+      "source": "Grand View Research"
+    },
+    {
+      "metric": "엣지 AI 시장 전망(2033)",
+      "value": "약 1,187억 달러",
+      "source": "Grand View Research"
+    },
+    {
+      "metric": "엣지 AI 시장 CAGR",
+      "value": "21.7% (2026~2033)",
+      "source": "Grand View Research"
+    },
+    {
+      "metric": "코스모스 프레딕트 2.5 학습 데이터",
+      "value": "2억 클립",
+      "source": "NVIDIA"
+    },
+    {
+      "metric": "엔비디아 젯슨 생태계",
+      "value": "개발자 100만 명+, 고객 6,000+, 스타트업 2,000+, 파트너 150+",
+      "source": "NVIDIA"
+    },
+    {
+      "metric": "우버 AV 사용 사례 LingoQA 성능 향상",
+      "value": "63.2% → 77.0% (13.8%p 개선)",
+      "source": "NVIDIA Cosmos Reason 2 블로그"
+    },
+    {
+      "metric": "한국 로봇 밀도",
+      "value": "직원 1만 명당 1,012대 (세계 1위)",
+      "source": "Interact Analysis"
+    },
+    {
+      "metric": "현대차그룹 2026~2030 국내 투자",
+      "value": "125.2조 원 (AI·로보틱스에 89조 원)",
+      "source": "Hyundai Motor Group"
+    }
+  ],
+
+  "quotes": [
+    {
+      "speaker": "NVIDIA (블로그)",
+      "quote": "Vision-Language Models (VLMs) mark a significant leap in AI by blending visual perception with semantic reasoning.",
+      "context": "VLM 기술의 의의 설명"
+    },
+    {
+      "speaker": "NVIDIA (블로그)",
+      "quote": "The rapid evolution of reasoning accuracy and efficiency has made these models ideal for edge devices.",
+      "context": "엣지 디바이스에 VLM 배포 가능해진 배경"
+    },
+    {
+      "speaker": "NVIDIA (성능 참고)",
+      "quote": "Slow inference on Orin — this is expected with the memory-constrained configuration. Cosmos Reasoning 2B FP8 on Orin prioritizes fitting in memory over speed.",
+      "context": "오린 나노에서의 성능 한계 설명"
+    },
+    {
+      "speaker": "젠슨 황(Jensen Huang), 엔비디아 CEO",
+      "quote": "The ChatGPT moment for robotics is here. Breakthroughs in physical AI unlock entirely new applications.",
+      "context": "CES 2026 물리 AI 모델 발표"
+    }
+  ],
+
+  "competitive_landscape": {
+    "edge_ai_vlm_models": [
+      {
+        "company": "NVIDIA",
+        "model": "Cosmos Reasoning 2B/8B",
+        "approach": "FP8 양자화, vLLM 프레임워크, 젯슨 전 라인업 지원",
+        "strength": "물리 AI 특화, 엣지-클라우드 통합 생태계"
+      },
+      {
+        "company": "Meta",
+        "model": "Llama 3.2 Vision (1B/3B)",
+        "approach": "경량 멀티모달 모델, 온디바이스 배포",
+        "strength": "광범위한 오픈소스 커뮤니티"
+      },
+      {
+        "company": "Google",
+        "model": "Gemma 3 (270M~)",
+        "approach": "초소형 모델부터 지원",
+        "strength": "다양한 크기 옵션, TPU 최적화"
+      },
+      {
+        "company": "Microsoft",
+        "model": "Phi-4 mini (3.8B)",
+        "approach": "SLM 전략, 윈도우 디바이스 최적화",
+        "strength": "Azure IoT Edge 통합"
+      },
+      {
+        "company": "Qualcomm",
+        "model": "AI Hub 모델들",
+        "approach": "스냅드래곤 칩 최적화",
+        "strength": "모바일/IoT 엣지 시장 장악"
+      },
+      {
+        "company": "HCLTech",
+        "model": "VisionX 2.0",
+        "approach": "엔비디아 기술 기반 멀티모달 엣지 플랫폼",
+        "strength": "기업용 솔루션, 제조업 특화"
+      }
+    ],
+    "jetson_hardware_lineup": [
+      {
+        "model": "Jetson T4000 (Thor)",
+        "performance": "1,200 FP4 TFLOPS",
+        "memory": "64GB",
+        "power": "40~70W",
+        "price": "$1,999 (1K 수량)",
+        "target": "휴머노이드 로봇, 대규모 물리 AI"
+      },
+      {
+        "model": "Jetson T5000 (Thor)",
+        "performance": "2,070 FP4 TFLOPS",
+        "memory": "128GB",
+        "power": "미공개",
+        "price": "미공개",
+        "target": "최상위 엣지 AI"
+      },
+      {
+        "model": "Jetson AGX Orin",
+        "performance": "275 TOPS",
+        "memory": "최대 64GB",
+        "power": "15~60W",
+        "price": "$999~",
+        "target": "로봇, 자율주행, 영상 분석"
+      },
+      {
+        "model": "Jetson Orin Super Nano",
+        "performance": "67 TOPS",
+        "memory": "8GB",
+        "power": "7~25W",
+        "price": "$249~",
+        "target": "엔트리 레벨 엣지 AI"
+      }
+    ]
+  },
+
+  "korean_implications": {
+    "summary": "한국은 제조업 로봇 밀도 세계 1위(직원 1만 명당 1,012대)로, 엣지 AI VLM 기술의 주요 수혜국이 될 전망이다. 현대차그룹은 2026~2030년 AI·로보틱스에 89조 원을 투자하며, 보스턴 다이내믹스의 Atlas 휴머노이드를 2028년부터 제조 현장에 배치할 계획이다. 삼성전자는 CES 2026에서 AI 로봇 기술을 선보였고, LG전자는 엔비디아 기술 기반 가정용 로봇을 개발 중이다.",
+    "key_points": [
+      "한국 로봇 밀도 세계 1위: 직원 1만 명당 1,012대 — 엣지 VLM 기술 수요 높음",
+      "현대차그룹 125.2조 원 투자(2026~2030): AI·로보틱스·자율주행에 89조 원 집중",
+      "현대차, 보스턴 다이내믹스 Atlas 휴머노이드 2028년 제조 현장 배치 계획",
+      "LG전자, CES 2026에서 엔비디아 기술 기반 AI 로봇 공개",
+      "삼성전자·현대·두산, CES 2026에서 AI·로보틱스 경쟁 가속화",
+      "한국 산업 4.0: 디지털 트윈, IoT, AI가 제조업에 이미 통합 중",
+      "중국 로봇 제조사의 한국 시장 점유율 50% 초과(2024) — 기술 자립 필요성 부각",
+      "코스모스 리즈닝 2B 같은 오픈소스 엣지 VLM은 한국 중소 제조기업의 AI 도입 장벽을 낮출 수 있음"
+    ]
+  },
+
+  "edge_ai_market_trends_2026": [
+    "엣지 AI 시장 2025년 249억 달러 → 2033년 1,187억 달러 (CAGR 21.7%)",
+    "제조업 분야가 가장 빠른 성장 예상 (인더스트리 4.0 가속화)",
+    "SLM(Small Language Model) 시대: LLM에서 과제 특화 소형 모델로 전환",
+    "VLM의 엣지 프로덕션 단계 진입: 2026년 연구 환경을 넘어 실무 배포 시작",
+    "컴퓨터 비전이 엣지 AI 최대 활용 분야: 제조·소매·의료·스마트시티",
+    "클라우드-엣지 연속체(Continuum): 클라우드(학습) + 엣지(추론) 분업 구조 확산",
+    "양자화 기술 발전: FP8, AWQ 4비트로 모델 크기 4~8배 축소 가능"
+  ],
+
+  "nvidia_ecosystem_integration": {
+    "cosmos_family": [
+      "Cosmos Reasoning 2 (2B/8B): VLM, 물리 추론",
+      "Cosmos Predict 2.5: 미래 상태 예측 세계 모델",
+      "Cosmos Transfer 2.5: 비디오-세계 스타일 변환",
+      "GR00T N1.6: 휴머노이드 로봇 전신 제어 VLA 모델"
+    ],
+    "software_stack": [
+      "vLLM: 추론 서빙 프레임워크",
+      "TensorRT Edge-LLM: 엣지 최적화 추론",
+      "JetPack 7.1: 최신 SDK",
+      "Isaac Lab-Arena: 로봇 정책 평가 벤치마크",
+      "OSMO: 클라우드 네이티브 로봇 워크플로우 오케스트레이션"
+    ],
+    "huggingface_integration": "엔비디아 로봇 개발자 200만 명 + 허깅페이스 AI 빌더 1,300만 명 연결"
+  },
+
+  "sources": [
+    {
+      "url": "https://huggingface.co/blog/nvidia/cosmos-on-jetson",
+      "title": "Deploying Open Source VLM on Jetson - HuggingFace Blog",
+      "type": "original"
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/visual-language-intelligence-and-edge-ai-2-0",
+      "title": "Visual Language Intelligence and Edge AI 2.0 with NVIDIA Cosmos Nemotron - NVIDIA Technical Blog",
+      "type": "additional"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/nvidia-cosmos-reason-2-brings-advanced-reasoning",
+      "title": "NVIDIA Cosmos Reason 2 Brings Advanced Reasoning To Physical AI - HuggingFace",
+      "type": "additional"
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-releases-new-physical-ai-models-as-global-partners-unveil-next-generation-robots",
+      "title": "NVIDIA Releases New Physical AI Models as Global Partners Unveil Next-Generation Robots - NVIDIA Newsroom",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.grandviewresearch.com/industry-analysis/edge-ai-market-report",
+      "title": "Edge AI Market Size, Share & Trends | Industry Report, 2033 - Grand View Research",
+      "type": "market_data"
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/accelerate-ai-inference-for-edge-and-robotics-with-nvidia-jetson-t4000-and-nvidia-jetpack-7-1",
+      "title": "Accelerate AI Inference for Edge and Robotics with NVIDIA Jetson T4000 - NVIDIA Technical Blog",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.stimson.org/2026/revolutionizing-the-industrial-base-south-koreas-ai-integration-in-manufacturing/",
+      "title": "South Korea's AI Integration in Manufacturing - Stimson Center",
+      "type": "korean_context"
+    },
+    {
+      "url": "https://www.hyundaimotorgroup.com/en/news/CONT0000000000198146",
+      "title": "Hyundai Motor Group AI Robotics Strategy CES 2026",
+      "type": "korean_context"
+    },
+    {
+      "url": "https://interactanalysis.com/insight/south-korea-a-prominent-emerging-market-in-ai-robotics/",
+      "title": "South Korea: A prominent emerging market in AI robotics - Interact Analysis",
+      "type": "korean_context"
+    },
+    {
+      "url": "https://www.dell.com/en-us/blog/the-power-of-small-edge-ai-predictions-for-2026/",
+      "title": "The Power of Small: Edge AI Predictions for 2026 - Dell",
+      "type": "market_trend"
+    }
+  ]
+}

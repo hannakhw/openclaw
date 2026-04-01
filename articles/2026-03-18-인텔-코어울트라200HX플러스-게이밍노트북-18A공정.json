@@ -1,0 +1,17 @@
+{
+  "title": "인텔 코어 울트라 200HX 플러스 출시, 게이밍 노트북 8% 성능 향상과 18A 공정의 분기점",
+  "date": "2026-03-18",
+  "category": "하드웨어",
+  "tags": ["인텔", "코어울트라", "200HX플러스", "게이밍노트북", "18A공정", "애로우레이크", "파운드리"],
+  "related_keywords": ["인텔", "코어 울트라 9 290HX 플러스", "코어 울트라 7 270HX 플러스", "애로우 레이크 리프레시", "바이너리 최적화 도구", "18A 공정", "팬서 레이크", "AMD 스트릭스 할로", "게이밍 노트북"],
+  "excerpt": "인텔이 코어 울트라 200HX 플러스 모바일 CPU를 출시했다. 290HX 플러스는 전세대 대비 게이밍 8%, 싱글스레드 7% 성능 향상을 달성했으며, 업계 최초 바이너리 최적화 도구를 도입했다. 18A 공정 수율도 월 7% 개선 중이다.",
+  "sources": [
+    "https://newsroom.intel.com/client-computing/intel-launches-core-ultra-200hx-plus-series-mobile-processors",
+    "https://www.tomshardware.com/pc-components/cpus/intel-launches-core-ultra-200hx-plus-mobile-cpus-including-290hx-plus-and-270hx-plus-flagships-arrow-lake-refresh-is-up-to-8-percent-faster-in-gaming",
+    "https://videocardz.com/newz/intel-launches-core-ultra-200hx-plus-arrow-lake-refresh-mobile-cpus-290hx-plus-is-8-faster-than-285hx",
+    "https://www.windowscentral.com/hardware/intel/intel-core-ultra-200hx-plus-series-mobile-announced",
+    "https://www.intel.com/content/www/us/en/products/sku/245960/intel-core-ultra-9-processor-290hx-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+    "https://winbuzzer.com/2026/03/17/intels-18a-14a-roadmap-2026-foundry-panther-lake-xcxwbn/",
+    "https://overclock3d.net/news/misc/intel-confirms-steady-18a-yield-improvements-and-14a-progress/"
+  ]
+}

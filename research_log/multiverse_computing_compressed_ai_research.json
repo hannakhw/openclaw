@@ -1,0 +1,161 @@
+{
+  "topic": "스페인 '수니콘' 멀티버스컴퓨팅, 양자 영감 압축 AI 모델 '하이퍼노바 60B' 무료 공개",
+  "url": "https://techcrunch.com/2026/02/24/spanish-soonicorn-multiverse-computing-releases-free-compressed-ai-model/",
+  "researched_at": "2026-02-25",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/02/24/spanish-soonicorn-multiverse-computing-releases-free-compressed-ai-model/",
+      "title": "TechCrunch - Spanish 'soonicorn' Multiverse Computing releases free compressed AI model",
+      "type": "original"
+    },
+    {
+      "url": "https://www.globenewswire.com/news-release/2026/02/24/3243695/0/en/Multiverse-Computing-Opens-Full-Access-to-HyperNova-60B-2602-on-Hugging-Face.html",
+      "title": "GlobeNewsWire - Multiverse Computing Opens Full Access to HyperNova 60B 2602 on Hugging Face",
+      "type": "press_release"
+    },
+    {
+      "url": "https://siliconangle.com/2026/02/10/report-ai-model-compression-startup-multiverse-seeking-e500m-funding-round/",
+      "title": "SiliconANGLE - AI model compression startup Multiverse seeking €500M funding round",
+      "type": "additional"
+    },
+    {
+      "url": "https://quantumzeitgeist.com/multiverse-computing-hypernova-60b-llm-compression/",
+      "title": "Quantum Zeitgeist - Multiverse Computing Launches HyperNova 60B 2602, 50% Compressed LLM",
+      "type": "additional"
+    },
+    {
+      "url": "https://fortune.com/2025/10/09/artificial-intelligence-multiverse-computing-compressed-ai-models-slms/",
+      "title": "Fortune - Why AI startup Multiverse Computing thinks smaller AI is better AI",
+      "type": "background"
+    },
+    {
+      "url": "https://multiversecomputing.com/resources/multiverse-computing-raises-usd215m-to-scale-ground-breaking-technology-that-compresses-llms-by",
+      "title": "Multiverse Computing - $215M Series B 공식 발표",
+      "type": "background"
+    }
+  ],
+  "key_data": [
+    {
+      "metric": "하이퍼노바 60B 모델 압축률",
+      "value": "50% 크기 축소 (61GB → 32GB)",
+      "context": "오픈AI gpt-oss-120B 기반, 절반 크기로 압축하면서 도구 호출 성능 거의 유지"
+    },
+    {
+      "metric": "CompactifAI 최대 압축률",
+      "value": "최대 95%까지 모델 크기 축소 가능",
+      "context": "업계 표준(50-60% 압축 시 20-30% 정확도 손실) 대비, 95% 압축에도 2-3% 정확도 손실에 그침"
+    },
+    {
+      "metric": "에이전트 도구 사용(Tau2-Bench) 성능",
+      "value": "5배 향상",
+      "context": "이전 버전 대비 에이전틱 도구 사용 벤치마크에서 5배 성능 개선"
+    },
+    {
+      "metric": "에이전틱 코딩(Terminal Bench Hard) 성능",
+      "value": "2배 향상",
+      "context": "터미널 작업 및 코딩 벤치마크에서 2배 성능 개선"
+    },
+    {
+      "metric": "함수 호출(BFCL v4) 성능",
+      "value": "1.5배 향상",
+      "context": "함수 호출 벤치마크에서 1.5배 성능 개선"
+    },
+    {
+      "metric": "추론 비용 절감",
+      "value": "50%-80% 추론 비용 절감",
+      "context": "CompactifAI 압축 모델은 원본 대비 추론 비용을 50-80% 줄임"
+    },
+    {
+      "metric": "처리 속도 향상",
+      "value": "4배~12배 빠른 처리 속도",
+      "context": "압축 모델이 원본 대비 4-12배 빠른 추론 속도 제공"
+    },
+    {
+      "metric": "에너지 효율 개선",
+      "value": "84% 에너지 효율 향상",
+      "context": "원본 모델 대비 84% 에너지 효율 개선"
+    },
+    {
+      "metric": "시리즈 B 투자 유치",
+      "value": "2억 1,500만 달러(약 3,118억 원)",
+      "context": "2025년 6월 시리즈 B 라운드, 불하운드캐피털 주도, HP테크벤처스, 도시바 등 참여"
+    },
+    {
+      "metric": "신규 펀딩 라운드 추진",
+      "value": "5억 유로(약 8,625억 원) 규모, 기업가치 15억 유로(약 2조 5,875억 원)",
+      "context": "2026년 상반기 마감 예정, 수니콘(곧 유니콘) 지위 확보 목표"
+    },
+    {
+      "metric": "누적 투자 유치",
+      "value": "약 2억 9,000만 달러(약 4,205억 원)",
+      "context": "2회의 펀딩 라운드를 통해 총 2.9억 달러 조달"
+    },
+    {
+      "metric": "2025년 예상 매출",
+      "value": "2,500만 달러(약 363억 원)",
+      "context": "Fortune 보도 기준 2025년 예상 매출"
+    },
+    {
+      "metric": "고객 수",
+      "value": "100개 이상 글로벌 고객",
+      "context": "이베르드롤라, 보쉬, 캐나다 중앙은행, 무디스, 텔레포니카, 딜로이트, 인텔 등"
+    },
+    {
+      "metric": "특허 보유",
+      "value": "160개 이상",
+      "context": "양자 영감 AI 압축 관련 특허 포트폴리오"
+    },
+    {
+      "metric": "직원 수",
+      "value": "약 237명 (2025년 11월 기준, 급성장 중)",
+      "context": "2025년 6월 약 160명에서 11월 237명으로 빠르게 증가"
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "엔리케 리사소 올모스(Enrique Lizaso Olmos), 멀티버스컴퓨팅 CEO",
+      "quote": "Each generation of our compressed models pushes the boundaries of what's possible with efficient AI.",
+      "quote_kr": "우리 압축 모델의 각 세대는 효율적인 AI로 가능한 것의 한계를 넓히고 있다."
+    },
+    {
+      "speaker": "엔리케 리사소 올모스(Enrique Lizaso Olmos), 멀티버스컴퓨팅 CEO",
+      "quote": "Compression is an iterative process of improvement, not a one-time optimization.",
+      "quote_kr": "압축은 일회성 최적화가 아니라 지속적인 개선 과정이다."
+    },
+    {
+      "speaker": "로만 오루스(Román Orús), 멀티버스컴퓨팅 공동 창업자 겸 최고과학책임자(CSO)",
+      "quote": "There is a big problem with the way we are doing AI. It is fundamentally wrong.",
+      "quote_kr": "현재 AI를 하는 방식에는 큰 문제가 있다. 근본적으로 잘못됐다."
+    }
+  ],
+  "company_background": {
+    "name_kr": "멀티버스컴퓨팅(Multiverse Computing)",
+    "founded": "2019년",
+    "headquarters": "스페인 도노스티아(산세바스티안), 바스크 지방",
+    "founders": [
+      "엔리케 리사소 올모스(Enrique Lizaso Olmos) - CEO, 전직 의사·은행가, 50대 중반에 기술 창업",
+      "로만 오루스(Román Orús) - CSO, 양자물리학자, 텐서 네트워크 분야 선구자",
+      "사무엘 무겔(Samuel Mugel) - CTO",
+      "알폰소 루비오(Alfonso Rubio) - CMO"
+    ],
+    "offices": "도노스티아(본사), 마드리드, 샌프란시스코",
+    "products": [
+      "CompactifAI - 양자 영감 텐서 네트워크 기반 LLM 압축 플랫폼",
+      "하이퍼노바(HyperNova) 시리즈 - 압축 LLM 모델",
+      "슬림(Slim) 시리즈 - 압축된 메타 라마, 미스트랄 모델",
+      "슈퍼플라이(Superfly) - 스마트폰용 압축 모델",
+      "치킨브레인(ChickenBrain) - 추론 기능 탑재 압축 Llama 3.1",
+      "싱귤래리티(Singularity) - 산업별 AI 자동화 플랫폼"
+    ],
+    "key_clients": "이베르드롤라, 보쉬, 캐나다 중앙은행, 무디스, 알리안츠, 텔레포니카, 딜로이트, 인텔, 미국 정부 기관(메디케이드 플랫폼 등)",
+    "investors": "불하운드캐피털(Bullhound Capital), HP테크벤처스, 도시바, 퀀토네이션(Quantonation), 포지포인트캐피털, CDP벤처캐피털, 산탄데르 기후 VC 등"
+  },
+  "technical_details": {
+    "approach": "양자 영감 텐서 네트워크(Tensor Networks)를 활용해 신경망의 가중치 행렬을 텐서 네트워크로 변환하여 모델을 재구조화. 단순 축소가 아닌 핵심 신경망 구성 요소를 보존하는 방식",
+    "key_paper": "2024년 5월 연구 논문에서 Llama 2 7B를 메모리 기준 93% 압축하면서 정확도 손실 3%에 그치는 성과 입증",
+    "compression_vs_industry": "업계 표준은 50-60% 압축 시 20-30% 정확도 손실 vs CompactifAI는 95% 압축에도 2-3% 정확도 손실",
+    "deployment_targets": "클라우드, 프라이빗 데이터센터, PC, 스마트폰, 자동차, 드론, 라즈베리파이"
+  },
+  "korean_implications": "멀티버스컴퓨팅의 양자 영감 AI 압축 기술은 한국 시장에 다음과 같은 시사점을 준다.\n\n첫째, 한국 기업들의 온디바이스 AI 전략에 직접적 영향을 미칠 수 있다. 삼성전자는 갤럭시 시리즈에서 온디바이스 AI를 핵심 전략으로 추진 중이며, 삼성리서치도 LittleBit 등 자체 양자화 기술을 개발하고 있다. CompactifAI의 95% 압축 기술은 삼성, LG 등 한국 제조사가 스마트폰·가전에 더 강력한 AI 모델을 탑재할 수 있는 가능성을 열어준다.\n\n둘째, AI 인프라 비용 절감 측면에서 의미가 크다. 추론 비용 50-80% 절감, 에너지 효율 84% 향상이라는 수치는 네이버, 카카오, KT 등 한국 AI 서비스 기업들이 GPU 의존도를 줄이고 운영 비용을 대폭 절감할 수 있음을 시사한다.\n\n셋째, 한국의 AI 주권 전략과 맞닿아 있다. 하이퍼노바 모델이 허깅페이스에서 무료로 공개되면서, 한국 기업과 연구기관이 이를 기반으로 한국어 특화 압축 모델을 개발하거나, 자체 소버린 AI 인프라 구축에 활용할 수 있다.\n\n넷째, 한국 스타트업 노타(Nota)가 2025년 11월 코스닥에 상장하며 AI 모델 경량화 시장의 성장성을 입증한 바 있어, CompactifAI와 같은 글로벌 경쟁사의 동향은 한국 AI 경량화 생태계에 경쟁 압력을 줄 수 있다.",
+  "summary_kr": "스페인 '수니콘' 스타트업 멀티버스컴퓨팅이 오픈AI의 gpt-oss-120B를 50% 압축한 '하이퍼노바 60B 2602' 모델을 허깅페이스에 무료로 공개했다. 이 모델은 양자 영감 텐서 네트워크 기술(CompactifAI)로 61GB를 32GB로 줄이면서도 도구 호출 성능은 원본과 거의 동일하게 유지하며, 에이전트 성능 벤치마크에서 최대 5배 향상을 달성했다. 2025년 시리즈 B에서 2억 1,500만 달러를 유치한 이 회사는 현재 5억 유로(기업가치 15억 유로) 규모의 신규 펀딩을 추진 중이며, 최대 95% AI 모델 압축이라는 기술력으로 AI 효율화 시장을 선도하고 있다."
+}

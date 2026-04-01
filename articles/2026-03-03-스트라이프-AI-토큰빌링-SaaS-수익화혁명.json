@@ -1,0 +1,16 @@
+{
+  "title": "스트라이프, AI 비용을 수익으로…LLM 토큰 빌링 플랫폼 공개",
+  "date": "2026-03-03",
+  "category": "핀테크/AI",
+  "tags": ["스트라이프", "AI빌링", "토큰과금", "SaaS", "사용량기반과금", "에이전틱커머스", "LLM"],
+  "sources": [
+    "https://techcrunch.com/2026/03/02/stripe-wants-to-turn-your-ai-costs-into-a-profit-center/",
+    "https://www.thisweekinfintech.com/inside-stripes-effort-to-build-the-economic-infrastructure-for-ai/",
+    "https://bitcoinethereumnews.com/tech/stripe-flags-ai-native-shift-as-usage-pricing-reshapes-saas/",
+    "https://docs.stripe.com/billing/token-billing",
+    "https://stripe.com/blog/create-new-monetization-opportunities-with-recent-stripe-billing-upgrades",
+    "https://stripe.com/blog/a-framework-for-pricing-ai-products",
+    "https://www.pymnts.com/news/fintech-investments/2026/stripe-reaches-record-valuation-global-volume-hits-2-trillion-dollars/"
+  ],
+  "요약": "스트라이프가 AI 기업의 LLM 토큰 비용을 고객에게 자동 전가하고 마진을 확보할 수 있는 토큰 빌링 플랫폼을 프라이빗 프리뷰로 공개했다. AI 게이트웨이를 통해 모델 호출과 과금을 단일 요청으로 처리하며, 오픈AI·앤스로픽·구글 제미나이 등 주요 모델 가격을 실시간 동기화한다. AI 기능 보유 기업의 58%만 수익화에 성공한 현실에서, SaaS 과금 모델의 토큰 기반 전환을 가속화하는 핵심 인프라가 될 전망이다."
+}

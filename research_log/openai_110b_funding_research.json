@@ -1,0 +1,110 @@
+{
+  "topic": "오픈AI 1,100억 달러 사상 최대 투자 유치 + ChatGPT 주간 활성 사용자 9억 명 돌파",
+  "research_date": "2026-02-28",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/02/27/openai-raises-110b-in-one-of-the-largest-private-funding-rounds-in-history/",
+      "title": "TechCrunch - OpenAI raises $110B in one of the largest private funding rounds in history",
+      "type": "original"
+    },
+    {
+      "url": "https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users/",
+      "title": "TechCrunch - ChatGPT reaches 900M weekly active users",
+      "type": "original"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-02-27/openai-finalizes-110-billion-funding-at-730-billion-valuation",
+      "title": "Bloomberg - OpenAI finalizes $110 billion funding at $730 billion valuation",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/02/27/open-ai-funding-round-amazon.html",
+      "title": "CNBC - OpenAI funding round Amazon",
+      "type": "additional"
+    },
+    {
+      "url": "https://biz.heraldcorp.com/article/10684371",
+      "title": "헤럴드경제",
+      "type": "additional"
+    }
+  ],
+  "key_facts": [
+    "오픈AI 1,100억 달러(약 159조 5,000억 원) 투자 유치 - 역대 최대 민간 투자",
+    "아마존 500억 달러, 엔비디아 300억 달러, 소프트뱅크 300억 달러 참여",
+    "프리머니 기업가치 7,300억 달러(약 1,058조 5,000억 원), 포스트머니 8,400억 달러(약 1,218조 원)",
+    "아마존 투자 구조: 초기 150억 달러 + 조건 충족 시 350억 달러 추가",
+    "AWS 파트너십: 기존 380억 달러 → 1,000억 달러로 확대 (8년간)",
+    "엔비디아 베라 루빈 하드웨어 5GW 규모 배치 계획",
+    "마이크로소프트는 이번 라운드 불참, 공동성명으로 관계 변화 없다 발표",
+    "ChatGPT 주간 활성 사용자 9억 명 (18개월 전 2억에서 350% 증가)",
+    "유료 구독자 5,000만 명, 비즈니스 유료 사용자 900만 명 이상",
+    "일일 프롬프트 25억 건 이상 처리",
+    "시장점유율 81.47%",
+    "2025년 10월 월 매출 10억 달러, 연 매출 120억 달러 전망",
+    "2030년 매출 목표 2,800억 달러 이상",
+    "2030년까지 컴퓨팅 지출 목표 6,000억 달러",
+    "자전 거래 논란: 투자금이 투자자 기업 매출로 환류되는 구조",
+    "앤스로픽도 최근 300억 달러 투자 유치 (기업가치 3,800억 달러)"
+  ],
+  "financial_data": {
+    "funding_round": {
+      "total_amount": "1,100억 달러(약 159조 5,000억 원)",
+      "pre_money_valuation": "7,300억 달러(약 1,058조 5,000억 원)",
+      "post_money_valuation": "8,400억 달러(약 1,218조 원)",
+      "amazon_investment": "500억 달러(초기 150억 + 조건부 350억)",
+      "nvidia_investment": "300억 달러",
+      "softbank_investment": "300억 달러",
+      "microsoft_participation": "불참"
+    },
+    "aws_partnership": {
+      "previous_scale": "380억 달러",
+      "expanded_scale": "1,000억 달러",
+      "duration": "8년"
+    },
+    "chatgpt_metrics": {
+      "weekly_active_users": "9억 명",
+      "wau_18_months_ago": "2억 명",
+      "wau_growth": "350%",
+      "paid_subscribers": "5,000만 명",
+      "business_paid_users": "900만 명 이상",
+      "daily_prompts": "25억 건 이상",
+      "market_share": "81.47%"
+    },
+    "revenue": {
+      "monthly_revenue_oct_2025": "10억 달러",
+      "annual_revenue_estimate": "120억 달러",
+      "revenue_target_2030": "2,800억 달러 이상"
+    },
+    "infrastructure": {
+      "vera_rubin_deployment": "5GW 규모",
+      "computing_spend_target_2030": "6,000억 달러"
+    }
+  },
+  "quotes": [
+    {
+      "speaker": "젠슨 황(Jensen Huang), 엔비디아 CEO",
+      "quote": "We will make a significant investment. I believe in OpenAI.",
+      "translation": "우리는 상당한 투자를 할 것이다. 나는 오픈AI를 믿는다.",
+      "context": "엔비디아의 오픈AI 300억 달러 투자에 대해"
+    }
+  ],
+  "competitor_comparison": {
+    "anthropic_recent_funding": "300억 달러",
+    "anthropic_valuation": "3,800억 달러"
+  },
+  "korea_implications": [
+    {
+      "topic": "HBM 수요 증가",
+      "detail": "오픈AI의 엔비디아 베라 루빈 5GW 배치 계획으로 SK하이닉스·삼성전자 HBM 수요 추가 증가 전망"
+    },
+    {
+      "topic": "국내 AI 스타트업 경쟁력 우려",
+      "detail": "오픈AI 시장점유율 81.47%, 1,100억 달러 자금력은 국내 AI 생태계 전체 투자 규모 압도"
+    },
+    {
+      "topic": "하드웨어 공급망 핵심 지위",
+      "detail": "AI 모델 개발보다 AI 응용 서비스와 하드웨어 공급망에서 한국 기업의 경쟁력 확보 전략이 현실적"
+    }
+  ],
+  "analysis_summary": "오픈AI가 1,100억 달러의 역대 최대 민간 투자를 유치하며 AI 업계의 자금 집중 현상이 극에 달했다. 아마존·엔비디아·소프트뱅크의 대규모 참여와 MS 불참은 AI 패권 구도의 재편을 시사한다. 동시에 챗GPT 주간 활성 사용자 9억 명 돌파는 투자의 근거가 되는 사용자 기반의 폭발적 성장을 증명한다. 다만 투자금이 투자자 기업 매출로 환류되는 자전 거래 구조에 대한 우려도 상존한다."
+}

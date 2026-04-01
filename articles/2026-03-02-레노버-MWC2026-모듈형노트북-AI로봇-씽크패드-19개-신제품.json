@@ -1,0 +1,68 @@
+{
+  "title": "레노버 MWC 2026 총정리: 모듈형 씽크북·AI 로봇·씽크패드 등 25개 제품 대거 공개",
+  "slug": "lenovo-mwc-2026-modular-thinkbook-ai-workmate-thinkpad-25-products",
+  "date": "2026-03-02",
+  "category": "하드웨어",
+  "tags": [
+    "레노버",
+    "MWC2026",
+    "씽크북",
+    "씽크패드",
+    "AI PC",
+    "모듈형 노트북",
+    "AI 로봇",
+    "AI 워크메이트",
+    "Qira",
+    "씽크패드 X13",
+    "iFixit",
+    "수리권"
+  ],
+  "요약": "레노버가 MWC 2026에서 모듈형 디스플레이를 탈착하는 씽크북 모듈러 AI PC, 문서 스캔과 프로젝션이 가능한 AI 워크메이트 로봇, iFixit 만점을 받은 씽크패드 T14 Gen 7 등 총 25개 제품을 공개했다. 독자 AI 플랫폼 키라(Qira)를 20개 이상 기기에 통합하며 AI PC 시대의 본격적인 청사진을 제시했다.",
+  "sources": [
+    {
+      "title": "Lenovo Unveils Adaptive AI PCs, Modular Concepts, and Lenovo Qira Rollout at MWC 2026 (공식 보도자료)",
+      "url": "https://news.lenovo.com/pressroom/press-releases/adaptive-ai-pcs-modular-concepts-qira-rollout-mwc-2026/"
+    },
+    {
+      "title": "Lenovo Expands Mobility, Creativity, and Productivity with New Consumer AI Laptops, Tablets, and Concepts at MWC 2026 (공식 보도자료)",
+      "url": "https://news.lenovo.com/pressroom/press-releases/consumer-mwc-2026-concepts-tablets-laptops/"
+    },
+    {
+      "title": "Lenovo Scales Trusted AI-Powered Business Computing Through Modular Innovation and Enterprise Platforms (공식 보도자료)",
+      "url": "https://news.lenovo.com/pressroom/press-releases/trusted-ai-powered-business-computing-modular-enterprise-mwc/"
+    },
+    {
+      "title": "I tried Lenovo's wild modular ThinkBook at MWC - Android Authority",
+      "url": "https://www.androidauthority.com/lenovo-thinkbook-modular-ai-pc-mwc-2026-3645382/"
+    },
+    {
+      "title": "Lenovo showcases ThinkBook Modular AI PC as concept laptop with detachable display - NotebookCheck",
+      "url": "https://www.notebookcheck.net/Lenovo-showcases-ThinkBook-Modular-AI-PC-as-concept-laptop-with-detachable-display.1238469.0.html"
+    },
+    {
+      "title": "Lenovo's robot concept can help you digitally sign documents - Engadget",
+      "url": "https://www.engadget.com/ai/lenovo-concept-robot-ai-workmate-mwc-2026-230159746.html"
+    },
+    {
+      "title": "I tried a physical AI assistant at MWC 2026 - Android Authority",
+      "url": "https://www.androidauthority.com/lenovo-ai-workmate-mwc-2026-3645414/"
+    },
+    {
+      "title": "Lenovo's ThinkPads get a spec bump at MWC 2026 - Engadget",
+      "url": "https://www.engadget.com/computing/laptops/lenovos-thinkpads-get-a-spec-bump-at-mwc-2026-230100419.html"
+    },
+    {
+      "title": "Lenovo updated the ThinkPad series at MWC 2026 - Gagadget",
+      "url": "https://gagadget.com/en/698056-lenovo-updated-the-thinkpad-series-at-mwc-2026-t14-gen-7-t16-gen-5-and-x13-detachable-with-intel-core-ultra/"
+    },
+    {
+      "title": "Lenovo might have solved dual-screen laptops - Windows Central",
+      "url": "https://www.windowscentral.com/hardware/lenovo/lenovo-thinkbook-modular-concept-mwc-2026"
+    },
+    {
+      "title": "Gartner Says Worldwide PC Shipments Increased 9.3% in Q4 2025",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-1-20-gartner-says-worldwide-pc-shipments-increased-9-point-3-percent-in-fourth-quarter-of-2025-and-9-point-1-percent-for-the-full-year"
+    }
+  ],
+  "merged_article_ids": ["50459b280278", "0620ba9442cc", "52c90be81778"]
+}

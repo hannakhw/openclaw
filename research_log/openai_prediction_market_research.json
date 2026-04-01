@@ -1,0 +1,44 @@
+{
+  "topic": "OpenAI Prediction Market Insider Trading Employee Fired",
+  "date": "2026-02-28",
+  "sources": [
+    {"url": "https://techcrunch.com/2026/02/27/openai-fires-employee-for-using-confidential-info-on-prediction-markets/", "title": "TechCrunch - OpenAI fires employee for prediction market insider trading", "type": "original"},
+    {"url": "https://gizmodo.com/the-great-insider-trading-reckoning-reportedly-hits-openai-2000727838", "title": "Gizmodo - Insider trading reckoning hits OpenAI", "type": "additional"},
+    {"url": "https://dnyuz.com/2026/02/27/openai-fires-an-employee-for-prediction-market-insider-trading/", "title": "DNYUZ - OpenAI fires employee for prediction market insider trading", "type": "additional"}
+  ],
+  "key_facts": [
+    "오픈AI가 기밀 정보를 예측시장(Polymarket)에서 이용한 직원 해고",
+    "오픈AI 애플리케이션 CEO 피지 시모(Fidji Simo)가 내부 메시지로 공개",
+    "대변인 케일라 우드(Kayla Wood): 기밀 정보를 개인 이익에 사용하는 것을 금지",
+    "대형 기술기업의 예측시장 관련 직원 해고 최초 확인 사례",
+    "Unusual Whales 분석: 60개 지갑에서 77건 의심 포지션 (2023년 3월 이후)",
+    "베팅 대상: Sora 출시일, GPT-5, ChatGPT 브라우저 등",
+    "브라우저 출시 40시간 전: 거래 이력 없는 13개 신규 지갑이 총 30만9,486달러(약 4억5,000만원) 베팅",
+    "법적 회색지대: SEC는 예측시장을 증권거래소로 분류 안 함, CFTC 감독 제한적",
+    "Kalshi: MrBeast 편집자 2년 정지 + 2만 달러 벌금",
+    "이스라엘: 군사 정보 이용 예측시장 베터 2명 기소",
+    "Polymarket CEO 셰인 코플란(Shayne Coplan): 정보 공개 인센티브를 긍정적으로 평가한 바 있음",
+    "'구글 고래': Polymarket에서 구글 관련 이벤트로 100만 달러 이상 거래"
+  ],
+  "numerical_data": [
+    "60개 암호화폐 지갑에서 의심 거래 포착",
+    "77건 의심 포지션 (2023년 3월 이후 누적)",
+    "13개 신규 지갑이 브라우저 출시 40시간 전 동시 등장",
+    "30만9,486달러(약 4억5,000만 원) 브라우저 출시 전 베팅 규모",
+    "2만 달러(약 2,900만 원) Kalshi MrBeast 편집자 벌금",
+    "100만 달러(약 14억5,000만 원) 이상 구글 고래 거래 규모",
+    "2년 Kalshi 플랫폼 이용 정지 기간",
+    "2명 이스라엘 군사정보 예측시장 기소 인원"
+  ],
+  "quotes": [
+    {"speaker": "케일라 우드(Kayla Wood), 오픈AI 대변인", "quote": "기밀 정보를 개인 이익에 사용하는 것을 금지한다"},
+    {"speaker": "셰인 코플란(Shayne Coplan), 폴리마켓 CEO", "quote": "예측시장은 정보 공개에 대한 인센티브를 제공한다 (과거 발언)"}
+  ],
+  "korea_implications": [
+    "한국 AI 기업(네이버, 카카오, 삼성전자 등)의 제품 출시 정보도 예측시장 베팅 대상이 될 수 있음",
+    "한국은 예측시장 미합법화 상태이나 해외 플랫폼 이용 가능",
+    "AI 기업 정보 보안 범위를 예측시장/암호화폐 시장까지 확대 필요",
+    "금융위원회/금융감독원의 예측시장 규제 프레임워크 선제 마련 필요",
+    "기업 자체 제재가 법적 규제보다 선행하는 현상 - 규제 속도 지적"
+  ]
+}

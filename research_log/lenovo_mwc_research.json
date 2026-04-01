@@ -1,0 +1,307 @@
+{
+  "topic": "레노버 MWC 2026 신제품",
+  "research_date": "2026-03-02",
+  "sources": [
+    {
+      "url": "https://news.lenovo.com/pressroom/press-releases/adaptive-ai-pcs-modular-concepts-qira-rollout-mwc-2026/",
+      "title": "Lenovo Unveils Adaptive AI PCs, Modular Concepts, and Lenovo Qira Rollout at MWC 2026 (공식 보도자료)",
+      "type": "original"
+    },
+    {
+      "url": "https://news.lenovo.com/pressroom/press-releases/consumer-mwc-2026-concepts-tablets-laptops/",
+      "title": "Lenovo Expands Mobility, Creativity, and Productivity with New Consumer AI Laptops, Tablets, and Concepts at MWC 2026 (공식 보도자료)",
+      "type": "original"
+    },
+    {
+      "url": "https://news.lenovo.com/pressroom/press-releases/trusted-ai-powered-business-computing-modular-enterprise-mwc/",
+      "title": "Lenovo Scales Trusted AI-Powered Business Computing Through Modular Innovation and Enterprise Platforms (공식 보도자료)",
+      "type": "original"
+    },
+    {
+      "url": "https://www.androidauthority.com/lenovo-thinkbook-modular-ai-pc-mwc-2026-3645382/",
+      "title": "I tried Lenovo's wild modular ThinkBook at MWC - Android Authority (핸즈온 리뷰)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.notebookcheck.net/Lenovo-showcases-ThinkBook-Modular-AI-PC-as-concept-laptop-with-detachable-display.1238469.0.html",
+      "title": "Lenovo showcases ThinkBook Modular AI PC as concept laptop with detachable display - NotebookCheck",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.engadget.com/ai/lenovo-concept-robot-ai-workmate-mwc-2026-230159746.html",
+      "title": "Lenovo's robot concept can help you digitally sign documents - Engadget (AI 워크메이트 리뷰)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.androidauthority.com/lenovo-ai-workmate-mwc-2026-3645414/",
+      "title": "I tried a physical AI assistant at MWC 2026 - Android Authority (AI 워크메이트 핸즈온)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.engadget.com/computing/laptops/lenovos-thinkpads-get-a-spec-bump-at-mwc-2026-230100419.html",
+      "title": "Lenovo's ThinkPads get a spec bump at MWC 2026 - Engadget (씽크패드 리뷰)",
+      "type": "additional"
+    },
+    {
+      "url": "https://gagadget.com/en/698056-lenovo-updated-the-thinkpad-series-at-mwc-2026-t14-gen-7-t16-gen-5-and-x13-detachable-with-intel-core-ultra/",
+      "title": "Lenovo updated the ThinkPad series at MWC 2026 - Gagadget (씽크패드 상세 스펙)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.windowscentral.com/hardware/lenovo/lenovo-thinkbook-modular-concept-mwc-2026",
+      "title": "Lenovo might have solved dual-screen laptops - Windows Central (모듈러 씽크북 분석)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-1-20-gartner-says-worldwide-pc-shipments-increased-9-point-3-percent-in-fourth-quarter-of-2025-and-9-point-1-percent-for-the-full-year",
+      "title": "Gartner Says Worldwide PC Shipments Increased 9.3% in Q4 2025 (시장점유율 데이터)",
+      "type": "additional"
+    }
+  ],
+  "key_data": [
+    {
+      "fact": "MWC 2026에서 레노버가 공개한 신제품 수",
+      "value": "18개 신제품 + 7개 컨셉 디자인 = 총 25개 제품",
+      "source": "Lenovo 공식 보도자료"
+    },
+    {
+      "fact": "레노버 Qira AI 플랫폼 지원 기기 수",
+      "value": "20개 이상 기기 (ThinkPad, Yoga, Legion, IdeaPad 라인업), 모토로라 스마트폰 확장 예정",
+      "source": "Lenovo 공식 보도자료"
+    },
+    {
+      "fact": "씽크북 모듈러 AI PC 듀얼 스크린 확장 크기",
+      "value": "14인치 기본 → 보조 디스플레이 장착 시 약 19인치 작업 공간",
+      "source": "NotebookCheck, Android Authority"
+    },
+    {
+      "fact": "씽크북 모듈러 AI PC 디스플레이 해상도",
+      "value": "3840 x 2400픽셀 OLED 듀얼 패널, 120Hz, 500nit",
+      "source": "NotebookCheck"
+    },
+    {
+      "fact": "레노버 2025년 글로벌 PC 출하량 (가트너 기준)",
+      "value": "연간 7,350만 대 (전년 대비 17.6% 성장), Q4 1,944만 대",
+      "source": "Gartner Q4 2025 보고서"
+    },
+    {
+      "fact": "레노버 2025년 글로벌 PC 시장점유율",
+      "value": "약 24~25% (IDC 기준 24.9%), 글로벌 1위",
+      "source": "IDC, Gartner"
+    },
+    {
+      "fact": "레노버 연간 매출",
+      "value": "690억 달러(약 100조 500억 원), 포춘 글로벌 500 196위",
+      "source": "Lenovo 공식 보도자료"
+    },
+    {
+      "fact": "씽크패드 X13 디태처블 시작가",
+      "value": "1,999달러(약 290만 원) / 유럽 1,949유로",
+      "source": "Engadget, Lenovo 공식"
+    },
+    {
+      "fact": "씽크패드 T14 Gen 7 iFixit 수리용이성 점수",
+      "value": "10/10 만점 (업계 최고 수준)",
+      "source": "Lenovo 공식 보도자료, Gagadget"
+    },
+    {
+      "fact": "AI 워크메이트 컨셉 내장 메모리",
+      "value": "인텔 Core Ultra 프로세서 + 64GB 메모리 + 피코 프로젝터 내장",
+      "source": "Engadget"
+    },
+    {
+      "fact": "레전 고 폴드 컨셉 디스플레이 크기",
+      "value": "접었을 때 7.7인치 → 펼쳤을 때 11.6인치 POLED",
+      "source": "Lenovo 공식 보도자료"
+    },
+    {
+      "fact": "레노버 한국 일반 소비자 시장 점유율",
+      "value": "2024년 4분기 기준 약 12.4%",
+      "source": "나무위키(업계 자료 인용)"
+    },
+    {
+      "fact": "요가 프로 7a 최대 RAM",
+      "value": "AMD Ryzen AI Max+ 시리즈 프로세서, 통합 메모리 최대 128GB",
+      "source": "Lenovo 공식 보도자료"
+    },
+    {
+      "fact": "아이디어탭 프로 Gen 2 두께/무게",
+      "value": "6.20mm / 600g 미만, 10,200mAh 배터리",
+      "source": "Lenovo 공식 보도자료"
+    }
+  ],
+  "quotes": [
+    {
+      "person": "Luca Rossi",
+      "role": "레노버 인텔리전트 디바이스 그룹 사장(President, Intelligent Devices Group)",
+      "quote": "The AI era will not be defined by a single device or application, but by intelligent systems that work seamlessly across everything we use.",
+      "quote_ko": "AI 시대는 하나의 기기나 애플리케이션이 아니라, 우리가 사용하는 모든 것에 걸쳐 매끄럽게 작동하는 지능형 시스템에 의해 정의될 것이다.",
+      "source": "Lenovo 공식 보도자료"
+    },
+    {
+      "person": "Jun Ouyang",
+      "role": "레노버 컨슈머 세그먼트 수석부사장 겸 총괄(SVP and GM of Consumer Segment)",
+      "quote": "The next generation of creators and gamers expect power, portability, and intelligence to coexist in a single device.",
+      "quote_ko": "차세대 크리에이터와 게이머들은 하나의 기기에서 성능, 휴대성, 지능이 공존하기를 기대한다.",
+      "source": "Lenovo 컨슈머 보도자료"
+    },
+    {
+      "person": "Eric Yu",
+      "role": "레노버 SMB 세그먼트 수석부사장(Senior Vice President, SMB Segment, Intelligent Devices Group)",
+      "quote": "As AI moves from experimentation to everyday business reality, organizations need technology they can trust, scale, and sustain.",
+      "quote_ko": "AI가 실험 단계에서 일상적 비즈니스 현실로 전환됨에 따라, 조직은 신뢰하고 확장하고 지속할 수 있는 기술이 필요하다.",
+      "source": "Lenovo 엔터프라이즈 보도자료"
+    },
+    {
+      "person": "Adamya Sharma",
+      "role": "Android Authority 리뷰어 (씽크북 모듈러 핸즈온)",
+      "quote": "The way all of this just works didn't feel like I was using a concept laptop; it felt like I was using a laptop that just happened to be way more flexible than usual.",
+      "quote_ko": "이 모든 것이 자연스럽게 작동하는 방식은 컨셉 노트북을 사용하는 느낌이 아니었다. 그저 평소보다 훨씬 유연한 노트북을 사용하는 느낌이었다.",
+      "source": "Android Authority"
+    },
+    {
+      "person": "Adamya Sharma",
+      "role": "Android Authority 리뷰어 (AI 워크메이트 핸즈온)",
+      "quote": "The AI Workmate is solving problems we've already solved, just in a more theatrical way.",
+      "quote_ko": "AI 워크메이트는 이미 해결된 문제를 더 극적인 방식으로 풀고 있을 뿐이다.",
+      "source": "Android Authority"
+    }
+  ],
+  "products": [
+    {
+      "name": "씽크북 모듈러 AI PC 컨셉(ThinkBook Modular AI PC Concept)",
+      "category": "컨셉 노트북",
+      "key_specs": "14인치 OLED 듀얼 디스플레이(3840x2400, 120Hz, 500nit), 인텔 Core Ultra 7 255H, 32GB RAM, 1TB M.2 PCIe SSD, 33Wh 배터리, 하만카돈 2+2 스피커(돌비 애트모스), 포고핀 자석 연결 보조 디스플레이, 모듈러 I/O 포트(USB-A/USB-C/HDMI 좌우 교체 가능), 블루투스 분리형 키보드",
+      "price": "미정 (컨셉 제품)",
+      "availability": "미정 (상용화 여부 미확정)"
+    },
+    {
+      "name": "씽크패드 X13 디태처블(ThinkPad X13 Detachable)",
+      "category": "비즈니스 태블릿 (서피스 프로 경쟁)",
+      "key_specs": "13인치 디스플레이(500nit, 이전 12.3인치에서 확대), 인텔 Core Ultra 시리즈 3, 최대 64GB RAM, 썬더볼트 4 포트 2개, 풀사이즈 키보드(1.5mm 키트래블), 전용 충전 슬롯 내장 펜",
+      "price": "1,999달러(약 290만 원) / 유럽 1,949유로",
+      "availability": "2026년 3분기 (7월 예상)"
+    },
+    {
+      "name": "AI 워크메이트 컨셉(AI Workmate Concept)",
+      "category": "컨셉 AI 데스크톱 로봇",
+      "key_specs": "3.4인치 480x480 LCD 페이스 스크린, 인텔 Core Ultra 프로세서, 64GB 메모리, 피코 프로젝터 내장, 하향 5MP 카메라 2개, 관절형 로봇팔, 음성 명령/제스처/필기 입력 지원",
+      "price": "미정 (컨셉 제품)",
+      "availability": "미정 (상용화 여부 미확정)"
+    },
+    {
+      "name": "AI 워크 컴패니언 컨셉(AI Work Companion Concept)",
+      "category": "컨셉 AI 데스크 기기",
+      "key_specs": "데스크 시계 형태, 상단 다이얼, 프로그래머블 버튼, 포트 허브 내장(고속 충전 지원), 'Thought Bubble' AI 기능(일일 계획/스크린 타임 모니터링/번아웃 예방)",
+      "price": "미정 (컨셉 제품)",
+      "availability": "미정 (상용화 여부 미확정)"
+    },
+    {
+      "name": "씽크패드 T14 Gen 7",
+      "category": "비즈니스 노트북",
+      "key_specs": "인텔 Core Ultra 시리즈 3(vPro) 또는 AMD Ryzen AI PRO 400 시리즈, iFixit 수리용이성 10/10, 5MP 카메라 옵션(컴퓨터 비전/vHDR), 코스믹 블루 신규 색상",
+      "price": "1,800달러(약 261만 원) / 유럽 1,399유로",
+      "availability": "2026년 2분기 (4월)"
+    },
+    {
+      "name": "씽크패드 T16 Gen 5",
+      "category": "비즈니스 노트북",
+      "key_specs": "인텔 Core Ultra 시리즈 3(vPro) 또는 AMD Ryzen AI PRO 400 시리즈, 최대 30W TDP, 좁은 베젤 리디자인",
+      "price": "유럽 1,499유로",
+      "availability": "2026년 2분기 (4월)"
+    },
+    {
+      "name": "씽크패드 T14s Gen 7",
+      "category": "비즈니스 울트라북",
+      "key_specs": "T시리즈 최경량 약 1.1kg, 58Wh 배터리, iFixit 9/10, 인텔/AMD/스냅드래곤 X2 Elite·Plus 선택",
+      "price": "1,900달러(약 276만 원) / 유럽 1,699유로",
+      "availability": "2026년 2분기 (4월)"
+    },
+    {
+      "name": "씽크패드 T14s 2-in-1 Gen 2",
+      "category": "비즈니스 컨버터블",
+      "key_specs": "1.34kg, 360° 힌지, 디스플레이 상단 내장 펜 수납, 인텔 Core Ultra 시리즈 3",
+      "price": "1,850달러(약 268만 원) / 유럽 1,749유로",
+      "availability": "2026년 2분기 (5월)"
+    },
+    {
+      "name": "씽크탭 X11(ThinkTab X11)",
+      "category": "러기드 안드로이드 태블릿",
+      "key_specs": "스냅드래곤 7s Gen 3, MIL-STD-810H/IP68 등급, 분리형 배터리, NFC, 산업현장/프론트라인 용도",
+      "price": "499달러(약 72만 원) / 유럽 499유로",
+      "availability": "2026년 2분기 (4월)"
+    },
+    {
+      "name": "씽크북 14 2-in-1 Gen 6(ThinkBook 14 2-in-1 Gen 6)",
+      "category": "중소기업용 컨버터블",
+      "key_specs": "인텔 Core Ultra 7 시리즈 3, 360° 힌지, WUXGA 터치 디스플레이, 썬더볼트 4, 최대 32GB RAM",
+      "price": "1,754달러(약 254만 원) / 유럽 799유로",
+      "availability": "2026년 2분기 (6월)"
+    },
+    {
+      "name": "요가 북 프로 3D 컨셉(Yoga Book Pro 3D Concept)",
+      "category": "컨셉 크리에이터 노트북",
+      "key_specs": "무안경 3D 디스플레이, PureSight Pro 탠덤 OLED 듀얼 스크린, AI 기반 2D→3D 변환, 제로터치 제스처 컨트롤(RGB 카메라), 인텔 Core Ultra 7 + 엔비디아 RTX 5070 GPU",
+      "price": "미정 (컨셉 제품)",
+      "availability": "미정"
+    },
+    {
+      "name": "레전 고 폴드 컨셉(Legion Go Fold Concept)",
+      "category": "컨셉 폴더블 게이밍 핸드헬드",
+      "key_specs": "POLED 폴더블 디스플레이(7.7→11.6인치), 인텔 Core Ultra 7 258V, 32GB RAM, 48Wh 배터리, 4가지 모드(핸드헬드/분할화면/풀스크린/데스크톱), 우측 컨트롤러에 성능 모니터 소형 디스플레이",
+      "price": "미정 (컨셉 제품)",
+      "availability": "미정"
+    },
+    {
+      "name": "요가 9i 2-in-1 아우라 에디션(Yoga 9i 2-in-1 Aura Edition, 14인치 11세대)",
+      "category": "프리미엄 컨슈머 노트북",
+      "key_specs": "2.8K PureSight Pro OLED(1100nit 피크), 인텔 Core Ultra 시리즈 3, 요가 펜 Gen 2(AES 3.0), 4스피커 오디오, MIL-STD-810H, 1.29kg/15.29mm",
+      "price": "유럽 1,799유로",
+      "availability": "2026년 3월"
+    },
+    {
+      "name": "요가 프로 7a(Yoga Pro 7a, 15인치 11세대)",
+      "category": "크리에이터 노트북",
+      "key_specs": "15.3인치 2.5K PureSight Pro OLED, AMD Ryzen AI Max+ 시리즈(통합 메모리 최대 128GB), 요가 펜 Gen 2 + Force Pad(와콤 기술), X Power 열설계(95W TDP/22dB 소음), 4 돌비 애트모스 스피커",
+      "price": "유럽 2,499유로",
+      "availability": "2026년 6월"
+    },
+    {
+      "name": "아이디어패드 슬림 5i 울트라(IdeaPad Slim 5i Ultra, 14인치 11세대)",
+      "category": "메인스트림 AI 노트북",
+      "key_specs": "WUXGA OLED 또는 WQXGA IPS LCD 120Hz, 인텔 Core Ultra, 65Wh 배터리(영상 재생 약 20시간), 15분 충전→2시간 사용, USB-C 3개, 11.9mm/1.15kg",
+      "price": "유럽 899유로",
+      "availability": "2026년 6월"
+    },
+    {
+      "name": "아이디어탭 프로 Gen 2(Idea Tab Pro Gen 2)",
+      "category": "프리미엄 태블릿 (첫 Qira 탑재 태블릿)",
+      "key_specs": "13인치 3.5K PureSight Pro(돌비 비전), 스냅드래곤 8s Gen 4, 쿼드 JBL 스피커(돌비 애트모스), 6.20mm/600g 미만, 10,200mAh/45W 급속충전",
+      "price": "유럽 549유로",
+      "availability": "2026년 3월"
+    },
+    {
+      "name": "레전 탭(Legion Tab, 8.8인치 5세대)",
+      "category": "게이밍 태블릿",
+      "key_specs": "8.8인치 3K 165Hz(600nit), 스냅드래곤 8 엘리트 Gen 5, 최대 16GB RAM/512GB 저장, 9,000mAh, 레전 콜드프론트 베이퍼 쿨링(효율 32% 향상), 360g",
+      "price": "유럽 999유로",
+      "availability": "2026년 4월"
+    },
+    {
+      "name": "레전 7a(Legion 7a, 15인치 11세대)",
+      "category": "게이밍 노트북",
+      "key_specs": "AMD Ryzen AI Max+ 시리즈, 통합 Radeon 그래픽(별도 GPU 불필요), 15.3인치 PureSight OLED, 1.65kg, 네뷸라 알루미늄 섀시",
+      "price": "유럽 2,000유로",
+      "availability": "2026년 6월"
+    },
+    {
+      "name": "레노버 Qira(Lenovo Qira)",
+      "category": "AI 소프트웨어 플랫폼",
+      "key_specs": "시스템 레벨 '개인 앰비언트 인텔리전스', PC/태블릿/스마트폰/웨어러블 크로스 디바이스 연동, 20개 이상 기기 지원, 9개 지역 6개 언어 초기 지원(영어/스페인어/프랑스어/이탈리아어/독일어/포르투갈어), 모토로라 확장 예정",
+      "price": "기기 내장 (별도 비용 없음)",
+      "availability": "수주 내 OTA 업데이트 및 프리로드 시작"
+    }
+  ],
+  "korean_implications": "레노버의 MWC 2026 발표는 한국 시장에 여러 시사점을 던진다.\n\n1. **삼성·LG와의 경쟁 심화**: 레노버는 글로벌 PC 시장 1위(24~25% 점유율)로, 한국에서도 소비자 시장 점유율 약 12.4%를 기록하고 있다. 씽크패드 X13 디태처블은 삼성 갤럭시 탭 S 시리즈와 직접 경쟁하며, 모듈러 씽크북 컨셉은 삼성·LG의 기존 노트북 포트폴리오에 없는 새로운 폼팩터를 제시한다.\n\n2. **AI PC 전환 가속**: 레노버가 Qira라는 독자 AI 플랫폼을 전 제품군에 통합하면서, 삼성의 갤럭시 AI, LG의 온디바이스 AI 전략과 정면 대결 구도가 형성된다. 다만 Qira 초기 지원 언어에 한국어가 포함되지 않아, 한국 출시 시 현지화가 관건이 될 전망이다.\n\n3. **모듈러·수리용이성 트렌드**: 씽크패드 T14 Gen 7이 iFixit 10/10 만점을 받은 것은 유럽연합의 수리권(Right to Repair) 규제를 의식한 행보이며, 한국에서도 전자제품 수명 연장과 전자폐기물 감소 논의가 활발해지는 시점에서 주목할 만하다. 프레임워크 방식의 모듈러 포트 채택은 대형 제조사가 이 트렌드를 본격 수용했다는 신호다.\n\n4. **게이밍 시장 공략**: 레전 고 폴드(폴더블 게이밍 핸드헬드)와 레전 탭(8.8인치 게이밍 태블릿)은 스팀덱·닌텐도 스위치2와 경쟁하며, 한국의 모바일 게이밍 시장을 정조준한다. 기존 레노버 레전 Y700이 한국에서 조기 완판된 전례가 있어, 신형 게이밍 태블릿도 주목된다.\n\n5. **AI 로봇 컨셉의 의미**: AI 워크메이트 같은 물리적 AI 어시스턴트는 아직 컨셉 단계이지만, 한국 기업들의 사무실 자동화·스마트 오피스 트렌드와 맞물려 향후 B2B 시장에서 의미 있는 카테고리가 될 수 있다.\n\n6. **가격 경쟁력**: 씽크패드 X13 디태처블(1,999달러)은 마이크로소프트 서피스 프로와 직접 경쟁하는 가격대이며, 아이디어탭 프로 Gen 2(549유로)는 갤럭시 탭 S10+보다 합리적인 가격에 스냅드래곤 8s Gen 4를 탑재해 가성비 경쟁에서 우위를 점할 수 있다.",
+  "technical_details": "**씽크북 모듈러 AI PC 컨셉 상세 기술**\n- 14인치 OLED 듀얼 패널: 각각 3840x2400 해상도, 120Hz 주사율, 500nit 밝기\n- 포고핀(POGO pin) + 자석 연결 시스템: 전력·데이터 동시 전송, 보조 디스플레이를 수평/수직 양방향 장착 가능\n- 외부 장착: 노트북 뚜껑 바깥쪽에도 포고핀·자석 배치, 보조 디스플레이를 외향 장착하여 협업용으로 사용 가능\n- 모듈러 I/O: USB-A, USB-C, HDMI 포트가 개별 모듈로, 좌우 슬롯에 자유롭게 교체 장착. 분실 방지용 소형 수납 케이스 포함\n- 키보드: 블루투스 무선 연결, 완전 분리 가능\n- 프로세서: 인텔 Core Ultra 7 255H (Arrow Lake 아키텍처)\n- 하만카돈 2+2 스피커 시스템, 돌비 애트모스 지원\n\n**씽크패드 X13 디태처블 상세 기술**\n- 12.3인치에서 13인치로 화면 확대 (베젤 축소로 본체 크기 유지)\n- 인텔 Core Ultra 시리즈 3 프로세서\n- 최대 64GB RAM\n- 썬더볼트 4 x 2 포트\n- 키보드: 풀사이즈 키(1.5mm 키트래블), 약간 기울어진 각도로 자연스러운 타이핑 포지션\n- 펜: 풀사이즈 인체공학 펜, 키보드 전용 슬롯에서 충전·수납\n- 윈도우 11 프로, 코파일럿+ PC\n\n**AI 워크메이트 컨셉 상세 기술**\n- 3.4인치 480x480 LCD 디스플레이: 눈 표정 애니메이션 (커피 마시기, 손짓 등 다양한 감정 표현)\n- 인텔 Core Ultra 프로세서 기반 온디바이스 AI 처리\n- 64GB 메모리\n- 피코 프로젝터: 책상·벽면에 이미지/문서 프로젝션\n- 하향 5MP 카메라 2개: 문서 스캔, 서명 캡처, 스케치 디지타이징\n- 관절형 구형 헤드 + 원형 베이스\n- 지능형 룸 스캐닝: 적합한 프로젝션 면 자동 식별\n- 사용자 인식 기능: 주 사용자 구별\n- 에어 제스처 기반 파일 핸드오프: 노트북에서 로봇으로 파일 전송\n\n**레노버 Qira 기술 구조**\n- 시스템 레벨 통합 (독립 앱이 아닌 OS 수준 내장)\n- 크로스앱 콘텐츠 접근: 여러 앱의 데이터를 횡단적으로 활용\n- 디바이스 연속성(Device Continuity): PC↔태블릿↔스마트폰↔웨어러블 간 끊김 없는 전환\n- OTA 업데이트 + 프리로드 병행 배포\n- 첫 태블릿 적용: 아이디어탭 프로 Gen 2\n- 모토로라 스마트폰 확장 예정 (2026년 내)"
+}

@@ -1,0 +1,327 @@
+{
+  "research_id": "ai_agents_economy_destroy",
+  "article_id": "74fd8b16c50f",
+  "title": "How AI agents could destroy the economy",
+  "original_url": "https://techcrunch.com/2026/02/23/how-ai-agents-could-destroy-the-economy/",
+  "research_date": "2026-02-24",
+  "source": "TechCrunch",
+  "author": "Russell Brandom",
+  "summary": "시트리니 리서치(Citrini Research)가 2028년 6월 시점에서 돌아보는 형식의 가상 보고서 '2028 글로벌 인텔리전스 위기'를 발표. AI 에이전트가 화이트칼라 일자리를 대체하며 실업률 10.2%, S&P 500 38% 폭락이라는 시나리오를 제시. 이 보고서가 실제 월요일(2월 24일) 증시에 충격을 주어 다우 800포인트 이상 하락, IBM 25년 만의 최대 낙폭(-13%) 기록.",
+
+  "key_report": {
+    "name": "The 2028 Global Intelligence Crisis",
+    "publisher": "Citrini Research",
+    "author": "James Van Geelen",
+    "author_background": "전직 로스앤젤레스 구급대원, 생물학·심리학 학위 보유, 서브스택 최고 금융 작가, 2023년 5월 이후 포트폴리오 수익률 200% 이상",
+    "format": "2028년 6월 시점에서 돌아보는 가상 리포트",
+    "disclaimer": "시나리오이지 예측이 아님(a scenario, not a prediction)"
+  },
+
+  "numerical_data": [
+    {
+      "metric": "실업률 전망",
+      "value": "10.2%",
+      "context": "시트리니 리서치 2028년 6월 시나리오. 현재 미국 실업률 약 4%에서 2배 이상 증가"
+    },
+    {
+      "metric": "S&P 500 폭락률",
+      "value": "38%",
+      "context": "2026년 10월 고점 대비 2028년 6월까지 38% 하락 전망"
+    },
+    {
+      "metric": "S&P 500 고점",
+      "value": "약 8,000",
+      "context": "2026년 후반 시장 유포리아 시기"
+    },
+    {
+      "metric": "나스닥 100 고점",
+      "value": "30,000 이상",
+      "context": "2026년 후반 시나리오"
+    },
+    {
+      "metric": "노동소득 분배율(GDP 대비)",
+      "value": "56% → 46%",
+      "context": "2024년 56%에서 2028년 시나리오에서 46%로 하락. 근대 역사상 가장 급격한 하락"
+    },
+    {
+      "metric": "화이트칼라 고용 비중",
+      "value": "50%",
+      "context": "미국 전체 고용의 50%가 화이트칼라"
+    },
+    {
+      "metric": "화이트칼라 재량지출 비중",
+      "value": "75%",
+      "context": "미국 전체 재량소비의 약 75%를 화이트칼라 노동자가 담당"
+    },
+    {
+      "metric": "사모신용 시장 규모",
+      "value": "2조 5,000억 달러(약 3,625조 원)",
+      "context": "리스크에 노출된 사모신용(private credit) 시장 규모"
+    },
+    {
+      "metric": "주거용 모기지 시장 규모",
+      "value": "13조 달러(약 1경 8,850조 원)",
+      "context": "화이트칼라 실업 시 타격받을 주거용 모기지 시장"
+    },
+    {
+      "metric": "다우 하락폭 (2026.2.24 월요일)",
+      "value": "800포인트 이상",
+      "context": "시트리니 보고서 발표 후 실제 시장 반응"
+    },
+    {
+      "metric": "S&P 500 하락 (2026.2.24)",
+      "value": "-1.04%, 6,837.75",
+      "context": "2026년 연초 대비 마이너스 전환"
+    },
+    {
+      "metric": "IBM 주가 하락",
+      "value": "-13.15% ($257.16 → $223.35)",
+      "context": "25년 만의 최대 낙폭. 앤스로픽의 클로드 코드 프로그래밍 기능 발표도 겹침"
+    },
+    {
+      "metric": "카드 중개수수료 하락 전망",
+      "value": "2-3% → 1% 미만",
+      "context": "AI 에이전트가 중개 마진을 제거"
+    },
+    {
+      "metric": "부동산 중개수수료 하락 전망",
+      "value": "3% → 1% 미만",
+      "context": "AI가 프릭션(마찰) 기반 비즈니스 모델 파괴"
+    },
+    {
+      "metric": "도이체뱅크 AI 일자리 전망",
+      "value": "9,200만 개 소멸, 1억 7,000만 개 창출 (2030년까지)",
+      "context": "반론으로 제시된 낙관적 전망"
+    },
+    {
+      "metric": "WEF 일자리 전망",
+      "value": "8,300만 개 소멸, 6,900만 개 창출 (2027년까지)",
+      "context": "순 감소 1,400만 개(전 세계 노동력의 2%)"
+    },
+    {
+      "metric": "MIT 연구 AI 대체율",
+      "value": "미국 노동력의 약 12% 대체 가능",
+      "context": "2025년 MIT 연구 결과"
+    },
+    {
+      "metric": "2025년 AI 관련 해고",
+      "value": "약 55,000명",
+      "context": "AI 도입으로 인한 실제 해고 규모 (세일즈포스 4,000명 포함)"
+    },
+    {
+      "metric": "미국 인플레이션 (2026년 2월 기준)",
+      "value": "3%",
+      "context": "연준 바 총재 연설 시점"
+    },
+    {
+      "metric": "2026년 이민자 노동력 이탈",
+      "value": "약 80만 명",
+      "context": "2026년 노동시장에서 이탈한 이민자 수"
+    }
+  ],
+
+  "quotes": [
+    {
+      "speaker": "시트리니 리서치 보고서",
+      "quote": "AI capabilities improved, companies needed fewer workers, white collar layoffs increased, displaced workers spent less, margin pressure pushed firms to invest more in AI, AI capabilities improved… It was a negative feedback loop with no natural brake…The system turned out to be one long daisy chain of correlated bets on white-collar productivity growth.",
+      "translation": "AI 역량이 향상되자 기업은 더 적은 인력을 필요로 했고, 화이트칼라 해고가 증가했고, 해고된 노동자들은 소비를 줄였고, 마진 압박은 기업이 AI에 더 투자하게 만들었고, AI 역량이 또 향상됐다… 자연적 제동장치가 없는 부정적 피드백 루프였다…시스템은 화이트칼라 생산성 성장에 대한 상관된 베팅의 긴 데이지 체인으로 판명됐다."
+    },
+    {
+      "speaker": "시트리니 리서치 보고서",
+      "quote": "Turns out that a lot of what people called relationships [is] simply friction with a friendly face.",
+      "translation": "사람들이 '관계'라고 부르던 것 중 상당수가 실은 친절한 얼굴을 한 마찰(프릭션)에 불과했다."
+    },
+    {
+      "speaker": "시트리니 리서치 보고서",
+      "quote": "Their moats [are] made of friction. And friction [is] going to zero.",
+      "translation": "그들의 해자(경제적 보호막)는 마찰로 만들어져 있다. 그리고 마찰은 제로를 향해 가고 있다."
+    },
+    {
+      "speaker": "마이클 버리 (Michael Burry)",
+      "quote": "And you think I'm bearish.",
+      "translation": "그래도 내가 약세론자라고 생각하나.",
+      "context": "2008년 서브프라임 위기를 예측한 투자자. 시트리니 보고서를 인용하며 트위터에 게시."
+    },
+    {
+      "speaker": "마이클 바 (Michael Barr), 연준 총재",
+      "quote": "We should be clear-eyed about how painful these changes could be for affected workers.",
+      "translation": "영향을 받는 노동자들에게 이러한 변화가 얼마나 고통스러울 수 있는지 냉정하게 인식해야 한다.",
+      "context": "2026년 2월 17일, 뉴욕 비즈니스 경제학 협회 연설"
+    },
+    {
+      "speaker": "마이클 바 (Michael Barr), 연준 총재",
+      "quote": "Layoffs soar, leading to widespread unemployment in the short run and declines in labor force participation.",
+      "translation": "해고가 급증해 단기적으로 광범위한 실업과 노동 참여율 하락으로 이어진다."
+    },
+    {
+      "speaker": "마이클 바 (Michael Barr), 연준 총재",
+      "quote": "For these workers, the short run may have long-term consequences.",
+      "translation": "이 노동자들에게 단기적인 것이 장기적 결과를 낳을 수 있다.",
+      "context": "AI 노출 직종의 청년 고용 감소에 대해"
+    },
+    {
+      "speaker": "살만 칸 (Salman Khan), 칸아카데미 CEO",
+      "quote": "If white-collar work were to shrink even 10%, it's going to feel like a depression.",
+      "translation": "화이트칼라 일자리가 10%만 줄어들어도 대공황처럼 느껴질 것이다."
+    }
+  ],
+
+  "ghost_gdp_concept": {
+    "term": "고스트 GDP (Ghost GDP)",
+    "definition": "AI가 만들어내는 경제 성장이 국민계정(GDP) 수치는 부풀리지만 실제 경제에는 순환되지 않는 현상",
+    "mechanism": "기계는 재량 소비에 0달러를 쓴다. AI가 생산성을 높여 GDP는 성장하지만, 해고된 화이트칼라 노동자들의 소비가 줄어들어 실물 경제는 위축",
+    "analogy": "GDP는 4-5% 성장하지만 실업률은 10%를 넘는 '이중 경제(bifurcated economy)' 발생"
+  },
+
+  "negative_feedback_loop": {
+    "description": "AI 역량 향상 → 기업 인력 감축 → 화이트칼라 해고 증가 → 해고자 소비 감소 → 마진 압박으로 더 많은 AI 투자 → AI 역량 향상 (반복)",
+    "key_insight": "자연적 제동장치가 없는 자기 강화적 악순환"
+  },
+
+  "intermediation_destruction": {
+    "description": "AI 에이전트가 기업 간 거래의 중개 마찰(friction)을 제거",
+    "affected_sectors": [
+      "SaaS(서비스형 소프트웨어) - 외부 계약자를 내부 AI로 대체",
+      "결제/카드사 - 비자, 마스터카드의 중개수수료 모델",
+      "음식 배달 - 도어대시 등 중개 플랫폼",
+      "부동산 중개",
+      "컨설팅 - 액센추어 등",
+      "사모펀드/사모신용"
+    ],
+    "concept": "Death of SaaS의 확장. 마찰 기반 비즈니스 모델이 AI로 인해 해자를 잃음"
+  },
+
+  "market_reaction_20260224": {
+    "date": "2026-02-24 (월요일)",
+    "trigger": "시트리니 리서치 보고서 + 나심 탈레브 동조",
+    "major_indices": {
+      "dow_jones": "-800포인트 이상",
+      "sp500": "-1.04%, 6,837.75 (2026년 연초 대비 마이너스 전환)",
+      "market_breadth": "상승 종목 27%에 불과"
+    },
+    "individual_stocks": [
+      {"ticker": "IBM", "change": "-13.15%", "note": "25년 만의 최대 낙폭, $257.16→$223.35"},
+      {"ticker": "NVO (노보 노디스크)", "change": "-16.43%", "note": "별도 악재 겹침"},
+      {"ticker": "LMND (레모네이드)", "change": "-11.87%", "note": ""},
+      {"ticker": "CRWD (크라우드스트라이크)", "change": "-10%", "note": ""},
+      {"ticker": "COF (캐피탈원)", "change": "-8.84%", "note": "$190.00"},
+      {"ticker": "DASH (도어대시)", "change": "-8% 이상", "note": ""},
+      {"ticker": "AXP (아메리칸 익스프레스)", "change": "-7.20%", "note": "$321.24"},
+      {"ticker": "KKR", "change": "-8% 이상", "note": "사모펀드"},
+      {"ticker": "BX (블랙스톤)", "change": "-8% 이상", "note": "사모펀드"},
+      {"ticker": "MELI (메르카도리브레)", "change": "-6.63%", "note": "$1,864.46"},
+      {"ticker": "ACN (액센추어)", "change": "-6.58%", "note": "$201.18"},
+      {"ticker": "MA (마스터카드)", "change": "-5.77%", "note": "$496.03"},
+      {"ticker": "V (비자)", "change": "-4.50%", "note": "$306.52"},
+      {"ticker": "MSFT (마이크로소프트)", "change": "-3%", "note": ""},
+      {"ticker": "UBER (우버)", "change": "-3% 이상", "note": ""},
+      {"ticker": "APO (아폴로 글로벌)", "change": "-3% 이상", "note": ""}
+    ]
+  },
+
+  "counterarguments": [
+    {
+      "source": "도이체뱅크",
+      "argument": "2030년까지 AI로 9,200만 개 일자리 소멸, 1억 7,000만 개 신규 일자리 창출 (순 증가 7,800만 개)"
+    },
+    {
+      "source": "Russell Brandom (테크크런치 저자)",
+      "argument": "기업이 구매 결정을 AI 에이전트에 완전히 위임할지 회의적. 다만 이미 제3자 계약자가 결정을 내리는 경우가 많아 대체 논리는 타당"
+    },
+    {
+      "source": "예일대 Budget Lab / 달라스 연준",
+      "argument": "현재까지 AI 노출이 높은 직종보다 낮은 직종의 실업률이 오히려 더 빨리 상승 (AI 고노출 +0.30%p vs AI 저노출 +0.94%p)"
+    },
+    {
+      "source": "시트리니 리서치 자체 면책",
+      "argument": "이것은 시나리오이지 예측이 아니다. 상대적으로 덜 탐구된 시나리오를 모델링한 것"
+    }
+  ],
+
+  "fed_perspective": {
+    "speaker": "마이클 바 (Michael Barr) 연준 총재",
+    "date": "2026-02-17",
+    "venue": "뉴욕 비즈니스 경제학 협회",
+    "three_scenarios": ["점진적 도입", "급격한 성장 (디스토피아)", "성장 정체"],
+    "current_conditions": {
+      "inflation": "3%",
+      "job_creation": "지난 1년간 거의 제로",
+      "immigrant_workforce_loss": "약 80만 명 이탈"
+    },
+    "warning": "청년층·초기 경력 전문직(소프트웨어, 고객 서비스)에서 AI 노출 직종 고용 감소 시작"
+  },
+
+  "korean_implications": [
+    "한국 IT 서비스·컨설팅 기업(삼성SDS, LG CNS, SK C&C 등)도 AI 에이전트로 인한 중개 모델 위협에 직면 가능",
+    "한국의 화이트칼라 비중이 높은 산업구조상 '고스트 GDP' 현상에 취약. GDP는 성장해도 실질 소비·고용이 위축될 위험",
+    "한국개발연구원(KDI): AI 기술 도입이 청년층과 전문대졸 이상 학력 중심으로 고용·임금에 부정적 효과",
+    "한국 고용시장: AI·데이터 직군 채용 비율은 5년간 3배 상승했으나, 서비스·단순노무직 고용은 감소",
+    "비자·마스터카드 중개수수료 하락 시나리오는 한국 카드사(삼성·현대·신한카드 등)의 VAN 수수료 모델에도 시사점",
+    "시트리니 보고서 발표 후 월요일 코스피·코스닥도 동반 하락 가능성. 글로벌 투자심리 악화 영향",
+    "한국 정부의 AI 기본법(2026년 시행)이 고용 안전망과 연계되어야 한다는 논의 가속화 전망"
+  ],
+
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/02/23/how-ai-agents-could-destroy-the-economy/",
+      "title": "How AI agents could destroy the economy - TechCrunch",
+      "type": "original",
+      "author": "Russell Brandom",
+      "date": "2026-02-23"
+    },
+    {
+      "url": "https://www.citriniresearch.com/p/2028gic",
+      "title": "THE 2028 GLOBAL INTELLIGENCE CRISIS - Citrini Research",
+      "type": "primary_source",
+      "author": "James Van Geelen",
+      "date": "2026-02-23"
+    },
+    {
+      "url": "https://fortune.com/2026/02/23/will-ai-take-my-job-cause-recession-crash-james-val-geelen-citrini/",
+      "title": "Ghost GDP, white-collar recession, and the death of friction - Fortune",
+      "type": "additional",
+      "date": "2026-02-23"
+    },
+    {
+      "url": "https://fortune.com/2026/02/18/ai-doomsday-where-many-workers-are-essentially-unemployable-is-totally-possible-fed-governor-says/",
+      "title": "AI doomsday where workers are 'essentially unemployable' is possible, Fed governor says - Fortune",
+      "type": "additional",
+      "date": "2026-02-18"
+    },
+    {
+      "url": "https://fortune.com/2026/02/12/mass-unemployment-10-percent-feel-like-depression-ai-identity-crisis/",
+      "title": "Even 10% reduction will feel like a depression - Fortune",
+      "type": "additional",
+      "date": "2026-02-12"
+    },
+    {
+      "url": "https://finance.yahoo.com/news/software-payments-shares-tumble-citrini-162303649.html",
+      "title": "Taleb, Citrini Fuel AI Scare Trade as IBM Drops Most in 25 Years - Bloomberg/Yahoo Finance",
+      "type": "additional",
+      "date": "2026-02-24"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/02/22/stock-market-today-live-updates.html",
+      "title": "Dow drops 800 points as AI disruption fears weigh on markets - CNBC",
+      "type": "additional",
+      "date": "2026-02-24"
+    },
+    {
+      "url": "https://www.tradingview.com/news/invezz:bdecf5b49094b:0-citrini-research-s-p-500-to-drop-38-from-2026-highs-by-june-2028/",
+      "title": "Citrini research: S&P 500 to drop 38% from 2026 highs by June 2028 - TradingView/Invezz",
+      "type": "additional",
+      "date": "2026-02-23"
+    },
+    {
+      "url": "https://www.dallasfed.org/research/economics/2026/0106",
+      "title": "Young workers' employment drops in occupations with high AI exposure - Dallas Fed",
+      "type": "additional",
+      "date": "2026-01-06"
+    },
+    {
+      "url": "https://www.kdi.re.kr/research/reportView?pub_no=18370",
+      "title": "인공지능으로 인한 노동시장의 변화와 정책방향 - KDI",
+      "type": "korean_context"
+    }
+  ]
+}

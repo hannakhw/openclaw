@@ -1,0 +1,62 @@
+{
+  "topic": "Kalshi, 메타 Threads에 예측시장 차트 공유 기능 추가",
+  "research_date": "2026-03-11",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/03/10/in-a-vote-of-confidence-for-metas-threads-kalshi-adds-sharing-feature/",
+      "title": "TechCrunch - In a vote of confidence for Meta's Threads, Kalshi adds sharing feature",
+      "type": "original"
+    },
+    {
+      "url": "https://ecosistemastartup.com/kalshi-integra-threads-mercados-predictivos-en-redes/",
+      "title": "El Ecosistema Startup - Kalshi integra Threads",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.pymnts.com/news/investment-tracker/2026/polymarket-and-kalshi-each-targeting-20-billion-valuations/",
+      "title": "PYMNTS - Polymarket and Kalshi Each Targeting $20 Billion Valuations",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.gamblinginsider.com/news/116782/kalshi-20b-prediction-markets-beyond-sports",
+      "title": "Gambling Insider - Kalshi's $20B Prediction Market Push",
+      "type": "additional"
+    },
+    {
+      "url": "https://techcrunch.com/2026/01/18/threads-edges-out-x-in-daily-mobile-users-new-data-shows/",
+      "title": "TechCrunch - Threads edges out X in daily mobile users",
+      "type": "additional"
+    }
+  ],
+  "key_facts": {
+    "kalshi": {
+      "feature": "Threads에 예측시장 차트 자동 임베드 공유 기능 추가",
+      "feature_details": "계약의 현재 확률, 거래량, 가격 추이를 시각 카드로 표시",
+      "annualized_revenue": "$1B~$1.5B",
+      "target_valuation": "$20B (200억 달러)",
+      "previous_valuation_june_2025": "$2B",
+      "previous_valuation_dec_2025": "$11B",
+      "active_markets": "85,000+",
+      "weekly_volume": "$2B+",
+      "2025_trading_volume": "$17.1B",
+      "women_users": "26% (10개월 전 13%에서 증가)",
+      "sports_share": "65% of trading volume",
+      "regulatory_status": "미국 최초 CFTC 규제 예측시장 거래소",
+      "founded": 2018,
+      "cftc_approved": 2020,
+      "robinhood_integration": 2025
+    },
+    "threads": {
+      "monthly_active_users": "4억~4.5억 명",
+      "daily_active_users": "1.37억~1.415억 명",
+      "x_daily_mobile_users": "1.25억 명",
+      "ad_global_rollout": "2026년 1월 26일",
+      "projected_revenue_2026": "$11.3B",
+      "web_daily_visits": "850만 (vs X 1.45억)"
+    },
+    "competitive_context": {
+      "polymarket": "X와 Discord 중심, CFTC 규제 없음, $20B 밸류에이션 목표",
+      "threads_vs_x": "2025년 9월부터 일일 모바일 사용자 수에서 X 추월"
+    }
+  }
+}

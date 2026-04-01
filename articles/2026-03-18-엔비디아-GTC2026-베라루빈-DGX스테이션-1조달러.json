@@ -1,0 +1,18 @@
+{
+  "title": "엔비디아 GTC 2026: 베라 루빈부터 DGX 스테이션까지, 1조 달러 AI 인프라 청사진",
+  "date": "2026-03-18",
+  "category": "하드웨어",
+  "tags": ["엔비디아", "GTC2026", "베라루빈", "DGX스테이션", "블루필드4", "AI인프라", "젠슨황"],
+  "related_keywords": ["엔비디아", "GTC", "베라 루빈", "루빈 울트라", "DGX Station", "블루필드-4 STX", "Groq 3", "파인만", "HBM4E", "AI 데이터센터"],
+  "excerpt": "엔비디아가 GTC 2026에서 베라 루빈 플랫폼(60엑사플롭스), DGX 스테이션 GB300(20페타플롭스, 약 1억 4천만 원), 블루필드-4 STX를 공개했다. 젠슨 황 CEO는 AI 인프라 누적 매출 1조 달러 전망을 제시하며 2028년 파인만 세대까지 3세대 로드맵을 완성했다.",
+  "sources": [
+    "https://www.theneuron.ai/explainer-articles/everything-nvidia-just-announced-at-gtc-2026-seven-chips-five-racks-one-giant-bet-on-agentic-ai-/",
+    "https://www.tomshardware.com/news/live/nvidia-gtc-2026-keynote-live-blog-jensen-huang",
+    "https://www.cnbc.com/2026/03/16/nvidia-gtc-2026-ceo-jensen-huang-keynote-blackwell-vera-rubin.html",
+    "https://developer.nvidia.com/blog/nvidia-vera-rubin-pod-seven-chips-five-rack-scale-systems-one-ai-supercomputer/",
+    "https://wccftech.com/nvidia-dgx-station-upgraded-gb300-blackwell-ultra-desktop-superchip/",
+    "https://www.tomshardware.com/tech-industry/nvidia-launches-bluefield-4-stx-storage-architecture-for-agentic-ai",
+    "https://www.datacenterknowledge.com/data-center-chips/gtc-2026-nvidia-unveils-vera-rubin-ai-platform-eyes-1t-by-2027",
+    "https://www.trendforce.com/news/2026/03/17/news-key-gtc-takeaways-how-samsung-micron-intel-more-power-nvidias-vera-rubin-and-feynman/"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "topic": "메타, 자체 AI칩 MTIA 4세대 시리즈(300/400/450/500) 공개, 6개월 주기 신칩 로드맵",
+  "date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://about.fb.com/news/2026/03/expanding-metas-custom-silicon-to-power-our-ai-workloads/",
+      "title": "Expanding Meta's Custom Silicon to Power Our AI Workloads (Meta 공식 블로그)",
+      "type": "original"
+    },
+    {
+      "url": "https://www.theregister.com/2026/03/12/meta_custom_chips/",
+      "title": "Meta reveals custom AI chips it says beat Nvidia (The Register)",
+      "type": "additional"
+    },
+    {
+      "url": "https://the-decoder.com/meta-unveils-four-generations-of-custom-ai-chips-to-cut-inference-costs-for-billions-of-users/",
+      "title": "Meta unveils four generations of custom AI chips to cut inference costs (The Decoder)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/meta-reveals-four-new-mtia-chips-built-for-ai-inference",
+      "title": "Meta reveals four new MTIA chips built for AI inference (Tom's Hardware)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.siliconvalley.com/2026/03/11/meta-four-new-homegrown-chips-handle-ai/",
+      "title": "Meta preparing to deploy four new homegrown chips to handle AI (Silicon Valley)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.trendforce.com/news/2026/03/12/news-metas-in-house-ai-chip-push-four-new-accelerators-gear-up-amid-memory-crunch-by-2027/",
+      "title": "Meta's In-House AI Chip Push: Four New Accelerators Gear Up Amid Memory Crunch (TrendForce)",
+      "type": "additional"
+    },
+    {
+      "url": "https://en.sedaily.com/finance/2026/03/12/meta-to-release-custom-ai-chips-every-six-months-deepening",
+      "title": "Meta to Release Custom AI Chips Every Six Months, Deepening Samsung, SK Hynix Partnership (서울경제 영문판)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.chipstrat.com/p/metas-mtia-roadmap",
+      "title": "Implications of Meta's MTIA Roadmap Update (ChipStrat 분석)",
+      "type": "additional"
+    },
+    {
+      "url": "https://econmingle.com/economy/meta-ai-chip-strategy-mtia-dual-approach/",
+      "title": "메타 투자자들이 주목한 저커버그의 '6개월 단축' 승부수 (이콘밍글)",
+      "type": "korean_coverage"
+    },
+    {
+      "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=100816",
+      "title": "메타, 외부칩 대량 확보 속 '추론 전용' 자체 AI칩 공개 (MS TODAY)",
+      "type": "korean_coverage"
+    },
+    {
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=202524",
+      "title": "외부칩 대거 도입한 메타, 자체 AI칩도 공개…개발 난항설 불식 (조세금융신문)",
+      "type": "korean_coverage"
+    }
+  ],
+  "key_facts": [
+    "메타가 자체 개발 AI 추론 칩 MTIA 시리즈 4종(300/400/450/500) 로드맵을 2026년 3월 11일 공개",
+    "MTIA 300: 이미 데이터센터에 배치, 페이스북·인스타그램 콘텐츠 추천·광고 랭킹 시스템 지원",
+    "MTIA 400(코드명 Iris): 랩 테스트 완료, 데이터센터 배치 진행 중",
+    "MTIA 450(코드명 Arke): 2027년 초 대규모 배치 예정",
+    "MTIA 500(코드명 Astrid): 2027년 중 대규모 배치 예정",
+    "6개월 주기로 신칩 출시 — 업계 표준(1~2년)의 3~4배 속도",
+    "MTIA 300→500까지 HBM 대역폭 4.5배, 컴퓨팅 성능(FLOPs) 25배 증가",
+    "MTIA 400, 450, 500은 동일 섀시·랙·네트워크 인프라 사용 — 칩만 교체하면 즉시 업그레이드 가능",
+    "추론(inference) 전용 최적화 — 훈련(training)은 엔비디아·AMD GPU 계속 사용",
+    "칩렛(chiplet) 기반 모듈러 설계, 각 칩렛을 독립적으로 업그레이드 가능",
+    "각 칩에 RISC-V 벡터 코어 기반 처리 요소(PE) 탑재, 여분의 PE로 수율 개선",
+    "TSMC 3nm 공정, CoWoS-S 패키징 기술 사용, Broadcom과 설계 협력",
+    "2025년 9월 리보스(Rivos) 인수 — RISC-V 칩 스타트업, 400명 이상 엔지니어 합류",
+    "이전에 훈련용 칩 '올림푸스(Olympus)' 개발 시도했으나 설계 난항으로 취소",
+    "퓨리오사AI(FuriosaAI) 8억 달러 인수 시도했으나 거절당함",
+    "소프트웨어 스택: PyTorch, vLLM, Triton, OCP(Open Compute Project) 표준 기반",
+    "GPU와 MTIA 칩에서 동시에 모델 실행 가능",
+    "2026년 말까지 전체 추론 플릿의 35% 이상을 MTIA로 전환 목표",
+    "MTIA 400 랙 구성: 72개 디바이스가 스위치드 백플레인으로 단일 스케일업 도메인 형성",
+    "MTIA 500: 2x2 구성의 소형 컴퓨트 칩렛 + HBM 스택 + 2개 네트워크 칩렛 + SoC 칩렛(PCIe 연결)"
+  ],
+  "quotes": [
+    {
+      "speaker": "이지준 송(Yee Jiun Song), 메타 엔지니어링 부사장",
+      "quote": "실리콘 프로그램은 워크로드의 진화를 따라잡아야 한다(Silicon programs have to keep up with that evolution of workloads)"
+    },
+    {
+      "speaker": "이지준 송(Yee Jiun Song), 메타 엔지니어링 부사장",
+      "quote": "우리는 범용 시장을 위해 만드는 것이 아니므로, 우리 칩은 그만큼 범용적일 필요가 없다(We're not building for the general market, so our chips don't need to be as general purpose)"
+    },
+    {
+      "speaker": "이지준 송(Yee Jiun Song), 메타 엔지니어링 부사장",
+      "quote": "HBM 공급이 매우 우려된다. 다만 계획된 생산 물량에 대한 메모리 공급은 확보했다고 믿는다(We are very concerned about HBM supply. We believe we have secured memory supply for planned production volumes)"
+    },
+    {
+      "speaker": "이지준 송(Yee Jiun Song), 메타 엔지니어링 부사장",
+      "quote": "6개월 주기 칩 출시는 이례적으로 빠른 주기이다. 생산 능력을 매우 빠르게 확장하고 있으며 대규모 자본 지출 투자를 하고 있다"
+    },
+    {
+      "speaker": "알렉시스 비욜린(Alexis Bjorlin), 메타 엔지니어링 인프라 부사장",
+      "quote": "우리는 정보의 다음 시대로의 전환 한가운데에 있다(We're in the middle of a pivot to the next age of information)"
+    },
+    {
+      "speaker": "알렉시스 비욜린(Alexis Bjorlin), 메타 엔지니어링 인프라 부사장",
+      "quote": "AI 워크로드는 2년마다 1,000배 속도로 성장하고 있다(AI workloads are growing at a pace of 1,000x every two years)"
+    },
+    {
+      "speaker": "알렉시스 비욜린(Alexis Bjorlin), 메타 엔지니어링 인프라 부사장",
+      "quote": "추천 모델은 전통적으로 메모리·네트워크에 의해 제한됐다. 생성형 AI는 엄청나게 연산 집약적이므로 연산 밀도를 높여야 한다"
+    },
+    {
+      "speaker": "앨런 두옹(Alan Duong), 메타 엔지니어링 디렉터",
+      "quote": "대략 4배 규모를 계획해야 한다(We need to plan for roughly 4X scale)"
+    }
+  ],
+  "data_points": [
+    "MTIA 300: HBM 대역폭 6.1TB/s, 연산 성능 1.2 PFLOPs(FP8/MX8), HBM 용량 216GB",
+    "MTIA 400: HBM 대역폭 9.2TB/s, 연산 성능 6 PFLOPs(FP8/MX8), HBM 용량 288GB, 72개 디바이스 스케일업",
+    "MTIA 450: HBM 대역폭 18.4TB/s(400 대비 2배), 연산 성능 21 PFLOPs(MX4), HBM 용량 288GB",
+    "MTIA 500: HBM 대역폭 27.6TB/s, 연산 성능 30 PFLOPs(MX4), HBM 용량 384~512GB, 384~512개 디바이스 스케일업",
+    "MTIA 300→500: HBM 대역폭 4.5배 증가, 컴퓨팅 성능 25배 증가",
+    "메타 2026년 자본 지출(capex): 1,150억~1,350억 달러(약 166조 7,500억~195조 7,500억 원)",
+    "메타 2025년 capex: 600억~650억 달러, 2024년: 350억~400억 달러",
+    "메타 연간 광고 매출: 1,500억 달러 이상",
+    "엔비디아 GPU 수백만 개 구매 계약(수백억 달러 규모)",
+    "AMD와 최대 6GW 규모 인스팅트(Instinct) GPU 컴퓨팅 용량 확보 계약(1,000억 달러)",
+    "리보스(Rivos) 인수: 400명 이상 엔지니어 합류",
+    "퓨리오사AI(FuriosaAI) 인수 시도 금액: 8억 달러(약 1조 1,600억 원)",
+    "2026년 말까지 추론 플릿 35% 이상 MTIA 전환 목표",
+    "브로드컴: 메타가 2027년 이후 '수 기가와트(multiple gigawatts)' 규모 설치 예정",
+    "메타 데이터센터 2028년까지 160개로 2배 확장 계획",
+    "오하이오 1GW 데이터센터, 루이지애나 최대 5GW 데이터센터 건설 중",
+    "TSMC 3nm 공정 제조, CoWoS-S 패키징"
+  ],
+  "korean_angle": "메타의 MTIA 칩 로드맵은 삼성전자·SK하이닉스에 직접적 수혜로 이어진다. MTIA 300~500의 HBM 용량이 216GB에서 최대 512GB로 급증하며 HBM 수요가 폭발적으로 늘어난다. 메타 측은 HBM 공급에 대한 우려를 공개적으로 표명했으며, SK하이닉스 관계자는 '고객들이 1년 이상 장기 계약을 선호한다'고 밝혀 한국 메모리 반도체 기업들의 전략적 위치가 더욱 강화되는 상황이다. 또한 메타가 한국 AI칩 스타트업 퓨리오사AI를 8억 달러에 인수하려 했으나 거절당한 일화도 한국 AI 반도체 생태계의 가치를 보여준다. TSMC 3nm 공정 사용은 삼성 파운드리와의 경쟁 구도에서도 주목할 지점이다.",
+  "related_context": "메타의 MTIA 전략은 빅테크의 '탈엔비디아' 움직임의 일환이다. 구글 TPU, 아마존 트레이니엄(Trainium 3/4/5), 마이크로소프트 마이아(Maia 200/300), 오픈AI+세레브라스 등 주요 빅테크 기업들이 모두 자체 AI 칩 개발에 나서고 있다. 그러나 메타의 차별점은 (1) 6개월 주기의 초고속 개발 사이클, (2) 추론 전용 최적화로 훈련은 엔비디아에 맡기는 이중 전략, (3) 올림푸스 훈련칩 실패를 교훈 삼아 현실적으로 달성 가능한 목표에 집중한다는 점이다. 업계에서는 메타가 2026년 말까지 추론 플릿 35%를 자체 칩으로 전환하면 엔비디아의 고용량 추론 시장 점유율에 상당한 타격이 올 것으로 분석한다. 한편 리즈닝 모델과 에이전틱 AI의 부상으로 추론 수요가 기하급수적으로 증가하고 있어, 추론 최적화 칩의 경제성이 더욱 부각되는 시점이다."
+}

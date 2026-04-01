@@ -1,0 +1,183 @@
+{
+  "topic": "애플, 3월 4일 '스페셜 애플 익스피리언스' 개최 - 기존 이벤트 형식 탈피한 새 발표 방식",
+  "research_date": "2026-02-23",
+  "key_facts": [
+    "애플이 2026년 3월 4일 오전 9시(미국 동부시간) '스페셜 애플 익스피리언스(special Apple Experience)'라는 이름의 행사를 개최한다",
+    "기존 애플 파크 단일 장소 키노트 대신, 뉴욕·런던·상하이 3개 도시에서 동시에 초청 행사를 진행하는 새로운 형식이다",
+    "전통적인 유튜브 라이브스트림 키노트가 없으며, 대신 애플 뉴스룸 보도자료와 초청 기자의 핸즈온 체험 중심으로 진행된다",
+    "블룸버그의 마크 거먼(Mark Gurman)에 따르면 3월 2일(월)부터 3월 4일(수)까지 3일간에 걸쳐 최소 5개 이상의 신제품이 발표된다",
+    "macOS 26.3 코드에서 저가형 맥북과 새로운 스튜디오 디스플레이 2종의 드라이버가 발견되었다",
+    "초대장 그래픽에 노란색·초록색·파란색·분홍색의 컬러풀한 3D 애플 로고가 사용되어, 다채로운 색상의 저가형 제품 출시를 암시한다",
+    "삼성 갤럭시 언팩 2026이 2월 25일로 예정되어 있어, 애플이 3월 4일 일정을 확정함으로써 대화의 주도권을 확보하려는 전략이다"
+  ],
+  "data_points": [
+    {
+      "item": "행사 일시",
+      "value": "2026년 3월 4일 오전 9시(미국 동부시간, 한국시간 3월 4일 오후 11시)"
+    },
+    {
+      "item": "행사 개최 도시",
+      "value": "뉴욕, 런던, 상하이 3개 도시 동시 개최"
+    },
+    {
+      "item": "발표 기간",
+      "value": "3월 2일~4일, 3일간 순차 발표"
+    },
+    {
+      "item": "예상 신제품 수",
+      "value": "최소 5개 이상 (마크 거먼 보도)"
+    },
+    {
+      "item": "저가형 맥북 예상 가격",
+      "value": "599~799달러(약 86만 8,550원~115만 8,550원, 환율 1,450원 기준)"
+    },
+    {
+      "item": "저가형 맥북 칩",
+      "value": "A18 프로(6코어 CPU, 6코어 GPU, 16코어 뉴럴 엔진)"
+    },
+    {
+      "item": "저가형 맥북 디스플레이",
+      "value": "12.9인치(또는 13인치)"
+    },
+    {
+      "item": "저가형 맥북 색상",
+      "value": "노란색, 실버, 파란색, 분홍색 (연한 초록색, 다크 그레이도 테스트)"
+    },
+    {
+      "item": "A18 프로 칩 벤치마크",
+      "value": "긱벤치(Geekbench) 싱글코어 3,451점, 멀티코어 8,572점"
+    },
+    {
+      "item": "저가형 맥북 기본 저장용량",
+      "value": "128GB(맥북 에어 256GB 대비 절반)"
+    },
+    {
+      "item": "저가형 맥북 RAM",
+      "value": "최소 8GB (애플 인텔리전스 지원 위해 16GB 가능성)"
+    },
+    {
+      "item": "아이폰 17e 예상 출시가",
+      "value": "전작(아이폰 16e)과 유사한 가격대 유지 전망"
+    }
+  ],
+  "expected_products": [
+    {
+      "name": "저가형 맥북(MacBook)",
+      "likelihood": "매우 높음",
+      "details": "A18 프로 칩, 12.9인치 디스플레이, 599~799달러, 4가지 이상 색상, USB-C 전용(썬더볼트 미지원), 학생·교육 시장 타깃, 크롬북 경쟁 제품"
+    },
+    {
+      "name": "아이폰 17e",
+      "likelihood": "높음",
+      "details": "A19 칩, C1X 모뎀(5G 속도 향상), N1 Wi-Fi 7 칩, 맥세이프(MagSafe) 복귀, 라운드 에지 디자인"
+    },
+    {
+      "name": "맥북 에어(M5 칩)",
+      "likelihood": "높음",
+      "details": "M5 칩 탑재, 18시간 이상 배터리 수명"
+    },
+    {
+      "name": "맥북 프로(M5 프로/맥스 칩)",
+      "likelihood": "높음",
+      "details": "M5 프로 및 M5 맥스 칩 옵션"
+    },
+    {
+      "name": "아이패드 에어 8세대(M4 칩)",
+      "likelihood": "높음",
+      "details": "M4 칩으로 업그레이드"
+    },
+    {
+      "name": "아이패드 12세대(A18 칩)",
+      "likelihood": "중간",
+      "details": "A18 칩 탑재 보급형 아이패드"
+    },
+    {
+      "name": "스튜디오 디스플레이 2종",
+      "likelihood": "중간",
+      "details": "macOS 26.3 코드에서 드라이버 발견"
+    },
+    {
+      "name": "맥 스튜디오(M5 맥스/울트라 칩)",
+      "likelihood": "낮음",
+      "details": "거먼은 이벤트에서 맥 스튜디오까지 발표하면 과다할 수 있다고 평가"
+    },
+    {
+      "name": "애플 TV / 홈팟 미니",
+      "likelihood": "낮음",
+      "details": "업데이트 가능성 있으나 확정 아님"
+    }
+  ],
+  "quotes": [
+    {
+      "source": "마크 거먼(Mark Gurman), 블룸버그",
+      "quote": "애플은 월요일(3월 2일)부터 수요일(3월 4일)까지 3일간에 걸쳐 최소 5개 이상의 제품을 발표할 것이다",
+      "context": "애플의 신제품 발표 일정에 대한 보도"
+    },
+    {
+      "source": "매크루머스(MacRumors) 분석",
+      "quote": "이번 애플 익스피리언스 초대장의 컬러풀한 그래픽은 애플이 대중적 매력을 가진 저가형 컬러 제품에 초점을 맞출 것임을 시사한다",
+      "context": "초대장 디자인 분석"
+    },
+    {
+      "source": "마크 거먼(Mark Gurman), 블룸버그",
+      "quote": "저가형 맥북은 매우 가능성이 높다(very likely). 소문에 등장한 색상 옵션이 애플의 공식 초대장 그래픽에 나타났기 때문이다",
+      "context": "저가형 맥북 출시 가능성 평가"
+    },
+    {
+      "source": "마크 거먼(Mark Gurman), 블룸버그",
+      "quote": "이 이벤트에서 맥 스튜디오와 스튜디오 디스플레이까지 모두 발표하는 것은 과할 수 있다(overkill)",
+      "context": "발표 제품 범위에 대한 의견"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple might take a new approach to announcing its next products - TechCrunch",
+      "url": "https://techcrunch.com/2026/02/22/apple-might-take-a-new-approach-to-announcing-its-next-products/",
+      "type": "원문"
+    },
+    {
+      "title": "Apple Event on March 4: Here's What to Expect - MacRumors",
+      "url": "https://www.macrumors.com/2026/02/17/apple-event-march-2026-preview/",
+      "type": "추가 소스"
+    },
+    {
+      "title": "Report: Apple to launch 'at least five products' leading into March 4 event - 9to5Mac",
+      "url": "https://9to5mac.com/2026/02/22/apple-launching-at-least-five-products-next-week-with-march-4-event-report/",
+      "type": "추가 소스"
+    },
+    {
+      "title": "macOS 26.3 might have just spilled Apple's biggest March 4 secrets - Macworld",
+      "url": "https://www.macworld.com/article/3066403/macos-26-3-might-have-just-confirmed-apples-biggest-march-4-surprises.html",
+      "type": "추가 소스"
+    },
+    {
+      "title": "Apple's Low-Cost Colorful MacBook: All the Rumors - MacRumors",
+      "url": "https://www.macrumors.com/2026/02/20/low-cost-macbook-latest-rumors/",
+      "type": "추가 소스"
+    },
+    {
+      "title": "Apple special event announced for March 4 - 9to5Mac",
+      "url": "https://9to5mac.com/2026/02/16/apple-announces-special-nyc-event-for-march-4/",
+      "type": "추가 소스"
+    },
+    {
+      "title": "Apple March 4 Event: Budget MacBook & iPhone 17e Revealed - Gadget Hacks",
+      "url": "https://apple.gadgethacks.com/news/apple-march-4-event-budget-macbook-iphone-17e-revealed/",
+      "type": "추가 소스"
+    }
+  ],
+  "korean_implications": [
+    "삼성 갤럭시 언팩(2월 25일)과 애플 이벤트(3월 4일)가 1주일 간격으로 연달아 열려, 한국 소비자들의 관심이 양사 신제품 비교에 집중될 전망이다",
+    "아이폰 17e가 전작과 유사한 가격대(약 70만~80만 원대)로 출시되면 삼성 갤럭시 A 시리즈와 중가폰 시장에서 직접 경쟁하게 된다",
+    "599~799달러(약 87만~116만 원) 저가형 맥북이 출시되면, 한국 교육 시장에서 크롬북·갤럭시북Go 등과 경쟁하며 맥 생태계 저변 확대가 예상된다",
+    "애플이 키노트 라이브스트림 없이 보도자료와 핸즈온 체험 중심으로 전환하면, 한국 테크 미디어의 보도 방식에도 변화가 올 수 있다",
+    "M5 칩 맥북 에어·프로 출시로 국내 크리에이터·개발자 시장에서 애플 실리콘 전환이 더욱 가속화될 전망이다",
+    "상하이에서도 동시 행사가 열리는 것은 아시아 시장 중시 전략으로, 한국을 포함한 아시아태평양 시장에 대한 애플의 공세가 강화될 수 있다"
+  ],
+  "background": {
+    "event_format_change": "애플은 2020년 코로나19 이후 사전 녹화 키노트 영상을 유튜브로 스트리밍하는 방식을 유지해왔다. 이번에 '스페셜 애플 익스피리언스'라는 이름으로 3개 도시 동시 초청 행사를 여는 것은 팬데믹 이후 가장 큰 형식 변화이다. 전통적인 키노트 프레젠테이션 대신 보도자료 순차 발표와 기자 핸즈온 체험을 결합한 새로운 방식이다.",
+    "product_cycle": "매년 3월은 애플이 보급형·중급형 제품을 발표하는 시기이다. 아이패드 에어, 맥북 에어 등이 이 시기에 업데이트되어 왔으며, 이번에는 여기에 저가형 맥북이라는 완전히 새로운 카테고리가 추가된다.",
+    "low_cost_macbook_significance": "저가형 맥북은 아이패드 에어(599달러)와 맥북 에어(999달러) 사이의 가격 공백을 메우는 제품으로, 아이폰용 A18 프로 칩을 맥에 탑재하는 최초의 시도이다. 이는 교육 시장에서 구글 크롬북에 대항하려는 애플의 전략적 움직임이다.",
+    "supply_chain_signals": "애플 스토어에서 아이폰 16e, M3 아이패드 에어, M4 맥북 에어, M4 프로/맥스 맥북 프로 등 여러 제품의 재고가 심각하게 부족한 상태로, 이는 후속 모델 출시가 임박했다는 강력한 신호이다."
+  }
+}

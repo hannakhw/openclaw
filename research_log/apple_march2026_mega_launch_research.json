@@ -1,0 +1,290 @@
+{
+  "topic": "애플 2026년 3월 대규모 신제품 발표: 아이폰17e, 아이패드 에어 M4, 구글 서버 AI 시리 협력",
+  "research_date": "2026-03-04",
+  "consolidated_from": [
+    "Apple iPhone 17e announcement",
+    "Apple iPad Air M4 announcement",
+    "Apple Google servers Siri AI partnership",
+    "Apple MacBook Neo leak",
+    "Apple MacBook Air M5 announcement",
+    "Apple MacBook Pro M5 Pro/Max announcement",
+    "Apple Studio Display XDR announcement"
+  ],
+
+  "main_facts": {
+    "iphone_17e": {
+      "price_usd": "$599 (256GB base)",
+      "price_krw": "99만원 (256GB), 129만원 (512GB)",
+      "chip": "A19 (3nm), 6코어 CPU, 4코어 GPU, 16코어 Neural Engine",
+      "modem": "C1X (애플 자체 설계, iPhone 16e C1 대비 2배 빠름, iPhone 16 Pro 대비 30% 에너지 절감)",
+      "display": "6.1인치 Super Retina XDR OLED, 최대 1200니트(HDR)",
+      "camera": "48MP Fusion, 24MP 기본 촬영, 광학 품질 2x 텔레포토, 4K 돌비 비전(60fps)",
+      "battery": "최대 26시간 비디오 재생, 30분 만에 50% 유선 충전(20W+ 어댑터)",
+      "wireless_charging": "MagSafe/Qi2 15W (전작 7.5W 대비 2배)",
+      "storage_options": ["256GB", "512GB"],
+      "colors": ["블랙", "화이트", "소프트 핑크"],
+      "durability": "IP68 (6m, 30분), Ceramic Shield 2 (긁힘 저항 3배 향상)",
+      "apple_intelligence": ["실시간 번역(메시지, 페이스타임, 전화)", "Visual Intelligence", "통화 스크리닝", "Hold Assist", "알 수 없는 발신자 메시지 필터링", "Clean Up"],
+      "pre_order": "2026년 3월 4일 (한국 오후 11시 15분)",
+      "release": "2026년 3월 11일",
+      "markets": "한국 포함 70개국 이상",
+      "key_upgrade_vs_16e": "기본 용량 128GB→256GB 2배 증량, 동일 가격 유지, MagSafe 최초 지원",
+      "environmental": "재활용 소재 30%, 알루미늄 인클로저 85% 재활용, 배터리 코발트 100% 재활용"
+    },
+
+    "ipad_air_m4": {
+      "price_11inch_wifi": "$599 / 94만9천원",
+      "price_11inch_cellular": "$749 / 119만9천원",
+      "price_13inch_wifi": "$799 / 124만9천원",
+      "price_13inch_cellular": "$949 / 149만9천원",
+      "education_11inch": "$549",
+      "education_13inch": "$749",
+      "chip": "M4 (8코어 CPU, 9코어 GPU)",
+      "performance": "M3 대비 30% 빠름, M1 대비 2.3배 빠름, M1 대비 3D 렌더링 4배(레이 트레이싱)",
+      "memory": "12GB 통합 메모리 (M3 대비 50% 증가)",
+      "memory_bandwidth": "120GB/s",
+      "neural_engine": "16코어 (M1 대비 3배 빠름)",
+      "storage_options": ["128GB", "256GB", "512GB", "1TB"],
+      "connectivity": "N1 칩 (Wi-Fi 7, 블루투스 6, Thread), C1X 셀룰러 모뎀 (5G, eSIM)",
+      "cellular_improvement": "셀룰러 데이터 50% 빠름, 모뎀 에너지 30% 절감",
+      "colors": ["블루", "퍼플", "스타라이트", "스페이스 그레이"],
+      "camera": "12MP Center Stage (가로 배치)",
+      "apple_intelligence_languages": ["영어", "한국어", "일본어", "중국어(간체/번체)", "프랑스어", "독일어", "이탈리아어", "스페인어", "포르투갈어", "네덜란드어", "덴마크어", "노르웨이어", "스웨덴어", "터키어", "베트남어"],
+      "ipados_26_features": ["Liquid Glass 디자인", "윈도잉 시스템", "메뉴 바", "향상된 파일 앱", "Preview 앱", "백그라운드 태스크"],
+      "pre_order": "2026년 3월 4일",
+      "release": "2026년 3월 11일",
+      "markets": "35개국",
+      "accessories": {
+        "magic_keyboard_11": "$269 (교육용 $249)",
+        "magic_keyboard_13": "$319 (교육용 $299)",
+        "apple_pencil_pro": "$129 (교육용 $119)",
+        "apple_pencil_usbc": "$79 (교육용 $69)"
+      },
+      "environmental": "재활용 소재 30%, 알루미늄 인클로저 100% 재활용, 배터리 코발트 100% 재활용"
+    },
+
+    "apple_google_siri_servers": {
+      "core_deal": "애플이 구글에 시리 AI 서버를 구글 데이터센터에서 호스팅해줄 것을 요청",
+      "ai_model": "구글 제미나이(Gemini) 기반 차세대 시리",
+      "pcc_utilization": "프라이빗 클라우드 컴퓨트(PCC) 평균 10%만 사용 중",
+      "pcc_chip": "변형된 M2 Ultra 프로세서 사용 중 - 프론티어 AI 모델 구동에 성능 부족",
+      "server_waste": "일부 서버는 제조 후 창고에 보관된 채 미설치",
+      "infra_problem": "팀별 독립 운영, 중앙집중형 리소스 풀 부재, 10년간 통합 시도 실패",
+      "privacy_history": "애플은 이전에 보안 우려로 구글 클라우드 사용 금지 → 2023년 구글이 보안 시스템 변경 후 협력 전환",
+      "timeline": "2026년 후반 제미나이 기반 시리 출시 목표",
+      "baltra_chip": "애플 자체 AI 추론 서버칩 '발트라(Baltra)' 2026년 하반기 양산 예정",
+      "contract_type": "다년 계약(multi-year collaboration)"
+    },
+
+    "other_announcements_march_2026": {
+      "macbook_air_m5": {
+        "sizes": ["13인치", "15인치"],
+        "chip": "M5",
+        "ram": "16GB 기본, 메모리 대역폭 153GB/s (28% 향상)",
+        "storage": "512GB 기본 (2배 빠른 성능)",
+        "connectivity": "Wi-Fi 7, 블루투스 6",
+        "price_13": "$1,099 (M4 대비 $100 인상)",
+        "price_15": "$1,299",
+        "colors": ["스카이 블루", "미드나이트", "스타라이트", "실버"],
+        "release": "3월 4일 사전주문, 3월 11일 출시, 33개국"
+      },
+      "macbook_pro_m5_pro_max": {
+        "14inch_m5pro_start": "$2,199 (15 CPU/16 GPU 코어)",
+        "16inch_m5pro_start": "$2,699 (18 CPU/20 GPU 코어)",
+        "max_config": "최대 18 CPU/40 GPU 코어(M5 Max)",
+        "ram": "24GB 기본, 최대 48GB",
+        "storage": "1TB 기본 (2배 증가)",
+        "release": "3월 4일 사전주문, 3월 11일 출시"
+      },
+      "studio_display_xdr": {
+        "size": "27인치",
+        "resolution": "5K Retina XDR",
+        "technology": "Mini-LED, 2000+ 디밍 존",
+        "brightness": "2,000니트 피크 HDR",
+        "refresh_rate": "120Hz",
+        "camera": "12MP Center Stage + Desk View",
+        "connectivity": "Thunderbolt 5 (데이지 체인)",
+        "charging": "140W 전력 공급",
+        "price_standard": "$3,299",
+        "price_nano_texture": "$3,599",
+        "release": "3월 4일 사전주문, 3월 11일 출시"
+      },
+      "studio_display_refresh": {
+        "size": "27인치 5K Retina",
+        "brightness": "최대 600니트",
+        "connectivity": "Thunderbolt 5",
+        "charging": "96W 전력 공급",
+        "price_standard": "$1,599",
+        "price_nano_texture": "+$300",
+        "price_adjustable_stand": "+$400"
+      },
+      "macbook_neo": {
+        "status": "규제 문서에서 유출, 3월 4~5일 공식 발표 예정",
+        "model_number": "A3404",
+        "chip": "A18 Pro 또는 A19 Pro (아이폰 칩 탑재 추정)",
+        "display": "12.9인치",
+        "colors_rumored": ["옐로", "그린", "블루", "핑크"],
+        "ports": "USB-C 2개, MagSafe",
+        "connectivity": "Wi-Fi 7",
+        "price_estimate": "$599~$799",
+        "positioning": "맥북 에어 하위 라인업"
+      }
+    }
+  },
+
+  "quotes": [
+    {
+      "person": "카이앤 드랜스(Kaiann Drance)",
+      "title": "애플 아이폰 마케팅 VP",
+      "quote": "iPhone 17e combines powerful performance and features our users love at an exceptional value.",
+      "context": "아이폰17e 발표"
+    },
+    {
+      "person": "밥 보처스(Bob Borchers)",
+      "title": "애플 제품 마케팅 VP",
+      "quote": "With its blazing performance thanks to M4, incredible AI capabilities, and game-changing iPadOS 26 features, there's never been a better time to choose or upgrade to iPad Air.",
+      "context": "아이패드 에어 M4 발표"
+    },
+    {
+      "person": "맥루머스 포럼 유저(커뮤니티 반응)",
+      "title": "소비자 반응",
+      "quote": "So much for 'Privacy. That's iPhone.'",
+      "context": "애플-구글 시리 서버 협력에 대한 프라이버시 우려 (57 upvotes)"
+    },
+    {
+      "person": "맥루머스 포럼 기술 분석 유저",
+      "title": "기술 관점",
+      "quote": "Gemini is just enterprise software. Apple installing Google Gemini is the same as installing Microsoft Exchange on their internal servers.",
+      "context": "구글 서버 사용이 프라이버시 침해가 아니라는 반론 (37 upvotes)"
+    }
+  ],
+
+  "sources": {
+    "primary": [
+      {"url": "https://www.apple.com/newsroom/2026/03/apple-introduces-iphone-17e/", "title": "Apple Newsroom - iPhone 17e", "type": "original"},
+      {"url": "https://www.apple.com/newsroom/2026/03/apple-introduces-the-new-ipad-air-powered-by-m4/", "title": "Apple Newsroom - iPad Air M4", "type": "original"},
+      {"url": "https://techcrunch.com/2026/03/02/apples-bakes-in-ai-smarts-into-its-new-599-iphone-17e/", "title": "TechCrunch - iPhone 17e", "type": "original"},
+      {"url": "https://techcrunch.com/2026/03/02/apple-speeds-up-the-ipad-air-with-an-m4-upgrade-starting-at-599/", "title": "TechCrunch - iPad Air M4", "type": "original"},
+      {"url": "https://www.theverge.com/tech/887802/apple-ai-siri-google-servers", "title": "The Verge - Apple Google Siri Servers", "type": "original"}
+    ],
+    "english_additional": [
+      {"url": "https://www.engadget.com/computing/laptops/everything-apple-announced-this-week-iphone-17e-new-macbooks-m4-ipad-air-and-more-155617625.html", "title": "Engadget - Everything Apple Announced", "type": "additional"},
+      {"url": "https://www.macrumors.com/2026/03/02/apple-asks-google-to-run-siri/", "title": "MacRumors - Apple Asks Google to Run Siri", "type": "additional"},
+      {"url": "https://9to5mac.com/2026/03/02/some-apple-ai-servers-are-reportedly-sitting-unused-on-warehouse-shelves-due-to-low-apple-intelligence-usage/", "title": "9to5Mac - Apple AI Servers Underutilized", "type": "additional"},
+      {"url": "https://www.macrumors.com/2026/03/03/apple-accidentally-leaks-macbook-neo/", "title": "MacRumors - MacBook Neo Leak", "type": "additional"},
+      {"url": "https://www.cnbc.com/2026/03/02/apple-iphone-17e-ipad-air-m4-chip.html", "title": "CNBC - Apple iPhone 17e iPad Air", "type": "additional"},
+      {"url": "https://www.tomsguide.com/news/live/apple-march-event-2026-live", "title": "Tom's Guide - Apple March Event Live", "type": "additional"},
+      {"url": "https://appleinsider.com/articles/26/03/02/iphone-17e-arrives-with-a19-chip-upgrade-and-magsafe-charging", "title": "AppleInsider - iPhone 17e A19 MagSafe", "type": "additional"},
+      {"url": "https://appleinsider.com/articles/26/03/02/apple-either-over--or-under-invested-in-server-hardware-depending-on-how-you-read-this-report", "title": "AppleInsider - Apple Server Investment Analysis", "type": "additional"}
+    ],
+    "korean": [
+      {"url": "https://www.news-wa.com/article/life/issues/2026/03/03/20260303500013", "title": "뉴스와 - 아이폰17e 가격 99만원 사전예약 스펙 총정리", "type": "korean"},
+      {"url": "https://zdnet.co.kr/view/?no=20260303080321", "title": "ZDNet Korea - 애플 아이폰17e M4 아이패드 에어 공개", "type": "korean"},
+      {"url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=636001", "title": "디지털투데이 - 애플 보급형 아이폰17e 신형 아이패드 에어 출시", "type": "korean"},
+      {"url": "https://www.etoday.co.kr/news/view/2561430", "title": "이투데이 - 애플 새 보급형 아이폰17e 출시 중저가 공략", "type": "korean"},
+      {"url": "https://m.sedaily.com/amparticle/20014308", "title": "서울경제 - 애플 보급형 아이폰17e 출시 용량 2배 가격 그대로", "type": "korean"},
+      {"url": "https://byline.network/2026/03/siri-google/", "title": "바이라인네트워크 - 애플 시리 구글에서 돌린다", "type": "korean"},
+      {"url": "https://www.aitimes.com/news/articleView.html?idxno=207445", "title": "AI타임스 - 애플 구글 데이터센터에 AI 시리 전용 서버 설치 검토", "type": "korean"},
+      {"url": "https://www.itworld.co.kr/article/4139603/", "title": "ITWorld - 애플 아이폰17e 맥세이프 A19 탑재 아쉬운 제한", "type": "korean"}
+    ]
+  },
+
+  "korean_angle": {
+    "iphone_17e_kr_pricing": {
+      "256gb": "99만원 (전작 동일, 용량 2배 증가)",
+      "512gb": "129만원",
+      "vs_previous": "기본 저장 128GB→256GB로 2배 증량, 가격 동결로 업그레이드 장벽 완화"
+    },
+    "ipad_air_m4_kr_pricing": {
+      "11inch_wifi_128gb": "94만9천원",
+      "11inch_cellular_128gb": "119만9천원",
+      "13inch_wifi_128gb": "124만9천원",
+      "13inch_cellular_128gb": "149만9천원",
+      "vs_previous": "전작과 동일 가격 유지"
+    },
+    "kr_preorder": "2026년 3월 4일 오후 11시 15분 (한국 시간)",
+    "kr_release": "2026년 3월 11일",
+    "kr_market_count": "한국 포함 70개국 동시 출시 (아이폰), 35개국 (아이패드)",
+    "apple_intelligence_korean": "아이패드 에어 M4의 애플 인텔리전스가 한국어 지원 확인",
+    "relevance_notes": [
+      "한국 시장 1차 출시국 포함 - 글로벌 동시 출시",
+      "아이폰17e 99만원 가격 유지는 갤럭시 S26 FE 대비 경쟁력 관건",
+      "애플 인텔리전스 한국어 지원이 아이패드 에어에서 확인됨 - 아이폰에도 적용 가능성",
+      "구글 제미나이 기반 시리가 한국어를 얼마나 잘 지원할지가 관전 포인트",
+      "맥북 네오($599~$799)가 한국 학생/입문자 시장에 큰 영향 예상"
+    ]
+  },
+
+  "devices": [
+    {
+      "name": "아이폰 17e (iPhone 17e)",
+      "category": "스마트폰",
+      "price": "$599 / 99만원~",
+      "chip": "A19 (3nm)",
+      "display": "6.1인치 Super Retina XDR OLED",
+      "camera": "48MP Fusion",
+      "battery": "26시간 비디오 재생",
+      "storage": "256GB / 512GB",
+      "key_feature": "보급형 최초 MagSafe 15W, A19 칩으로 애플 인텔리전스 풀 지원"
+    },
+    {
+      "name": "아이패드 에어 M4 (iPad Air M4)",
+      "category": "태블릿",
+      "price": "$599~$949 / 94만9천원~149만9천원",
+      "chip": "M4 (8코어 CPU, 9코어 GPU)",
+      "display": "11인치 / 13인치",
+      "memory": "12GB (50% 증가)",
+      "storage": "128GB / 256GB / 512GB / 1TB",
+      "key_feature": "M3 대비 30% 성능 향상, Wi-Fi 7, C1X 모뎀, 한국어 포함 애플 인텔리전스"
+    },
+    {
+      "name": "맥북 에어 M5 (MacBook Air M5)",
+      "category": "노트북",
+      "price": "$1,099~$1,299",
+      "chip": "M5",
+      "memory": "16GB, 153GB/s 대역폭",
+      "storage": "512GB 기본",
+      "key_feature": "Wi-Fi 7, 블루투스 6, M4 대비 $100 인상"
+    },
+    {
+      "name": "맥북 프로 M5 Pro/Max (MacBook Pro M5 Pro/Max)",
+      "category": "노트북",
+      "price": "$2,199~$2,699+",
+      "chip": "M5 Pro (최대 18 CPU/20 GPU) / M5 Max (최대 18 CPU/40 GPU)",
+      "memory": "24GB~48GB",
+      "storage": "1TB 기본",
+      "key_feature": "전문가용, 기본 스토리지 2배 증가"
+    },
+    {
+      "name": "스튜디오 디스플레이 XDR (Studio Display XDR)",
+      "category": "모니터",
+      "price": "$3,299~$3,599",
+      "display": "27인치 5K Retina XDR, Mini-LED, 120Hz",
+      "brightness": "2,000니트 피크 HDR",
+      "key_feature": "Thunderbolt 5, 140W 전력 공급, 2000+ 디밍 존"
+    },
+    {
+      "name": "스튜디오 디스플레이 (리프레시)",
+      "category": "모니터",
+      "price": "$1,599~",
+      "display": "27인치 5K Retina",
+      "key_feature": "Thunderbolt 5 업그레이드, 96W 전력 공급"
+    },
+    {
+      "name": "맥북 네오 (MacBook Neo) - 미발표",
+      "category": "노트북",
+      "price": "$599~$799 (추정)",
+      "chip": "A18 Pro 또는 A19 Pro (추정)",
+      "display": "12.9인치",
+      "key_feature": "맥북 에어 하위 라인업, 아이폰 칩 탑재, 컬러풀 디자인"
+    }
+  ],
+
+  "analysis": {
+    "pricing_strategy": "아이폰17e와 아이패드 에어 M4 모두 전작 가격 동결 전략. 용량 2배 증가로 실질 가성비 향상.",
+    "ai_strategy": "모든 신제품에 애플 인텔리전스 기본 탑재. 구글 제미나이 기반 차세대 시리로 AI 경쟁력 강화 시도.",
+    "infrastructure_crisis": "PCC 10% 가동률이라는 치명적 비효율. 자체 AI 칩 '발트라' 하반기 양산 전까지 구글 의존 불가피.",
+    "privacy_tension": "'Privacy. That's iPhone.' 슬로건과 구글 서버 사용의 모순. 소비자 신뢰 관리가 핵심 과제.",
+    "product_lineup_expansion": "맥북 네오로 $599 라인업 확대 시 크롬북/윈도우 보급형 시장 직접 공략 가능."
+  }
+}

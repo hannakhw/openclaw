@@ -1,0 +1,17 @@
+{
+  "title": "미 재무부, 러시아 제로데이 브로커 첫 제재... 미 방산업체 익스플로잇 절도 사건",
+  "date": "2026-02-25",
+  "category": "보안",
+  "tags": ["사이버보안", "제로데이", "러시아", "제재", "방산"],
+  "요약": "미 재무부가 러시아 제로데이 브로커 '오퍼레이션 제로'와 설립자를 지식재산보호법(PAIPA) 최초 적용으로 제재했다. L3해리스 방산업체에서 제로데이 익스플로잇 8건을 훔쳐 암호화폐로 판매한 전직 임원에게는 징역 7년 3개월이 선고됐다.",
+  "sources": [
+    "https://techcrunch.com/2026/02/24/treasury-sanctions-russian-zero-day-broker-accused-of-buying-exploits-stolen-from-u-s-defense-contractor/",
+    "https://home.treasury.gov/news/press-releases/sb0404",
+    "https://therecord.media/sanctions-russian-exploit-broker-cyber",
+    "https://www.coindesk.com/policy/2026/02/24/millions-in-crypto-funded-tools-to-exploit-u-s-software-treasury-says-in-new-sanctions",
+    "https://www.zetter-zeroday.com/trenchant-exec-who-sold-his-employers-zero-day-exploits-to-russian-buyer-sentenced-to-7-years-in-prison/",
+    "https://techcrunch.com/2026/02/24/former-l3harris-trenchant-boss-jailed-for-selling-hacking-tools-to-russian-broker/",
+    "https://www.state.gov/releases/office-of-the-spokesperson/2026/02/designation-of-russia-based-zero-day-exploits-broker-and-affiliates-for-theft-of-u-s-trade-secrets/"
+  ],
+  "article_ids": ["d587a311f685"]
+}

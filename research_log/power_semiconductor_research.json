@@ -1,0 +1,124 @@
+{
+  "topic": "파워반도체 가격 10~20% 인상, AI 데이터센터 수요 폭증이 원인",
+  "date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://www.trendforce.com/news/2026/02/05/news-infineon-to-lift-prices-starting-april-2026-amid-ai-driven-power-ic-tightness/",
+      "title": "TrendForce: Infineon to Lift Prices Starting April 2026 Amid AI-Driven Power IC Tightness",
+      "type": "original"
+    },
+    {
+      "url": "https://www.trendforce.com/news/2026/03/12/news-chip-price-hike-wave-nxp-reportedly-sets-apr-1-increase-as-texas-instruments-infineon-also-raise-prices/",
+      "title": "TrendForce: Chip Price Hike Wave - NXP, Texas Instruments, Infineon Raise Prices",
+      "type": "original"
+    },
+    {
+      "url": "https://www.trendforce.com/news/2026/03/09/news-texas-instruments-reportedly-set-to-raise-prices-again-from-april-1-hikes-could-reach-85/",
+      "title": "TrendForce: Texas Instruments Price Hike Up to 85% From April 1",
+      "type": "original"
+    },
+    {
+      "url": "https://www.digitimes.com/news/a20260206PD219/price-infineon-packaging-testing-cost.html",
+      "title": "DigiTimes: Infineon announces price hikes up to 25%; Taiwanese power semiconductor makers plan to follow in 2Q26",
+      "type": "original"
+    },
+    {
+      "url": "https://www.tomshardware.com/pc-components/power-supplies/infineon-allegedly-hikes-prices-of-power-switches-and-ics-amid-ai-boom-knock-on-pricing-could-impact-virtually-all-electronic-devices",
+      "title": "Tom's Hardware: Infineon hikes prices of power switches and ICs amid AI boom",
+      "type": "original"
+    },
+    {
+      "url": "https://news.chemnet.com/news-2565.html",
+      "title": "ChemNet: Power Semiconductors Face Price Surge, Multiple Companies Raise Quotes",
+      "type": "original"
+    },
+    {
+      "url": "https://www.all-about-industries.com/power-chips-ai-boom-drives-up-chip-prices-a-4614e3749610c169e32868d7f1eb064c/",
+      "title": "All About Industries: Power Chips - AI Boom Drives Up Chip Prices",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.goldmansachs.com/insights/articles/ai-to-drive-165-increase-in-data-center-power-demand-by-2030",
+      "title": "Goldman Sachs: AI to drive 165% increase in data center power demand by 2030",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.intelligentdatacentres.com/2026/02/19/global-data-centre-sector-to-nearly-double-to-200-gw-amid-ai-infrastructure-boom/",
+      "title": "Intelligent Data Centres: Global data centre sector to nearly double to 200 GW",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.precedenceresearch.com/power-semiconductor-market",
+      "title": "Precedence Research: Power Semiconductor Market Size to Hit USD 81.70 billion by 2034",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.mordorintelligence.com/industry-reports/power-semiconductor-market",
+      "title": "Mordor Intelligence: Power Semiconductor Market - Share, Companies & Industry Size",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.econovill.com/news/articleView.html?idxno=670518",
+      "title": "이코노믹리뷰: '전기 다루는' 반도체가 뜬다…DB하이텍‧SK키파운드리, 양산 개발 박차",
+      "type": "additional"
+    },
+    {
+      "url": "https://biz.heraldcorp.com/article/10573268",
+      "title": "헤럴드경제: DB하이텍, 차세대 전력반도체(GaN) 공정 개발 완료",
+      "type": "additional"
+    },
+    {
+      "url": "https://m.ceoscoredaily.com/page/view/2025080813224758101",
+      "title": "CEOSCOREDAILY: 차세대 GaN 전력 반도체 선점한다…SK·삼성·DB하이텍, 첨단 칩 주도권 확보",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.electronicdesign.com/technologies/power/article/55126884/electronic-design-onsemi-brings-the-power-of-sic-to-the-data-centers-driving-ai",
+      "title": "Electronic Design: onsemi Brings the Power of SiC to the Data Centers Driving AI",
+      "type": "additional"
+    }
+  ],
+  "key_facts": [
+    "인피니언(Infineon)이 2026년 4월 1일부로 파워 스위치 및 관련 IC 제품 가격을 인상한다고 공식 발표. 주류 제품 5~15%, 고급 제품(SiC, 차량용, 고압 모듈)은 최대 25%까지 인상",
+    "텍사스 인스트루먼트(TI)가 2026년 4월 1일부로 디지털 아이솔레이터, 전력관리 IC 등 핵심 제품 가격을 15~85% 인상 예정. 2025년 8월에도 6만 개 이상 제품에 10~30% 인상한 전력 있음",
+    "NXP 세미컨덕터스도 2026년 4월 1일부 일부 제품 가격 조정 통보. 원자재, 에너지, 인건비, 물류비 상승을 이유로 제시",
+    "중국 인조이닉(Injoinic)이 MOSFET 제품 최소 10% 인상(2026년 3월 1일 출하분부터 적용)",
+    "실란 마이크로일렉트로닉스(Silan Microelectronics): 소신호 다이오드/트라이오드, 트렌치 TMBS 칩, MOS칩 등 핵심 전력 소자 일괄 10% 인상(3월 1일부)",
+    "장쑤 홍웨이 테크놀로지(Jiangsu Hongwei): IGBT 디스크릿, 모듈, MOSFET 소자 약 10% 인상(3월 1일부)",
+    "CR 마이크로(China Resources Microelectronics): 2026년 3월부로 최소 10% 가격 인상",
+    "누보톤(Nuvoton Technology): 6인치 웨이퍼 파운드리 라인 약 20% 인상(4월 1일부)",
+    "인피니언 AI 데이터센터 매출: FY2026 기준 약 15억 유로(전체 매출의 ~10%), 2027년 25억 유로로 성장 전망",
+    "AI 데이터센터의 대규모 구축이 파워반도체 구조적 공급 부족(structural shortage) 초래",
+    "가격 인상의 두 축: (1) AI 수요 폭증에 따른 구조적 공급 부족, (2) 은·구리·주석 등 귀금속 원자재 가격 급등 및 에너지·인건비 상승",
+    "대만 파워반도체 업체들도 2026년 2분기부터 인피니언의 가격 인상 전략을 따를 계획",
+    "실란 마이크로일렉트로닉스: 글로벌 시장 점유율 2.6%→3.4% 상승, 세계 10위→6위로 도약(2024년 기준)",
+    "BYD 반도체: 글로벌 파워반도체 시장 점유율 2.9%로 처음 Top 10 진입"
+  ],
+  "quotes": [
+    "인피니언: 'AI 데이터센터의 급속한 건설이 일부 제품의 공급 부족을 초래했으며, 팹 용량 확대를 위한 추가 투자가 필요하다'",
+    "NXP: '원자재, 에너지, 인건비, 물류 등 핵심 영역에서 비용을 크게 상승시킨 시장 환경의 지속적 변화를 반영한 것'",
+    "딩빙중(상하이 지마오 자산관리 파트너): '이번 파워반도체 기업들의 집단 가격 인상은 주로 비용 압박 심화와 AI가 촉발한 구조적 수요 급증의 결과'",
+    "디이쟈징(Diyi Caijing, 중국 경제매체): '2026년에는 반도체 전체 밸류체인에 걸친 가격 인상이 예상된다' — 약 2년간의 가격 조정기 이후 시장 안정화 신호",
+    "인피니언: 'AI 관련 기술에 대한 투자를 확대하고 있으며, 자동차 및 산업용 칩 수요의 장기 침체 속에서 사업 다각화를 추진 중'"
+  ],
+  "data_points": [
+    "글로벌 파워반도체 시장 규모: 2026년 574.1억 달러 → 2031년 782.5억 달러 (CAGR 5.46%, Mordor Intelligence)",
+    "글로벌 파워반도체 시장 규모: 2025년 549.4억 달러 → 2034년 817.0억 달러 (CAGR 4.51%, Precedence Research)",
+    "IGBT 기반 파워반도체 시장: 2026년까지 201억 달러 도달 전망 (CAGR 17.6%)",
+    "GaN 파워반도체 시장: 2030년까지 약 30억 달러 도달 전망 (CAGR 44%, 인피니언 전망)",
+    "SiC 반도체 시장: 2023년 22.75억 달러 → 2026년 53.28억 달러",
+    "GaN 반도체 시장: 2023년 2.71억 달러 → 2030년 43.76억 달러 (CAGR 49%)",
+    "글로벌 데이터센터 전력: 103 GW → 200 GW (2030년까지 거의 2배 성장)",
+    "AI 데이터센터 전력 수요: 2023년 대비 2030년까지 165% 증가 (골드만삭스)",
+    "글로벌 데이터센터 전력 소비: 2030년까지 약 945 TWh (전 세계 전력 소비의 약 3%)",
+    "AI 데이터센터 전력 수요: 2026년까지 약 40 GW (전체 96 GW 중)",
+    "인피니언 AI 매출: FY2026 15억 유로(매출의 ~10%) → 2027년 25억 유로",
+    "온세미(onsemi) AI 데이터센터 매출: 연간 2.5억 달러 초과, Q1 2026 전분기 대비 '하이틴스%' 성장",
+    "온세미 200mm SiC 생산: 한국 부천 공장에서 양산 성공, 150mm→200mm 전환 시 웨이퍼당 칩 수 약 80% 증가",
+    "TI 2025년 8월 가격 인상: 6만 개 이상 제품에 10~30% 인상(중국 고객 대상)",
+    "데이터센터 서버 랙 전력: 킬로와트급에서 메가와트급으로 급증, 800V HVDC 아키텍처 전환 중",
+    "SiC·GaN 데이터센터 전력 시스템 채택률: 2026년 17% → 2030년 30% 초과 (TrendForce)"
+  ],
+  "korean_angle": "한국 파워반도체 업계에 반사이익과 성장 기회가 동시에 존재한다. (1) DB하이텍: 650V E-Mode GaN HEMT 공정 개발 완료, 2026년 말까지 200V·650V GaN 공정 순차 개발 예정, SiC 공정은 2026년 말~2027년 완료 목표, 8인치 GaN 파운드리에 4천억 원 투자 계획. (2) SK키파운드리: 2026년 하반기부터 청주 팹에서 GaN 반도체 생산 개시, SiC까지 라인업 확대해 전력반도체 전문 파운드리로 전환 목표. (3) 삼성전자 파운드리: 2025년부터 8인치 GaN 전력반도체 파운드리 서비스 시작, 컨슈머·데이터센터·오토모티브 3개 시장 공략. (4) 온세미(onsemi)가 한국 부천 공장에서 200mm SiC 양산 성공—한국의 SiC 생산 허브 위상 강화. (5) TSMC가 GaN 전력반도체 시장에서 철수하면서 한국 파운드리 3사(DB하이텍·SK키파운드리·삼성)에 빈자리 선점 기회. (6) 글로벌 가격 인상 국면에서 한국 업체들이 수혜를 받을 수 있으나, 동시에 한국 전력반도체 수입 의존도가 높아 국내 제조업·전기차·데이터센터 구축 비용 상승 우려도 존재.",
+  "related_context": "파워반도체 가격 인상은 메모리 반도체(DRAM 54%↑, NAND 55%↑) 가격 급등과 동시에 진행 중이며, AI가 반도체 밸류체인 전반의 가격 상승을 촉발하는 구조적 전환기에 해당한다. 인피니언의 자동차·산업용 반도체 부문 약세(매출의 ~50%)가 AI 데이터센터 부문으로의 전략적 전환을 가속화하고 있으며, 이는 전통적 파워반도체 수급 구조의 재편을 의미한다. 또한 엔비디아의 차세대 AI 팩토리 데이터센터가 800V DC 전력 분배 아키텍처를 채택하면서 SiC·GaN 기반 고효율 전력변환 소자 수요가 폭발적으로 증가하고 있다. 미국에서는 현재 15 GW 미만인 데이터센터 전력이 건설 중인 신규 시설로 인해 140 GW가 추가될 전망이어서, 전력반도체 수요 증가가 장기적으로 지속될 구조적 트렌드임을 시사한다."
+}

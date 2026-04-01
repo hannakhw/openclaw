@@ -1,0 +1,13 @@
+{
+  "title": "MS 코파일럿 '태스크' 출시, AI가 이메일 읽고 업무까지 직접 처리한다",
+  "date": "2026-02-27",
+  "category": "소프트웨어",
+  "tags": ["마이크로소프트", "코파일럿태스크", "AI에이전트", "업무자동화"],
+  "related_keywords": ["마이크로소프트", "코파일럿", "AI에이전트", "업무자동화", "딥리서치", "오픈AI"],
+  "excerpt": "마이크로소프트가 코파일럿에 '태스크' 기능을 추가해 이메일과 회의에서 할 일을 자동 추출하고 AI가 직접 실행하는 에이전트 시대를 열었다. 오토, 리서처, 애널리스트 3가지 모드를 갖추고, 고위험 행동에는 반드시 사용자 동의를 구한다. 앤스로픽, 구글과의 AI 에이전트 3파전이 본격화된다.",
+  "sources": [
+    "https://www.windowscentral.com/artificial-intelligence/microsoft-copilot/microsoft-just-launched-a-to-do-list-tool-that-completes-itself-using-ai-introduces-copilot-tasks",
+    "https://www.testingcatalog.com/microsoft-tests-researcher-and-analyst-agents-in-copilot-tasks/"
+  ],
+  "article_ids": []
+}

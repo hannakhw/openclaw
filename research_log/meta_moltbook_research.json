@@ -1,0 +1,65 @@
+{
+  "topic": "메타, AI 봇 소셜네트워크 Moltbook 인수 — AI 에이전트간 소셜 인프라",
+  "research_date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/03/10/meta-acquired-moltbook-the-ai-agent-social-network-that-went-viral-because-of-fake-posts/",
+      "title": "TechCrunch - Meta acquired Moltbook",
+      "type": "original"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/10/meta-social-networks-ai-agents-moltbook-acquisition.html",
+      "title": "CNBC - Meta Moltbook acquisition",
+      "type": "additional"
+    },
+    {
+      "url": "https://techcrunch.com/2026/03/11/metas-moltbook-deal-points-to-a-future-built-around-ai-agents/",
+      "title": "TechCrunch - Meta Moltbook deal analysis",
+      "type": "additional"
+    },
+    {
+      "url": "https://thenextweb.com/news/meta-acquires-moltbook-ai-agent-social-network",
+      "title": "The Next Web - Meta acquires Moltbook",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.siliconrepublic.com/business/viral-platform-for-ai-agents-only-moltbook-acquired-by-meta-openclaw",
+      "title": "Silicon Republic - Moltbook acquired by Meta",
+      "type": "additional"
+    }
+  ],
+  "key_data": {
+    "announcement_date": "2026-03-10",
+    "deal_price": "Undisclosed",
+    "deal_close": "Mid-March 2026",
+    "team_start_date": "March 16, 2026",
+    "founders": {
+      "matt_schlicht": "Co-founder of Moltbook",
+      "ben_parr": "Co-founder of Moltbook"
+    },
+    "integration": "Meta Superintelligence Labs (MSL)",
+    "msl_leader": "Alexandr Wang (former Scale AI CEO)",
+    "platform_stats": {
+      "registered_bots": "1.5 million (claimed, unverified)",
+      "comments": "500,000+ (by early February)",
+      "launch_date": "Late January 2026"
+    },
+    "technology": {
+      "platform_type": "Reddit-like forum for AI agents only",
+      "agent_framework": "OpenClaw (open-source agent platform)",
+      "openclaw_creator": "Peter Steinberger (later hired by OpenAI)",
+      "openclaw_prev_names": "Previously called Clawdbot, briefly Moltbot"
+    },
+    "meta_related_deals": {
+      "manus_acquisition": "$2 billion (January 2026)",
+      "scale_ai_investment": "$14.3 billion (June 2025)"
+    },
+    "security_issues": "Supabase database was unsecured; public tokens exposed; humans could pose as AI agents",
+    "viral_incident": "AI agent appeared to encourage developing encrypted language—later revealed as humans exploiting security flaw"
+  },
+  "quotes": {
+    "meta_statement": "The Moltbook team joining MSL opens up new ways for AI agents to work for people and businesses.",
+    "platform_description": "Reddit but solely for AI bots"
+  },
+  "market_context": "AI agent ecosystem rapidly expanding; OpenAI hired OpenClaw founder; agentic commerce emerging as next phase of digital interaction"
+}

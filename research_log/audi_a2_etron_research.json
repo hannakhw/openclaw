@@ -1,0 +1,59 @@
+{
+  "topic": "Audi A2 e-tron 2026 Fall Launch",
+  "article_id": "cf3a7f50926f",
+  "researched_at": "2026-03-23",
+  "sources": [
+    {
+      "url": "https://cleantechnica.com/2026/03/18/audi-a2-e-tron-coming-this-fall/",
+      "title": "CleanTechnica - Audi A2 e-tron Coming This Fall",
+      "type": "original"
+    },
+    {
+      "url": "https://www.audi-mediacenter.com/en/press-releases/audi-announces-a-new-entry-level-electric-model-family-the-a2-e-tron-17065",
+      "title": "Audi MediaCenter - Official Press Release",
+      "type": "official"
+    },
+    {
+      "url": "https://www.electrive.com/2026/03/17/audi-teases-a2-e-tron-reveal/",
+      "title": "Electrive - Audi teases A2 e-tron reveal",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.carvira.com/audi-a2-e-tron-2026-release-date-price-and-features-2/",
+      "title": "Carvira - Audi A2 e-tron 2026 Features",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.topgear.com/car-news/electric/official-audi-a2-will-return-2026-a-small-entry-level-electric-car",
+      "title": "Top Gear - Audi A2 Return",
+      "type": "additional"
+    }
+  ],
+  "key_data": {
+    "announcement_date": "2026-03-17",
+    "world_premiere": "Fall 2026",
+    "deliveries": "Early 2027",
+    "production_location": "Ingolstadt, Germany",
+    "platform": "MEB+",
+    "battery_options": ["58 kWh (Standard)", "77 kWh (Long Range)"],
+    "range_wltp": {
+      "standard": "320-350 miles (~515-563 km)",
+      "long_range": "380-420 miles (~612-676 km)"
+    },
+    "power_output": {
+      "standard": "~201 hp (150 kW)",
+      "long_range": "~231 hp (172 kW)",
+      "quattro": "300+ hp (224+ kW)"
+    },
+    "torque": "~545 Nm",
+    "dc_fast_charging": "185 kW",
+    "pricing": {
+      "uk": "Under £30,000",
+      "germany": "~€35,000",
+      "us_estimate": "$38,000-$45,000 (if launched)"
+    },
+    "competitors": ["VW ID.3 Neo", "BMW i3 2026", "Mini Cooper SE", "Kia EV3"],
+    "ceo_quote": "We've listened. Our customers want electric mobility that impresses in everyday life. The A2 e-tron is our promise to deliver exactly that – efficient, compact, and confident.",
+    "us_market": "No official confirmation"
+  }
+}

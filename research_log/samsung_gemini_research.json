@@ -1,0 +1,134 @@
+{
+  "topic": "삼성, 구글 제미나이 탑재 기기 8억 대 목표—전년 대비 2배 확대, Galaxy AI 생태계 전략",
+  "date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/news/exclusive-samsung-double-mobile-devices-030312758.html",
+      "title": "Exclusive: Samsung to double AI mobile devices to 800 million units this year (Reuters via Yahoo Finance)",
+      "type": "original"
+    },
+    {
+      "url": "https://www.computerworld.com/article/4112821/samsung-to-double-number-of-mobile-ai-devices-by-2026.html",
+      "title": "Samsung to double number of mobile AI devices in 2026 – Computerworld",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.androidheadlines.com/2026/01/samsung-gemini-ai-800m-galaxy-devices-2026.html",
+      "title": "Samsung Pushes for Gemini AI Inside 800M Galaxy Devices in 2026 – Android Headlines",
+      "type": "additional"
+    },
+    {
+      "url": "https://econmingle.com/economy/samsung-galaxy-s26-ai-expansion-price-incre/",
+      "title": "애플 잡으러 구글과 뭉쳤다… 미국서 선포한 '8억 대 AI 제국' – 이콘밍글",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.newsspace.kr/news/article.html?no=12756",
+      "title": "삼성전자, 퍼플렉시티 품고 '헤이 플렉스'로 구글 제미나이와 승부수…AI 에이전트, 8억대 '멀티-락인' 패권 쟁탈전 – 뉴스스페이스",
+      "type": "additional"
+    },
+    {
+      "url": "https://aimatters.co.kr/news-report/ai-news/35712/",
+      "title": "삼성전자, 제미나이 탑재 기기 1년 만에 2배 확대… 올해 8억대 목표 – AI매터스",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/02/25/samsung-s26-launch-gemini-ai-apple-siri.html",
+      "title": "Why Samsung's S26 could preview what Apple's AI-powered Siri can do – CNBC",
+      "type": "additional"
+    },
+    {
+      "url": "https://news.samsung.com/global/samsung-unveils-galaxy-s26-series-the-most-intuitive-galaxy-ai-phone-yet",
+      "title": "Samsung Unveils Galaxy S26 Series: The Most Intuitive Galaxy AI Phone Yet – Samsung Global Newsroom",
+      "type": "additional"
+    },
+    {
+      "url": "https://news.samsung.com/global/samsung-presents-your-companion-to-ai-living-at-the-first-look-during-ces-2026",
+      "title": "Samsung Presents 'Your Companion to AI Living' at CES 2026 – Samsung Newsroom",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.sammyfans.com/2026/02/26/samsung-integrates-perplexity-ai-at-the-os-level-in-galaxy-s26/",
+      "title": "Samsung integrates Perplexity AI at the OS level in Galaxy S26 – Sammy Fans",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.techradar.com/phones/samsung-galaxy-phones/theres-possibility-for-another-partner-to-join-the-ecosystem-as-perplexity-lands-on-samsung-galaxy-s26-phones-a-samsung-head-is-already-teasing-the-next-ai-addition",
+      "title": "Samsung head teases next AI addition beyond Perplexity – TechRadar",
+      "type": "additional"
+    },
+    {
+      "url": "https://en.sedaily.com/finance/2026/03/09/samsung-to-expand-ai-partnerships-to-challenge-apples",
+      "title": "Samsung to Expand AI Partnerships to Challenge Apple – Seoul Economic Daily",
+      "type": "additional"
+    }
+  ],
+  "key_facts": [
+    "삼성전자는 구글 제미나이(Gemini) 탑재 기기를 2025년 말 4억 대에서 2026년 8억 대로 2배 확대할 계획이다.",
+    "CES 2026에서 노태문(TM Roh) DX부문장(공동 CEO)이 직접 발표한 전략이다.",
+    "Galaxy AI 브랜드 인지도가 1년 만에 약 30%에서 80%로 급상승했다.",
+    "갤럭시 S26 시리즈는 빅스비(Bixby), 제미나이(Gemini), 퍼플렉시티(Perplexity) 3개의 AI 에이전트를 동시 탑재한 최초의 스마트폰이다.",
+    "삼성과 구글이 공동 개발한 'AI OS'가 갤럭시 S26에 처음 적용되었다.",
+    "제미나이는 서드파티 앱에서 자율적으로 작업을 수행할 수 있는 '에이전틱 AI' 기능을 갖추었다 (예: 우버 호출 자동 처리).",
+    "퍼플렉시티는 'Hey Plex(헤이 플렉스)' 또는 사이드 버튼 길게 누르기로 호출하며, 노트, 갤러리, 리마인더, 캘린더 등 삼성 네이티브 앱과 직접 연동된다.",
+    "빅스비는 온디바이스 기기 제어 에이전트로 업그레이드되었으며, 퍼플렉시티 기술로 실시간 웹 검색 기반 응답이 가능해졌다.",
+    "삼성은 스마트폰 외에 태블릿, TV, 가전, 웨어러블까지 AI를 확장하며, 향후 3년 내 10억 대의 AI 지원 가정 기기를 목표로 한다.",
+    "갤럭시 S26 시리즈는 전작 대비 10~30만원 가격이 인상되었다.",
+    "삼성 내부 리서치에 따르면 AI 사용자 10명 중 8명이 2개 이상의 AI 에이전트를 활용한다.",
+    "엑시노스 칩셋이 갤럭시 S26+와 S26에 2년 만에 복귀했으며, 울트라 모델은 퀄컴 스냅드래곤을 유지한다.",
+    "삼성 HBM4(고대역폭 메모리)는 2026년 2월부터 양산 출하를 시작했다.",
+    "삼성의 2나노 파운드리 수주는 전년 대비 130% 이상 증가 전망이다.",
+    "노태문 CEO는 FT 인터뷰에서 오픈AI 등 추가 AI 파트너십에도 개방적이라고 밝혔다."
+  ],
+  "quotes": [
+    {
+      "speaker": "노태문 (TM Roh), 삼성전자 DX부문장 겸 공동 CEO",
+      "quote": "We will apply AI to all products, all functions, and all services as quickly as possible.",
+      "quote_kr": "우리는 모든 제품, 모든 기능, 모든 서비스에 AI를 가능한 한 빠르게 적용할 것이다.",
+      "context": "CES 2026 인터뷰"
+    },
+    {
+      "speaker": "노태문 (TM Roh), 삼성전자 DX부문장 겸 공동 CEO",
+      "quote": "Although AI technology may seem a bit hesitant right now, within six months to a year it will become more widespread.",
+      "quote_kr": "AI 기술이 지금은 다소 주저하는 것처럼 보일 수 있지만, 6개월에서 1년 내에 더 널리 보급될 것이다.",
+      "context": "Computerworld/Reuters 인터뷰"
+    },
+    {
+      "speaker": "노태문 (TM Roh), 삼성전자 DX부문장 겸 공동 CEO",
+      "quote": "Every part of Samsung moving in harmony, aligned behind one defining mission, to be your companion to AI living. AI experiences everywhere, for everyone.",
+      "quote_kr": "삼성의 모든 부분이 하나의 정의된 미션 아래 조화롭게 움직인다. AI 생활의 동반자가 되는 것, 모든 곳에서 모든 사람을 위한 AI 경험.",
+      "context": "CES 2026 The First Look 행사 클로징 발언"
+    },
+    {
+      "speaker": "노태문 (TM Roh), 삼성전자 DX부문장 겸 공동 CEO",
+      "quote": "좋은 AI는 앞에 나서지 않고 뒤에서 조용히 일상을 더 쉽게 만든다.",
+      "quote_kr": "좋은 AI는 앞에 나서지 않고 뒤에서 조용히 일상을 더 쉽게 만든다.",
+      "context": "AI OS 관련 발언"
+    },
+    {
+      "speaker": "노태문 (TM Roh), 삼성전자 DX부문장 겸 공동 CEO",
+      "quote": "We are open to strategic co-operation with more AI groups such as OpenAI.",
+      "quote_kr": "오픈AI와 같은 더 많은 AI 기업들과의 전략적 협력에 개방적이다.",
+      "context": "Financial Times 인터뷰"
+    }
+  ],
+  "data_points": [
+    "2025년 말 Galaxy AI 탑재 기기: 4억 대",
+    "2026년 목표 Galaxy AI 탑재 기기: 8억 대 (2배 확대)",
+    "Galaxy AI 브랜드 인지도: 30% → 80% (1년 만에)",
+    "갤럭시 S26 시리즈 가격: 전작 대비 10~30만원 인상",
+    "삼성 내부 조사: AI 사용자 10명 중 8명이 2개 이상 AI 에이전트 사용",
+    "2025년 Q1 글로벌 GenAI 스마트폰 판매 비중: 전분기 1.3% → 6%로 급증",
+    "갤럭시 S24 시리즈: GenAI 스마트폰 시장 점유율 58%",
+    "IDC 전망: 2024년 GenAI 스마트폰 2억 3,420만 대 → 2028년 9억 1,200만 대",
+    "Canalys 전망: GenAI 스마트폰 비중 2024년 16% → 2028년 54%",
+    "삼성 2나노 파운드리 수주: 전년 대비 130% 이상 증가 전망",
+    "삼성 HBM4: 2026년 2월 양산 출하 시작",
+    "삼성 AI Home 목표: 향후 3년 내 10억 대 AI 지원 가정 기기",
+    "Galaxy AI 주요 사용 기능 TOP 3: Circle to Search, 생성형 사진 편집, 실시간 번역",
+    "애플 2025년 스마트폰 출하량: 2억 4,280만 대 (글로벌 점유율 19.3%)",
+    "삼성 글로벌 스마트폰 시장 점유율: 약 20% (2024~2025 지속)"
+  ],
+  "korean_angle": "삼성전자가 구글과의 전략적 동맹을 통해 '8억 대 AI 제국'을 구축하며 애플 인텔리전스에 맞서는 전략은 한국 반도체·AI 생태계 전반에 큰 파급효과를 줄 전망이다. 특히 엑시노스 칩의 갤럭시 S26 복귀, HBM4 양산 시작, 2나노 파운드리 수주 130% 증가 등 삼성 반도체 부문의 회복 신호가 동반되고 있다. 삼성이 빅스비·제미나이·퍼플렉시티 3중 AI 에이전트 전략으로 '멀티-락인' 생태계를 구축하는 것은 국내 AI 스타트업과 개발자 생태계에도 새로운 기회와 도전을 제시한다. 가격 인상(10~30만원)이 소비자 수용성에 미칠 영향도 한국 시장에서 주요 관전 포인트다.",
+  "related_context": "구글은 삼성과의 파트너십을 통해 제미나이 모델의 대규모 배포 채널을 확보하며 오픈AI·MS 진영에 대항하고 있다. 삼성은 제미나이 3(Gemini 3)과 제미나이 3 플래시(Gemini 3 Flash)를 Galaxy AI의 클라우드 및 하이브리드 작업 핵심 엔진으로 표준화했다. 한편 애플도 구글의 제미니 모델로 시리(Siri) 개편을 추진 중이나, AI 기능 확산 속도에서 삼성에 뒤처지고 있다는 평가를 받고 있다. 삼성의 멀티-에이전트 전략(빅스비+제미나이+퍼플렉시티)은 단일 어시스턴트 모델에서 복수 AI 에이전트 공존·협업 모델로의 전환점으로 주목받고 있다. 삼성은 노태문 CEO가 오픈AI 등 추가 파트너십에도 개방적이라고 밝히면서 '에이전트 앱스토어' 형태의 서비스 수익 모델까지 모색 중이다."
+}

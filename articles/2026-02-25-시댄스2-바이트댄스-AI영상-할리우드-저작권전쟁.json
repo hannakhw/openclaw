@@ -1,0 +1,25 @@
+{
+  "title": "시댄스 2.0, '소라 킬러' 등극했지만 할리우드 저작권 전쟁 촉발",
+  "date": "2026-02-25",
+  "category": "AI/콘텐츠",
+  "tags": ["바이트댄스", "시댄스", "Seedance", "AI영상생성", "딥페이크", "저작권", "할리우드", "SAG-AFTRA", "톰크루즈", "자쯔커"],
+  "요약": "틱톡 모회사 바이트댄스가 AI 영상 생성 모델 시댄스 2.0을 출시했다. 네이티브 2K 해상도, 5초 영상 60초 생성, 8개 언어 립싱크 등 기술적 완성도로 '소라 킬러'로 평가받는다. 그러나 톰 크루즈 vs 브래드 피트 AI 격투 영상이 바이럴되면서 디즈니, 워너, 넷플릭스 등 할리우드 5대 스튜디오와 SAG-AFTRA가 저작권 침해를 규탄했다.",
+  "sources": [
+    {"name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/883615/seedance-bytedance-tom-cruise-brad-pitt-jia-zhangke"},
+    {"name": "Variety - MPA", "url": "https://variety.com/2026/film/news/motion-picture-association-ai-seedance-bytedance-tom-cruise-1236661753/"},
+    {"name": "Variety - SAG-AFTRA", "url": "https://variety.com/2026/film/news/sag-aftra-seedance-ai-infringement-tom-cruise-brad-pitt-fight-1236662695/"},
+    {"name": "Variety - Jia Zhangke", "url": "https://variety.com/2026/digital/news/jia-zhangke-ai-video-1236665296/"},
+    {"name": "Deadline", "url": "https://deadline.com/2026/02/cruise-vs-pitt-seedance-viral-ai-hollywood-videos-1236717127/"},
+    {"name": "AI타임스", "url": "https://www.aitimes.com/news/articleView.html?idxno=206577"}
+  ],
+  "key_data": [
+    "네이티브 2K 해상도, 최대 4K 업스케일 지원",
+    "5초 영상 생성에 약 60초 (소라2 대비 2~5배 빠름)",
+    "클링 3.0 대비 30% 빠른 생성 속도",
+    "12개 파일 멀티모달 입력 지원",
+    "8개 이상 언어 음소 수준 립싱크",
+    "톰 크루즈 vs 브래드 피트 AI 영상 X에서 100만 뷰 이상",
+    "할리우드 5대 스튜디오 저작권 침해 중단 통보서 발송",
+    "2026년 2월 12일 정식 출시"
+  ]
+}

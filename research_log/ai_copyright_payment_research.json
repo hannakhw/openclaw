@@ -1,0 +1,99 @@
+{
+  "topic": "AI 기업 저작권료 지불 방안 논쟁",
+  "source_url": "https://techcrunch.com/2026/03/02/openai-anthropic-department-of-defense-war-hegseth-ai-companies-work-with-us-government/",
+  "research_date": "2026-03-03",
+  "additional_sources": [
+    {
+      "url": "https://authorsguild.org/advocacy/artificial-intelligence/what-authors-need-to-know-about-the-anthropic-settlement/",
+      "title": "Authors Guild - Anthropic 15억 달러 저작권 합의 상세"
+    },
+    {
+      "url": "https://techcrunch.com/2026/01/29/music-publishers-sue-anthropic-for-3b-over-flagrant-piracy-of-20000-works/",
+      "title": "TechCrunch - 음악 출판사, 앤스로픽에 30억 달러 저작권 소송"
+    },
+    {
+      "url": "https://techxplore.com/news/2026-01-eu-lawmakers-ai-pay-copyrighted.html",
+      "title": "EU 의회, AI 기업에 저작권 콘텐츠 보상 요구 법안 채택"
+    },
+    {
+      "url": "https://restofworld.org/2026/india-ai-data-license-fee/",
+      "title": "Rest of World - 인도의 AI 학습 데이터 라이선스비 의무화 제안"
+    },
+    {
+      "url": "https://www.koreaherald.com/article/10655429",
+      "title": "Korea Herald - 한국 창작자 단체, 정부 AI 계획 '선이용 후보상' 반대"
+    },
+    {
+      "url": "https://openai.com/index/disney-sora-agreement/",
+      "title": "OpenAI - 디즈니 소라(Sora) 캐릭터 라이선스 파트너십"
+    },
+    {
+      "url": "https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2025/",
+      "title": "Digiday - 2025년 AI 기업-출판사 콘텐츠 라이선스 딜 타임라인"
+    },
+    {
+      "url": "https://virginialawreview.org/articles/consent-and-compensation-resolving-generative-ais-copyright-crisis/",
+      "title": "Virginia Law Review - 생성AI 저작권 위기의 동의와 보상 해법"
+    }
+  ],
+  "key_data": [
+    "앤스로픽(Anthropic) 저작권 집단소송 합의금: 15억 달러(약 2조 1,750억 원) — 미국 역사상 최대 규모 저작권 합의",
+    "합의금 지급 일정: 2025년 10월 3억 달러 → 2026년 4월·9월 분할 → 2027년 9월까지 총 15억 달러 완납",
+    "합의 대상 저작물 약 50만 건, 건당 약 3,000달러(약 435만 원) 보상",
+    "유니버설뮤직·콩코드뮤직·ABKCO, 앤스로픽에 31억 달러(약 4조 4,950억 원) 별도 저작권 소송 제기 (2026년 1월 28일) — 2만곡 이상 불법 다운로드 혐의",
+    "디즈니, 오픈AI에 10억 달러(약 1조 4,500억 원) 투자 + 소라(Sora) 캐릭터 라이선스 3년 계약 — 디즈니·마블·픽사·스타워즈 200개 이상 캐릭터 제공",
+    "오픈AI의 뉴스코프(News Corp) 콘텐츠 라이선스: 5년간 최대 2억 5,000만 달러(약 3,625억 원) — 개별 언론사에는 연간 100만~500만 달러 제안",
+    "오픈AI, 2025년 말 기준 글로벌 18개 출판사와 콘텐츠 라이선스 계약 체결 (AP, FT, 악셀스프링거, 복스미디어, 르몽드, 가디언, 워싱턴포스트 등)",
+    "레딧(Reddit), AI 학습 라이선스 수익 연간 약 7,000만 달러(약 1,015억 원) 예상",
+    "셔터스톡(Shutterstock), AI 기업 라이선스 매출 1억 400만 달러(약 1,508억 원) 달성",
+    "인도 정부, AI 기업에 글로벌 매출의 일정 비율을 저작권 라이선스비로 의무 납부하는 법안 초안 발표 — 인도는 챗GPT 세계 2위 시장",
+    "인도 테크 기업들의 AI 인프라 투자 총액 670억 달러(약 97조 1,500억 원) 발표",
+    "EU 의회 법사위, 2026년 1월 28일 AI 기업의 저작권 콘텐츠 보상 의무화 보고서 채택 — 2026년 3월 본회의 표결, 여름 저작권법 검토 예정"
+  ],
+  "quotes": [
+    {
+      "speaker": "악셀 포스(Axel Voss)",
+      "role": "독일 유럽의회 의원",
+      "quote": "Generative AI must not operate outside the rule of law. If copyrighted works are used to train AI systems, creators are entitled to transparency, legal certainty, and fair compensation.",
+      "quote_kr": "생성AI는 법의 지배 밖에서 운영되어서는 안 된다. 저작물이 AI 시스템 훈련에 사용된다면, 창작자는 투명성, 법적 확실성, 그리고 공정한 보상을 받을 권리가 있다.",
+      "source": "EU 의회 법사위 보고서 채택 관련 발언"
+    },
+    {
+      "speaker": "악셀 포스(Axel Voss)",
+      "role": "독일 유럽의회 의원",
+      "quote": "Innovation cannot come at the expense of copyright, both can and must coexist.",
+      "quote_kr": "혁신이 저작권을 희생시켜서는 안 된다. 둘 다 공존할 수 있고, 반드시 공존해야 한다.",
+      "source": "EU 의회 법사위 보고서 채택 관련 발언"
+    },
+    {
+      "speaker": "한국 창작자·저작권 16개 단체 공동성명",
+      "role": "한국 문화산업 단체",
+      "quote": "이것은 정부가 한국 문화산업의 지속가능성을 포기하겠다는 선언이다.",
+      "quote_kr": "이것은 정부가 한국 문화산업의 지속가능성을 포기하겠다는 선언이다.",
+      "source": "Korea Herald - 한국 AI 액션플랜 반대 공동성명"
+    },
+    {
+      "speaker": "제임스 그리멜만(James Grimmelmann)",
+      "role": "코넬대 법학 교수",
+      "quote": "Companies will have to fit those payments into deployment models—or forfeit this massive, lucrative market and scale advantages.",
+      "quote_kr": "기업들은 이러한 비용을 배포 모델에 반영하거나, 거대하고 수익성 높은 시장과 규모의 이점을 포기해야 할 것이다.",
+      "source": "Rest of World - 인도 AI 데이터 라이선스비 관련"
+    }
+  ],
+  "compensation_models": {
+    "직접_라이선스": "오픈AI-뉴스코프처럼 고정 수수료 + 이용량 기반 변동 보상 결합",
+    "집단소송_합의": "앤스로픽 15억 달러 사례 — 건당 약 3,000달러 보상, 향후 업계 기준점",
+    "수익_공유": "퍼플렉시티AI 퍼블리싱 프로그램 — AI 응답에서 인용된 횟수 기반 수익 분배",
+    "투자_겸_라이선스": "디즈니-오픈AI — 10억 달러 지분투자 + 캐릭터 라이선스 패키지",
+    "블랭킷_라이선스비": "인도 제안 — 글로벌 매출의 일정 비율을 의무 납부, 정부 기관이 징수·분배",
+    "강제_보상_의무화": "EU 제안 — AI 기업에 저작물 사용 투명성 + 공정 보상 법적 의무화"
+  },
+  "global_regulatory_landscape": {
+    "미국": "법원 판단 중심 — 앤스로픽 합의가 선례, 공정이용(fair use) 범위 논쟁 핵심. 2026년 하반기 법원 청문회 예정",
+    "EU": "입법 중심 — 법사위 보고서 채택(2026.1), 본회의 표결(2026.3), 저작권법 개정 검토(2026 여름). 프랑스는 구글에 AI 콘텐츠 사용 관련 벌금 부과",
+    "인도": "행정 규제 중심 — 글로벌 매출 비율 의무 라이선스비 법안 초안. 브라질도 유사 입법 추진",
+    "한국": "논쟁 중 — 대통령직속 국가AI전략위 '한국 AI 액션플랜' 발표(2025.12.15), 98개 과제. 16개 창작자단체 '선이용 후보상' 반대 공동성명"
+  },
+  "korean_implications": "한국은 AI 저작권 문제에서 갈림길에 서 있다. 대통령직속 국가인공지능전략위원회가 2025년 12월 15일 발표한 '한국 AI 액션플랜'의 32번 과제가 핵심 쟁점이다. 이 과제는 AI 기업이 저작물을 '법적 불확실성 없이' 학습에 활용할 수 있도록 하는 내용을 담고 있어, 16개 창작자·저작권 단체가 '선이용 후보상(use first, pay later)' 정책이라며 강력 반대했다. 특히 옵트아웃(opt-out) 방식이 기계 판독 가능한 기술적 조치를 요구해 개인 창작자가 현실적으로 이행하기 어렵다는 지적이 나왔다. 한국 K-콘텐츠 산업(K-팝, K-드라마, 웹툰 등)은 글로벌 AI 기업의 학습 데이터로서 높은 가치를 지니지만, 보상 체계 없이 활용될 경우 창작 생태계 약화 우려가 크다. EU의 강제 보상 의무화, 인도의 블랭킷 라이선스비 모델, 앤스로픽 합의금 선례 등을 참고해 한국형 보상 모델을 설계해야 하며, 네이버·카카오 등 국내 AI 기업도 학습 데이터 저작권 리스크를 선제 관리할 필요가 있다.",
+  "summary": "AI 기업의 저작권 콘텐츠 사용 보상 문제가 2026년 글로벌 핵심 이슈로 부상했다. 앤스로픽은 50만 건의 저작물에 대해 미국 역사상 최대인 15억 달러 합의에 이어, 음악업계로부터 31억 달러 추가 소송을 당했다. 오픈AI는 뉴스코프와 5년 2억 5,000만 달러, 디즈니와 10억 달러 투자-라이선스 패키지 등 선제적 계약으로 대응 중이다. 그러나 업계에서 통일된 보상 기준은 아직 없다. 직접 라이선스, 수익 공유, 집단소송 합의, 블랭킷 라이선스비 등 다양한 모델이 난립하고 있다. EU는 AI 기업의 보상 의무를 법제화하려 하고, 인도는 글로벌 매출 비율 기반 의무 납부를 추진한다. 한국에서는 정부의 '선이용 후보상' 방침에 16개 창작자 단체가 반발하며 갈등이 심화되고 있다. 핵심 쟁점은 '공정이용의 범위', '데이터 취득 방법의 적법성', '개별 저작물의 AI 산출물 기여도 측정'이다."
+}

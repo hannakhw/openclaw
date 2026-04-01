@@ -1,0 +1,50 @@
+{
+  "title": "AMD 라이젠 AI 400, 데스크톱 최초 코파일럿+ PC 인증... 50 TOPS NPU로 AI PC 시대 연다",
+  "slug": "amd-ryzen-ai-400-desktop-first-copilot-plus-pc-50-tops",
+  "date": "2026-03-02",
+  "category": "하드웨어",
+  "tags": [
+    "AMD",
+    "라이젠",
+    "AI PC",
+    "코파일럿플러스",
+    "NPU",
+    "XDNA 2",
+    "데스크톱",
+    "AM5",
+    "MWC 2026",
+    "OEM"
+  ],
+  "요약": "AMD가 MWC 2026에서 라이젠 AI 400 시리즈 데스크톱 프로세서 6종을 발표했다. 젠5 CPU, RDNA 3.5 내장 그래픽, 50 TOPS XDNA 2 NPU를 탑재해 데스크톱 최초로 마이크로소프트 코파일럿+ PC 인증을 획득했으며, 2026년 2분기 HP와 레노버 OEM 시스템으로 출시된다. 박스 리테일 판매는 없다.",
+  "sources": [
+    {
+      "title": "Tom's Hardware - AMD details Ryzen AI 400 desktop with up to 8 cores, Radeon 860M graphics",
+      "url": "https://www.tomshardware.com/pc-components/cpus/amd-details-ryzen-ai-400-desktop-with-up-to-8-cores-radeon-860m-graphics-apus-wont-be-available-as-boxed-units-only-in-oem-systems"
+    },
+    {
+      "title": "GlobeNewsWire - AMD Gives Consumers and Businesses More AI PC Options",
+      "url": "https://www.globenewswire.com/news-release/2026/03/02/3247061/0/en/AMD-Gives-Consumers-and-Businesses-More-AI-PC-Options-with-Expanded-Ryzen-AI-400-Series-Portfolio.html"
+    },
+    {
+      "title": "AMD Press Release - AMD Gives Consumers and Businesses More AI PC Options",
+      "url": "https://www.amd.com/en/newsroom/press-releases/2026-3-2-amd-gives-consumers-and-businesses-more-ai-pc-opti.html"
+    },
+    {
+      "title": "PCWorld - AMD's Ryzen AI 400 processors play it safe, but add desktops too",
+      "url": "https://www.pcworld.com/article/3021699/amds-ryzen-ai-400-processors-play-it-safe-but-add-desktops-too.html"
+    },
+    {
+      "title": "Engadget - AMD's Ryzen AI 400 chips are a big boost for laptops and desktops alike",
+      "url": "https://www.engadget.com/computing/amds-ryzen-ai-400-chips-are-a-big-boost-for-laptops-and-desktops-alike-033000635.html"
+    },
+    {
+      "title": "WCCFTech - AMD Confirms Ryzen AI 400 & Ryzen AI PRO 400 APUs Are Coming To AM5 Desktops",
+      "url": "https://wccftech.com/amd-confirms-ryzen-ai-400-ryzen-ai-pro-400-apus-for-am5-desktops/"
+    },
+    {
+      "title": "TweakTown - AMD's new Ryzen AI 400 Series includes the first desktop Copilot+ processor",
+      "url": "https://www.tweaktown.com/news/109525/amds-new-ryzen-ai-400-series-includes-the-first-desktop-copilot-plus-processor/index.html"
+    }
+  ],
+  "article_id": "446a06b08277"
+}

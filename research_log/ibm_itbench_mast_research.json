@@ -1,0 +1,440 @@
+{
+  "article_info": {
+    "id": "ibm_itbench_mast",
+    "title": "IBM과 UC Berkeley, IT-Bench와 MAST로 엔터프라이즈 AI 에이전트 실패 원인 진단",
+    "url": "https://huggingface.co/blog/ibm-research/itbenchandmast",
+    "source": "Hugging Face Blog (IBM Research)",
+    "category": "인공지능",
+    "evaluated_category": "인공지능/엔터프라이즈 AI",
+    "score": 9,
+    "keywords": [
+      "IBM Research",
+      "UC Berkeley",
+      "IT-Bench",
+      "MAST",
+      "멀티에이전트 시스템",
+      "에이전트 실패 분류",
+      "SRE 자동화",
+      "엔터프라이즈 AI"
+    ],
+    "reason": "엔터프라이즈 AI 에이전트의 실패 원인을 체계적으로 분류한 최초의 프레임워크로, 업계 전반에 실질적 영향을 미칠 연구",
+    "researched_at": "2026-02-19T00:00:00.000000"
+  },
+  "original_content": "IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST - Full article from Hugging Face Blog by IBM Research",
+  "research_report": {
+    "executive_summary": "IBM Research와 UC Berkeley가 공동 개발한 MAST(Multi-Agent System Failure Taxonomy)와 ITBench 벤치마크를 통해, 엔터프라이즈 AI 에이전트가 실패하는 구체적 원인 14가지를 분류하고 진단했다. 310건의 SRE 실행 트레이스를 분석한 결과, 프론티어 모델(Gemini-3-Flash)은 실패 시 평균 2.6개의 실패 모드를, 오픈소스 모델(GPT-OSS-120B)은 5.3개의 실패 모드를 동시에 보여, 모델 성능 격차가 단순한 정확도 차이가 아닌 구조적 붕괴의 차이임을 입증했다.",
+
+    "section_1_itbench_technical_details": {
+      "title": "IT-Bench: 엔터프라이즈 IT 자동화 벤치마크",
+      "overview": "ITBench는 IBM Research가 개발한 실세계 IT 자동화 작업을 위한 벤치마킹 프레임워크로, ICML 2025에서 구두 발표(Oral Presentation)로 채택되었다.",
+      "target_domains": [
+        "SRE (Site Reliability Engineering): 장애 진단 및 복구",
+        "CISO (Compliance and Security Operations): 보안 컴플라이언스",
+        "FinOps (Financial Operations): 클라우드 비용 최적화"
+      ],
+      "scale": "초기 릴리스에 102개 실세계 시나리오 포함, 커뮤니티 기여를 통해 확장 가능",
+      "benchmark_results": {
+        "SRE_resolve_rate": "11.4% - 최신 모델 기반 에이전트가 SRE 시나리오의 11.4%만 해결",
+        "CISO_resolve_rate": "25.2% - 보안 컴플라이언스 시나리오 해결률",
+        "FinOps_resolve_rate": "25.8% - 이상 탐지 제외 FinOps 시나리오 해결률",
+        "FinOps_anomaly_F1": "0.35 - FinOps 이상 탐지 전용 F1 스코어"
+      },
+      "architecture": "라이브 환경(ITBench_live)과 정적 데이터셋(ITBench_static) 2단계 구조. 에이전트가 로그, 메트릭, 알림, 트레이스 등 다양한 IT 운영 데이터와 상호작용하는 현실적 환경 시뮬레이션",
+      "availability": {
+        "paper": "https://arxiv.org/pdf/2502.05352",
+        "github": "https://github.com/itbench-hub/ITBench",
+        "huggingface_space": "https://huggingface.co/spaces/ibm-research/ITBench-Lite",
+        "huggingface_dataset": "https://huggingface.co/datasets/ibm-research/ITBench-Lite"
+      }
+    },
+
+    "section_2_mast_framework": {
+      "title": "MAST: Multi-Agent System Failure Taxonomy",
+      "overview": "MAST는 멀티에이전트 LLM 시스템의 실패를 분류하는 최초의 체계적 분류 체계(taxonomy)로, UC Berkeley Sky Computing Lab과 IBM Research가 공동 개발했다.",
+      "methodology": "150건의 트레이스를 전문 어노테이터가 분석하여 개발. 평가자 간 일치도(inter-annotator agreement) kappa = 0.88로 높은 신뢰도 확보. LLM-as-a-Judge 파이프라인을 통해 대규모 자동 어노테이션 가능",
+      "dataset": "MAST-Data: 7개 주요 MAS 프레임워크에서 수집한 1,600건 이상의 어노테이션된 트레이스",
+      "failure_taxonomy": {
+        "FC1_system_design_issues": {
+          "category_name": "시스템 설계 문제 (Specification and System Design Failures)",
+          "failure_modes": {
+            "FM_1_3": "Step Repetition (단계 반복) - 동일 작업을 반복적으로 루프",
+            "FM_1_4": "Loss of Conversation History (대화 이력 손실) - 메모리 누수로 이전 컨텍스트 소실",
+            "FM_1_5": "Unaware of Termination (종료 조건 미인지) - 언제 멈춰야 하는지 모름"
+          }
+        },
+        "FC2_inter_agent_misalignment": {
+          "category_name": "에이전트 간 정렬 실패 (Inter-Agent Misalignment)",
+          "failure_modes": {
+            "FM_2_2": "Fail to Ask for Clarification (명확화 요청 실패) - 모호한 입력 시 확인하지 않음",
+            "FM_2_3": "Task Derailment (작업 이탈) - 주제에서 벗어남",
+            "FM_2_6": "Reasoning-Action Mismatch (추론-행동 불일치) - 올바른 계획을 세우지만 엉뚱한 명령 실행"
+          }
+        },
+        "FC3_task_verification": {
+          "category_name": "작업 검증 문제 (Task Verification and Termination)",
+          "failure_modes": {
+            "FM_3_1": "Premature Termination (조기 종료) - 해결 직전에 포기",
+            "FM_3_3": "Incorrect Verification (잘못된 검증) - 성공을 환각(hallucinate)하여 미해결 상태에서 완료 선언"
+          }
+        },
+        "total_failure_modes": "14개 고유 실패 모드, 3개 카테고리"
+      },
+      "availability": {
+        "paper": "https://arxiv.org/abs/2503.13657",
+        "github": "https://github.com/multi-agent-systems-failure-taxonomy/MAST",
+        "dataset": "Hugging Face MAST-Data (1,600+ annotated traces)"
+      }
+    },
+
+    "section_3_key_findings": {
+      "title": "핵심 연구 결과: 왜 에이전트는 실패하는가",
+      "experiment_setup": {
+        "traces_analyzed": 310,
+        "domain": "ITBench SRE 실행 트레이스",
+        "models_tested": [
+          {
+            "name": "Gemini-3-Flash",
+            "traces": 100,
+            "mean_recall": "75.5%",
+            "class": "프론티어 모델"
+          },
+          {
+            "name": "Kimi-K2",
+            "traces": 105,
+            "mean_recall": "28.6%",
+            "class": "중간 성능 모델"
+          },
+          {
+            "name": "GPT-OSS-120B",
+            "traces": 105,
+            "mean_recall": "12.4%",
+            "class": "오픈소스 모델"
+          }
+        ]
+      },
+      "finding_1_failure_complexity_hierarchy": {
+        "title": "실패 모드 복잡도 위계",
+        "description": "성능이 낮은 모델일수록 실패 시 더 많은 실패 모드가 동시에 발생한다",
+        "data": {
+          "Gemini_3_Flash": "실패 트레이스당 평균 2.6개 실패 모드 - 외과적(surgical) 실패 프로필",
+          "Kimi_K2": "실패 트레이스당 평균 4.7개 실패 모드",
+          "GPT_OSS_120B": "실패 트레이스당 평균 5.3개 실패 모드 - 연쇄적 붕괴(cascading collapse)"
+        },
+        "implication": "프론티어 모델은 실패가 격리되어 예측 가능하고 수정이 쉽지만, 오픈소스 모델은 초기 추론 오류가 시스템 전체 불안정으로 연쇄 확산된다"
+      },
+      "finding_2_fatal_vs_nonfatal": {
+        "title": "치명적 vs 비치명적 실패 모드",
+        "nonfatal_recoverable": {
+          "FM_1_3_step_repetition": "Kimi-K2 성공 트레이스의 90%+ 에서도 발견 - 반복적 트러블슈팅에 필요한 정상적 패턴",
+          "FM_3_3_incorrect_verification": "시스템이 여전히 검증을 시도하지만 부정확",
+          "FM_2_6_reasoning_action_mismatch": "종종 나타나지만 항상 결정적이지는 않음"
+        },
+        "fatal_decisive": {
+          "FM_1_5_unaware_of_termination": "종료 조건을 인식하지 못해 무한 루프 또는 부적절한 시점 종료",
+          "FM_3_1_premature_termination": "해결 직전에 조기 포기",
+          "FM_1_4_loss_of_conversation_history": "GPT-OSS-120B에서 24% 발생 (Gemini 0%, Kimi 7%)",
+          "FM_2_3_task_derailment": "작업 주제에서 완전 이탈",
+          "FM_2_2_fail_to_ask_clarification": "모호한 입력을 무시하고 진행"
+        }
+      },
+      "model_specific_analysis": {
+        "gemini_3_flash": {
+          "profile": "결단력 있지만 과신 (Decisive but Overconfident)",
+          "dominant_failure": "FM-3.3 잘못된 검증 - 실패 트레이스에서 52% 증가",
+          "root_cause": "올바른 신호를 식별하지만 실제 근거(ground truth)와 교차 검증 없이 종료",
+          "fix": "외부 검증 게이트 구현. AlertManager 해제, K8s 상태 변경 등 도구 기반 증거를 종료 전 요구",
+          "improvement_data": "프롬프트 엔지니어링은 15.6% 개선에 그치지만, Summarizer Agent나 State Machine 같은 아키텍처 변경은 53% 개선 달성"
+        },
+        "kimi_k2": {
+          "profile": "종료 위기 (The Termination Crisis)",
+          "dominant_failures": [
+            "FM-3.1 조기 종료: +46% 급증",
+            "FM-1.5 종료 조건 미인지: +43% 급증",
+            "FM-2.6 행동-추론 불일치: 실패의 92%"
+          ],
+          "root_cause": "해결 직전에 포기하거나 무한 루프. 추론-실행 간 격차",
+          "fix": "결정론적 상태 머신으로 작업 완료 제어. 종료 조건에 대한 더 엄격한 통제"
+        },
+        "gpt_oss_120b": {
+          "profile": "시스템적 붕괴 (Systemic Collapse)",
+          "dominant_failures": [
+            "FM-1.4 대화 이력 손실: 24% (Gemini 0%, Kimi 7% 대비)",
+            "FM-2.6 추론-행동 불일치: 94% (Gemini 31%의 3배)"
+          ],
+          "root_cause": "작은 추론 오류가 작업 이력을 오염시키고, 경미한 오류가 총체적 이탈로 연쇄 확산",
+          "fix": "적극적 컨텍스트 위생(context hygiene) 구현. 소규모 오정렬이 연쇄되기 전에 조기 오류 탐지"
+        }
+      },
+      "strongest_failure_predictor": "FM-3.3 (잘못된 검증) - 모든 모델에서 일관되게 가장 강력한 실패 예측 인자"
+    },
+
+    "section_4_practical_recommendations": {
+      "title": "실무 권장사항",
+      "for_frontier_models": [
+        "검증 외부화: LLM이 스스로의 결과를 채점하지 못하게 할 것",
+        "하드 도구 증거 요구: AlertManager 알림 해제, 정상 메트릭 확인 등 종료 전 도구 기반 증거 확보",
+        "모델 외부에 검증 게이트 구현"
+      ],
+      "for_all_models": [
+        "종료 및 루프 제어를 모델 외부에 배치: 명시적 중단 조건, 반복 도구 호출 탐지기, 유한 상태 머신(FSM) 활용",
+        "모호성을 명시적으로 처리: 에이전트 그래프에서 모호성을 일등 시민(first-class branch)으로 취급. 입력이 불명확할 때 명확화 요청 또는 읽기 전용 모드 강제",
+        "컨텍스트를 적극적으로 관리: 대화 이력 손실 방지 메커니즘, Summarizer Agent를 통한 상태 유지"
+      ]
+    },
+
+    "section_5_enterprise_ai_agent_market": {
+      "title": "엔터프라이즈 AI 에이전트 시장 현황",
+      "market_size": {
+        "2025": "약 78억 달러 (글로벌 AI 에이전트 시장)",
+        "2026_projected": "약 109억 달러",
+        "2030_projected": "약 526억 달러",
+        "CAGR": "46.3%",
+        "enterprise_ai_broader": "2026년 1,148.7억 달러, 2031년 2,730.8억 달러 전망 (CAGR 18.91%)"
+      },
+      "adoption_statistics": {
+        "gartner_prediction": "2026년 말까지 엔터프라이즈 애플리케이션의 40%에 작업 특화 AI 에이전트 통합 (2025년 5% 미만에서 급증)",
+        "enterprise_adoption": "85%의 기업이 2025년 말까지 AI 에이전트 구현 예상",
+        "pwc_survey": "79% 조직이 어느 정도 AI 에이전트 도입",
+        "it_leaders": "93%의 IT 리더가 이미 AI 에이전트를 구현했거나 2년 내 구현 계획",
+        "revenue_projection": "Gartner 최선 시나리오: 2035년까지 에이전틱 AI가 엔터프라이즈 소프트웨어 매출의 약 30%(4,500억 달러 이상) 견인"
+      },
+      "regional_trends": {
+        "north_america": "글로벌 시장의 40% 점유 (최대 시장)",
+        "asia_pacific": "가장 빠르게 성장하는 지역, CAGR 49.5%"
+      },
+      "failure_statistics": {
+        "demo_to_production_gap": "대다수의 생성형 AI 파일럿이 측정 가능한 ROI를 달성하지 못함",
+        "data_readiness": "CIO의 94%가 핵심 데이터에 상당한 정리가 필요하다고 응답, 7%만이 과거 데이터가 진정으로 준비되어 있다고 인식",
+        "common_failure_causes": [
+          "Dumb RAG: 잘못된 메모리 관리",
+          "Brittle Connectors: 깨지기 쉬운 I/O 연결",
+          "Polling Tax: 이벤트 구동 아키텍처 부재",
+          "메타데이터 부채: 자율 에이전트가 수년간 숨겨진 메타데이터 부채를 노출",
+          "거버넌스 부재: 신원, 권한, 감사 추적, 변경 관리가 지연됨"
+        ]
+      }
+    },
+
+    "section_6_competing_benchmarks": {
+      "title": "경쟁 벤치마크 비교",
+      "benchmarks": [
+        {
+          "name": "SWE-bench",
+          "focus": "소프트웨어 엔지니어링",
+          "scale": "2,294개 실제 GitHub 이슈",
+          "top_score": "74.4% (Claude Opus 4.5, 2025년 말)",
+          "note": "코딩 에이전트 중심, 엔터프라이즈 IT 운영과는 다른 도메인"
+        },
+        {
+          "name": "WebArena",
+          "focus": "웹 내비게이션",
+          "scale": "812개 작업, 자체 호스팅 웹사이트",
+          "note": "전자상거래, 소셜미디어, 코딩 플랫폼, CMS 복제본"
+        },
+        {
+          "name": "GAIA",
+          "focus": "범용 AI 어시스턴트",
+          "scale": "466개 실세계 질문",
+          "top_score": "Level 3 기준 약 90% (2025년 말, 포화 위험)",
+          "note": "인간-AI 성능 격차 77%"
+        },
+        {
+          "name": "WorkArena",
+          "focus": "엔터프라이즈 웹 워크플로",
+          "scale": "682개 작업 (ServiceNow 등)",
+          "note": "지식 노동 시나리오"
+        },
+        {
+          "name": "ITBench (본 연구)",
+          "focus": "엔터프라이즈 IT 자동화 (SRE, CISO, FinOps)",
+          "scale": "102개 실세계 시나리오",
+          "differentiation": "실제 IT 운영 환경 시뮬레이션, 로그/메트릭/알림/트레이스 등 멀티모달 운영 데이터, 라이브+정적 2단계 벤치마크",
+          "note": "엔터프라이즈 IT 운영에 특화된 유일한 벤치마크. 기존 벤치마크가 정확도에 최적화하는 반면, ITBench는 비용, 신뢰성, 보안, 운영 제약을 포함한 전체적 평가 지향"
+        }
+      ]
+    },
+
+    "section_7_ibm_ai_agent_strategy": {
+      "title": "IBM의 AI 에이전트 전략",
+      "vision": "Trusted Agentic Enterprise - 인간과 디지털 워커가 정책, 설명 가능성, 선택에 기반하여 실세계 비즈니스 작업에 협업하는 조직",
+      "core_platform": {
+        "name": "IBM watsonx Orchestrate",
+        "capabilities": [
+          "500개 이상의 도구와 맞춤형 도메인 특화 에이전트",
+          "150개 사전 구축 AI 에이전트 카탈로그",
+          "비즈니스 사용자용 노코드 에이전트 빌더",
+          "기술 팀용 에이전트 개발 툴킷",
+          "80개 이상의 엔터프라이즈 플랫폼과 통합",
+          "표준화된 재사용 가능한 에이전틱 워크플로"
+        ]
+      },
+      "partnerships": [
+        {
+          "partner": "NVIDIA",
+          "details": "NVIDIA AI Data Platform 레퍼런스 디자인 기반 통합. watsonx.ai에 NVIDIA NIM 통합. IBM Cloud에 NVIDIA H200 인스턴스 제공"
+        },
+        {
+          "partner": "e& (글로벌 기술 그룹)",
+          "details": "2026년 1월 다보스 세계경제포럼에서 발표. 정책, 리스크, 컴플라이언스 분야 엔터프라이즈 급 에이전틱 AI 기반 구축"
+        },
+        {
+          "partner": "Groq",
+          "details": "엔터프라이즈 AI 파트너십"
+        }
+      ],
+      "research_contribution": "ITBench + MAST를 통해 에이전트 평가의 산업 표준 수립 지향. IBM은 전체 스택을 소유하는 것이 아니라 오케스트레이션하는 전략 추구"
+    },
+
+    "section_8_korean_enterprise_context": {
+      "title": "한국 엔터프라이즈 AI 에이전트 도입 현황",
+      "adoption_stage": {
+        "exploration_preparation": "39.6% - 탐색/준비 단계",
+        "pilot": "25.9% - 시범 도입",
+        "partial_expansion": "11.9% - 부분 확산",
+        "full_internalization": "3.7% - 전사 내재화",
+        "generative_ai_adoption_rate": "61% (그러나 실제 조직적 내재화는 6.7%에 그침)"
+      },
+      "market_projection": {
+        "korea_agent_market_2030": "약 56조 원 (5년간 연평균 175% 성장 전망)",
+        "budget_increase": "IT 예산이 대폭 증가한 기업의 70.5%가 생성형 AI 및 AI 에이전트를 주요 기술 투자 영역으로 선택"
+      },
+      "major_companies": {
+        "samsung_sds": "에이전트를 핵심 축으로 전략 추진. 패브릭스 클라우드 플랫폼과 브리티 코파일럿, 브리티 오토메이션에 에이전트 기능 추가",
+        "lg_electronics": "'찾다' AI 에이전트 플랫폼으로 가전사업 경쟁력 강화. LG CNS와 함께 AI 퍼스트 전략",
+        "sk_innovation": "마이크로소프트 Azure 기반 생성형 AI 플랫폼 도입. 정유/석유화학 분야 업무 자동화",
+        "competitive_landscape": "삼성SDS, LG CNS, SK AX 3사가 AI 에이전트 기술 기반 차별화 전략으로 2026년 경쟁 예고"
+      },
+      "challenges": "AI 에이전트는 단순한 도구 도입이 아닌 조직 설계의 문제. 업무 위임, 판단과 책임의 분배가 핵심 과제. 2026년에는 사람-에이전트-시스템이 혼합된 업무 구조가 일부 영역에서 확산 전망"
+    },
+
+    "expert_quotes_and_analysis": [
+      {
+        "source": "Gartner Sr Director Analyst Anushree Verma",
+        "quote": "AI agents will evolve rapidly, progressing from task and application specific agents to agentic ecosystems. This shift will transform enterprise applications from tools supporting individual productivity into platforms enabling seamless autonomous collaboration and dynamic workflow orchestration.",
+        "context": "2026년 엔터프라이즈 AI 에이전트 전망"
+      },
+      {
+        "source": "IBM Research / MAST 연구진",
+        "quote": "MAST enables movement from generic observations to concrete engineering roadmaps. Rather than saying 'Open models struggle,' it pinpoints that GPT-OSS-120B specifically loses context 24% of the time, enabling targeted architectural fixes rather than blind prompting tweaks.",
+        "context": "MAST의 실용적 가치"
+      },
+      {
+        "source": "Composio 2025 AI Agent Report",
+        "quote": "AI agents fail primarily due to integration issues rather than LLM failures, with the three leading causes being Dumb RAG, Brittle Connectors, and Polling Tax.",
+        "context": "엔터프라이즈 AI 에이전트 실패의 근본 원인"
+      },
+      {
+        "source": "Sweep - Why Enterprise AI Stalled in 2025",
+        "quote": "Enterprise AI failed because systems were illegible, not as a result of model failure. Autonomous agents exposed years of hidden metadata debt inside platforms.",
+        "context": "모델 성능이 아닌 시스템 가독성이 실패 원인"
+      },
+      {
+        "source": "CIO/CIO Korea 2026 IT 전망 조사",
+        "quote": "IT 예산이 대폭 증가한 기업의 70.5%가 생성형 AI 및 AI 에이전트를 주요 기술 투자 영역으로 선택했다.",
+        "context": "한국 기업의 AI 에이전트 투자 의향"
+      }
+    ],
+
+    "key_statistics_summary": {
+      "itbench_scores": {
+        "SRE": "11.4%",
+        "CISO": "25.2%",
+        "FinOps": "25.8%",
+        "FinOps_anomaly_F1": "0.35"
+      },
+      "mast_analysis": {
+        "traces_analyzed": 310,
+        "failure_modes_identified": 14,
+        "annotated_traces_dataset": "1,600+",
+        "inter_annotator_kappa": 0.88,
+        "gemini_flash_recall": "75.5%",
+        "kimi_k2_recall": "28.6%",
+        "gpt_oss_120b_recall": "12.4%",
+        "gemini_failures_per_trace": 2.6,
+        "kimi_failures_per_trace": 4.7,
+        "gpt_oss_failures_per_trace": 5.3,
+        "prompt_engineering_improvement": "15.6%",
+        "architecture_change_improvement": "53%"
+      },
+      "market": {
+        "ai_agent_market_2025": "$7.8B",
+        "ai_agent_market_2026": "$10.9B",
+        "ai_agent_market_2030": "$52.6B",
+        "gartner_2026_enterprise_apps_with_agents": "40%",
+        "gartner_2025_enterprise_apps_with_agents": "<5%",
+        "korean_agent_market_2030": "약 56조 원"
+      }
+    },
+
+    "implications_for_article": [
+      "MAST는 에이전트 실패를 막연한 관찰에서 구체적 엔지니어링 로드맵으로 전환하는 최초의 체계적 도구",
+      "프롬프트 엔지니어링(15.6%)보다 아키텍처 변경(53%)이 3.4배 더 효과적이라는 것은 업계의 접근 방식 전환을 요구",
+      "프론티어 모델과 오픈소스 모델의 실패 양상이 질적으로 다르다는 발견은 기업 전략에 직접적 시사점 제공",
+      "한국 기업의 AI 에이전트 도입이 3.7% 내재화에 그치는 상황에서, 실패 진단 프레임워크의 중요성이 더욱 부각",
+      "SRE 시나리오의 11.4% 해결률은 현재 AI 에이전트가 엔터프라이즈 IT 자동화에서 아직 초기 단계임을 보여줌",
+      "IBM이 벤치마크(ITBench) + 진단(MAST) + 플랫폼(watsonx Orchestrate) 3축 전략으로 엔터프라이즈 AI 에이전트 시장 표준화를 시도"
+    ]
+  },
+  "related_sources": [
+    {
+      "title": "ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks (ICML 2025)",
+      "href": "https://arxiv.org/abs/2502.05352",
+      "body": "ITBench 원 논문. 102개 실세계 IT 자동화 시나리오에서 AI 에이전트 평가"
+    },
+    {
+      "title": "Why Do Multi-Agent LLM Systems Fail? (MAST Paper)",
+      "href": "https://arxiv.org/abs/2503.13657",
+      "body": "MAST 분류 체계 원 논문. 14개 실패 모드, 1,600+ 어노테이션 트레이스"
+    },
+    {
+      "title": "IBM Research Blog: Now you can gauge if AI agents are actually useful for work",
+      "href": "https://research.ibm.com/blog/it-agent-benchmark",
+      "body": "ITBench 소개 IBM Research 블로그"
+    },
+    {
+      "title": "MAST - UC Berkeley Sky Computing Lab",
+      "href": "https://sky.cs.berkeley.edu/project/mast/",
+      "body": "UC Berkeley MAST 프로젝트 페이지"
+    },
+    {
+      "title": "Gartner: 40% of Enterprise Apps Will Feature Task-Specific AI Agents by 2026",
+      "href": "https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025",
+      "body": "Gartner 예측: 엔터프라이즈 애플리케이션의 AI 에이전트 통합 급증"
+    },
+    {
+      "title": "The 2025 AI Agent Report: Why AI Pilots Fail in Production (Composio)",
+      "href": "https://composio.dev/blog/why-ai-agent-pilots-fail-2026-integration-roadmap",
+      "body": "AI 에이전트 파일럿 실패 원인 분석 보고서"
+    },
+    {
+      "title": "AI Agents in 2026: From hype to enterprise reality (Kore.ai)",
+      "href": "https://www.kore.ai/blog/ai-agents-in-2026-from-hype-to-enterprise-reality",
+      "body": "2026년 AI 에이전트의 현실적 도입 현황"
+    },
+    {
+      "title": "IBM watsonx Orchestrate",
+      "href": "https://www.ibm.com/products/watsonx-orchestrate",
+      "body": "IBM의 엔터프라이즈 AI 에이전트 오케스트레이션 플랫폼"
+    },
+    {
+      "title": "한국기업 AI 활용 현황 디브리핑 2026",
+      "href": "https://www.carrotglobalblog.com/2026-korean-enterprise-ai-utilization-status-debriefing-260121/",
+      "body": "2026년 한국 기업 AI 도입 현황과 조직 준비도 분석"
+    },
+    {
+      "title": "2025 AX 결산: 삼성SDS, LG CNS, SK AX AI 에이전트 경쟁",
+      "href": "https://www.pointdaily.co.kr/news/articleView.html?idxno=285759",
+      "body": "한국 IT서비스 3사의 AI 에이전트 전략 비교"
+    },
+    {
+      "title": "GitHub - ITBench",
+      "href": "https://github.com/itbench-hub/ITBench",
+      "body": "ITBench 오픈소스 벤치마킹 프레임워크"
+    },
+    {
+      "title": "GitHub - MAST",
+      "href": "https://github.com/multi-agent-systems-failure-taxonomy/MAST",
+      "body": "MAST 멀티에이전트 시스템 실패 분류 체계 코드"
+    }
+  ]
+}

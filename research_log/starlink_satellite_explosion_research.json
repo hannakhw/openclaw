@@ -1,0 +1,79 @@
+{
+  "topic": "스타링크 위성 궤도 폭발 - 3개월 만에 두 번째 사고",
+  "research_date": "2026-04-01",
+  "sources": [
+    {
+      "url": "https://www.theverge.com/science/903906/another-starlink-satellite-has-inexplicably-exploded",
+      "title": "The Verge - Another Starlink Satellite Has Inexplicably Exploded",
+      "type": "original",
+      "date": "2026-03-31"
+    },
+    {
+      "url": "https://www.theregister.com/2026/03/31/starlink_sprays_debris_into_orbit/",
+      "title": "The Register - Starlink sprays debris after another satellite anomaly",
+      "type": "additional",
+      "date": "2026-03-31"
+    },
+    {
+      "url": "https://earthsky.org/space/starlink-satellite-breaks-up-debris-artemis-risk/",
+      "title": "EarthSky - Starlink satellite breaks up, scatters debris",
+      "type": "additional",
+      "date": "2026-03-31"
+    },
+    {
+      "url": "https://spacenews.com/second-starlink-satellite-suffers-anomaly-generating-debris/",
+      "title": "SpaceNews - Second Starlink satellite suffers anomaly",
+      "type": "additional",
+      "date": "2026-03-31"
+    },
+    {
+      "url": "https://gizmodo.com/spacex-starlink-satellite-malfunctions-breaks-apart-in-orbit-2000740250",
+      "title": "Gizmodo - SpaceX Starlink Satellite Malfunctions, Breaks Apart",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/spacex-starlink-satellite-suffers-mysterious-anomaly-in-orbit/",
+      "title": "Scientific American - SpaceX Starlink satellite suffers mysterious anomaly",
+      "type": "additional"
+    }
+  ],
+  "key_facts": {
+    "incident_date": "2026-03-29",
+    "satellite_id": "Starlink 34343",
+    "altitude": "560km (350마일)",
+    "launch_date": "2025-05-27 (밴덴버그 우주군 기지)",
+    "orbital_lifespan": "1년 미만",
+    "debris_count": "수십 개 파편",
+    "debris_deorbit_timeline": "수 주 내 재진입 예상",
+    "detection": "LeoLabs, 아조레스(포르투갈) 레이더 사이트에서 탐지",
+    "cause_assessment": "내부 에너지원 (추진 시스템 또는 배터리 관련 추정), 외부 충돌 가능성 낮음",
+    "previous_incident": {
+      "date": "2025-12-17",
+      "satellite_id": "Starlink 35956",
+      "details": "추진 탱크 방출(venting), 소수 추적 가능 파편 발생"
+    },
+    "constellation_stats": {
+      "total_satellites": "10,000기 이상",
+      "v2_mini_optimized": "3,532기",
+      "latest_launch": "2026-03-30 (29기 추가 발사)"
+    },
+    "spacex_response": "궤도 이상(anomaly on-orbit) 인정, ISS·아르테미스 II 위험 없다고 주장, 신속한 시정 조치 약속",
+    "artemis_ii_launch": "2026-04-01 예정"
+  },
+  "expert_quotes": {
+    "leolabs": [
+      "This event is similar to a previous event involving Starlink 35956 on 17 December 2025",
+      "내부 에너지원에 의한 파편 생성 이벤트(fragment creation event)로 분석"
+    ],
+    "jonathan_mcdowell": [
+      "I don't see how the risks can be nil",
+      "I'd like to hear more about why they assess the risk to be zero",
+      "then the risks go up, a lot (설계 결함이라면 위험이 크게 증가)",
+      "The increase in risk to other spacecraft is fairly small...perhaps say a 10% increase"
+    ],
+    "spacex": [
+      "At SpaceX, helping to keep Earth orbit safe for everyone is a top priority",
+      "rapidly implement any necessary corrective actions"
+    ]
+  }
+}

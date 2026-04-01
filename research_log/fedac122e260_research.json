@@ -1,0 +1,65 @@
+{
+  "article_id": "fedac122e260",
+  "topic": "AI 경쟁이 유럽 전력망과 유틸리티에 가하는 압박",
+  "original_url": "https://www.wired.com/story/europe-squeeze-power-energy-grid-ai-data-center/",
+  "research_date": "2026-03-23",
+  "sources": [
+    {
+      "url": "https://www.wired.com/story/europe-squeeze-power-energy-grid-ai-data-center/",
+      "title": "Wired - The AI Race Is Pressuring Utilities to Squeeze More From Europe's Power Grid",
+      "type": "original",
+      "accessible": false
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/11/data-center-microgrid-power-ireland-ai-boom-avk-pure-dc.html",
+      "title": "CNBC - Powering AI: Europe switches on its first microgrid-connected data center",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.datacenterknowledge.com/operations-and-management/2026-predictions-ai-sparks-data-center-power-revolution",
+      "title": "Data Center Knowledge - 2026 Predictions: AI Sparks Data Center Power Revolution",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.morganstanley.com/insights/articles/powering-ai-energy-market-outlook-2026",
+      "title": "Morgan Stanley - Energy Markets Race to Solve the AI Power Bottleneck",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.goldmansachs.com/insights/articles/ai-to-drive-165-increase-in-data-center-power-demand-by-2030",
+      "title": "Goldman Sachs - AI to drive 165% increase in data center power demand by 2030",
+      "type": "additional"
+    },
+    {
+      "url": "https://ember-energy.org/app/uploads/2025/06/Grids-for-data-centres-in-Europe.pdf",
+      "title": "Ember - Grids for data centres in Europe",
+      "type": "additional"
+    }
+  ],
+  "key_data_points": {
+    "europe_dc_demand_double_to_36GW_by_2030": "유럽 데이터센터 전력 수요, 2030년까지 36GW로 거의 2배 증가 전망",
+    "europe_dc_demand_150pct_increase_by_2035": "2035년까지 150% 이상 증가 전망",
+    "eu_investment_1_2_trillion_euros_by_2040": "유럽연합, 2040년까지 최소 1조 2,000억 유로(약 1조 3,900억 달러) 에너지 투자 필요",
+    "dso_annual_investment_40bn_vs_67bn_needed": "배전계통운영자(DSO) 연간 투자 400억 유로, 실제 필요액 670억 유로",
+    "ireland_dc_22pct_power": "아일랜드 데이터센터, 국가 전력의 22% 소비 (2024년)",
+    "microgrid_adoption_5_10pct_to_20pct": "유럽 데이터센터 마이크로그리드 도입률 18개월 만에 5~10%에서 20%로 급증",
+    "dublin_microgrid_dc_1bn_euros": "더블린 마이크로그리드 데이터센터 총 투자 약 10억 유로",
+    "grid_connection_queue_7_10_years": "주요 허브 송전망 연결 대기 기간 7~10년",
+    "global_dc_power_demand_126GW_annually_through_2028": "글로벌 AI 데이터센터 전력 소비 2028년까지 연간 126GW 증가",
+    "power_industry_investment_1_5_trillion_2025": "전력 산업 투자 2025년 1조 5,000억 달러",
+    "us_grid_70pct_end_of_life": "미국 전력망 70%가 수명 종료 단계",
+    "equipment_costs_up_30pct_since_2019": "장비 비용 2019년 이후 30% 상승",
+    "renewable_27pct_of_dc_electricity": "데이터센터 전력의 27%가 재생에너지",
+    "ntt_global_capacity_double_to_4GW": "NTT 글로벌 데이터센터, 용량 4GW로 2배 확대 계획 (2026.3.19)"
+  },
+  "key_quotes": {
+    "compass_datacenters": "클리프 폼피(Clift Pompee), 컴패스 데이터센터 VP: '대규모 전력 고객인 데이터센터가 유틸리티와의 협력을 통해 미국 전력망 현대화의 촉매가 될 수 있다'",
+    "schneider_electric": "스티브 칼리니(Steve Carlini), 슈나이더 일렉트릭 VP: '전력 다양화에는 탄소 포집 천연가스 터빈, HVO 연료 백업 발전기, 풍력, 태양광, 지열, 배터리 저장장치가 포함될 것'",
+    "edgecore": "톰 트라우곳(Tom Traugott), 엣지코어 디지털 인프라스트럭처 SVP: '데이터센터가 송전망 투자와 부하 유연성을 통해 에너지 전환의 핵심 안정 세력이 될 것'"
+  },
+  "policy_developments": {
+    "eu_raid_e_roadmap": "AI 및 디지털화 촉진 로드맵(RAID-E) 2026년 초 발표 예정",
+    "eu_energy_efficiency_package": "유럽연합, 데이터센터 에너지 성능 기준 강화 패키지 2026년 초 예정",
+    "ireland_moratorium": "아일랜드, 신규 데이터센터 신청 모라토리엄 시행 중"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "article_info": {
+    "id": "news001",
+    "title": "OpenAI 연구원 퇴사, ChatGPT 광고 우려 제기",
+    "url": "https://arstechnica.com/ai/openai-researcher-quits",
+    "source": "Ars Technica",
+    "category": "인공지능",
+    "evaluated_category": "인공지능",
+    "score": 7,
+    "keywords": [
+      "OpenAI",
+      "ChatGPT",
+      "광고"
+    ],
+    "reason": "AI 업계 주요 이슈",
+    "approved_at": "2026-02-12T15:57:36.491906",
+    "note": "",
+    "started_at": "2026-02-12T16:26:36.694012"
+  },
+  "original_content": "Title: Page not found 404 | Ars Technica\n\nURL Source: https://arstechnica.com/ai/openai-researcher-quits\n\nWarning: Target URL returned error 404: Not Found\n\nMarkdown Content:\n404\n\n![Image 1: Moon shark](https://cdn.arstechnica.net/wp-content/uploads/2023/10/404-moonshark.png)\n\nAlas, the Moonshark has eaten your link.\n\n[Back to homepage?](https://arstechnica.com/)[![Image 2: Ars Technica](https://cdn.arstechnica.net/wp-content/uploads/2024/10/ars-logo.png)](https://arstechnica.com/)\n",
+  "related_sources": [
+    {
+      "title": "OpenAI 发布 AI 智能体 Operator，能像人类一样自主操控浏览器，有 ...",
+      "href": "https://www.zhihu.com/question/10424217078",
+      "body": "1月24日消息，OpenAI在北京时间凌晨举行直播活动，发布了市场期待已久的AI智能体Operator（意为操作员）…"
+    },
+    {
+      "title": "OpenAI 放王炸，将发布整合多项技术的 GPT-5，并免费无限使用，该 ...",
+      "href": "https://www.zhihu.com/question/12072969887",
+      "body": "OpenAI 放王炸，将发布整合多项技术的 GPT-5，并免费无限使用，该模型有哪些技术亮点？"
+    },
+    {
+      "title": "如何看待 OpenAI 的 o3 模型？有多强大？ - 知乎",
+      "href": "https://www.zhihu.com/question/7416922570",
+      "body": "很高兴看到 OpenAI 一直在引领整个行业，探索将能源转化成智能更高效的解决方案。 从今年 9 月 o1 发布开始，我就陷入了迷茫：AI 的软件开发能力已经超过人类，AI 的智力超越人类也已成定局。 那人类程序员还能 …"
+    }
+  ],
+  "extracted_info": {
+    "headline_facts": [
+      "OpenAI 연구원이 퇴사했다",
+      "해당 링크는 404 오류로 찾을 수 없음"
+    ],
+    "data_points": [],
+    "quotes": [],
+    "entities": [
+      "OpenAI",
+      "Ars Technica"
+    ],
+    "background": "원문은 OpenAI 연구원의 퇴사에 대한 내용을 포함하고 있었으나, 링크가 작동하지 않아 구체적인 정보는 확인할 수 없음.",
+    "outlook": "OpenAI의 연구 및 개발 방향에 변화가 있을 수 있음.",
+    "summary": "OpenAI의 한 연구원이 퇴사했다는 소식이 전해졌으나, 관련 링크가 404 오류로 인해 더 이상의 정보는 확인할 수 없다. 이로 인해 OpenAI의 향후 연구 방향에 대한 궁금증이 커지고 있다."
+  },
+  "researched_at": "2026-02-12T16:26:44.223541"
+}

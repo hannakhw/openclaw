@@ -1,0 +1,96 @@
+{
+  "topic": "삼성 갤럭시S26 C2PA 딥페이크 인증",
+  "research_date": "2026-02-28",
+  "article_id": "24c4c4adb1fd",
+  "sources": [
+    {
+      "url": "https://www.theverge.com/tech/885727/samsung-execs-unpacked-ai-deepfake-photos-vs-reality-c2pa",
+      "title": "The Verge - Samsung execs dodged deepfake questions at Unpacked",
+      "type": "original",
+      "key_findings": [
+        "더버지 기자가 삼성 임원들에게 C2PA 완전 구현 약속을 요구했으나 임원들이 회피",
+        "워터마크는 Object Eraser로 제거 가능",
+        "비AI 편집에는 C2PA 미적용",
+        "소셜 미디어 플랫폼에서 메타데이터 제거 가능"
+      ]
+    },
+    {
+      "url": "https://www.techtimes.com/articles/314844/20260226/samsungs-galaxy-s26-will-auto-tag-aigenerated-photos-new-label-help-curb-deepfakes.htm",
+      "title": "TechTimes - Galaxy S26 auto-tags AI-generated photos",
+      "type": "additional",
+      "key_findings": [
+        "AI 편집 이미지에 'Contains AI-generated content' 워터마크 자동 삽입",
+        "C2PA 메타데이터 동시 기록",
+        "Photo Assist, Creative Studio, AI 배경화면/스티커 대상"
+      ]
+    },
+    {
+      "url": "https://news.samsung.com/global/galaxy-unpacked-2026-highlights-from-galaxy-unpacked-the-beginning-of-truly-agentic-ai",
+      "title": "Samsung Newsroom - Galaxy Unpacked 2026 Highlights",
+      "type": "additional",
+      "key_findings": [
+        "갤럭시S26, S26+, S26 울트라 3종 공개",
+        "2026년 2월 25일 샌프란시스코 개최",
+        "프라이버시 디스플레이 최초 탑재",
+        "에이전틱 AI 비전 발표"
+      ]
+    },
+    {
+      "url": "https://www.techbuzz.ai/articles/samsung-dodges-ai-deepfake-question-at-unpacked-event",
+      "title": "TechBuzz - Samsung Dodges AI Deepfake Question",
+      "type": "additional",
+      "key_findings": [
+        "삼성 임원들의 C2PA 완전 구현 약속 회피",
+        "마이크로소프트 LASER팀: 단일 기술로 미디어 인증 불가능",
+        "C2PA 멤버 6,000개 이상, 5년 역사"
+      ]
+    }
+  ],
+  "numerical_data": [
+    {
+      "metric": "갤럭시S26 울트라 가격 (256GB)",
+      "value": "179만 7,400원"
+    },
+    {
+      "metric": "갤럭시S26 울트라 가격 (512GB)",
+      "value": "205만 400원"
+    },
+    {
+      "metric": "갤럭시S26 울트라 가격 (1TB)",
+      "value": "254만 5,400원"
+    },
+    {
+      "metric": "C2PA 회원 규모",
+      "value": "6,000개 이상"
+    },
+    {
+      "metric": "C2PA 표준 역사",
+      "value": "5년"
+    },
+    {
+      "metric": "EU AI Act AI 콘텐츠 라벨링 시행",
+      "value": "2026년 8월"
+    },
+    {
+      "metric": "국내 출시일",
+      "value": "2026년 3월 11일"
+    },
+    {
+      "metric": "갤럭시 언팩 개최일",
+      "value": "2026년 2월 25일"
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "마이크로소프트 LASER팀",
+      "quote": "단일 기술만으로는 미디어 인증 문제를 완전히 해결할 수 없다"
+    }
+  ],
+  "korean_implications": [
+    "한국 딥페이크 범죄 급증에 대한 기술적 대응",
+    "EU AI Act 시행에 따른 글로벌 규제 대비",
+    "삼성전자의 스마트폰 시장 점유율 2위 하락 속 차별화 전략",
+    "프라이버시 디스플레이 등 한국 소비자 맞춤 기능",
+    "3월 11일 국내 출시에 따른 구매 판단 정보"
+  ]
+}

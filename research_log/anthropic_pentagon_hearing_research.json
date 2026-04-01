@@ -1,0 +1,70 @@
+{
+  "topic": "Anthropic v. Pentagon: Supply Chain Risk Hearing March 24",
+  "article_id": "5e02a783b2f5",
+  "research_date": "2026-03-23",
+  "sources": [
+    {
+      "url": "https://www.axios.com/2026/03/09/anthropic-sues-pentagon-supply-chain-risk-label",
+      "title": "Axios - Anthropic sues Pentagon over rare supply chain risk label",
+      "type": "original"
+    },
+    {
+      "url": "https://techcrunch.com/2026/03/09/anthropic-sues-defense-department-over-supply-chain-risk-designation/",
+      "title": "TechCrunch - Anthropic sues Defense Department",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnn.com/2026/03/17/tech/former-judges-support-anthropic",
+      "title": "CNN - Former judges side with Anthropic",
+      "type": "additional"
+    },
+    {
+      "url": "https://federalnewsnetwork.com/artificial-intelligence/2026/03/microsoft-backs-anthropic-urging-a-judge-to-halt-pentagons-actions-against-ai-company/",
+      "title": "Federal News Network - Microsoft and retired military chiefs back Anthropic",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.anthropic.com/news/where-stand-department-war",
+      "title": "Anthropic official blog - Where We Stand",
+      "type": "primary"
+    },
+    {
+      "url": "https://techcrunch.com/2026/03/20/new-court-filing-reveals-pentagon-told-anthropic-the-two-sides-were-nearly-aligned-a-week-after-trump-declared-the-relationship-kaput/",
+      "title": "TechCrunch - Pentagon court filing near-alignment revelation",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/09/anthropic-trump-claude-ai-supply-chain-risk.html",
+      "title": "CNBC - Anthropic sues Trump administration over Pentagon blacklist",
+      "type": "additional"
+    }
+  ],
+  "key_facts": {
+    "designation_date": "2026-02-27 (notification received March 4)",
+    "lawsuit_date": "2026-03-09",
+    "hearing_date": "2026-03-24 at 1:30 PM",
+    "court": "U.S. District Court for the Northern District of California",
+    "judge": "Judge Rita F. Lin",
+    "second_lawsuit": "D.C. Circuit Court of Appeals",
+    "statute_challenged": "10 U.S.C. 3252",
+    "financial_impact": "Multiple billions of dollars in 2026 revenue (per CFO Krishna Rao)",
+    "amicus_briefs": {
+      "retired_judges": "Nearly 150 retired federal and state judges",
+      "tech_companies": "Microsoft, Google developers, OpenAI developers",
+      "military_officials": "22 retired high-ranking military officials including former CIA Director Michael Hayden",
+      "organizations": "Cato Institute, Electronic Frontier Foundation"
+    },
+    "anthropic_red_lines": [
+      "No mass domestic surveillance of US citizens",
+      "No fully autonomous weapons systems"
+    ],
+    "pentagon_directive": "Secretary Pete Hegseth ordered no contractor/supplier/partner doing business with US military may conduct commercial activity with Anthropic",
+    "key_revelation": "Court filing (March 21) showed Pentagon told Anthropic sides were nearly aligned, one week after Trump publicly declared relationship kaput"
+  },
+  "key_quotes": {
+    "dario_amodei": "We do not believe, and have never believed, that it is the role of Anthropic or any private company to be involved in operational decision-making—that is the role of the military.",
+    "microsoft_brief": "American AI should not be used to conduct domestic mass surveillance or start a war without human control.",
+    "retired_military": "The rule-of-law principles that have long strengthened our military were threatened by the Secretary's conduct.",
+    "anthropic_complaint": "The designation is unprecedented and unlawful."
+  }
+}

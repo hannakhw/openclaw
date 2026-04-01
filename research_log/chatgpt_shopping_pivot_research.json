@@ -1,0 +1,57 @@
+{
+  "topic": "ChatGPT Shopping - Product Discovery Pivot",
+  "article_id": "0b5ae9549728",
+  "sources": [
+    {
+      "url": "https://openai.com/index/powering-product-discovery-in-chatgpt/",
+      "title": "Powering Product Discovery in ChatGPT - OpenAI Blog",
+      "type": "original",
+      "notes": "Official announcement. 403 on fetch, used search results."
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/24/openai-revamps-shopping-experience-in-chatgpt-after-instant-checkout.html",
+      "title": "OpenAI revamps shopping experience in ChatGPT - CNBC",
+      "type": "additional",
+      "notes": "Shopify ~30 merchants, Walmart ~200k products, Instant Checkout failure details"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/20/open-ai-agentic-shopping-etsy-shopify-walmart-amazon.html",
+      "title": "OpenAI first crack at online shopping stumbled - CNBC",
+      "type": "additional",
+      "notes": "Background on Instant Checkout failure and merchant onboarding issues"
+    },
+    {
+      "url": "https://www.digitalcommerce360.com/2026/03/24/openai-agentic-commerce-updates-chatgpt-walmart/",
+      "title": "OpenAI agentic commerce updates - Digital Commerce 360",
+      "type": "additional",
+      "notes": "Walmart #2 online retailer, #8 global marketplace. Daniel Danker quote."
+    },
+    {
+      "url": "https://www.pymnts.com/news/ecommerce/2026/openai-enhances-product-discovery-with-visual-shopping/",
+      "title": "OpenAI Enhances Product Discovery With Visual Shopping - PYMNTS",
+      "type": "additional",
+      "notes": "ACP co-developed with Stripe, open-sourced. Salesforce compatibility."
+    },
+    {
+      "url": "https://www.macrumors.com/2026/03/25/chatgpt-revamps-shopping-features/",
+      "title": "ChatGPT Revamps Shopping Features - MacRumors",
+      "type": "additional",
+      "notes": "Sept 2025 launch, Etsy among partners, all tiers rollout"
+    }
+  ],
+  "key_data_points": {
+    "instant_checkout_shopify_merchants": "~30",
+    "walmart_products_on_checkout": "~200,000",
+    "instant_checkout_launch": "September 2025",
+    "new_strategy_announcement": "March 24, 2026",
+    "retail_partners": ["Target", "Sephora", "Nordstrom", "Best Buy", "Home Depot", "Wayfair", "Walmart", "Etsy", "Lowe's"],
+    "user_tiers": ["Free", "Go", "Plus", "Pro"],
+    "walmart_online_retail_rank": 2,
+    "walmart_global_marketplace_rank": 8
+  },
+  "key_quotes": {
+    "openai_official": "We have found that the initial version of Instant Checkout did not offer the level of flexibility that we aspire to provide",
+    "daniel_danker_walmart": "combining leading conversational AI with the decades of retail expertise we have built serving consumers",
+    "openai_merchant_value": "higher-intent shoppers who are closer to making a decision"
+  }
+}

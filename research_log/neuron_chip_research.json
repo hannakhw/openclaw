@@ -1,0 +1,284 @@
+{
+  "topic": "Cortical Labs CL1: 200,000 Living Human Neurons on a Microchip Playing Doom",
+  "research_date": "2026-03-02",
+  "sources": [
+    {
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/200-000-living-human-neurons-on-a-microchip-demonstrated-playing-doom-cortical-labs-cl1-video-shows-the-gameplay-and-explains-how-the-neurons-learn-the-game",
+      "title": "Tom's Hardware - 200,000 living human neurons on a microchip demonstrated playing Doom",
+      "type": "original"
+    },
+    {
+      "url": "https://newatlas.com/brain/cortical-bioengineered-intelligence/",
+      "title": "New Atlas - World's first Synthetic Biological Intelligence runs on living human cells",
+      "type": "additional"
+    },
+    {
+      "url": "https://spectrum.ieee.org/biological-computer-for-sale",
+      "title": "IEEE Spectrum - Biological Computer: Human Brain Cells on a Chip",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.pcgamesn.com/doom/human-neuron-wetware-computer",
+      "title": "PCGamesN - Scientists get Doom running on chips powered by 200,000 human neurons",
+      "type": "additional"
+    },
+    {
+      "url": "https://gizmodo.com/a-dish-of-neurons-playing-doom-is-the-wildest-thing-ive-seen-in-ages-2000727674",
+      "title": "Gizmodo - A Dish of Neurons Playing DOOM Is the Wildest Thing I've Seen in Ages",
+      "type": "additional"
+    },
+    {
+      "url": "https://futurism.com/health-medicine/doom-human-brain-cells",
+      "title": "Futurism - Researchers Get Human Brain Cells Running Doom",
+      "type": "additional"
+    },
+    {
+      "url": "https://deniseholt.us/exclusive-inside-look-one-on-one-with-cortical-labs-chief-scientist-from-dishbrain-to-cl1/",
+      "title": "Denise Holt - Exclusive Look at CL1: One-on-One with Cortical Labs' Chief Scientist",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.datacenterdynamics.com/en/news/australian-startup-cortical-labs-unveils-worlds-first-commercial-biological-computer/",
+      "title": "Data Center Dynamics - Australian startup Cortical Labs unveils world's first commercial biological computer",
+      "type": "additional"
+    },
+    {
+      "url": "https://boingboing.net/2026/02/26/living-human-brain-cells-are-now-playing-doom.html",
+      "title": "Boing Boing - Living human brain cells are now playing Doom",
+      "type": "additional"
+    },
+    {
+      "url": "https://news.skhynix.com/neuromorphic-chips-the-key-to-future-semiconductor-technologies/",
+      "title": "SK hynix Newsroom - Neuromorphic Chips, the Key to Future Semiconductor Technologies",
+      "type": "korean_context"
+    },
+    {
+      "url": "https://mineechoilab.kaist.ac.kr/",
+      "title": "KAIST BRAIN RePAIR & ORGANOID INTELLIGENCE Lab",
+      "type": "korean_context"
+    }
+  ],
+  "key_data": [
+    {
+      "fact": "Number of neurons used to play Doom",
+      "value": "200,000 living human neurons on a microchip (from a total of 800,000-1,000,000 brain cells in each CL1 unit)",
+      "source": "Tom's Hardware, Futurism"
+    },
+    {
+      "fact": "CL1 unit price",
+      "value": "$35,000 per unit ($20,000 per unit when purchased in 30-unit server racks)",
+      "source": "Tom's Hardware, New Atlas, IEEE Spectrum"
+    },
+    {
+      "fact": "Wetware-as-a-Service cloud pricing",
+      "value": "$300 per week per unit via Cortical Cloud remote access",
+      "source": "Data Center Dynamics, Cortical Labs"
+    },
+    {
+      "fact": "Power consumption of a full CL1 rack",
+      "value": "850-1,000 watts per full rack (vs tens of kilowatts for comparable GPU AI setups)",
+      "source": "Tom's Hardware, Denise Holt interview"
+    },
+    {
+      "fact": "Energy efficiency compared to silicon",
+      "value": "Hundreds of thousands to hundreds of millions of times less energy than comparable GPU systems; neurons are millions of times more energy efficient than digital processors",
+      "source": "Denise Holt interview, FinalSpark comparison"
+    },
+    {
+      "fact": "Electrode count: DishBrain vs CL1",
+      "value": "DishBrain had 8 electrodes with 5ms latency; CL1 has 59 electrodes on planar glass substrate with sub-millisecond latency",
+      "source": "Tom's Hardware, New Atlas"
+    },
+    {
+      "fact": "Neuron survival duration",
+      "value": "Standard: up to 6 months; Extended cases: up to 12 months; Goal: 2-5 year survival",
+      "source": "Denise Holt interview, New Atlas"
+    },
+    {
+      "fact": "Units shipped",
+      "value": "First 115 CL1 units started shipping in 2025",
+      "source": "Tom's Hardware"
+    },
+    {
+      "fact": "DishBrain Pong learning speed",
+      "value": "Neurons learned Pong in about 5 minutes of real-time gameplay; standard deep reinforcement learning algorithm would take ~90 minutes for same task",
+      "source": "Tom's Hardware, PubMed (Neuron journal)"
+    },
+    {
+      "fact": "Doom learning timeline",
+      "value": "Neurons took approximately 1 week to learn basics of Doom gameplay; Sean Cole connected Doom to CL1 API in less than 1 week",
+      "source": "Tom's Hardware, PCGamesN"
+    },
+    {
+      "fact": "Total funding raised",
+      "value": "$11.6 million over 2 rounds; Series A of $10 million (April 2023) led by Horizons Ventures",
+      "source": "Crunchbase, Oxford Global"
+    },
+    {
+      "fact": "DishBrain original neuron count (2022)",
+      "value": "800,000 human and mouse neurons grown on a chip for Pong experiment, published in Neuron journal in 2022",
+      "source": "Monash University, NPR, PubMed"
+    },
+    {
+      "fact": "Human brain comparison",
+      "value": "Human brains contain tens of billions of neurons; CL1 uses approximately bee-level neuron count (~100,000 active cells) but without bee's structural complexity",
+      "source": "Gizmodo, Denise Holt interview"
+    },
+    {
+      "fact": "Competitor FinalSpark pricing",
+      "value": "FinalSpark Neuroplatform charges $500/month per user for educational institutions; uses smaller organoids with dopamine reward system",
+      "source": "FinalSpark, New Atlas"
+    },
+    {
+      "fact": "CL1 launch date and location",
+      "value": "Launched March 2, 2025 in Barcelona",
+      "source": "New Atlas"
+    }
+  ],
+  "quotes": [
+    {
+      "person": "Hon Weng Chong",
+      "role": "Founder and CEO, Cortical Labs",
+      "quote": "Today is the culmination of a vision that has powered Cortical Labs for almost six years.",
+      "source": "CyberNewsCentre"
+    },
+    {
+      "person": "Hon Weng Chong",
+      "role": "Founder and CEO, Cortical Labs",
+      "quote": "We take blood or skin and we can transform them into stem cells and from stem cells into brain cells or neurons that we then use them for compute and intelligence.",
+      "source": "CyberNewsCentre, DCD"
+    },
+    {
+      "person": "Hon Weng Chong",
+      "role": "Founder and CEO, Cortical Labs",
+      "quote": "Our long-term mission has been to democratise this technology, making it accessible to researchers without specialised hardware and software. The CL1 is the realisation of that mission.",
+      "source": "CyberNewsCentre"
+    },
+    {
+      "person": "Hon Weng Chong",
+      "role": "Founder and CEO, Cortical Labs",
+      "quote": "With this kind of technology, we potentially could grow neurons taken from patients with, say, dementia or with epilepsy and test compounds and drugs that would then be personalised and tailored to that patient.",
+      "source": "CyberNewsCentre, Biotech Dispatch"
+    },
+    {
+      "person": "Brett Kagan",
+      "role": "Chief Scientific Officer, Cortical Labs",
+      "quote": "While people were looking at silicon methods, the only ground truth we had for true generalized intelligence were biological brain cells.",
+      "source": "Denise Holt interview"
+    },
+    {
+      "person": "Brett Kagan",
+      "role": "Chief Scientific Officer, Cortical Labs",
+      "quote": "The shared language between neural cells and silicon computing is electricity. Both ultimately use electricity to communicate.",
+      "source": "Denise Holt interview"
+    },
+    {
+      "person": "Brett Kagan",
+      "role": "Chief Scientific Officer, Cortical Labs",
+      "quote": "We have shown we can interact with living biological neurons in such a way that compels them to modify their activity, leading to something that resembles intelligence.",
+      "source": "Monash University press release"
+    },
+    {
+      "person": "Brett Kagan",
+      "role": "Chief Scientific Officer, Cortical Labs",
+      "quote": "Yes, it's alive, and yes, it's biological, but really what it is being used as is a material that can process information in very special ways that we can't recreate in silicon.",
+      "source": "Futurism"
+    },
+    {
+      "person": "Brett Kagan",
+      "role": "Chief Scientific Officer, Cortical Labs",
+      "quote": "The amazing aspect is how quickly it learns, in five minutes, in real time.",
+      "source": "Futurism"
+    },
+    {
+      "person": "Brett Kagan",
+      "role": "Chief Scientific Officer, Cortical Labs",
+      "quote": "Doom is chaos. It's 3D, it has enemies... [the player] needs to explore its environment, and it's hard.",
+      "source": "PCGamesN"
+    },
+    {
+      "person": "Brett Kagan",
+      "role": "Chief Scientific Officer, Cortical Labs",
+      "quote": "Every time it gets it wrong, it gets information that cannot be predicted. The only thing the system could do is change its actions.",
+      "source": "Denise Holt interview"
+    },
+    {
+      "person": "Brett Kagan",
+      "role": "Chief Scientific Officer, Cortical Labs",
+      "quote": "Science fiction ends and science begins when you start working on the problem.",
+      "source": "Denise Holt interview"
+    },
+    {
+      "person": "David Hogan",
+      "role": "CTO, Cortical Labs",
+      "quote": "If the neurons fire in a specific pattern, the Doom guy shoots.",
+      "source": "Futurism"
+    },
+    {
+      "person": "Cortical Labs (company statement)",
+      "role": "Official video",
+      "quote": "Right now, the cells play a lot like a beginner who's never seen a computer. And in all fairness, they haven't.",
+      "source": "Gizmodo, PCGamesN"
+    },
+    {
+      "person": "Steve Furber",
+      "role": "Professor, University of Manchester",
+      "quote": "[Scientists still don't fully understand] how neurons play the game or recognize expectations.",
+      "source": "Futurism (paraphrased skepticism)"
+    }
+  ],
+  "korean_implications": "코르티컬 랩스(Cortical Labs)의 CL1 생물학적 컴퓨터는 한국 반도체 및 바이오 산업에 여러 중요한 시사점을 던진다.\n\n1. **반도체 패러다임 전환 가능성**: 삼성전자와 SK하이닉스는 현재 HBM(고대역폭 메모리) 중심의 AI 반도체에 집중하고 있으나, 생물학적 컴퓨팅이 상용화 단계에 진입하면서 '실리콘 이후(post-silicon)' 컴퓨팅의 가능성이 부상하고 있다. 뉴런 기반 컴퓨팅은 기존 GPU 대비 수십만~수억 배 에너지 효율이 높아, AI 데이터센터의 전력 소비 문제를 근본적으로 해결할 수 있는 대안으로 주목받는다.\n\n2. **뉴로모픽 반도체와의 연결**: SK하이닉스는 이미 스탠퍼드대, 램리서치(Lam Research)와 파트너십을 맺고 뉴로모픽 칩 연구에 착수했다. 삼성전자도 IBM의 트루노스(TrueNorth) 기반 뉴로모픽 칩 파운드리 생산 경험이 있다. 생물학적 컴퓨팅은 뉴로모픽 칩의 연장선상에 있으며, 양사의 기존 연구역량을 활용할 수 있는 영역이다.\n\n3. **한국 바이오 연구 역량**: KAIST 뇌과학 연구실(BRAIN RePAIR & ORGANOID INTELLIGENCE Lab)은 환자 유래 유도만능줄기세포(hiPSC)를 뇌 오가노이드로 분화시키는 연구를 진행 중이다. KIST는 브레인 오가노이드-온-어-칩(BOoC) 플랫폼을 개발하고 있다. 이러한 기초과학 역량은 코르티컬 랩스와 같은 상용화 기술과 연결될 잠재력이 크다.\n\n4. **신약 개발 혁신**: CL1의 핵심 응용 분야인 개인맞춤형 약물 테스트(치매, 간질 등 환자 세포로 뉴런을 배양해 약물 반응 테스트)는 한국 제약·바이오 기업에도 적용 가능하다. 삼성바이오로직스, 셀트리온 등이 이 기술을 활용하면 임상시험 실패율을 크게 낮출 수 있다.\n\n5. **에너지 효율 측면**: AI 데이터센터의 전력 소비가 글로벌 이슈인 가운데, CL1 랙 전체가 850~1,000와트만 소비한다는 점은 한국의 AI 인프라 확장 전략에도 시사하는 바가 크다. 한국전력과 데이터센터 사업자들이 주목해야 할 기술이다.\n\n6. **윤리적 과제**: 인간 세포 유래 뉴런을 컴퓨팅에 활용하는 것에 대한 생명윤리 논의가 필요하다. 한국 생명윤리법 및 관련 규제 프레임워크의 정비가 선행되어야 이 분야에서 국제 경쟁력을 확보할 수 있다.\n\n7. **시장 규모**: CL1이 대당 3만 5,000달러(약 5,075만 원)에 판매되고, 클라우드 서비스는 주당 300달러(약 43만 5,000원)에 제공되는 등 상용화가 이미 시작되었다. 첫 115대가 2025년에 출하되었으며, 이는 초기 시장이지만 빠르게 성장할 수 있는 영역이다.",
+  "timeline": [
+    {
+      "date": "2014",
+      "event": "FinalSpark (competitor) founded in Vevey, Switzerland by Dr. Fred Jordan and Dr. Martin Kutter"
+    },
+    {
+      "date": "~2019",
+      "event": "Cortical Labs founded in Melbourne, Australia by Dr. Hon Weng Chong (approximately 6 years before 2025 launch)"
+    },
+    {
+      "date": "October 2022",
+      "event": "DishBrain paper published in Neuron journal: 800,000 human and mouse neurons on a chip learned to play Pong in 5 minutes. Research led by Brett Kagan with Monash University collaboration"
+    },
+    {
+      "date": "April 2023",
+      "event": "Cortical Labs raises $10M Series A led by Horizons Ventures (Li Ka-shing's fund), with In-Q-Tel (CIA venture arm), Blackbird Ventures, LifeX Ventures, and Radar Ventures participating. Total funding: $11.6M"
+    },
+    {
+      "date": "March 2, 2025",
+      "event": "CL1 officially launched in Barcelona. World's first commercially available biological computer. Runs biOS (biological intelligence operating system)"
+    },
+    {
+      "date": "2025 (second half)",
+      "event": "First 115 CL1 units started shipping at $35,000 each. 30-unit server rack option at $20,000/unit. Cortical Cloud (WaaS) also launched at $300/week/unit"
+    },
+    {
+      "date": "February 26, 2026",
+      "event": "Cortical Labs releases video showing CL1 playing Doom with 200,000 living human neurons. Independent researcher Sean Cole adapted Doom to CL1 API in less than one week"
+    },
+    {
+      "date": "March 1, 2026",
+      "event": "Tom's Hardware and other major outlets publish coverage of the Doom demo, sparking widespread attention"
+    }
+  ],
+  "technical_details": "## How the CL1 Works\n\nThe CL1 is a self-contained biological computing unit that integrates lab-grown human neurons with silicon-based computing infrastructure.\n\n### Neuron Cultivation\n- Neurons are derived from adult human donor skin or blood samples\n- Samples are reprogrammed into induced pluripotent stem cells (iPSCs)\n- iPSCs are then differentiated into brain cells (neurons)\n- Each CL1 contains 800,000 to 1,000,000 lab-grown human neurons\n- The Doom demo utilized approximately 200,000 of these neurons\n\n### Hardware Architecture\n- Neurons grow across a silicon chip on a planar electrode array\n- 59 metal electrodes on a glass substrate (up from 8 in DishBrain)\n- Micro electrode array (MEA) enables bi-directional stimulation and reading\n- No external charge buildup issues (unlike the CMOS-based DishBrain predecessor)\n- Stable charge balancing over extended periods\n- Sub-millisecond latency (improved from DishBrain's 5ms)\n\n### Life Support System\n- Internal automated system handles: temperature control, waste filtration, gas mixing, circulation\n- No manual media replacement needed\n- Supplies nutrients and maintains fluid balance\n- Neurons survive 6+ months (standard), up to 12 months (extended), goal of 2-5 years\n- No cooling requirements (biological cells maintain stable temperature)\n\n### Operating System: biOS\n- Biological Intelligence Operating System\n- Allows users to deploy code directly to the living neural network\n- Python-compatible API (Cortical Cloud API)\n- Operates independently without requiring an external computer\n\n### How Neurons Play Doom\n1. Game visuals and states are translated into patterns of electrical stimuli\n2. Stimuli are transmitted to the neurons via the electrode array\n3. Neurons process the signals and respond with their own electrical firing patterns\n4. Specific firing patterns are mapped to game actions (shoot, move left, move right, etc.)\n5. Learning is based on the Free Energy Principle / Active Inference: neurons minimize 'surprise' by adapting behavior when receiving unpredictable signals\n6. When neurons get something wrong, they receive unpredictable information, compelling them to change their actions\n7. The game used is actually Freedoom (open-source Doom engine) due to copyright\n\n### Performance Characteristics\n- Doom: Neurons learned basics in ~1 week; play 'like a beginner'; can find enemies and shoot; die a lot; outperform random actions but fall short of average human\n- Pong (2022): Learned in 5 minutes vs 90 minutes for deep RL algorithms\n- Energy: Full rack consumes 850-1,000W vs tens of kW for GPU AI setups\n- Negligible CO2 emissions during operation\n\n### Cortical Labs' Term: Synthetic Biological Intelligence (SBI)\n- Distinct from Artificial Intelligence (AI)\n- Uses living biological material as computing substrate\n- Not trying to simulate a brain in silicon, but using actual biological neural networks\n\n### Minimal Viable Brain (MVB) Research\n- Next-phase exploration: determining optimal neuron count and cell type diversity\n- Reference: C. elegans worm has 301-302 highly specialized neurons\n- Goal: Understanding minimum functional biological intelligence\n\n### Competitors\n- FinalSpark (Switzerland): Uses smaller brain organoids with dopamine reward system; Neuroplatform offers remote access at $500/month for educational institutions\n- Both companies are leaders in the emerging biocomputer market\n\n### Skepticism and Criticism\n- Some researchers note the CL1 device itself performs 'NO computation' - PyTorch models and game logic run elsewhere\n- Prof. Steve Furber (University of Manchester): Scientists still don't fully understand how the neurons play the game\n- Bioethics concerns: Whose cells are these? What are the implications of using human-derived neural tissue for computing?\n- Performance remains modest - inferior to motivated mouse performance despite similar neuron count",
+  "company_info": {
+    "name": "Cortical Labs",
+    "headquarters": "Melbourne, Australia",
+    "founded": "~2019",
+    "ceo": "Dr. Hon Weng Chong (Founder & CEO)",
+    "cso": "Brett Kagan (Chief Scientific Officer)",
+    "cto": "David Hogan (Chief Technology Officer)",
+    "total_funding": "$11.6 million (2 rounds)",
+    "latest_round": "Series A, $10M, April 2023",
+    "lead_investor": "Horizons Ventures (Li Ka-shing)",
+    "notable_investors": ["In-Q-Tel (CIA venture arm)", "Blackbird Ventures", "LifeX Ventures", "Radar Ventures", "3cap", "Whitestone Investments", "Foggy Valley Aotearoa"],
+    "total_investors": 14,
+    "product": "CL1 Biological Computer",
+    "technology_brand": "Synthetic Biological Intelligence (SBI)",
+    "os": "biOS (biological intelligence operating system)",
+    "cloud_service": "Cortical Cloud (Wetware-as-a-Service)",
+    "units_shipped": "115 (first batch, 2025)"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "topic": "메타 아보카도 AI 모델 5월 지연, 구글 제미나이 라이선스 검토",
+  "research_date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://fortune.com/2026/03/13/ai-super-team-mark-zuckerberg-google-gemini/",
+      "title": "Fortune - Meta's Avocado AI delay",
+      "type": "original",
+      "key_facts": [
+        "아보카도 출시 3월→5월 연기",
+        "구글 제미나이 임시 라이선스 논의",
+        "아보카도 성능: 제미나이 2.5보다 우수, 제미나이 3.0에는 미달",
+        "알렉산더 왕 143억 달러 투자"
+      ]
+    },
+    {
+      "url": "https://www.benzinga.com/markets/tech/26/03/51233657/meta-may-delay-avocado-as-tech-underwhelms-in-tests-against-google-gemini-and-anthropic-ai-models-report",
+      "title": "Benzinga - Meta May Delay Avocado",
+      "type": "additional",
+      "key_facts": [
+        "메타 2026년 AI 인프라 투자 1,150~1,350억 달러 계획",
+        "메타 주가 2.55% 하락 $638.18",
+        "망고(이미지/비디오), 워터멜론(차기 모델) 병행 개발"
+      ]
+    },
+    {
+      "url": "https://www.analyticsinsight.net/news/meta-pushes-back-avocado-ai-launch-licenses-gemini-tech",
+      "title": "Analytics Insight - Meta Pushes Back Avocado AI Launch",
+      "type": "additional",
+      "key_facts": [
+        "메건 푸(Megan Fu) 내부 메모: '메타 역대 가장 강력한 사전훈련 기반 모델'",
+        "후훈련(post-training) 전에도 경쟁 모델과 대등",
+        "구글 제미나이 임시 라이선스로 기존 제품 보강 전략"
+      ]
+    },
+    {
+      "url": "https://www.storyboard18.com/digital/metas-new-ai-model-avocado-delayed-until-mid-2026-despite-massive-ai-investment-92079.htm",
+      "title": "Storyboard18 - Meta Avocado delayed until mid-2026",
+      "type": "additional",
+      "key_facts": [
+        "CEO 저커버그 '초지능(superintelligence)' 목표 강조",
+        "자체 AI 칩 개발 포함 대규모 투자"
+      ]
+    },
+    {
+      "url": "https://www.techbuzz.ai/articles/meta-s-avocado-ai-model-delayed-as-internal-tensions-rise",
+      "title": "TechBuzz - Meta Avocado Internal Tensions",
+      "type": "additional",
+      "key_facts": [
+        "알렉산더 왕 vs 크리스 콕스(CPO), 앤드루 보스워스(CTO) 내부 갈등",
+        "TBD 랩 100명 규모 엘리트 팀",
+        "메타 초지능 연구소(MSL) 600명 감축",
+        "얀 르쿤(Yann LeCun) 퇴사 후 AMI 랩스 창업, 10억 달러 자금 조달",
+        "70시간 근무주 도입으로 문화 충돌",
+        "크리스 콕스: 라마4 실패 후 AI 부문 감독권 상실"
+      ]
+    },
+    {
+      "url": "https://www.techloy.com/meta-delayed-its-avocado-ai-model-heres-where-the-project-stands-now/",
+      "title": "Techloy - Meta Avocado project status",
+      "type": "additional",
+      "key_facts": [
+        "메타 대변인 데이브 아놀드: '다음 모델은 우수할 것이며, 우리의 빠른 궤도를 보여줄 것'",
+        "사전훈련 2025년 말 완료, 후훈련 2026년 1월 시작",
+        "메타 주가 프리마켓 1% 하락 $632.15",
+        "차기 모델 코드명 '워터멜론'",
+        "오픈소스 여부 미정, 비공개 모델로 전환 가능성"
+      ]
+    }
+  ],
+  "key_data_points": {
+    "ai_capex_2026": "1,150~1,350억 달러",
+    "ai_capex_2025": "약 720억 달러",
+    "wang_hire_cost": "143억 달러",
+    "tbd_lab_size": "100명",
+    "msl_layoffs": "600명",
+    "stock_drop": "2.55% ($638.18)",
+    "avocado_original_target": "2026년 3월",
+    "avocado_new_target": "2026년 5월 이후",
+    "lecun_ami_labs_funding": "10억 달러"
+  },
+  "quotes": {
+    "dave_arnold_meta_spokesperson": "Our next model will be good, but more importantly, show the rapid trajectory we're on, and then we'll steadily push the frontier over the course of the year.",
+    "megan_fu_internal_memo": "Meta's most capable pre-trained base model to date. Competitive with leading post-trained models even before undergoing post-training refinement."
+  }
+}

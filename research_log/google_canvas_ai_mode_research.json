@@ -1,0 +1,27 @@
+{
+  "topic": "Google Search Canvas AI Mode US Launch",
+  "researched_at": "2026-03-05",
+  "original_url": "https://techcrunch.com/2026/03/04/https-techcrunch-com-2026-03-04-google-search-rolls-out-geminis-canvas-in-ai-mode-to-all-us-users/",
+  "sources": [
+    {"url": "https://techcrunch.com/2026/03/04/https-techcrunch-com-2026-03-04-google-search-rolls-out-geminis-canvas-in-ai-mode-to-all-us-users/", "title": "TechCrunch", "type": "original"},
+    {"url": "https://blog.google/products-and-platforms/products/search/ai-mode-canvas-writing-coding/", "title": "Google Blog", "type": "official"},
+    {"url": "https://www.androidauthority.com/canvas-ai-mode-documents-tools-3646710/", "title": "Android Authority", "type": "additional"},
+    {"url": "https://ppc.land/google-opens-canvas-in-ai-mode-to-all-u-s-users-adds-coding-and-writing/", "title": "PPC Land", "type": "additional"},
+    {"url": "https://www.pcworld.com/article/3078551/google-searchs-ai-mode-just-built-me-an-app.html", "title": "PCWorld", "type": "additional"}
+  ],
+  "key_data": {
+    "ai_mode_monthly_users": "100M+",
+    "ai_overviews_monthly_users": "2B",
+    "gemini_app_monthly_users": "450M",
+    "zero_click_rate_ai_overviews": "83%",
+    "zero_click_rate_overall": "58%",
+    "ctr_drop_desktop": "47.5%",
+    "ctr_drop_mobile": "37.7%",
+    "publisher_traffic_loss": "20-90%",
+    "query_length_increase": "2-3x longer in AI Mode"
+  },
+  "quotes": {
+    "liz_reid": "We are in the AI search era. AI enables search to do more of the things it always wanted to do.",
+    "sundar_pichai": "AI Mode will offer you the bleeding edge experience, but things that work will keep overflowing to AI Overviews and the main experience."
+  }
+}

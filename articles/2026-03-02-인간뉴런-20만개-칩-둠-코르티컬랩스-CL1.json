@@ -1,0 +1,19 @@
+{
+  "title": "인간 뉴런 20만 개로 둠을 플레이하다, 코르티컬 랩스 CL1의 충격",
+  "slug": "cortical-labs-cl1-human-neurons-play-doom",
+  "date": "2026-03-02",
+  "category": "하드웨어",
+  "tags": ["생물학적컴퓨터", "코르티컬랩스", "CL1", "뉴런칩", "둠", "합성생물학적지능", "SBI", "뉴로모픽", "바이오컴퓨팅", "에너지효율", "AI반도체", "디시브레인"],
+  "요약": "호주 코르티컬 랩스(Cortical Labs)가 인간 뉴런 20만 개를 탑재한 생물학적 컴퓨터 CL1으로 1인칭 슈팅 게임 둠(Doom)을 플레이하는 데 성공했다. 대당 3만 5,000달러(약 5,075만 원)에 판매되는 CL1은 GPU 대비 수십만~수억 배 에너지 효율이 높으며, 2025년 첫 115대가 출하되었다. 신약 개발, AI 데이터센터 전력 절감 등 다양한 분야로의 확장이 기대된다.",
+  "sources": [
+    {"title": "Tom's Hardware - 200,000 living human neurons on a microchip demonstrated playing Doom", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/200-000-living-human-neurons-on-a-microchip-demonstrated-playing-doom-cortical-labs-cl1-video-shows-the-gameplay-and-explains-how-the-neurons-learn-the-game"},
+    {"title": "New Atlas - World's first Synthetic Biological Intelligence runs on living human cells", "url": "https://newatlas.com/brain/cortical-bioengineered-intelligence/"},
+    {"title": "IEEE Spectrum - Biological Computer: Human Brain Cells on a Chip", "url": "https://spectrum.ieee.org/biological-computer-for-sale"},
+    {"title": "PCGamesN - Scientists get Doom running on chips powered by 200,000 human neurons", "url": "https://www.pcgamesn.com/doom/human-neuron-wetware-computer"},
+    {"title": "Gizmodo - A Dish of Neurons Playing DOOM", "url": "https://gizmodo.com/a-dish-of-neurons-playing-doom-is-the-wildest-thing-ive-seen-in-ages-2000727674"},
+    {"title": "Futurism - Researchers Get Human Brain Cells Running Doom", "url": "https://futurism.com/health-medicine/doom-human-brain-cells"},
+    {"title": "Denise Holt - Exclusive Look at CL1", "url": "https://deniseholt.us/exclusive-inside-look-one-on-one-with-cortical-labs-chief-scientist-from-dishbrain-to-cl1/"},
+    {"title": "Data Center Dynamics - Australian startup Cortical Labs unveils world's first commercial biological computer", "url": "https://www.datacenterdynamics.com/en/news/australian-startup-cortical-labs-unveils-worlds-first-commercial-biological-computer/"}
+  ],
+  "article_id": "c188a23002f8"
+}

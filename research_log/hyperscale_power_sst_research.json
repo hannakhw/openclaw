@@ -1,0 +1,136 @@
+{
+  "topic": "Hyperscale Power - AI 데이터센터용 고체 변압기(Solid-State Transformer) 스타트업",
+  "research_date": "2026-03-10",
+  "summary": "독일/스위스 기반 스타트업 하이퍼스케일 파워(Hyperscale Power)가 500만 유로 시드 투자를 받고 AI 데이터센터용 고체 변압기 개발에 나섬. 창업자 다니엘 로트문트(Daniel Rothmund)는 ETH 취리히에서 99.1% 효율의 고체 변압기를 설계한 공학 박사. 140년된 철심 변압기 기술에 도전하는 스타트업들의 경쟁이 치열해지고 있으며, 경쟁사들은 이미 3억 3,000만 달러 이상을 조달.",
+
+  "key_facts": {
+    "company": {
+      "name": "Hyperscale Power (하이퍼스케일 파워)",
+      "founded_region": "취리히 메트로폴리탄 에어리어 (스위스/독일)",
+      "ceo": "Daniel Rothmund (다니엘 로트문트)",
+      "co_founder": "Sami Pettersson (사미 페테르손)",
+      "stage": "시드 단계 - 프로토타입 개발 중"
+    },
+    "funding": {
+      "seed_round": "500만 유로 (약 80억 원)",
+      "lead_investors": ["World Fund (월드 펀드)", "Vsquared Ventures (V스퀘어드 벤처스)"],
+      "purpose": "프로토타입 제작"
+    },
+    "technology": {
+      "product": "고체 변압기 (Solid-State Transformer, SST)",
+      "key_innovation": "경쟁사보다 훨씬 높은 주파수에서 작동하는 변압기",
+      "frequency": "수십 kHz (tens of kilohertz) 범위로 전력을 승압 후 변환",
+      "vs_traditional": "기존 철심 변압기는 50/60Hz로 작동, SST는 수십~수백 kHz로 작동하여 크기를 10~20배 축소 가능",
+      "efficiency": "로트문트 박사의 ETH 연구: 99.1% 효율 달성 (기존 96% → 98~99%로 에너지 손실 절반 이하 감소)",
+      "size_reduction": "기존 대비 최대 70~80% 면적 축소 가능",
+      "silicon_carbide": "실리콘 카바이드(SiC) 반도체 기반 - 초고속 스위칭 가능",
+      "rothmund_quote": "우리 시스템만큼 작은 것은 본 적이 없다 (We haven't seen something that is as small as our system will be)"
+    },
+    "problem_statement": {
+      "nvidia_rack_power": "최신 엔비디아 랙은 100kW 이상 전력 소비, 1MW 랙도 준비 중 (1,000가구 전력 수준)",
+      "transformer_size": "변압기와 정류기가 서버 랙 자체보다 2배 이상 큰 공간 차지",
+      "power_density_crisis": "AI 데이터센터 전력 밀도 증가로 기존 인프라의 물리적 한계 도달",
+      "800vdc_transition": "NVIDIA 800 VDC 아키텍처로의 전환 - 34.5kV/13.8kV 중전압에서 800VDC로 직접 변환 필요"
+    },
+    "market_context": {
+      "us_ai_datacenter_investment": "2.4조 달러 (약 3,480조 원) 규모의 미국 AI 데이터센터 개발 진행 중",
+      "planned_capacity": "미국만 296GW 규모 계획, 70개 이상의 프로젝트가 1GW 초과",
+      "sst_market_emergence": "지난 2년 사이 거의 존재하지 않던 시장에서 거의 과밀 상태로 전환",
+      "competitor_total_funding": "경쟁사 합산 3억 3,000만 달러 이상 조달",
+      "sst_efficiency_benefit": "기존 54V 시스템 대비 엔드투엔드 효율 최대 5% 향상",
+      "copper_savings": "800VDC로 구리선 두께 최대 45% 감소 가능"
+    }
+  },
+
+  "founder_background": {
+    "daniel_rothmund": {
+      "education": "ETH 취리히(ETH Zurich) 공학 박사",
+      "phd_achievement": "99.1% 효율의 고체 변압기 설계 및 제작",
+      "research_details": "실리콘 카바이드 소자를 활용해 중전압을 75,000Hz의 초고주파로 변환, 기존 동급 스마트 변압기 대비 크기 1/3로 축소",
+      "prior_employer": "ABB 기업 연구소 (ABB Corporate Research) 과학자",
+      "eth_research": "스위스 국가연구프로그램(NRP) '에너지' 프로젝트 참여 - '새로운 고체 변압기로 전기 에너지를 더 효율적으로 사용'"
+    },
+    "sami_pettersson": {
+      "role": "공동창업자"
+    }
+  },
+
+  "competitive_landscape": {
+    "heron_power": {
+      "founder": "Drew Baglino (드류 바글리노) - 테슬라 18년 근무, 파워트레인/에너지 담당 수석 부사장",
+      "founded": "2025년",
+      "headquarters": "북캘리포니아",
+      "latest_funding": "1억 4,000만 달러 시리즈B (2026년 2월)",
+      "lead_investors": "a16z American Dynamism Fund, Breakthrough Energy Ventures",
+      "other_investors": "Capricorn Investment Group, Energy Impact Partners, Valor Atreides AI Fund, Gigascale Capital",
+      "manufacturing": "미국 내 연간 40GW 생산 능력 공장 건설 계획",
+      "orders": "12개 이상 잠재 고객으로부터 50GW 주문 확보",
+      "production_timeline": "2027년 하반기 본격 양산 시작, 연말까지 수백 MW 생산 목표",
+      "product": "Heron Link - 데이터센터 및 그리드용 고체 변압기"
+    },
+    "amperesand": {
+      "origin": "싱가포르 난양공과대학(NTU)에서 2023년 스핀아웃",
+      "headquarters": "싱가포르",
+      "latest_funding": "8,000만 달러 시리즈A (2025년 11월)",
+      "lead_investors": "Walden Catalyst Ventures, Temasek (테마섹)",
+      "other_investors": "Xora Innovation, Material Impact, TDK Ventures, Foothill Ventures",
+      "product": "중전압 고체 변압기(MV SST) 플랫폼",
+      "deployment": "2026년 30MW 상용 시스템 납품 예정",
+      "technology": "중전압 AC → 저전압 직접 변환, 내장 지능형 전력 관리"
+    },
+    "dg_matrix": {
+      "latest_funding": "6,000만 달러 시리즈A (2026년 2월)",
+      "lead_investor": "Engine Ventures",
+      "key_investors": "ABB, Cerberus Ventures, Chevron Technology Ventures, Clean Energy Ventures",
+      "total_raised": "1억 달러 이상",
+      "product": "세계 최초 상용화된 멀티포트 고체 변압기",
+      "partnerships": ["Exowatt (열 배터리 기반 태양광)", "PowerSecure (Southern Company 자회사)"],
+      "differentiation": "다양한 전력원과 부하의 통합을 단순화하는 표준화된 플랫폼"
+    },
+    "solaredge_infineon": {
+      "partnership": "2025년 11월 협업 발표",
+      "product": "모듈형 2~5MW SST 빌딩 블록",
+      "technology": "인피니언 SiC 스위칭 기술 + 솔라엣지 전력 변환 토폴로지",
+      "target_efficiency": "99% 이상",
+      "conversion": "13.8~34.5kV 중전압 → 800~1,500V DC 직접 변환"
+    },
+    "total_competitor_funding": "3억 3,000만 달러 이상 (Heron $140M + Amperesand $80M + DG Matrix $100M+ 등)"
+  },
+
+  "quotes": {
+    "daniel_rothmund_hyperscale_power": "우리 시스템만큼 작은 것은 본 적이 없다 (We haven't seen something that is as small as our system will be)",
+    "drew_baglino_heron_power": "12개 이상의 잠재 고객과 기술 제품 협업을 활발히 진행 중이다 (actively engaged in technical product collaborations)",
+    "techcrunch_context": "지난 2~3년 사이 고체 변압기 시장은 거의 존재하지 않는 상태에서 거의 과밀 상태로 변모했다"
+  },
+
+  "technical_context": {
+    "traditional_transformer": {
+      "age": "140년된 기술",
+      "core": "철심(iron core) 사용",
+      "frequency": "50/60Hz (전력 주파수)",
+      "characteristics": "무겁고 부피가 크지만 매우 안정적",
+      "data_center_issue": "AI 랙 전력 밀도 증가로 변압기/정류기 크기가 서버 랙의 2배 이상 차지"
+    },
+    "solid_state_transformer": {
+      "core": "페라이트 코어 또는 반도체 기반",
+      "frequency": "수십 kHz ~ MHz 범위",
+      "size_advantage": "100kHz 작동 시 50Hz 변압기 대비 10~20배 축소 가능",
+      "efficiency": "97.5% ~ 99.1%",
+      "key_material": "실리콘 카바이드(SiC) MOSFET - 초고속 스위칭 가능",
+      "nvidia_800vdc": "NVIDIA 800VDC 아키텍처와 직접 호환 - 중간 변환 단계 제거"
+    }
+  },
+
+  "sources": [
+    {"url": "https://techcrunch.com/2026/03/10/hyperscale-power-is-the-latest-startup-to-challenge-140-year-old-transformer-tech/", "title": "TechCrunch - Hyperscale Power challenges 140-year-old transformer tech", "type": "original"},
+    {"url": "https://techcrunch.com/2026/02/18/heron-power-raises-140m-to-ramp-production-of-grid-altering-tech/", "title": "TechCrunch - Heron Power raises $140M", "type": "competitor"},
+    {"url": "https://www.businesswire.com/news/home/20251118244299/en/Amperesand-Raises-80M-Series-A", "title": "BusinessWire - Amperesand $80M Series A", "type": "competitor"},
+    {"url": "https://www.datacenterdynamics.com/en/news/dg-matrix-raises-60m-to-scale-solid-state-transformer-for-data-center-market/", "title": "DCD - DG Matrix raises $60M", "type": "competitor"},
+    {"url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/", "title": "NVIDIA 800 VDC Architecture Blog", "type": "technical"},
+    {"url": "https://ethz.ch/en/news-and-events/eth-news/news/2018/09/smart-transformer.html", "title": "ETH Zurich - Smart Transformer Research", "type": "academic"},
+    {"url": "https://www.research-collection.ethz.ch/handle/20.500.11850/331208", "title": "ETH Research Collection - Rothmund PhD Thesis", "type": "academic"},
+    {"url": "https://investors.solaredge.com/news-releases/news-release-details/solaredge-and-infineon-collaborate-advance-high-efficiency-power", "title": "SolarEdge-Infineon SST Partnership", "type": "additional"},
+    {"url": "https://siliconangle.com/2026/02/18/heron-power-raises-140m-build-40gw-us-solid-state-transformer-manufacturing-facility/", "title": "SiliconAngle - Heron Power 40GW factory", "type": "competitor"},
+    {"url": "https://www.datacenterknowledge.com/operations-and-management/2026-predictions-ai-sparks-data-center-power-revolution", "title": "Data Center Knowledge - 2026 Power Predictions", "type": "market_data"}
+  ]
+}

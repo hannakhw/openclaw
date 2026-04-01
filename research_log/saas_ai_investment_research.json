@@ -1,0 +1,230 @@
+{
+  "topic": "SaaS/AI 투자 트렌드 변화",
+  "research_date": "2026-03-02",
+  "merged_articles": [
+    "SaaS in, SaaS out: Here's what's driving the SaaSpocalypse (TechCrunch, 2026-03-01)",
+    "Investors spill what they aren't looking for anymore in AI SaaS companies (TechCrunch, 2026-03-01)"
+  ],
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/03/01/saas-in-saas-out-heres-whats-driving-the-saaspocalypse/",
+      "title": "SaaS in, SaaS out: Here's what's driving the SaaSpocalypse (TechCrunch)",
+      "type": "original",
+      "date": "2026-03-01",
+      "author": "TechCrunch"
+    },
+    {
+      "url": "https://techcrunch.com/2026/03/01/investors-spill-what-they-arent-looking-for-anymore-in-ai-saas-companies/",
+      "title": "Investors spill what they aren't looking for anymore in AI SaaS companies (TechCrunch)",
+      "type": "original",
+      "date": "2026-03-01",
+      "author": "Dominic-Madori Davis"
+    },
+    {
+      "url": "https://techcrunch.com/2026/02/25/salesforce-ceo-marc-benioff-this-isnt-our-first-saaspocalypse/",
+      "title": "Salesforce CEO Marc Benioff: This isn't our first SaaSpocalypse (TechCrunch)",
+      "type": "additional",
+      "date": "2026-02-25",
+      "author": "Julie Bort"
+    },
+    {
+      "url": "https://techcrunch.com/2026/02/09/databricks-ceo-says-saas-isnt-dead-but-ai-will-soon-make-it-irrelevant/",
+      "title": "Databricks CEO says SaaS isn't dead, but AI will soon make it irrelevant (TechCrunch)",
+      "type": "additional",
+      "date": "2026-02-09",
+      "author": "Julie Bort"
+    },
+    {
+      "url": "https://markets.financialcontent.com/stocks/article/marketminute-2026-2-11-saaspocalypse-2026-why-wall-street-is-slashing-software-valuations-and-turning-cautious-on-debt",
+      "title": "SaaSpocalypse 2026: Why Wall Street is Slashing Software Valuations (FinancialContent/MarketMinute)",
+      "type": "additional",
+      "date": "2026-02-11"
+    },
+    {
+      "url": "https://www.calcalistech.com/ctechnews/article/hjlvyl7lze",
+      "title": "SaaS is dying as a business category (Calcalist/Ctech)",
+      "type": "additional",
+      "date": "2026-02"
+    },
+    {
+      "url": "https://news.crunchbase.com/ai/global-vc-investment-surged-us-ai-dominated-january-2026/",
+      "title": "Global VC Investment Surged In January 2026 (Crunchbase)",
+      "type": "additional",
+      "date": "2026-02"
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/saas-ai-agents.html",
+      "title": "SaaS meets AI agents: Transforming budgets, customer experience, and workforce dynamics (Deloitte)",
+      "type": "additional",
+      "date": "2026"
+    },
+    {
+      "url": "https://www.bain.com/insights/why-saas-stocks-have-dropped-and-what-it-signals-for-softwares-next-chapter/",
+      "title": "Why SaaS Stocks Have Dropped - What It Signals for Software's Next Chapter (Bain & Company)",
+      "type": "additional",
+      "date": "2026-02"
+    },
+    {
+      "url": "https://koreatechdesk.com/korea-startup-investment-january-2026-ai-deep-tech",
+      "title": "Korea's Startup Investment Rebounds on AI, Energy, and Deep-Tech (KoreaTechDesk)",
+      "type": "additional",
+      "date": "2026-02"
+    },
+    {
+      "url": "https://www.outlookindia.com/xhub/blockchain-insights/the-saaspocalypse-of-2026-how-agentic-ai-killed-per-seat-saas",
+      "title": "SaaSpocalypse 2026: How Agentic AI Killed Per-Seat SaaS (Outlook India)",
+      "type": "additional"
+    }
+  ],
+  "key_data": [
+    {
+      "fact": "SaaSpocalypse로 소프트웨어 주식 시가총액 약 2,850억 달러(약 41조 3,250억 원) 증발",
+      "value": "$285 billion (약 41조 3,250억 원)",
+      "source": "FinancialContent/MarketMinute",
+      "detail": "2026년 2월 3~5일 사이 소프트웨어 섹터에서 3,000억 달러 규모의 시가총액이 사라졌으며, 가격 대비 매출 비율(P/S)은 9배에서 6배로 압축"
+    },
+    {
+      "fact": "2026년 1월 글로벌 VC 투자 550억 달러, AI가 57%(317억 달러) 차지",
+      "value": "$55 billion total, $31.7 billion AI (57%)",
+      "source": "Crunchbase",
+      "detail": "전년 동기(255억 달러) 대비 2배 이상 증가. 1억 달러 이상 메가라운드가 전체의 74%(409억 달러) 차지"
+    },
+    {
+      "fact": "세일즈포스 주가 26% 하락, 하지만 연매출 415억 달러(10% 성장) 기록",
+      "value": "Salesforce -26%, revenue $41.5B (+10% YoY)",
+      "source": "TechCrunch / FinancialContent",
+      "detail": "Q4 매출 107억 달러(+13% YoY), 순이익 74.6억 달러, 2027년 가이던스 458~462억 달러(+10~11%)"
+    },
+    {
+      "fact": "소프트웨어 대출 시장 2,350억 달러, 50%가 B- 이하 등급",
+      "value": "$235 billion software loan market, ~50% rated B- or lower",
+      "source": "FinancialContent/MarketMinute",
+      "detail": "2030년까지 46%가 차환(리파이낸싱) 필요. 금리 약 3.64%"
+    },
+    {
+      "fact": "AI 에이전트로 SaaS 좌석(시트) 감소 - 10개 AI 에이전트가 100명의 업무 대체",
+      "value": "10 AI agents = 100 human workers",
+      "source": "TechCrunch SaaSpocalypse article",
+      "detail": "AI 에이전트가 영업사원 100명의 업무를 대체하면 세일즈포스 100석이 아닌 10석만 필요"
+    },
+    {
+      "fact": "고객이 35만 달러(약 5억 원) 세일즈포스 계약 해지, AI로 자체 CRM 구축",
+      "value": "$350,000 Salesforce contract terminated",
+      "source": "Calcalist/Ctech (DTCP)",
+      "detail": "전직 아마존 임원이 AI를 사용해 하나의 주말에 완전한 CRM 시스템을 구축한 사례"
+    },
+    {
+      "fact": "가트너: 2030년까지 SaaS 포인트 솔루션 35%가 AI 에이전트로 대체",
+      "value": "35% of point-product SaaS tools replaced by AI agents by 2030",
+      "source": "Deloitte / Gartner",
+      "detail": "기업 SaaS 지출의 40%가 사용량·에이전트·성과 기반 요금제로 전환 전망"
+    },
+    {
+      "fact": "딜로이트: 기업의 57%가 디지털 전환 예산의 21~50%를 AI 자동화에 투입",
+      "value": "57% of companies allocate 21-50% of digital transformation budget to AI",
+      "source": "Deloitte TMT Predictions 2026",
+      "detail": "20%는 50% 이상 투입(매출 130억 달러 기업 기준 평균 7억 달러). 에이전틱 AI 투자 기업 비율 39% → 75% 전망"
+    },
+    {
+      "fact": "SaaS 지수 2025년 6.5% 하락 vs S&P500 17.6% 상승, 소프트웨어 매출 배수 7배 → 5배 미만",
+      "value": "SaaS index -6.5% vs S&P500 +17.6%; revenue multiples 7x → below 5x",
+      "source": "Calcalist/Ctech",
+      "detail": "소프트웨어 주식이 12개월 고점 대비 약 25% 하락. 베인앤컴퍼니는 AI 자동화 범위가 30~50%에 이른다고 분석"
+    },
+    {
+      "fact": "AI 인프라 붐에 6,000억 달러(약 870조 원) 투자, 애플리케이션 SW 예산 잠식",
+      "value": "$600 billion AI infrastructure boom",
+      "source": "FinancialContent/MarketMinute",
+      "detail": "IT 예산 성장률 2026년 3.4%로 둔화(전년 3.5%). 예산이 AI 인프라로 재배치되면서 기존 SaaS 구매 축소"
+    },
+    {
+      "fact": "마이크로소프트 Forward P/E 22배로 수축, 팔란티어 P/E 229배(고위험 이상치)",
+      "value": "MSFT P/E 22x, PLTR P/E 229x",
+      "source": "FinancialContent/MarketMinute",
+      "detail": "소프트웨어 전반의 밸류에이션 압축이 진행 중이나, AI 네이티브 기업은 여전히 높은 프리미엄"
+    },
+    {
+      "fact": "xAI가 200억 달러 펀딩으로 2026년 1월 최대 딜, AI가 전체 VC 투자 74% 차지",
+      "value": "$20 billion xAI funding round",
+      "source": "Crunchbase",
+      "detail": "1억 달러 이상 라운드가 전체 409억 달러(74%) 차지. AI 모델 기업 2곳(Z.ai, MiniMax) 홍콩 IPO"
+    }
+  ],
+  "quotes": [
+    {
+      "person": "Aaron Holiday",
+      "role": "Managing Partner, 645 Ventures",
+      "quote": "This isn't the death of SaaS. It's the beginning of an old snake shedding its skin.",
+      "source": "TechCrunch SaaSpocalypse article"
+    },
+    {
+      "person": "Lex Zhao",
+      "role": "One Way Ventures",
+      "quote": "The barriers to entry for creating software are so low now thanks to coding agents, that the build versus buy decision is shifting toward build in so many cases.",
+      "source": "TechCrunch SaaSpocalypse article"
+    },
+    {
+      "person": "Marc Benioff",
+      "role": "CEO, Salesforce",
+      "quote": "You've heard about the SaaSpocalypse? And it isn't our first. We've had a few of them. If there is a SaaSpocalypse, it may be eaten by the Sasquatch because there are a lot of companies using a lot of SaaS because it just got better with agents.",
+      "source": "TechCrunch / Salesforce Q4 Earnings Call (2026-02-25)"
+    },
+    {
+      "person": "Dean Shahar",
+      "role": "Managing Director, DTCP (30억 달러 운용 펀드)",
+      "quote": "The SaaS world is dying, not software itself, but SaaS as a business category. An entrepreneur with a SaaS startup won't even reach the pitch stage.",
+      "source": "Calcalist/Ctech"
+    },
+    {
+      "person": "Ali Ghodsi",
+      "role": "CEO, Databricks",
+      "quote": "AI isn't going to replace major SaaS apps with vibe-coded versions, but it could give rise to competitors.",
+      "source": "TechCrunch (2026-02-09)"
+    },
+    {
+      "person": "Morgan Stanley 애널리스트",
+      "role": "Wall Street Analyst",
+      "quote": "The era of easy growth for SaaS companies is effectively over.",
+      "source": "FinancialContent/MarketMinute"
+    },
+    {
+      "person": "Lior Handelsman",
+      "role": "Grove Ventures Partner, SolarEdge 공동창업자",
+      "quote": "SaaS isn't dead, but it faces real challenges in sustaining growth.",
+      "source": "Calcalist/Ctech"
+    },
+    {
+      "person": "Andrew Ferguson",
+      "role": "VP, Databricks Ventures",
+      "quote": "2026 will be the year that enterprises start consolidating their investments and picking winners.",
+      "source": "Crunchbase"
+    }
+  ],
+  "market_trends": "2026년 초 'SaaSpocalypse'라 불리는 SaaS 주식 대폭락이 발생했다. 2월 3~5일 사이 소프트웨어 섹터에서 약 2,850억 달러의 시가총액이 증발했으며, 가격 대비 매출 비율(P/S)은 9배에서 6배로 압축됐다. 핵심 원인은 세 가지다. 첫째, AI 코딩 에이전트(클로드 코드, 커서 등)가 소프트웨어 개발 진입장벽을 대폭 낮추면서 기업들이 SaaS를 구매(buy)하는 대신 자체 구축(build)으로 전환하고 있다. 둘째, AI 에이전트가 인간 업무를 대체하면서 '좌석(시트) 기반' 과금 모델의 근간이 흔들리고 있다(10개 AI 에이전트가 100명의 업무 대체). 셋째, 6,000억 달러 규모의 AI 인프라 투자 붐이 기존 애플리케이션 소프트웨어 예산을 잠식하고 있다. VC 투자자들은 이제 'AI 래퍼(wrapper)' 스타트업을 기피하고, 독자적 데이터를 보유한 버티컬 SaaS, AI 네이티브 인프라, 미션크리티컬 워크플로우에 깊이 임베딩된 플랫폼에 자본을 재배치하고 있다. 가트너는 2030년까지 SaaS 포인트 솔루션의 35%가 AI 에이전트로 대체되고, 기업 SaaS 지출의 40%가 사용량·성과 기반 요금제로 전환될 것이라 전망한다. 다만 세일즈포스의 마크 베니오프는 '이것이 첫 번째 SaaSpocalypse가 아니다'라며, AI 에이전트가 SaaS를 죽이는 것이 아니라 더 좋게 만들고 있다고 반박했다. 실제로 세일즈포스는 연매출 415억 달러(+10%)를 기록하며 견조한 성장을 보였다. 투자 시장에서는 'FOBO(Fear Of Becoming Obsolete)' 투자 심리가 확산되며, AI 네이티브 기업과 전통 SaaS 기업 간의 밸류에이션 격차가 급격히 벌어지고 있다.",
+  "korean_implications": "한국 AI/SaaS 생태계에 대한 시사점은 크게 네 가지다.\n\n첫째, 한국 정부의 대규모 AI 투자가 시의적절하다. 2026년 한국 정부는 스타트업 지원 예산 3조 4,645억 원(역대 최대)을 편성했으며, 모태펀드 2조 1,400억 원을 출자해 총 4조 3,500억 원 규모의 벤처펀드를 조성 중이다. 특히 1,400억 원 규모의 'AX 스프린트 우대트랙'을 신설해 AI 전환(AX) 기업에 대한 금융 지원을 가속화하고 있다. 글로벌 SaaSpocalypse 속에서 한국 AI 스타트업이 정부 지원을 발판으로 글로벌 시장에 진출할 기회가 열리고 있다.\n\n둘째, 한국 SaaS 스타트업은 생존 전략을 재검토해야 한다. 글로벌 VC들이 'AI 래퍼' 기업을 기피하는 상황에서, 한국 SaaS 기업도 단순히 AI 기능을 덧붙이는 것으로는 투자 유치가 어렵다. 독자적 데이터, 도메인 전문성, 미션크리티컬 워크플로우 임베딩 등 차별화된 해자(moat)를 구축해야 한다. 2026년 1월 한국 벤처투자 94건(4,359억 원) 중 상위 16건의 75%(12건)가 AI·바이오·콘텐츠·국방·에너지·미래제조(ABCDEF) 분야에 집중된 점이 이를 반영한다.\n\n셋째, 좌석 기반 과금 모델의 위기는 한국 B2B SaaS에도 직접적 영향을 미친다. AI 에이전트가 인간 업무를 대체하면서 소프트웨어 좌석 수가 줄어드는 현상은 글로벌 현상이며, 한국 기업 고객도 동일한 논리로 SaaS 구독을 축소할 수 있다. 한국 B2B SaaS 기업들은 사용량·성과 기반 요금제로의 전환을 선제적으로 검토해야 한다.\n\n넷째, AI 스타트업의 양극화가 심화될 전망이다. 한국 창업자의 42.5%가 2026년 투자 분위기 개선을 기대하지만, 실질적 혜택은 AI·딥테크 분야의 상위 기업에 집중될 가능성이 높다. GPU 인프라(클러시 380억 원), AI-양자컴퓨팅(SDT 300억 원) 등 핵심 인프라 기업이 대형 투자를 유치하는 반면, 차별화 없는 AI 애플리케이션 기업은 투자 유치에 어려움을 겪을 것이다. 오픈AI가 한국 벤처 네트워크를 통한 AI 협력 파트너를 탐색하고 있다는 점도 한국 AI 스타트업에게 글로벌 협력의 기회를 시사한다.",
+  "investment_shift_summary": {
+    "what_VCs_avoid": [
+      "AI wrapper 스타트업 (기존 LLM 위에 얇은 인터페이스만 씌운 제품)",
+      "차별화 없는 범용 수평 SaaS",
+      "독자 데이터 없이 쉽게 복제 가능한 AI 기능",
+      "전통적 좌석(시트) 기반 과금에만 의존하는 모델",
+      "AI 브랜딩만 있고 실질적 AI 네이티브 기술이 없는 기업"
+    ],
+    "what_VCs_seek": [
+      "AI 네이티브 인프라 (파운데이션 모델, 에이전틱 인프라)",
+      "독자적 데이터를 보유한 버티컬 SaaS",
+      "워크플로우·업무 완결형 시스템(systems of action)",
+      "미션크리티컬 워크플로우에 깊이 임베딩된 플랫폼",
+      "사용량·성과 기반 새로운 과금 모델을 채택한 기업",
+      "AI 에이전트 인프라 및 오케스트레이션 레이어"
+    ]
+  },
+  "timeline": {
+    "2025_Q4": "SaaS 기업들 실적 둔화 보고, AI가 생산성을 높여 오히려 좌석 수 감소",
+    "2026_02_03_05": "SaaSpocalypse 발생 - 소프트웨어 주식 $285B 시가총액 증발",
+    "2026_02_09": "데이터브릭스 CEO 알리 고드시 'SaaS는 죽지 않지만 AI가 곧 무의미하게 만들 것'",
+    "2026_02_11": "월스트리트, 소프트웨어 밸류에이션 대폭 하향 (P/S 9x→6x)",
+    "2026_02_25": "세일즈포스 마크 베니오프 'SaaSpocalypse가 처음이 아니다' 발언, 연매출 $41.5B 발표",
+    "2026_03_01": "테크크런치, SaaSpocalypse 원인 분석 및 VC 투자 변화 심층 보도 2건 발행"
+  }
+}

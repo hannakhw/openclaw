@@ -1,0 +1,54 @@
+{
+  "topic": "앤스로픽 국방부 소송 — OpenAI·Google 직원 30명 지지 성명",
+  "research_date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/03/09/openai-and-google-employees-rush-to-anthropics-defense-in-dod-lawsuit/",
+      "title": "TechCrunch - OpenAI and Google employees rush to Anthropic's defense in DOD lawsuit",
+      "type": "original",
+      "author": "Rebecca Bellan",
+      "date": "2026-03-09"
+    },
+    {
+      "url": "https://fortune.com/2026/03/10/google-openai-employees-back-anthropic-legal-fight-military-use-of-ai/",
+      "title": "Fortune - Google and OpenAI employees back Anthropic in its legal fight with the Pentagon",
+      "type": "additional",
+      "date": "2026-03-10"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/09/anthropic-trump-claude-ai-supply-chain-risk.html",
+      "title": "CNBC - Anthropic sues Trump administration over Pentagon blacklist",
+      "type": "additional",
+      "date": "2026-03-09"
+    },
+    {
+      "url": "https://thehill.com/policy/technology/5778707-anthropic-sues-pentagon-designation/",
+      "title": "The Hill - Anthropic: Pentagon put billions of dollars at stake with supply chain risk designation",
+      "type": "additional",
+      "date": "2026-03-09"
+    },
+    {
+      "url": "https://www.axios.com/2026/03/09/anthropic-sues-pentagon-supply-chain-risk-label",
+      "title": "Axios - Anthropic sues Pentagon over rare supply chain risk label",
+      "type": "additional",
+      "date": "2026-03-09"
+    }
+  ],
+  "key_facts": {
+    "lawsuit_filed": "2026-03-09, 캘리포니아 북부 연방법원 및 워싱턴 D.C.",
+    "supply_chain_designation_date": "2026-02-27",
+    "signatories": "30명 이상 OpenAI·Google DeepMind 직원",
+    "notable_signatories": ["Jeff Dean (구글 수석과학자)", "Caitlin Kalinowski (OpenAI 로보틱스 리더, 사임)"],
+    "anthropic_redlines": ["국내 대량 감시 금지", "자율 무기 사용 금지"],
+    "pentagon_demand": "클로드 AI의 모든 합법적 용도(all lawful use) 승인 요구",
+    "revenue_impact": "2026년 수억~수십억 달러 손실 예상",
+    "enterprise_customer_concerns": "100개 이상 기업 고객이 우려 표명",
+    "open_letter_signatories": "900명 이상 Google·OpenAI 직원 공개서한 서명",
+    "openai_pentagon_deal": "앤스로픽 지정 직후 OpenAI가 국방부 계약 체결"
+  },
+  "quotes": {
+    "amicus_brief": "정부의 앤스로픽 공급망 리스크 지정은 우리 산업에 심각한 파급효과를 가져올 부적절하고 자의적인 권력 행사이다",
+    "employees_warning": "앤스로픽을 처벌하는 것은 인공지능 분야에서 미국의 산업적·과학적 경쟁력을 훼손할 것이다",
+    "anthropic_legal": "헌법은 정부가 기업의 보호된 표현을 이유로 처벌하기 위해 막대한 권력을 행사하는 것을 허용하지 않는다"
+  }
+}

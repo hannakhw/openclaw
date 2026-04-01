@@ -1,0 +1,219 @@
+{
+  "topic": "Meta unveils 4 generations of custom MTIA chips — reducing Nvidia dependency",
+  "research_date": "2026-03-13",
+  "status": "complete",
+
+  "summary": "메타가 자체 설계 AI 칩 MTIA 4세대(300/400/450/500)를 공개. 6개월 주기로 신칩 출시하며, 2027년까지 전 세대 배치 완료 예정. 추론 워크로드 중심 설계로 엔비디아 의존도 축소 전략. TSMC 제조, 브로드컴 설계 협력, 삼성전자·SK하이닉스 HBM 공급.",
+
+  "chips": {
+    "MTIA_300": {
+      "status": "이미 프로덕션 배치",
+      "primary_use": "랭킹 및 추천 시스템 학습(R&R Training)",
+      "architecture": "컴퓨트 칩렛 1개 + 네트워크 칩렛 2개 + HBM 스택",
+      "compute_cores": "RISC-V 벡터 코어",
+      "HBM_capacity": "216GB",
+      "HBM_bandwidth": "6.1 TB/s",
+      "FP8_performance": "1.2 PFLOPs",
+      "BF16_performance": "0.6 PFLOPs",
+      "TDP": "800W",
+      "scale_out_network": "200 GB/s",
+      "deployment_scale": "수십만 개(hundreds of thousands) 추론용 배치"
+    },
+    "MTIA_400": {
+      "status": "랩 테스트 완료, 데이터센터 배치 진행 중",
+      "primary_use": "GenAI 추론 + R&R 워크로드",
+      "architecture": "컴퓨트 칩렛 2개",
+      "HBM_capacity": "288GB",
+      "HBM_bandwidth": "9.2 TB/s",
+      "MX4_performance": "12 PFLOPs",
+      "FP8_performance": "6 PFLOPs",
+      "BF16_performance": "3 PFLOPs",
+      "TDP": "1200W",
+      "scale_up_domain": "72칩 구성 (스위치 백플레인)",
+      "scale_out_network": "100 GB/s",
+      "scale_up_bandwidth": "1-1.2 TB/s 단방향",
+      "vs_MTIA_300": "FP8 FLOPS 400% 증가, HBM 대역폭 51% 증가",
+      "key_claim": "상용 제품과 경쟁 가능한 원시 성능을 갖춘 첫 자체 칩"
+    },
+    "MTIA_450": {
+      "status": "2027년 초 대량 배치 예정",
+      "primary_use": "GenAI 추론 최적화 (이미지/영상 생성)",
+      "HBM_capacity": "288GB",
+      "HBM_bandwidth": "18.4 TB/s",
+      "MX4_performance": "21 PFLOPs",
+      "FP8_performance": "7 PFLOPs",
+      "BF16_performance": "3.5 PFLOPs",
+      "TDP": "1400W",
+      "scale_up_domain": "72칩 구성",
+      "vs_MTIA_400": "HBM 대역폭 2배",
+      "key_claim": "기존 상용 제품(엔비디아 H100/H200)보다 훨씬 높은 HBM 대역폭"
+    },
+    "MTIA_500": {
+      "status": "2027년 하반기 대량 배치 예정",
+      "primary_use": "GenAI 추론 (가장 진보된 모델)",
+      "architecture": "2x2 소형 컴퓨트 칩렛 + HBM 스택 다수 + 네트워크 칩렛 2개 + SoC 칩렛(PCIe 연결)",
+      "HBM_capacity": "384-512GB",
+      "HBM_bandwidth": "27.6 TB/s",
+      "MX4_performance": "30 PFLOPs",
+      "FP8_performance": "10 PFLOPs",
+      "BF16_performance": "5 PFLOPs",
+      "TDP": "1700W",
+      "scale_up_domain": "72칩 구성",
+      "vs_MTIA_450": "HBM 대역폭 추가 50% 증가"
+    },
+    "overall_progression": {
+      "HBM_bandwidth_increase_300_to_500": "4.5배",
+      "compute_FLOPS_increase_300_to_500": "25배",
+      "modularity": "MTIA 400/450/500 모두 동일한 섀시, 랙, 네트워크 인프라 사용 — 칩만 교체하면 즉시 업그레이드 가능"
+    }
+  },
+
+  "development_cadence": {
+    "cycle": "6개월 이하 주기로 신칩 출시",
+    "industry_comparison": "업계 평균 1~2년 vs 메타 6개월",
+    "total_timeline": "4세대를 2년 내 배치 완료 목표",
+    "chip_lifespan": "각 칩 5년 이상 운용 설계"
+  },
+
+  "strategy": {
+    "inference_first": "학습(Training)이 아닌 추론(Inference) 워크로드에 최적화 — 범용 GPU와 반대 접근",
+    "portfolio_approach": "단일 칩으로 모든 수요 충족 불가 → 엔비디아/AMD GPU + 자체 MTIA 병행",
+    "cost_efficiency": "범용 칩 대비 더 높은 연산 효율과 비용 효율 달성",
+    "not_for_LLM_training": "대형 언어모델 학습에는 사용하지 않음 — 엔비디아 GPU 계속 사용",
+    "workload_target": "매일 40억 건 영상 처리, 광고·유기적 콘텐츠 추론",
+    "software_ecosystem": "PyTorch, vLLM, Triton, OCP(Open Compute Project) 호환",
+    "low_precision_support": "MX4, MX8 저정밀 포맷 지원으로 추론 연산량 절감"
+  },
+
+  "manufacturing_and_supply_chain": {
+    "foundry": "TSMC (3nm 공정, CoWoS-S 패키징)",
+    "design_partner": "브로드컴(Broadcom) — 칩 설계 및 I/O 서비스 제공",
+    "HBM_suppliers": ["삼성전자(Samsung Electronics)", "SK하이닉스(SK Hynix)"],
+    "broadcom_statement": "2027년 이후 메타에 수 기가와트(multiple gigawatts) 규모 칩 설치 예정",
+    "HBM_supply_concern": "메타 VP '우리는 HBM 공급에 대해 절대적으로 우려하고 있다(absolutely worried)' — 장기 계약으로 물량 확보 완료 주장"
+  },
+
+  "meta_ai_spending": {
+    "2025_capex": "722억 달러(약 104조 7,000억 원)",
+    "2026_capex_guidance": "1,150~1,350억 달러(약 166조 7,500억~195조 7,500억 원)",
+    "2026_vs_2025": "약 2배 증가",
+    "capex_intensity": "예상 매출의 55~67% — 수익성 있는 빅테크 기업 중 전례 없는 비율",
+    "long_term_plan": "2028년까지 미국 인프라에 6,000억 달러(약 870조 원) 투자",
+    "data_center_plans": "오하이오 1GW 데이터센터, 루이지애나 5GW 확장 가능 시설"
+  },
+
+  "nvidia_amd_deals": {
+    "nvidia_deal": {
+      "announced": "2026년 2월 17일",
+      "scope": "수백만 개 Blackwell/Rubin GPU + Grace CPU",
+      "estimated_value": "최대 500억 달러(약 72조 5,000억 원) 규모 (애널리스트 추정)",
+      "purpose": "LLM 학습(Training) 워크로드"
+    },
+    "amd_deal": {
+      "announced": "2026년 2월 24일",
+      "scope": "6GW 규모 AMD GPU 다년간 공급",
+      "estimated_value": "최대 1,000억 달러(약 145조 원)",
+      "purpose": "AI 컴퓨팅 인프라 다변화"
+    }
+  },
+
+  "competitive_landscape": {
+    "google_tpu": {
+      "current_flagship": "Ironwood (TPU v7)",
+      "performance": "칩당 4,614 TFLOPS, 전세대 대비 4배 속도",
+      "market_share": "커스텀 클라우드 AI 가속기 시장 58%",
+      "note": "앤스로픽이 TPU 100만 개 접근 계약"
+    },
+    "amazon_trainium": {
+      "current": "Trainium2, Trainium3 2026년 초 배치",
+      "process": "TSMC 3nm",
+      "claim": "다른 벤더 대비 30~40% 더 나은 가격 대비 성능",
+      "trainium3_vs_2": "성능 2배, 에너지 효율 40% 개선"
+    },
+    "microsoft_maia": {
+      "current": "Maia 200, 2026년 1월 대규모 배치",
+      "note": "자체 AI 칩 생태계 구축 중"
+    },
+    "meta_differentiation": "MTIA는 내부 전용(not for cloud) — 구글/아마존은 클라우드 고객에게도 제공"
+  },
+
+  "executive_quotes": [
+    {
+      "speaker": "알렉시스 비올린(Alexis Bjorlin), 메타 인프라 VP",
+      "quote": "우리는 정보의 다음 시대로 전환하는 한가운데에 있다. AI 워크로드는 2년마다 1,000배씩 성장하고 있다.",
+      "context": "MTIA 칩 발표"
+    },
+    {
+      "speaker": "알렉시스 비올린(Alexis Bjorlin)",
+      "quote": "자체 하드웨어 역량을 구축하면 데이터센터 설계부터 학습 프레임워크까지 스택의 모든 레이어를 통제할 수 있다.",
+      "context": "커스텀 실리콘 전략 설명"
+    },
+    {
+      "speaker": "알렉시스 비올린(Alexis Bjorlin)",
+      "quote": "하루 40억 건의 영상을 처리하고 전달하는 작업을 우리가 원하는 만큼 효율적으로 처리할 수 있는 상용 제품이 없었다.",
+      "context": "MTIA 개발 동기"
+    },
+    {
+      "speaker": "이준 송(Yijun Song), 메타 VP",
+      "quote": "6개월마다 새 칩을 출시하는 것은 이례적으로 빠른 주기다. 우리는 생산 능력을 매우 빠르게 확대하고 있다.",
+      "context": "개발 속도"
+    },
+    {
+      "speaker": "이준 송(Yijun Song), 메타 VP",
+      "quote": "우리는 HBM 공급에 대해 매우 우려하고 있다. 계획된 생산 물량에 대한 메모리 공급은 확보했다고 믿는다.",
+      "context": "HBM 공급망"
+    },
+    {
+      "speaker": "마크 저커버그(Mark Zuckerberg), 메타 CEO",
+      "quote": "세계 모든 사람에게 개인용 초지능(personal superintelligence)을 제공하겠다.",
+      "context": "메타 AI 비전, 인프라 투자 근거"
+    },
+    {
+      "speaker": "수전 리(Susan Li), 메타 CFO",
+      "quote": "내년 자본지출 증가폭은 현저히 더 클 것이다. 우리의 컴퓨팅 수요는 지난 분기 자체 예상치보다도 의미 있게 확대됐다.",
+      "context": "2026 CAPEX 가이던스"
+    },
+    {
+      "speaker": "대니얼 뉴먼(Daniel Newman), 퓨처럼 그룹",
+      "quote": "커스텀 ASIC은 향후 몇 년간 GPU 시장보다 더 빠르게 성장할 것이다.",
+      "context": "애널리스트 전망"
+    }
+  ],
+
+  "korean_angle": {
+    "samsung_sk_hynix_impact": "메타의 6개월 주기 칩 출시는 삼성전자·SK하이닉스의 HBM 수요를 크게 늘릴 전망. 4세대 칩 모두 HBM 탑재하며, 용량은 216GB→512GB로 확대.",
+    "HBM_shortage": "HBM은 이미 심각한 공급 부족 상태. 빅테크의 단축된 개발 주기가 메모리 공급 압박을 더 악화시킬 전망.",
+    "long_term_contracts": "하이퍼스케일러들이 수년치 메모리 공급을 확보하기 위해 장기 계약을 적극 추진 중.",
+    "opportunity": "삼성전자는 HBM3E·HBM4 공급으로 메타 MTIA 수혜 예상. SK하이닉스도 장기 공급 계약 체결."
+  },
+
+  "key_data_points": [
+    "MTIA 300→500: HBM 대역폭 4.5배, 컴퓨팅 25배 증가",
+    "MTIA 500 TDP: 1,700W",
+    "MTIA 500 MX4 성능: 30 PFLOPs",
+    "MTIA 500 HBM: 최대 512GB, 27.6 TB/s",
+    "메타 2026 CAPEX: 최대 1,350억 달러(약 195조 7,500억 원)",
+    "엔비디아 딜: 약 500억 달러(약 72조 5,000억 원) 추정",
+    "AMD 딜: 최대 1,000억 달러(약 145조 원)",
+    "2028년까지 미국 인프라 6,000억 달러(약 870조 원) 투자",
+    "AI 워크로드 2년마다 1,000배 성장",
+    "하루 40억 건 영상 처리",
+    "수십만 개 MTIA 칩 추론용 배치 완료",
+    "TSMC 3nm 공정 + CoWoS-S 패키징",
+    "칩 수명 5년 이상 설계"
+  ],
+
+  "sources": [
+    {"url": "https://about.fb.com/news/2026/03/expanding-metas-custom-silicon-to-power-our-ai-workloads/", "title": "Meta 공식 블로그", "type": "original"},
+    {"url": "https://www.tomshardware.com/tech-industry/semiconductors/meta-reveals-four-new-mtia-chips-built-for-ai-inference", "title": "Tom's Hardware", "type": "tech_media"},
+    {"url": "https://www.theregister.com/2026/03/12/meta_custom_chips/", "title": "The Register", "type": "tech_media"},
+    {"url": "https://the-decoder.com/meta-unveils-four-generations-of-custom-ai-chips-to-cut-inference-costs-for-billions-of-users/", "title": "The Decoder", "type": "tech_media"},
+    {"url": "https://www.cnbc.com/2026/03/11/meta-ai-mtia-chip-data-center.html", "title": "CNBC", "type": "finance_media"},
+    {"url": "https://wccftech.com/meta-sprays-out-four-mtia-ai-chips-in-two-years/", "title": "WCCFTech", "type": "tech_media"},
+    {"url": "https://en.sedaily.com/finance/2026/03/12/meta-to-release-custom-ai-chips-every-six-months-deepening", "title": "Seoul Economic Daily", "type": "korean_media"},
+    {"url": "https://www.trendforce.com/news/2026/03/12/news-metas-in-house-ai-chip-push-four-new-accelerators-gear-up-amid-memory-crunch-by-2027/", "title": "TrendForce", "type": "industry_research"},
+    {"url": "https://finance.yahoo.com/news/meta-announces-4-new-ai-chips-raising-competitive-stakes-with-nvidia-amd-140011384.html", "title": "Yahoo Finance", "type": "finance_media"},
+    {"url": "https://www.cnbc.com/2026/02/17/meta-nvidia-deal-ai-data-center-chips.html", "title": "CNBC (Nvidia deal)", "type": "finance_media"},
+    {"url": "https://techcrunch.com/2026/02/24/meta-strikes-up-to-100b-amd-chip-deal-as-it-chases-personal-superintelligence/", "title": "TechCrunch (AMD deal)", "type": "tech_media"}
+  ]
+}

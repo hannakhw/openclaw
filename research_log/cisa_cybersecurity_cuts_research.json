@@ -1,0 +1,47 @@
+{
+  "topic": "CISA Cybersecurity Workforce Cuts",
+  "date": "2026-02-26",
+  "sources": [
+    {"url": "https://techcrunch.com/2026/02/25/us-cybersecurity-agency-cisa-reportedly-in-dire-shape-amid-trump-cuts-and-layoffs/", "title": "TechCrunch - CISA in dire shape", "type": "original"},
+    {"url": "https://www.cybersecuritydive.com/news/cisa-departures-trump-workforce-purge/749796/", "title": "Cybersecurity Dive - CISA workforce cut by one-third", "type": "additional"},
+    {"url": "https://www.nextgov.com/cybersecurity/2025/06/cisa-projected-lose-third-its-workforce-under-trumps-2026-budget/405726/", "title": "Nextgov - CISA budget cuts", "type": "additional"},
+    {"url": "https://www.webpronews.com/americas-cyber-shield-is-cracking-inside-the-gutting-of-cisa-under-the-trump-administration/", "title": "WebProNews - America's Cyber Shield Is Cracking", "type": "additional"},
+    {"url": "https://www.infosecurity-magazine.com/news/trump-cut-nearly-1000-jobs-cisa/", "title": "Infosecurity Magazine - Trump Cut 1000 Jobs at CISA", "type": "additional"}
+  ],
+  "key_facts": [
+    "CISA(사이버보안 및 인프라 보안국)가 2월 14일 시작된 연방 정부 셧다운으로 38% 인력만 가동 중",
+    "직원 수: 회계연도 2025년 초 약 3,400명 → 12월 약 2,400명(약 1,000명 감소)",
+    "트럼프 FY2026 예산안: CISA 예산 4억 9,500만 달러 삭감, 직원 1,083명 감축 제안",
+    "예산안 통과 시 잔여 인력 2,649명으로 축소",
+    "선거 보안 프로그램 완전 폐지 - 직원 14명, 연간 예산 3,960만 달러",
+    "사이버보안 자문관(Cybersecurity Advisers) 현장팀: 164명 → 약 97명",
+    "사이버보안 부서 18% 예산 삭감, 통합운영부 20%, 이해관계자참여부 62%, 국가위험관리센터 73% 삭감",
+    "2025년 1월 이후 상임 디렉터 없이 운영",
+    "민간 계약업체도 계약 취소로 대거 이탈",
+    "하원 국토안보 소위: 1억 3,400만 달러(4.6%) 소폭 삭감으로 수정안 통과",
+    "CISA는 2018년 초당파적 지지로 설립됨 - 8년 만에 정치적 분열"
+  ],
+  "numerical_data": [
+    "직원 3,400명 → 2,400명 (약 30% 감소)",
+    "FY2026 예산 삭감 제안: 4억 9,500만 달러",
+    "직위 감축 제안: 1,083개",
+    "선거보안 프로그램 폐지: 14명, 연간 3,960만 달러",
+    "현장 자문관 164명 → 97명",
+    "셧다운 중 38% 인력만 가동",
+    "부서별 예산 삭감: 사이버보안 -18%, 통합운영 -20%, 이해관계자참여 -62%, 위험관리 -73%",
+    "하원 수정안: 1억 3,400만 달러(4.6%) 삭감"
+  ],
+  "quotes": [
+    {"speaker": "CISA 직원(익명)", "quote": "We've lost about 1,000 people, down to around 2,200."},
+    {"speaker": "마크 켈리 상원의원(D-AZ)", "quote": "이 수준의 감축은 미국의 사이버 방어 태세를 근본적으로 약화시킨다"}
+  ],
+  "korean_implications": [
+    "한국 KISA(한국인터넷진흥원)·국가사이버안보센터와의 비교",
+    "미국 사이버보안 약화가 동맹국 한국의 보안 환경에 미치는 영향",
+    "북한 사이버 공격 대응에서 미-한 정보공유 약화 우려",
+    "한국의 사이버보안 인력 양성 정책과 대비",
+    "AI 시대 사이버보안 인력 수요 증가와 미국 감축의 역설",
+    "트럼프 행정부의 연방기관 축소 기조가 한국 정보보안 협력에 미치는 영향"
+  ],
+  "analysis": "CISA의 대규모 인력 감축은 AI 시대에 사이버 위협이 급증하는 상황에서 역행하는 조치다. 러시아, 중국, 북한 등 국가 차원 사이버 공격이 강화되는 가운데 미국의 사이버 방패가 약해지고 있다. 2018년 초당파적으로 설립된 기관이 8년 만에 정치적 대립의 희생양이 된 것은 사이버보안의 정치화를 보여준다. 한국은 미국과의 사이버보안 정보공유 약화에 대비해 독자적 역량 강화가 필요하다."
+}

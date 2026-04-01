@@ -1,0 +1,91 @@
+{
+  "topic": "ChatGPT에서 Claude로 사용자 대이동",
+  "source_url": "https://techcrunch.com/2026/03/02/users-are-ditching-chatgpt-for-claude-heres-how-to-make-the-switch/",
+  "research_date": "2026-03-03",
+  "additional_sources": [
+    {
+      "url": "https://fortune.com/2026/03/02/anthropic-claude-dario-amodei-number-one-app-store-openai-chatgpt-sam-altman-department-war/",
+      "title": "Anthropic's Claude overtakes ChatGPT in App Store as users boycott over OpenAI's $200 million Pentagon contract (Fortune)"
+    },
+    {
+      "url": "https://www.ghacks.net/2026/03/02/claude-overtakes-chatgpt-on-the-app-store-in-the-ai-chatbot-race/",
+      "title": "Claude Overtakes ChatGPT on the App Store in the AI Chatbot Race (gHacks)"
+    },
+    {
+      "url": "https://www.trendingtopics.eu/chatgpt-claude-anthropic-pentago-deal-cancel-openai/",
+      "title": "Users Cancel ChatGPT Over Pentagon Deal as Claude of Anthropic Tops App Store Charts (TrendingTopics)"
+    },
+    {
+      "url": "https://cybernews.com/ai-news/quitgpt-openai-boycott/",
+      "title": "Over 1.5 million people join ChatGPT boycott ahead of protest at OpenAI's HQ (Cybernews)"
+    },
+    {
+      "url": "https://techcrunch.com/2026/03/01/anthropics-claude-rises-to-no-2-in-the-app-store-following-pentagon-dispute/",
+      "title": "Anthropic's Claude rises to No. 1 in the App Store following Pentagon dispute (TechCrunch)"
+    },
+    {
+      "url": "https://www.kmjournal.net/news/articleView.html?idxno=8946",
+      "title": "'곧 챗GPT 제친다'…클로드, 한국 결제액 10배 폭증 (KMJ)"
+    },
+    {
+      "url": "https://sqmagazine.co.uk/claude-vs-chatgpt-statistics/",
+      "title": "Claude vs. ChatGPT Statistics 2026: Head-to-Head Numbers Behind the AI Battle (SQ Magazine)"
+    },
+    {
+      "url": "https://www.businessofapps.com/data/claude-statistics/",
+      "title": "Claude Revenue and Usage Statistics 2026 (Business of Apps)"
+    },
+    {
+      "url": "https://beebom.com/claude-hits-number-one-on-app-store/",
+      "title": "Claude Hits #1 on App Store As 'Cancel ChatGPT' Trends Over OpenAI's Pentagon Deal (Beebom)"
+    }
+  ],
+  "key_data": [
+    "클로드, 미국 애플 앱스토어 1위 등극 (이전 42위에서 급상승) — ChatGPT는 2위로 하락",
+    "클로드 무료 활성 사용자 수, 연초 대비 60% 이상 증가",
+    "클로드 일일 가입 수 4배(quadrupled) 증가, 11월 대비 일일 가입 3배(tripled) 증가",
+    "클로드 유료 구독자 수, 올해 들어 2배 이상 증가",
+    "#QuitGPT 보이콧 운동에 150만 명 이상 참여 (구독 해지, SNS 공유, quitgpt.org 가입 포함, 독립 검증 미완)",
+    "오픈AI의 미 국방부(펜타곤) 계약 규모: 최대 2억 달러(약 2,900억 원)",
+    "앤스로픽 2026년 2월 기준 연환산 매출(ARR) 140억 달러(약 20조 3,000억 원) 달성, 전년 대비 10배 성장",
+    "앤스로픽 2026년 2월 시리즈 G 펀딩 300억 달러 유치, 기업가치 3,800억 달러(약 551조 원) — 세계 3위 비상장 기업",
+    "클로드 기업용 AI 어시스턴트 시장 점유율 29% (2024년 18%에서 61% 성장)",
+    "앤스로픽 기업 고객 30만 개 이상, 연간 100만 달러 이상 지출 고객 500개 이상, 포춘 10대 기업 중 8개 사용",
+    "한국 시장: 클로드 2월 1~22일 국내 결제액 약 197억 원, 1년 전 16억 원 대비 1,131% 증가",
+    "한국 생성형 AI 결제 점유율: 클로드 29.0%, ChatGPT 51.2% (2026년 2월 기준)",
+    "한국 클로드 결제 중 기업 법인 결제 비중 61%",
+    "ChatGPT 글로벌 시장 점유율 68%로 하락 (이전 87%에서 19%p 감소), 주간 활성 사용자 8억 명",
+    "AI 기업 직원 700명 이상, 정부의 AI 군사 활용에 우려하는 공개서한 서명",
+    "클로드, 독일·캐나다 앱스토어에서도 1위, 스위스에서 2위 (ChatGPT 앞섬)"
+  ],
+  "quotes": [
+    {
+      "speaker": "다리오 아모데이(Dario Amodei)",
+      "role": "앤스로픽 CEO",
+      "quote": "Threats do not change our position: We cannot in good conscience accede to their request.",
+      "quote_kr": "위협은 우리의 입장을 바꾸지 못한다. 양심적으로 그들의 요구에 응할 수 없다.",
+      "source": "Fortune"
+    },
+    {
+      "speaker": "다리오 아모데이(Dario Amodei)",
+      "role": "앤스로픽 CEO",
+      "quote": "We believe that crossing those lines is contrary to American values, and we wanted to stand up for American values.",
+      "quote_kr": "그 선을 넘는 것은 미국의 가치에 반한다고 믿으며, 우리는 미국의 가치를 지키고자 했다.",
+      "source": "Fortune / Axios"
+    },
+    {
+      "speaker": "샘 올트먼(Sam Altman)",
+      "role": "오픈AI CEO",
+      "quote": "The DOW agrees with these principles, reflects them in law and policy, and we put them into our agreement.",
+      "quote_kr": "국방부는 이러한 원칙에 동의하며 법과 정책에 이를 반영했고, 우리도 계약에 이를 포함했다.",
+      "source": "Fortune"
+    }
+  ],
+  "background": {
+    "trigger_event": "오픈AI가 앤스로픽을 대체해 미 국방부(펜타곤)와 최대 2억 달러 규모의 AI 계약을 체결. 국방장관 피트 헥세스(Pete Hegseth)가 앤스로픽에 감시·자율무기 포함 '모든 합법적 용도'에 AI 모델 배포를 요구했으나, 앤스로픽은 거부. 이에 펜타곤이 앤스로픽을 국가안보 위협으로 지정하고 계약 종료.",
+    "boycott_movement": "#QuitGPT, #CancelChatGPT 해시태그가 레딧과 X(구 트위터)에서 확산. ChatGPT 서브레딧에서 수십 명의 사용자가 계정 삭제를 촉구. 가수 케이티 페리(Katy Perry)가 클로드 가격 페이지를 공유하며 전환 촉구. quitgpt.org 사이트가 만들어져 보이콧 조직화.",
+    "market_context": "오픈AI 기업가치 7,300억 달러 vs 앤스로픽 3,800억 달러. ChatGPT 글로벌 시장 점유율 68%로 하락(이전 87%), 구글 제미나이 18.2%로 급성장. 클로드는 전체 시장 점유율 약 2%이나 기업용 시장에서 29% 차지."
+  },
+  "korean_implications": "한국 시장에서 클로드의 성장세가 뚜렷하다. 2026년 2월 기준 국내 결제액이 전년 동기 대비 1,131% 급증해 약 197억 원을 기록했으며, 생성형 AI 결제 점유율에서 클로드가 29.0%로 확실한 2위에 올라섰다(ChatGPT 51.2%). 특히 기업 법인 결제 비중이 61%로, 국내 기업들의 업무 자동화·코딩 수요를 클로드가 빠르게 흡수하고 있다. 오픈AI의 군사 계약 논란은 한국 사용자들 사이에서도 윤리적 우려를 불러일으키고 있으며, '#QuitGPT' 운동의 영향이 국내에도 확산될 가능성이 크다. 한국 기업들은 AI 도구 선택 시 기술력뿐 아니라 공급사의 윤리적 입장까지 고려해야 하는 시대가 도래했다. 또한 앤스로픽의 한국 시장 공략이 본격화되면서, 네이버·카카오 등 국내 AI 기업과의 경쟁 구도에도 변화가 예상된다.",
+  "summary": "오픈AI가 미 국방부(펜타곤)와 최대 2억 달러 규모의 AI 군사 계약을 체결하자, 사용자들이 대거 ChatGPT 구독을 해지하고 앤스로픽의 클로드로 전환하고 있다. #QuitGPT 보이콧 운동에 150만 명 이상이 참여했으며, 클로드는 미국·독일·캐나다 앱스토어에서 1위에 등극했다. 클로드의 무료 사용자 수는 연초 대비 60% 이상 증가하고 일일 가입은 4배로 늘었다. 앤스로픽은 펜타곤의 자율무기·대규모 감시 활용 요구를 거부해 '블랙리스트'에 올랐지만, 오히려 윤리적 입장이 사용자 신뢰로 이어져 역대 최대 성장을 기록 중이다. 앤스로픽의 ARR은 140억 달러, 기업가치 3,800억 달러에 달하며, 기업용 AI 시장에서 점유율 29%를 차지하고 있다. 한국에서도 클로드 결제액이 1년 새 10배 넘게 급증하며 생성형 AI 시장 2위로 올라섰다."
+}

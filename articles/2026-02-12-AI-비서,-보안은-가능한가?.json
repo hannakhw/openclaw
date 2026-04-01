@@ -1,0 +1,18 @@
+{
+  "title": "AI 비서, 보안은 가능한가?",
+  "category": "소프트웨어",
+  "tags": [
+    "AI 비서",
+    "보안",
+    "대형 언어 모델"
+  ],
+  "related_keywords": [
+    "OpenClaw",
+    "AI 보안",
+    "프롬프트 주입"
+  ],
+  "excerpt": "오픈클로는 AI 개인 비서로서 사용자들에게 맞춤형 서비스를 제공하지만, 보안 취약성 문제로 인해 큰 논란을 불러일으켰다. 중국 정부의 경고와 전문가들의 지적은 AI 비서의 안전한 활용을 위한 보안 강화의 필요성을 강조한다.",
+  "source_url": "https://www.technologyreview.com/2026/02/11/1132768/is-a-secure-ai-assistant-possible/",
+  "source_name": "MIT Technology Review",
+  "created_at": "2026-02-12T16:30:27.066241"
+}

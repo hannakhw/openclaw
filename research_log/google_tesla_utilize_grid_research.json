@@ -1,0 +1,63 @@
+{
+  "topic": "구글·테슬라, 전력망 관리 혁신 프로젝트 'Utilize' 출범",
+  "research_date": "2026-03-11",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/03/10/google-and-tesla-think-were-managing-the-electrical-grid-all-wrong/",
+      "title": "TechCrunch - Google and Tesla think we're managing the electrical grid all wrong",
+      "type": "original"
+    },
+    {
+      "url": "https://electrek.co/2026/03/10/tesla-google-carrier-utilize-coalition-grid-savings/",
+      "title": "Electrek - Tesla, Google, Carrier launch coalition to save $100B+ by unlocking idle grid capacity",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.axios.com/2026/03/10/google-tesla-energy-costs-prices",
+      "title": "Axios - Exclusive: Google, Tesla unite to fight energy costs",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/carrier-tesla-and-industry-leaders-launch-campaign-to-lower-electricity-costs-by-unlocking-underused-grid-capacity-302709357.html",
+      "title": "PR Newswire - Carrier, Tesla, and Industry Leaders Launch Campaign to Lower Electricity Costs",
+      "type": "official_press_release"
+    },
+    {
+      "url": "https://www.bisnow.com/national/news/data-center-power/google-tesla-launch-trade-group-aiming-to-unlock-unused-grid-capacity-to-power-data-center-boom-133588",
+      "title": "Bisnow - Google, Tesla Launch Coalition Pushing New Solution To Data Center Power Crunch",
+      "type": "additional"
+    }
+  ],
+  "key_facts": {
+    "coalition_name": "Utilize",
+    "launch_date": "2026-03-10",
+    "founding_members": ["Google", "Tesla", "Carrier", "Renew Home", "Sparkfund", "SPAN", "Verrus"],
+    "supporting_organizations": ["Electricity Customer Alliance", "The Brattle Group"],
+    "executive_director": "Ian Magruder",
+    "grid_utilization_rate": "53% average capacity (Duke University analysis of 22 US regional systems)",
+    "peak_transmission_western_us": "18-52% of available capacity",
+    "most_transmission_lines_utilization": "~30%",
+    "potential_savings_10_years": "$100B+ (possibly up to $180B)",
+    "additional_demand_serviceable": "76-215 GW on existing systems",
+    "us_data_center_demand_2026": "75.8 GW",
+    "us_data_center_demand_2030": "134.4 GW (projected)",
+    "google_2025_energy_infra_spending": "$4.75B",
+    "google_minnesota_clean_energy": "1.9 GW",
+    "tesla_2025_energy_storage_revenue": "$12.7B (+27% YoY)",
+    "tesla_2025_storage_deployment": "46.7 GWh",
+    "tesla_vpp_california_output": "100+ MW",
+    "virginia_bill": "SB 621 / HB 434 - bipartisan, awaiting Governor Spanberger signature"
+  },
+  "quotes": {
+    "ian_magruder_utilize_ed": "For decades, we've built the grid to meet peak demand, even though large portions sit unused most hours yearly. It's like building an airplane that only flies with full passengers a few times a year. That excess capacity is hiding in plain sight.",
+    "colby_hastings_tesla": "Battery storage and distributed energy resources are already demonstrating how smarter use of the grid can improve affordability.",
+    "ellen_zuckerman_google": "Unlock underused capacity so growth in electricity demand translates into broader affordability and system benefits.",
+    "hakan_yilmaz_carrier": "Smart heating and cooling solutions manage peaks and maximize existing infrastructure, reducing costly overbuild.",
+    "jeff_dennis_eca": "Improved grid utilization expands available supply and puts downward pressure on household and business bills."
+  },
+  "korean_context": {
+    "korea_datacenter_power_2025": "4,461 MW",
+    "korea_datacenter_power_2028_projected": "6,175 MW (1.4x increase, 11% CAGR)",
+    "key_issues": "수도권 데이터센터 집중, 전력 인프라 불균형, 인허가 지연"
+  }
+}

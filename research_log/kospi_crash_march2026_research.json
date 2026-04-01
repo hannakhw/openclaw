@@ -1,0 +1,252 @@
+{
+  "topic": "2026년 3월 코스피 대폭락과 회복: 이란 전쟁발 글로벌 에너지 위기",
+  "date": "2026-03-14",
+  "sources": [
+    {"url": "https://www.aljazeera.com/economy/2026/3/4/south-koreas-stock-market-in-meltdown-amid-us-iran-war", "title": "Al Jazeera - South Korea's stock market suffers biggest drop in history", "type": "original"},
+    {"url": "https://www.bloomberg.com/news/articles/2026-03-04/korean-stock-gauge-poised-for-correction-on-iran-war-selloff", "title": "Bloomberg - Panic Sweeps South Korea Stocks in Biggest Two-Day Crash Since 2008", "type": "original"},
+    {"url": "https://www.cnbc.com/2026/03/04/south-korea-stocks-kospi.html", "title": "CNBC - South Korea stocks crashed 18% in two days", "type": "original"},
+    {"url": "https://www.cnbc.com/2026/03/05/asia-pacific-markets-kospi-hang-seng-index-nikkei-225-china-two-sessions.html", "title": "CNBC - South Korea's Kospi rebounds to clock its best day since 2008", "type": "original"},
+    {"url": "https://www.cnbc.com/2026/03/09/oil-prices-iran-war-middle-east-us-israel-strait-of-hormuz.html", "title": "CNBC - Oil prices: Analysts raise alarm as crude soars over Iran war", "type": "additional"},
+    {"url": "https://en.wikipedia.org/wiki/Economic_impact_of_the_2026_Iran_war", "title": "Wikipedia - Economic impact of the 2026 Iran war", "type": "additional"},
+    {"url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10521/", "title": "UK House of Commons Library - US-Israel strikes on Iran: Feb/March 2026", "type": "additional"},
+    {"url": "https://www.sedaily.com/article/20017072", "title": "서울경제 - 빚투 개미, 반대매매에 피눈물", "type": "original"},
+    {"url": "https://www.etoday.co.kr/news/view/2563887", "title": "이투데이 - 외국인 16조 매도, 반대매매 245% 폭증", "type": "original"},
+    {"url": "https://www.ajunews.com/view/20260310155908828", "title": "아주경제 - 3월 반대매매 벌써 2272억", "type": "original"},
+    {"url": "https://en.sedaily.com/finance/2026/03/07/samsung-sk-hynix-drop-10-percent-in-week-but-analysts-say", "title": "Seoul Economic Daily - Samsung, SK Hynix Drop 10% in Week", "type": "original"},
+    {"url": "https://en.sedaily.com/finance/2026/03/13/retail-investors-pour-45b-into-samsung-sk-hynix-amid-market", "title": "Seoul Economic Daily - Retail Investors Pour $4.5B Into Samsung, SK Hynix", "type": "additional"},
+    {"url": "https://www.sedaily.com/article/20017022", "title": "서울경제 - 국고채 시장 패닉에 한은 3조원 단순 매입", "type": "original"},
+    {"url": "https://www.korea.kr/news/policyNewsView.do?newsId=148960445", "title": "정책브리핑 - 금융시장 24시간 모니터링 체제", "type": "original"},
+    {"url": "https://imnews.imbc.com/news/2026/econo/article/6804136_36932.html", "title": "MBC - 필요시 금융시장 100조", "type": "original"},
+    {"url": "https://biz.heraldcorp.com/article/10691728", "title": "헤럴드경제 - 이억원 금융위원장 100조원+α 시장안정 프로그램", "type": "original"},
+    {"url": "https://www.kedglobal.com/business-politics/newsView/ked202603050004", "title": "KED Global - S.Korea to activate $68bn market stabilization fund", "type": "original"},
+    {"url": "https://www.thejakartapost.com/business/2026/03/05/south-korea-activates-68-billion-market-stability-fund-over-mideast-crisis.html", "title": "Jakarta Post - South Korea activates $68 billion market stability fund", "type": "additional"},
+    {"url": "https://www.koreaherald.com/article/10692994", "title": "Korea Herald - Lee urges swift extra budget to cushion Middle East fallout", "type": "original"},
+    {"url": "https://www.cnbc.com/2026/03/09/south-korea-fuel-price-cap-oil-price-surging.html", "title": "CNBC - South Korea imposes fuel price cap for first time in 30 years", "type": "original"},
+    {"url": "https://www.goldmansachs.com/insights/articles/why-koreas-stock-market-is-forecast-to-rise-to-record-highs", "title": "Goldman Sachs - Why Korea's Stock Market Is Forecast to Rise to Record Highs", "type": "additional"},
+    {"url": "https://www.fxstreet.com/news/can-the-kospi-index-sustain-its-record-breaking-performance-in-2026-part-two-202603100849", "title": "FXStreet - KOSPI index performance outlook 2026", "type": "additional"},
+    {"url": "https://www.bloomberg.com/news/articles/2026-03-05/korea-s-lee-touts-68-billion-emergency-fund-after-volatility", "title": "Bloomberg - Korea's Lee Touts $68 Billion Emergency Fund", "type": "original"},
+    {"url": "https://www.bloomberg.com/news/articles/2026-03-04/stock-crash-wipes-out-leveraged-bets-in-korea-sowing-panic", "title": "Bloomberg - Stock Crash Wipes Out Leveraged Bets in Korea", "type": "original"},
+    {"url": "https://www.koreaherald.com/article/10690095", "title": "Korea Herald - Kospi tumbles over 8%, triggers circuit breaker", "type": "original"},
+    {"url": "https://www.bloomberg.com/news/articles/2026-01-26/korea-s-990-billion-pension-fund-to-cut-foreign-stock-exposure", "title": "Bloomberg - South Korea's $990 Billion Pension Fund", "type": "additional"},
+    {"url": "https://www.bloomberg.com/news/articles/2026-02-27/korea-s-1-trillion-pension-fund-has-record-gains-on-kospi-rally", "title": "Bloomberg - Korea's $1 Trillion Pension Fund Has Record Gains", "type": "additional"}
+  ],
+  "key_facts": [
+    {
+      "category": "이란 전쟁 경위",
+      "facts": [
+        "2026년 2월 28일 미국-이스라엘 합동 공습 개시, 이란 최고지도자 알리 하메네이 암살 포함 참수작전 수행",
+        "이란 핵시설 및 탄도미사일 프로그램 타격 목표",
+        "이란 보복 공격: 이스라엘, 중동 주둔 미군기지, 미군 기지 소재 아랍 국가에 반격",
+        "이란 혁명수비대(IRGC)가 호르무즈 해협 봉쇄 선언 - '단 1리터의 석유도 통과시키지 않겠다'",
+        "호르무즈 해협: 전 세계 석유·가스의 약 20%가 통과하는 전략적 요충지",
+        "한국은 중동에서 석유 수입의 약 70%, LNG의 최대 30%를 의존"
+      ]
+    },
+    {
+      "category": "코스피 폭락 타임라인",
+      "facts": [
+        "3월 3일(화): 코스피 -7.24% (약 -452포인트), 6,347 → 5,791로 급락. 매도 사이드카 발동",
+        "3월 4일(수): 코스피 -12.06% (약 -698포인트), 5,791 → 5,093.54로 사상 최대 일일 낙폭 기록",
+        "이틀간 총 -19.3% 하락, 2008년 이후 최악의 주간 낙폭",
+        "3월 5일(목): 코스피 +9.63% (+490포인트) 반등, 5,583.90으로 마감 - 2008년 10월 이후 최대 일일 상승률",
+        "3월 9일(월): 코스피 -8.11% 재차 급락, 장중 5,132까지 하락. 두 번째 서킷브레이커 발동",
+        "3월 10일(화): 코스피 +6.4% 반등, 트럼프 대통령의 이란 전쟁 '조기 종결' 발언 효과",
+        "3월 12일: 코스피 5,583 수준으로 회복"
+      ]
+    },
+    {
+      "category": "서킷브레이커 및 사이드카 발동",
+      "facts": [
+        "3월 4일: 코스피 서킷브레이커 발동 (오전 11시 19분, 8% 이상 하락 1분 지속), 20분간 거래 정지",
+        "3월 4일: 코스닥도 동반 서킷브레이커 발동 (-14% 급락, 코스닥 역대 최대 낙폭)",
+        "3월 9일: 코스피 매도 사이드카 발동 (오전 9시 6분, KOSPI200 선물 -6.49% 하락)",
+        "3월 9일: 코스피 서킷브레이커 2차 발동 (오전 10시 31분, -8.11% 하락)",
+        "3월 9일: 코스닥150 선물 및 지수도 6% 이상 하락하여 사이드카 발동",
+        "서킷브레이커 1단계: 지수 8% 이상 하락 1분 지속 시 20분 거래 정지",
+        "서킷브레이커 2단계: 지수 15% 이상 하락 1분 지속 시 20분 거래 정지",
+        "사이드카: KOSPI200 선물 5% 이상 변동 1분 지속 시 5분간 프로그램 매매 주문 효력 정지"
+      ]
+    },
+    {
+      "category": "개인투자자 손실 및 반대매매",
+      "facts": [
+        "위탁매매 미수금: 3월 5일 기준 2조 1,488억 원 (2월 27일 1조 526억 원 대비 2배 이상 증가)",
+        "반대매매 금액: 3월 3~9일 누적 총 2,272억 원",
+        "3월 5일 반대매매 777억 원 (전일 225억 원 대비 245.4% 폭증)",
+        "3월 6일 반대매매 824억 원 (3월 4일 대비 266.2% 증가)",
+        "신용거래융자 잔고: 3월 3일 기준 32조 8,040억 원 (사상 최고치)",
+        "6개월 만에 신용거래 잔고 10조 원 이상 증가 (2025년 9월 22조 1,859억 원 → 32조 8,040억 원)",
+        "강제청산(반대매매) 비율: 1% → 6.5%로 급등"
+      ]
+    },
+    {
+      "category": "투자 주체별 매매 동향",
+      "facts": [
+        "외국인: 10거래일간 26조 원 이상 순매도, 3월 9일 하루에만 7조 7천억 원 매도",
+        "개인투자자: 같은 기간 33조 707억 원 순매수, '저점 매수' 전략",
+        "개인투자자, 삼성전자·SK하이닉스에 45억 달러(약 6조 5천억 원) 투입",
+        "외국인 매도 vs 개인 순매수가 극명하게 엇갈리는 이례적 현상"
+      ]
+    },
+    {
+      "category": "반도체·테크 주식 영향",
+      "facts": [
+        "삼성전자: 3월 3일 -9.88% 급락, 일주일간 -13.07% 하락",
+        "SK하이닉스: 3월 3일 -11.5% 급락, 일주일간 -12.91% 하락",
+        "현대차도 동반 급락",
+        "3월 5일 반등 시 SK하이닉스 +10% 이상, 삼성전자 +11% 이상 반등",
+        "한국의 LNG 수입 의존도가 높아 반도체 팹 운영비용 직접 타격 우려",
+        "삼성전자 3월 7일 기준 주가 188,200원",
+        "SK하이닉스 2026년 3월 기준 약 924,000원 거래"
+      ]
+    },
+    {
+      "category": "유가 동향",
+      "facts": [
+        "공습 이전: 브렌트유 약 70달러/배럴",
+        "공습 직후 첫 주: 80달러 돌파 후 93달러로 가속 상승",
+        "3월 9일(월) 장 개장: 브렌트유 103.47달러(+11.6%), WTI 101.97달러(+12.2%)",
+        "장중 최고가: 브렌트유 119.5달러, WTI 119.48달러",
+        "전쟁 개시 이후 유가 25% 이상 급등",
+        "3월 10일: 브렌트유 10% 하락, 90달러 이하로 하락 (트럼프 발언 효과)",
+        "골드만삭스 전망: 3~4월 브렌트유 평균 98달러 → 4분기 71달러로 하락 예상"
+      ]
+    },
+    {
+      "category": "환율",
+      "facts": [
+        "원/달러 환율: 장중 1,500원 돌파, 1,495.5원 기록",
+        "2009년 이후 17년 만의 최저치(원화 약세)",
+        "외국인 매도 + 달러 수요 급증으로 원화 급락"
+      ]
+    },
+    {
+      "category": "정부 및 한국은행 긴급 대응",
+      "facts": [
+        "한국은행: 3월 10일 국고채 3조 원 규모 단순매입 실시 (3년·5년·10년물 대상)",
+        "금융위원회: 100조 원+α 시장안정프로그램 가동 준비 지시",
+        "이억원 금융위원장: '필요시 100조+α 안정조치 시행' 발표",
+        "금융시장 안정 시까지 24시간 모니터링 체제 운영",
+        "대통령 이재명: 3월 5일 680억 달러(약 100조 원) 시장안정기금 가동 지시",
+        "증안펀드(증시안정기금) 18년 만에 가동 가능성 언급",
+        "산업은행·기업은행·신용보증기금: 중동 피해기업 유동성 지원체계 구축",
+        "5대 금융그룹: 하나금융 12조 원 등 비상 지원 대책 발표",
+        "유류가격 상한제: 30년 만에 최초 도입 - 휘발유 1,724원/L, 경유 1,713원/L, 등유 1,320원/L",
+        "가격 상한제 2주간 시행(3월 26일까지), 2주마다 재검토",
+        "추경 예산 편성 검토: 반도체 세수 증가분 활용, 국채 발행 없이 가능할 수 있다는 입장",
+        "G7: 전략비축유 방출 논의"
+      ]
+    },
+    {
+      "category": "국민연금(NPS) 영향",
+      "facts": [
+        "국민연금 기금 규모: 약 990~1,000조 원 (약 1조 달러)",
+        "2025년 수익률 20%, 국내 주식 투자로 역대 최고 수익 기록",
+        "2026년 국내 주식 목표 비중: 14.4% → 14.9%로 0.5%p 상향 (약 7조 원 규모)",
+        "폭락장에서 리밸런싱을 통한 저가 매수 전략 수행",
+        "낙폭이 컸던 대형 우량주가 1순위 매수 타깃으로 예상",
+        "2020년 코로나 폭락 시 10조 원 이상 국내 주식 매수 선례"
+      ]
+    },
+    {
+      "category": "역대 코스피 폭락 비교",
+      "facts": [
+        "2026년 3월 4일: -12.06% (역대 1위, 이란 전쟁)",
+        "2001년 9월 12일: -12.02% (역대 2위, 9/11 테러)",
+        "코스닥 2026년 3월 4일: -14% (역대 최대, 2020년 3월 19일 -11.71% 갱신)",
+        "2008년 10월: KOSPI 2,000 → 1,073 (40% 하락, 리먼 브라더스 사태)",
+        "2020년 3월: 코로나19 팬데믹, 공매도 6개월 금지 조치",
+        "2026년 3월 이틀간 -19.3%: 2008년 이후 최악의 주간 낙폭"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "source": "골드만삭스 리서치",
+      "quote": "최근의 하락을 일시적 조정으로 보며, 안정화 기간을 거쳐 신고가 회복으로 이어질 것으로 전망한다(We view the pullback as a correction that will likely be followed by a recovery to new highs after a period of consolidation).",
+      "context": "2026년 3월 6일 보고서, KOSPI 연말 목표 7,000으로 상향(기존 6,400)"
+    },
+    {
+      "source": "골드만삭스 리서치",
+      "quote": "2026년 한국 기업이익 성장률 전망을 120%에서 130%로 상향 조정. 올해 세 번째 상향 조정이다.",
+      "context": "반도체 호황, AI 관련 산업 성장 반영"
+    },
+    {
+      "source": "매쿼리(Macquarie)",
+      "quote": "삼성전자와 SK하이닉스가 2026년 총 순이익의 52%, 이익 증가분의 68%를 차지한다. 메모리 가격 상승 여력이 상당하며, 현재 실적 전망에 아직 완전히 반영되지 않았다.",
+      "context": "한국 증시에서 메모리 반도체 대형주의 압도적 비중 강조"
+    },
+    {
+      "source": "이억원 금융위원장",
+      "quote": "중동 리스크에 대응하여 100조 원+α 규모의 시장안정프로그램을 확대 운용하겠다.",
+      "context": "3월 4일 긴급 금융시장 상황 점검회의"
+    },
+    {
+      "source": "이재명 대통령",
+      "quote": "유류가격 상한제를 신속히 도입하겠다.",
+      "context": "30년 만의 유류가격 상한제 도입 지시"
+    },
+    {
+      "source": "구윤철 기획재정부 장관",
+      "quote": "반도체 호황에 따른 세수 증가분을 활용하면 국채 발행 없이도 추경 편성이 가능할 수 있다.",
+      "context": "추경 예산 편성 검토 관련"
+    },
+    {
+      "source": "금융감독원",
+      "quote": "반대매매는 관리 가능한 수준이다.",
+      "context": "반대매매 급증에 대한 공식 입장"
+    },
+    {
+      "source": "이란 혁명수비대(IRGC)",
+      "quote": "단 1리터의 석유도 호르무즈 해협을 통과시키지 않겠다(Not a litre of oil will pass through the Strait of Hormuz).",
+      "context": "호르무즈 해협 봉쇄 선언"
+    },
+    {
+      "source": "트럼프 미국 대통령",
+      "quote": "이란과의 전쟁은 매우 곧(very soon) 끝날 것이다.",
+      "context": "3월 10일 발언, 아시아 증시 반등 촉발"
+    },
+    {
+      "source": "CLSA",
+      "quote": "코스피 하락 이후 신중한 시각으로 전환.",
+      "context": "3월 5일 반등 후에도 리스크 지속 경고"
+    }
+  ],
+  "data_points": [
+    {"metric": "코스피 최고점 (2026년 연초)", "value": "6,347.41"},
+    {"metric": "코스피 최저점 (3월 4일)", "value": "5,093.54"},
+    {"metric": "3월 3일 일일 하락률", "value": "-7.24%"},
+    {"metric": "3월 4일 일일 하락률 (역대 최대)", "value": "-12.06%"},
+    {"metric": "이틀간 누적 하락률", "value": "-19.3%"},
+    {"metric": "3월 5일 일일 반등률", "value": "+9.63% (+490포인트)"},
+    {"metric": "3월 9일 일일 하락률", "value": "-8.11%"},
+    {"metric": "3월 10일 일일 반등률", "value": "+6.4%"},
+    {"metric": "시가총액 증발 (3월 3일 하루)", "value": "약 270조 원 ($270B)"},
+    {"metric": "브렌트유 최고가 (장중)", "value": "119.5달러/배럴"},
+    {"metric": "WTI 최고가 (장중)", "value": "119.48달러/배럴"},
+    {"metric": "원/달러 환율 최고치", "value": "1,495.5원 (17년 만 최저)"},
+    {"metric": "위탁매매 미수금 (3월 5일)", "value": "2조 1,488억 원"},
+    {"metric": "신용거래융자 잔고 (사상 최고)", "value": "32조 8,040억 원"},
+    {"metric": "반대매매 누적 (3~9일)", "value": "2,272억 원"},
+    {"metric": "강제청산 비율 변동", "value": "1% → 6.5%"},
+    {"metric": "외국인 10거래일 순매도", "value": "26조 원 이상"},
+    {"metric": "개인 10거래일 순매수", "value": "33조 707억 원"},
+    {"metric": "삼성전자 3월 3일 하락률", "value": "-9.88%"},
+    {"metric": "SK하이닉스 3월 3일 하락률", "value": "-11.5%"},
+    {"metric": "삼성전자 주간 하락률", "value": "-13.07%"},
+    {"metric": "SK하이닉스 주간 하락률", "value": "-12.91%"},
+    {"metric": "정부 시장안정프로그램 규모", "value": "100조 원+α (약 680억 달러)"},
+    {"metric": "한국은행 국고채 단순매입", "value": "3조 원"},
+    {"metric": "유류가격 상한제 - 휘발유", "value": "1,724원/L"},
+    {"metric": "유류가격 상한제 - 경유", "value": "1,713원/L"},
+    {"metric": "국민연금 기금 규모", "value": "약 1,000조 원 (1조 달러)"},
+    {"metric": "국민연금 2025년 수익률", "value": "20%"},
+    {"metric": "국민연금 국내 주식 목표 비중 상향", "value": "14.4% → 14.9% (+0.5%p, 약 7조 원)"},
+    {"metric": "골드만삭스 KOSPI 연말 목표", "value": "7,000 (기존 6,400에서 상향)"},
+    {"metric": "KOSPI PER (12개월 선행)", "value": "8.8배"},
+    {"metric": "골드만삭스 한국 이익성장률 전망", "value": "130% (기존 120%)"},
+    {"metric": "코스닥 3월 4일 하락률", "value": "-14% (역대 최대)"},
+    {"metric": "5대 금융그룹 비상 지원", "value": "하나금융 12조 원 등"}
+  ],
+  "analysis": "2026년 3월 코스피 대폭락은 2월 28일 미국-이스라엘의 이란 합동 공습이라는 전례 없는 지정학적 충격에서 비롯되었다. 이란 최고지도자 암살을 포함한 참수작전과 이에 따른 이란의 호르무즈 해협 봉쇄 선언은 국제유가를 배럴당 120달러 근처까지 끌어올렸다.\n\n한국 증시는 에너지 수입 의존도가 극히 높아(석유 70%, LNG 30% 중동 의존) 가장 큰 타격을 받았다. 3월 3~4일 이틀간 코스피가 19.3% 급락하며 43년 역사상 최악의 단일 거래일(-12.06%)을 기록했고, 이는 9/11(-12.02%), 2008년 금융위기, 2020년 코로나 팬데믹 당시를 모두 초과했다.\n\n폭락의 파괴력은 레버리지 투자자에게 집중되었다. 신용거래 잔고가 사상 최고인 32.8조 원까지 불어난 상태에서 폭락이 발생하면서, 반대매매가 245% 폭증하고 강제청산 비율이 1%에서 6.5%로 급등했다. 반면 외국인이 10거래일간 26조 원을 매도하는 동안 개인투자자가 33조 원을 순매수하는 극명한 대조가 나타났다.\n\n정부의 대응은 신속하고 대규모였다. 100조 원+α 시장안정프로그램 가동 준비, 한국은행 3조 원 국고채 매입, 30년 만의 유류가격 상한제 도입, 추경 편성 검토까지 총동원 체제를 가동했다.\n\n회복 국면에서는 트럼프 대통령의 전쟁 조기 종결 발언(3월 10일)이 결정적 전환점으로 작용했다. 골드만삭스는 이번 하락을 일시적 조정으로 보고 KOSPI 연말 목표를 7,000으로 상향했으며, 한국 기업이익 성장률 전망도 130%로 높였다. 반도체 호황이 지속되는 한, 밸류에이션 매력(PER 8.8배)이 회복의 원동력이 될 전망이다.\n\n핵심 리스크는 호르무즈 해협 상황 장기화와 에너지 비용 상승이 반도체 팹 운영비와 물가에 미치는 영향이며, 한국 경제의 구조적 취약점(에너지 수입 의존, 반도체 편중, 높은 개인 레버리지)이 다시 한번 부각되었다."
+}

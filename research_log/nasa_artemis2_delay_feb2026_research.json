@@ -1,0 +1,191 @@
+{
+  "article_id": "ed2db8366d48",
+  "topic": "NASA Artemis II Launch Delay - Helium Flow Issue Forces Rollback",
+  "original_url": "https://www.wired.com/story/nasa-delays-artemis-ii-launch-again/",
+  "research_date": "2026-02-23",
+  "key_facts": [
+    "NASA가 2026년 2월 21일 SLS 로켓 상단 ICPS의 헬륨 유량 중단 문제를 발견, 아르테미스 II 발사를 3월에서 4월로 연기",
+    "로켓과 오리온 우주선을 발사대 39B에서 차량조립동(VAB)으로 롤백 결정 - 2월 24일(화) 시작 예정",
+    "VAB까지 약 4마일(6.4km) 이동, 수 시간 소요",
+    "4월 발사 가능일: 4월 1일, 3~6일, 30일",
+    "2월 19일 2차 WDR(습식 리허설) 성공적 완료 직후 발생",
+    "1차 WDR에서는 수소 누출 문제 발견되어 이미 2월→3월로 연기된 바 있음",
+    "아르테미스 II는 50년 만의 첫 유인 달 비행 미션 (아폴로 17 이후)",
+    "10일간의 미션으로 달 궤도를 돌고 지구로 귀환하는 자유귀환 궤도(free-return trajectory) 비행",
+    "한국의 K-라드큐브(K-RadCube) 방사선 측정 큐브위성도 아르테미스 II에 탑재 예정 - 한국 최초 유인우주선 탑재 큐브위성"
+  ],
+  "numerical_data": [
+    "아르테미스 프로그램 총비용: 2025년까지 930억 달러(약 134조 8,500억 원) - NASA OIG 추산",
+    "SLS/오리온 1회 발사 비용: 41억 달러(약 5조 9,450억 원) - 첫 4회 미션 평균",
+    "SLS 로켓 1기 생산비용: 약 22억 달러(약 3조 1,900억 원)",
+    "SLS 로켓 높이: 322피트(약 98m)",
+    "오리온 우주선 재진입 속도: 시속 약 25,000마일(약 40,000km/h) → 낙하산 전개 시 약 325마일(약 523km/h)로 감속",
+    "미션 기간: 10일",
+    "발사대에서 VAB까지 거리: 약 4마일(약 6.4km)",
+    "아르테미스 프로그램 비용 초과: 3개 프로젝트에서 약 70억 달러(약 10조 1,500억 원) 초과",
+    "오리온 연간 비용 증가: 3억 6,000만 달러(약 5,220억 원) 이상",
+    "한국 우주항공청 2026년 예산: 1조 1,201억 원 (전년 대비 16.1% 증가)",
+    "K-라드큐브 과학 미션 기간: 약 28시간 (최대 2주 연장 가능)",
+    "트럼프 행정부 NASA 예산 삭감 제안: 60억 달러(약 8조 7,000억 원) 삭감 → 이후 SLS용 41억 달러 배정(One Big Beautiful Bill Act)"
+  ],
+  "quotes": [
+    {
+      "speaker": "Jared Isaacman (NASA 국장)",
+      "quote": "This will almost assuredly impact the March launch window.",
+      "context": "헬륨 유량 문제 발견 직후 성명"
+    },
+    {
+      "speaker": "Jared Isaacman (NASA 국장)",
+      "quote": "This was an unexpected development during routine helium flow operations last evening. The teams were up all night assessing the situation.",
+      "context": "2월 21일 토요일 성명"
+    },
+    {
+      "speaker": "Jared Isaacman (NASA 국장)",
+      "quote": "I understand people are disappointed by this development. That disappointment is felt most by the team at NASA.",
+      "context": "연기 발표 시"
+    },
+    {
+      "speaker": "Jared Isaacman (NASA 국장)",
+      "quote": "Accessing and remediating any of these issues can only be performed in the VAB.",
+      "context": "롤백 결정 설명"
+    },
+    {
+      "speaker": "Jared Isaacman (NASA 국장)",
+      "quote": "During the 1960s, when NASA achieved what most thought was impossible... there were many setbacks.",
+      "context": "프로그램의 회복력에 대해"
+    },
+    {
+      "speaker": "Jared Isaacman (NASA 국장)",
+      "quote": "We will return in the years ahead, we will build a Moon base, and undertake what should be continuous missions to and from the lunar environment.",
+      "context": "미래 비전에 대해"
+    },
+    {
+      "speaker": "NASA OIG (감찰관실)",
+      "quote": "All components are expendable and 'single use' unlike emerging commercial space flight systems.",
+      "context": "높은 발사 비용 원인 설명"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.wired.com/story/nasa-delays-artemis-ii-launch-again/",
+      "title": "NASA Delays Launch of Artemis II Lunar Mission Once Again - Wired",
+      "type": "original"
+    },
+    {
+      "url": "https://www.nasa.gov/blogs/missions/2026/02/22/nasa-to-rollback-artemis-ii-rocket-spacecraft/",
+      "title": "NASA to Rollback Artemis II Rocket, Spacecraft - NASA Official Blog",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.nasa.gov/blogs/missions/2026/02/21/nasa-troubleshooting-artemis-ii-rocket-upper-stage-issue-preparing-to-roll-back/",
+      "title": "NASA Troubleshooting Artemis II Rocket Upper Stage Issue - NASA Official Blog",
+      "type": "additional"
+    },
+    {
+      "url": "https://spaceflightnow.com/2026/02/21/nasas-artemis-2-rocket-hit-by-new-problem-expected-to-bump-moonshot-into-early-april/",
+      "title": "NASA's Artemis 2 rocket hit by new problem - Spaceflight Now",
+      "type": "additional"
+    },
+    {
+      "url": "https://spacepolicyonline.com/news/artemis-ii-likely-delayed-due-to-upper-stage-problem/",
+      "title": "Artemis II Delayed Due to Upper Stage Problem - SpacePolicyOnline",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.houstonpublicmedia.org/articles/news/nasa/2026/02/21/544085/space-moon-nasa-artemis-launch-delay/",
+      "title": "NASA finds critical issue with Artemis II rocket - Houston Public Media",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.space.com/space-exploration/artemis/problem-pops-up-with-artemis-2-moon-rocket-this-will-almost-assuredly-impact-the-march-launch-window",
+      "title": "NASA Artemis 2 moon rocket has a problem - Space.com",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.space.com/astronomy/moon/south-koreas-k-radcube-radiation-satellite-will-hitch-a-ride-on-nasas-artemis-2-moon-mission",
+      "title": "South Korea's K-RadCube radiation satellite on Artemis 2 - Space.com",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.nasa.gov/news-release/nasa-shares-orion-heat-shield-findings-updates-artemis-moon-missions/",
+      "title": "NASA Shares Orion Heat Shield Findings - NASA",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.mt.co.kr/tech/2026/01/07/2026010714171884229",
+      "title": "한 달 앞 다가온 50년 만 유인 달 탐사 우리나라 기술 실렸다 - 머니투데이",
+      "type": "additional"
+    }
+  ],
+  "delay_history": [
+    {
+      "date": "원래 계획",
+      "target": "2024년 11월",
+      "reason": "초기 일정"
+    },
+    {
+      "date": "2024년 1월",
+      "target": "2025년 9월로 연기",
+      "reason": "안전 관련 이슈 다수 발견"
+    },
+    {
+      "date": "2024년 10월",
+      "target": "2025년 9월 일정 위험 경고",
+      "reason": "NASA OIG - 예비 일정 소진 경고"
+    },
+    {
+      "date": "2024년 12월",
+      "target": "2026년 4월로 연기",
+      "reason": "오리온 방열판 문제 + 생명유지장치 조사 (빌 넬슨 국장 발표)"
+    },
+    {
+      "date": "2025년 3월",
+      "target": "2026년 2월로 당긴다는 보도",
+      "reason": "NASA가 일정 앞당기기 검토 (확인 안 됨)"
+    },
+    {
+      "date": "2026년 2월 3일",
+      "target": "2026년 3월 6일 이후로 연기",
+      "reason": "1차 WDR 중 수소 누출 발견"
+    },
+    {
+      "date": "2026년 2월 21일",
+      "target": "2026년 4월 1일 이후로 연기",
+      "reason": "ICPS 헬륨 유량 중단 문제 발견 → VAB 롤백 결정"
+    }
+  ],
+  "technical_details": {
+    "issue": "ICPS(임시 극저온 추진 단계) 헬륨 유량 중단",
+    "discovery_date": "2026년 2월 21일 새벽 (2차 WDR 성공 직후)",
+    "helium_role": [
+      "엔진 퍼지(잔류 가스 제거)",
+      "액체수소(LH2) 탱크 가압",
+      "액체산소(LOX) 탱크 가압"
+    ],
+    "possible_causes": [
+      "지상 지원 장비 엄빌리컬의 필터 막힘 (가능성 낮음)",
+      "퀵 디스커넥트 엄빌리컬 인터페이스 고장 (과거 유사 사례 있음)",
+      "기체 내부 체크 밸브 고장 (아르테미스 I 경험과 일치)"
+    ],
+    "previous_wdr_performance": "1차, 2차 WDR 모두에서 헬륨 시스템은 정상 작동",
+    "artemis_i_parallel": "아르테미스 I 무인 미션(2022년)에서도 유사한 고장 징후가 관찰된 적 있음"
+  },
+  "heat_shield_background": {
+    "issue": "아르테미스 I 무인 비행 시 오리온 방열판의 차열재(Avcoat)가 예상치 못하게 탈락",
+    "locations": "100곳 이상에서 열방어 물질 탈락 확인",
+    "root_cause": "재진입 시 Avcoat 내부 가스가 정상적으로 배출되지 못해 압력 축적 → 균열 및 탈락",
+    "investigation": "2024년 봄 독립검토팀 구성 (폴 힐 전 셔틀 비행 감독관 주도, 3개월간 조사)",
+    "mitigation_for_artemis_ii": "오리온의 대기권 재진입 궤적 변경으로 열 노출 시간 단축 → 승무원 안전 보장 판단",
+    "reentry_speed": "시속 약 25,000마일(40,000km/h) → 낙하산 전개 전 약 325마일(523km/h)로 감속"
+  },
+  "crew_info": {
+    "commander": "Reid Wiseman (NASA)",
+    "pilot": "Victor Glover (NASA)",
+    "mission_specialist_1": "Christina Koch (NASA)",
+    "mission_specialist_2": "Jeremy Hansen (캐나다우주청, CSA)",
+    "note": "4명의 우주비행사는 2월 21일 저녁 격리에서 해제됨"
+  },
+  "korean_implications": "한국은 아르테미스 II에 자국 기술이 직접 탑재되는 중요한 이해관계를 가지고 있다. 한국천문연구원이 개발한 K-라드큐브(K-RadCube) 방사선 측정 큐브위성이 SLS 로켓의 오리온 스테이지 어댑터에 실려 발사될 예정이며, 이는 한국 최초의 유인우주선 탑재 위성이다. K-라드큐브에는 삼성전자와 SK하이닉스의 반도체 방사선 내성 시험 칩도 포함되어 있어, 한국 반도체 업계의 우주 분야 진출과도 연관된다. 아르테미스 II 연기는 K-라드큐브의 발사도 함께 지연되는 것을 의미한다. 한국은 2021년 아르테미스 협정에 10번째로 서명했으며, 2024년 10월 우주항공청(KASA)과 NASA 간 아르테미스 연구협약을 체결했다. 한국은 2029년 누리호를 활용한 달 통신 궤도선 발사도 계획 중이다. 우주항공청의 2026년 예산은 1조 1,201억 원으로 전년 대비 16.1% 증가했다.",
+  "competitive_landscape": "아르테미스 프로그램의 반복적 지연은 미국의 달 탐사 주도권에 의문을 제기하게 한다. 중국은 2030년까지 유인 달 착륙을 목표로 하고 있어 미중 우주 경쟁이 가열되고 있다. SLS의 회당 41억 달러 발사 비용은 스페이스X의 재사용 가능 로켓 시스템 대비 경제성 문제가 지속적으로 제기된다. NASA OIG는 SLS가 '일회용'이라 상업 우주비행 시스템 대비 비용이 높다고 경고했다. 트럼프 행정부는 2026 회계연도에 NASA 예산을 60억 달러(24%) 삭감하려 했으나, 이후 'One Big Beautiful Bill Act'로 SLS에 41억 달러를 배정해 아르테미스 IV, V 미션을 확보했다. 재러드 아이작먼 NASA 국장(전 스페이스X 미션 탑승자)은 지연에도 불구하고 달 기지 건설과 지속적 달 미션 비전을 강조하고 있다.",
+  "background": "아르테미스 프로그램은 2017년 공식 수립된 NASA의 달 탐사 프로그램으로, 1972년 아폴로 17 이후 처음으로 인간을 달에 보내는 것을 목표로 한다. 아르테미스 I(2022년 11월 무인 비행)은 성공했으나 방열판 문제가 발견됐다. 아르테미스 II는 최초 유인 달 궤도 비행으로 달을 돌고 귀환하는 10일 미션이다. 아르테미스 III는 실제 달 착륙 미션으로 2027년 중반으로 연기됐다. 프로그램 총비용은 2025년까지 930억 달러에 달하며, SLS 로켓과 오리온 우주선 개발에만 10년 이상, 420억 달러 이상이 투입됐다. SLS는 높이 98m의 초대형 발사체로, 모든 부품이 일회용이라 회당 41억 달러의 높은 비용이 든다."
+}

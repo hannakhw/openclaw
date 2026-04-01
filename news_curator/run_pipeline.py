@@ -28,17 +28,25 @@
 
 9. python -m news_curator.run_pipeline --index
    → 전체 기사 벡터 인덱싱 (최초 1회 또는 재구축)
+
+10. python -m news_curator.run_pipeline --x-preview <article_id>
+   → X 포스트 초안 미리보기
+
+11. python -m news_curator.run_pipeline --x-post <article_id>
+   → X에 실제 게시
 """
 
 import argparse
 import json
 import hashlib
+import os
 import re
 import glob as glob_mod
 from pathlib import Path
 from datetime import datetime
 from . import queue_manager
 from . import db
+from . import x_fast_pipeline
 from .publish_agent import publish_to_wordpress
 
 PROJECT_ROOT = Path(__file__).parent.parent
@@ -46,7 +54,7 @@ PROJECT_ROOT = Path(__file__).parent.parent
 
 def show_queue():
     """현재 대기열 표시"""
-    pending = queue_manager.get_pending()
+    pending = queue_manager.get_pending('website')
 
     if not pending:
         print("📭 대기열이 비어있습니다.")
@@ -56,20 +64,27 @@ def show_queue():
     print("-" * 60)
 
     for i, article in enumerate(pending, 1):
-        print(f"{i}. [{article.get('score', 0)}점] {article.get('title', '')[:50]}...")
+        score = article.get('approval_score') or article.get('importance_score', 0)
+        print(f"{i}. [{score}점] {article.get('title', '')[:50]}...")
         print(f"   🔗 {article.get('url', '')}")
         print(f"   📌 {article.get('source', '')} | {article.get('evaluated_category', article.get('category', ''))}")
-        if article.get('keywords'):
-            print(f"   🔑 {', '.join(article.get('keywords', [])[:5])}")
+        keywords = article.get('approval_keywords', [])
+        if isinstance(keywords, str):
+            try:
+                keywords = json.loads(keywords)
+            except (json.JSONDecodeError, TypeError):
+                keywords = []
+        if keywords:
+            print(f"   🔑 {', '.join(keywords[:5])}")
         print()
 
     print(f"총 {len(pending)}건 대기 중")
-    print("\n다음 기사 취재: python -m news_curator.run_pipeline --next")
+    print("\n다음 기사 취재: python3 -m news_curator.run_pipeline --next")
 
 
 def get_next_article():
     """대기열에서 다음 기사 가져오기 (Claude Code 취재용)"""
-    article = queue_manager.get_next_pending()
+    article = queue_manager.get_next_pending('website')
 
     if not article:
         print("📭 대기열이 비어있습니다.")
@@ -82,13 +97,21 @@ def get_next_article():
     print(f"URL: {article.get('url', '')}")
     print(f"출처: {article.get('source', '')}")
     print(f"카테고리: {article.get('evaluated_category', article.get('category', ''))}")
-    print(f"중요도: {article.get('score', 0)}점")
-    print(f"키워드: {', '.join(article.get('keywords', []))}")
-    print(f"선정 사유: {article.get('reason', '')}")
+    score = article.get('approval_score') or article.get('importance_score', 0)
+    print(f"중요도: {score}점")
+    keywords = article.get('approval_keywords', [])
+    if isinstance(keywords, str):
+        try:
+            keywords = json.loads(keywords)
+        except (json.JSONDecodeError, TypeError):
+            keywords = []
+    if isinstance(keywords, list):
+        print(f"키워드: {', '.join(keywords)}")
+    print(f"선정 사유: {article.get('approval_reason', '')}")
     print(f"\nID: {article.get('id', '')}")
     print("\n" + "=" * 60)
     print("\n위 URL을 바탕으로 취재 및 기사 작성을 진행하세요.")
-    print("기사 작성 후: python -m news_curator.run_pipeline --publish <파일경로>")
+    print("기사 작성 후: python3 -m news_curator.run_pipeline --publish <파일경로>")
     print("=" * 60)
 
     return article
@@ -180,6 +203,12 @@ def publish_article(file_path: str):
                 db.update_article_published(article_id)
             except Exception as e:
                 print(f"  [WARN] DB 발행 동기화 실패: {e}")
+
+        # X 포스트 안내 (Claude가 기사를 읽고 직접 작성)
+        if article_id:
+            print(f"\n🐦 X 포스트: 기사 본문을 읽고 직접 작성하세요 (CLAUDE.md Section 5 참조)")
+            print(f"   미리보기: python3 -m news_curator.run_pipeline --x-preview {article_id[:12]}")
+            print(f"   게시:     python3 -m news_curator.run_pipeline --x-post {article_id[:12]}")
     else:
         print(f"\n❌ 업로드 실패")
         if result:
@@ -216,8 +245,131 @@ def _find_article_id_for_file(md_path: Path) -> str:
 
 def complete_article(article_id: str):
     """기사 처리 완료 표시"""
-    queue_manager.mark_completed(article_id)
+    queue_manager.mark_completed(article_id, 'website')
     print(f"✅ 기사 완료 처리됨: {article_id}")
+
+
+def show_queue_status():
+    """통합 큐 상태 표시"""
+    status = queue_manager.get_queue_status()
+    ws = status.get('website', {})
+    xf = status.get('xfast', {})
+
+    print("\n📊 통합 큐 상태")
+    print("=" * 50)
+    print(f"\n웹사이트 파이프라인:")
+    print(f"  대기(approved):  {ws.get('approved', 0)}건")
+    print(f"  처리중:          {ws.get('processing', 0)}건")
+    print(f"  작성완료:        {ws.get('written', 0)}건")
+    print(f"  발행:            {ws.get('published', 0)}건")
+    print(f"  완료:            {ws.get('completed', 0)}건")
+
+    print(f"\nX-fast 파이프라인:")
+    print(f"  대기(approved):  {xf.get('approved', 0)}건")
+    print(f"  처리중:          {xf.get('processing', 0)}건")
+    print(f"  초안(drafted):   {xf.get('drafted', 0)}건")
+    print(f"  게시완료:        {xf.get('posted', 0)}건")
+
+
+def promote_article(xfast_id: str):
+    """X-fast 기사를 웹사이트 파이프라인으로 승격"""
+    new_id = queue_manager.promote_xfast_to_website(xfast_id)
+    if new_id:
+        print(f"✅ 웹사이트 파이프라인으로 승격됨")
+        print(f"   새 ID: {new_id}")
+        print(f"   python3 -m news_curator.run_pipeline --next")
+    else:
+        print(f"❌ X-fast ID '{xfast_id}'를 찾을 수 없습니다.")
+
+
+# ── X 포스트 CLI ─────────────────────────────────
+
+def x_preview_article(article_id: str):
+    """X 포스트 초안 미리보기"""
+    # 부분 ID 지원
+    conn = db.get_connection()
+    cursor = conn.cursor()
+    cursor.execute("SELECT id, title, x_post_text FROM processed_news WHERE id LIKE ?", (f'{article_id}%',))
+    matches = cursor.fetchall()
+    conn.close()
+
+    if not matches:
+        print(f"❌ ID '{article_id}'에 매칭되는 기사가 없습니다.")
+        return
+    if len(matches) > 1:
+        print(f"⚠️  ID '{article_id}'에 여러 기사가 매칭됩니다:")
+        for m in matches:
+            print(f"  - {m[0]}")
+        return
+
+    full_id, title, x_text = matches[0]
+
+    if not x_text:
+        print(f"❌ X 포스트 초안이 없습니다: {title}")
+        print(f"   기사 본문을 읽고 X 포스트를 작성한 뒤 save_x_draft()로 저장하세요.")
+        print(f"   (CLAUDE.md Section 5 참조)")
+        return
+
+    char_count = len(x_text)
+    print(f"\n🐦 X 포스트 미리보기")
+    print(f"   기사: {title}")
+    print(f"   글자 수: {char_count}자")
+    print(f"{'━' * 50}")
+    print(x_text)
+    print(f"{'━' * 50}")
+    print(f"\n게시: python3 -m news_curator.run_pipeline --x-post {full_id[:12]}")
+
+
+def x_post_article(article_id: str):
+    """X에 실제 게시"""
+    from .x_poster import post_to_x
+
+    # 부분 ID 지원
+    conn = db.get_connection()
+    cursor = conn.cursor()
+    cursor.execute("SELECT id, title, x_post_text, x_post_id FROM processed_news WHERE id LIKE ?", (f'{article_id}%',))
+    matches = cursor.fetchall()
+    conn.close()
+
+    if not matches:
+        print(f"❌ ID '{article_id}'에 매칭되는 기사가 없습니다.")
+        return
+    if len(matches) > 1:
+        print(f"⚠️  ID '{article_id}'에 여러 기사가 매칭됩니다:")
+        for m in matches:
+            print(f"  - {m[0]}")
+        return
+
+    full_id, title, x_text, existing_tweet_id = matches[0]
+
+    if existing_tweet_id:
+        print(f"⚠️  이미 게시된 기사입니다.")
+        print(f"   Tweet ID: {existing_tweet_id}")
+        print(f"   URL: https://x.com/i/status/{existing_tweet_id}")
+        return
+
+    if not x_text:
+        print(f"❌ X 포스트 초안이 없습니다: {title}")
+        print(f"   기사 본문을 읽고 X 포스트를 작성한 뒤 save_x_draft()로 저장하세요.")
+        print(f"   (CLAUDE.md Section 5 참조)")
+        return
+
+    print(f"\n🐦 X 게시 중...")
+    print(f"   기사: {title}")
+    print(f"{'─' * 40}")
+    print(x_text)
+    print(f"{'─' * 40}")
+
+    result = post_to_x(x_text)
+
+    if result.get('success'):
+        tweet_id = result['tweet_id']
+        db.update_article_x_posted(full_id, tweet_id)
+        print(f"\n✅ X 게시 완료!")
+        print(f"   Tweet ID: {tweet_id}")
+        print(f"   URL: https://x.com/i/status/{tweet_id}")
+    else:
+        print(f"\n❌ X 게시 실패: {result.get('error', 'Unknown error')}")
 
 
 # ── DB 조회 CLI ────────────────────────────────────
@@ -317,6 +469,20 @@ def _show_db_detail(article_id: str):
         print(f"  발행:     {article['wp_status']}")
     if article.get('completed_at'):
         print(f"  완료:     {article['completed_at'][:16]}")
+
+    # X 포스트 정보
+    if article.get('x_post_text') or article.get('x_post_id'):
+        print(f"\n🐦 X 포스트:")
+        if article.get('x_post_id'):
+            print(f"  게시됨:   {article.get('x_posted_at', '')[:16]}")
+            print(f"  Tweet ID: {article['x_post_id']}")
+            print(f"  URL:      https://x.com/i/status/{article['x_post_id']}")
+        elif article.get('x_post_text'):
+            print(f"  상태:     초안 (미게시)")
+            print(f"  글자 수:  {len(article['x_post_text'])}/280")
+            print(f"  {'─' * 40}")
+            print(f"  {article['x_post_text']}")
+            print(f"  {'─' * 40}")
 
     if article.get('approval_keywords'):
         kw = article['approval_keywords']
@@ -663,10 +829,52 @@ def main():
     parser.add_argument("--search", type=str, metavar="QUERY", help="의미 기반 기사 검색 (ChromaDB)")
     parser.add_argument("--similar", type=str, metavar="ID", help="유사 기사 검색")
     parser.add_argument("--index", action="store_true", help="전체 기사 벡터 인덱싱")
+    parser.add_argument("--x-preview", type=str, metavar="ID", help="X 포스트 초안 미리보기")
+    parser.add_argument("--x-post", type=str, metavar="ID", help="X에 실제 게시")
+
+    # X-fast 파이프라인
+    parser.add_argument("--xf-scan", action="store_true", help="X-fast: RSS 스캔 + 텔레그램 알림")
+    parser.add_argument("--xf-show", action="store_true", help="X-fast: 대기열 확인")
+    parser.add_argument("--xf-next", action="store_true", help="X-fast: 다음 기사 가져오기")
+    parser.add_argument("--xf-preview", type=str, metavar="ID", help="X-fast: 초안 미리보기")
+    parser.add_argument("--xf-post", type=str, metavar="ID", help="X-fast: X에 게시")
+    parser.add_argument("--xf-complete", type=str, metavar="ID", help="X-fast: 완료 처리")
+    parser.add_argument("--hours", type=int, default=12, help="스캔 시간 범위 (기본 12)")
+    parser.add_argument("--top", type=int, default=10, help="상위 N개 (기본 10)")
+
+    # 통합 큐
+    parser.add_argument("--queue-status", action="store_true", help="통합 큐 상태 (웹사이트 + X-fast)")
+    parser.add_argument("--promote", type=str, metavar="XFAST_ID", help="X-fast → 웹사이트 파이프라인 승격")
 
     args = parser.parse_args()
 
-    if args.index:
+    # 통합 큐 명령
+    if args.queue_status:
+        show_queue_status()
+        return
+    elif args.promote:
+        promote_article(args.promote)
+        return
+
+    # X-fast 파이프라인 디스패치
+    if args.xf_scan:
+        x_fast_pipeline.xfast_scan(hours=args.hours, top_n=args.top)
+    elif args.xf_show:
+        x_fast_pipeline.xfast_show()
+    elif args.xf_next:
+        x_fast_pipeline.xfast_next()
+    elif args.xf_preview:
+        x_fast_pipeline.xfast_preview(args.xf_preview)
+    elif args.xf_post:
+        x_fast_pipeline.xfast_post(args.xf_post)
+    elif args.xf_complete:
+        x_fast_pipeline.xfast_complete(args.xf_complete)
+    # 기존 파이프라인 디스패치
+    elif args.x_preview:
+        x_preview_article(args.x_preview)
+    elif args.x_post:
+        x_post_article(args.x_post)
+    elif args.index:
         vector_index()
     elif args.search:
         vector_search(args.search, n=args.limit)

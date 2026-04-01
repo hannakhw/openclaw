@@ -1,0 +1,190 @@
+{
+  "research_id": "spotify_ai_playlists",
+  "article_id": "7f5769f44556",
+  "topic": "Spotify AI Prompted Playlists UK 등 4개국 확대",
+  "research_date": "2026-02-24",
+  "original_source": {
+    "title": "Spotify rolls out AI-powered Prompted Playlists to the UK and other markets",
+    "url": "https://techcrunch.com/2026/02/23/spotify-ai-prompted-playlists-uk-markets/",
+    "publisher": "TechCrunch",
+    "date": "2026-02-23"
+  },
+  "summary": "스포티파이가 AI 기반 '프롬프티드 플레이리스트(Prompted Playlist)' 기능을 영국, 아일랜드, 호주, 스웨덴 4개국 프리미엄 구독자에게 베타로 확대 출시했다. 이 기능은 메타의 라마(Llama) LLM을 기반으로 사용자가 자연어로 원하는 음악을 설명하면 개인화된 플레이리스트를 자동 생성한다. 2025년 12월 뉴질랜드 베타 출시 이후 2026년 1월 미국·캐나다, 2월 영국 등으로 확대 중이다.",
+  "key_facts": {
+    "feature_name": "Prompted Playlist (프롬프티드 플레이리스트)",
+    "expansion_markets": ["영국(UK)", "아일랜드(Ireland)", "호주(Australia)", "스웨덴(Sweden)"],
+    "previous_markets": ["뉴질랜드(New Zealand, 2025년 12월)", "미국(US, 2026년 1월)", "캐나다(Canada, 2026년 1월)"],
+    "total_markets": 7,
+    "availability": "프리미엄 구독자 전용 (무료 티어 이용 불가)",
+    "language": "영어 프롬프트만 지원",
+    "status": "베타 테스트 중",
+    "usage_limits": "베타 기간 중 사용 횟수 제한 있음 (약 20~30회 프롬프트 제한 보고)",
+    "ai_technology": "메타(Meta)의 라마(Llama) LLM 기반, 도메인 특화 파인튜닝, vLLM으로 추론 서빙",
+    "launch_timeline": {
+      "2024-04": "AI Playlist 최초 베타 출시 (초기 버전)",
+      "2025-12-10": "Prompted Playlist로 리브랜딩, 뉴질랜드 베타 출시",
+      "2026-01-22": "미국·캐나다 확대",
+      "2026-02-23": "영국·아일랜드·호주·스웨덴 확대"
+    }
+  },
+  "feature_details": {
+    "how_it_works": [
+      "사용자가 자연어로 원하는 음악을 설명 (분위기, 활동, 시대, 장르, 가사, 악기, TV 프로그램 등)",
+      "AI가 사용자의 전체 스포티파이 청취 이력 + 실시간 음악 트렌드·차트·문화를 분석",
+      "개인화된 플레이리스트를 자동 생성",
+      "각 곡마다 선정 이유를 설명하는 한 줄 설명 포함",
+      "일간/주간 자동 갱신(refresh) 설정 가능",
+      "친구에게 공유 시 상대방 취향에 맞게 자동 재조정"
+    ],
+    "ai_architecture": {
+      "base_model": "Meta Llama LLM",
+      "training": "도메인 적응(domain adaptation), 인간 참여형 훈련(human-in-the-loop), 멀티태스크 파인튜닝",
+      "training_data": "내부 예제 + 음악 전문가 큐레이션 데이터 + 합성 데이터(프롬프트 엔지니어링 기반)",
+      "serving": "vLLM으로 대규모 서빙 및 추론",
+      "personalization": "계정 생성 이후 전체 청취 이력 활용, 최근 청취뿐 아닌 전체 아크(arc) 분석"
+    },
+    "difference_from_original": "2024년 초기 AI Playlist 대비 더 긴 프롬프트 지원, 실시간 트렌드 반영, 전체 청취 이력 활용, 곡별 선정 이유 설명, 자동 갱신 기능 추가"
+  },
+  "numerical_data": {
+    "spotify_global": {
+      "total_mau": "7억 5,100만 명 (Q4 2025, 전년 대비 11% 증가)",
+      "premium_subscribers": "2억 9,000만 명 (전년 대비 10% 증가)",
+      "q4_mau_net_adds": "3,800만 명 (역대 최대)",
+      "q4_revenue": "45억 3,000만 유로 (전년 대비 13% 성장, 환율 불변 기준)",
+      "gross_margin": "33.1% (전년 대비 83bp 개선)",
+      "operating_income": "7억 100만 유로",
+      "annual_operating_profit_2025": "25억 달러",
+      "total_playlists_created": "약 90억 개",
+      "total_tracks": "1억 곡 이상",
+      "total_podcasts": "700만 개 이상",
+      "industry_payout_2025": "110억 달러 이상 (음악 산업에 지급)"
+    },
+    "spotify_korea": {
+      "korea_mau": "424만 명 (2025년 8월 기준)",
+      "korea_yoy_growth": "168% (전년 대비 증가)",
+      "korea_market_rank": "3위 (유튜브뮤직, 멜론에 이어)",
+      "youtube_music_korea_mau": "1,010만 명",
+      "melon_korea_mau": "620만 명"
+    }
+  },
+  "quotes": [
+    {
+      "speaker": "구스타프 쇠데르스트룀(Gustav Söderström)",
+      "title": "스포티파이 공동 CEO",
+      "quote_en": "You don't just listen to Spotify, you control it.",
+      "quote_kr": "스포티파이는 단순히 듣는 것이 아니라 직접 제어하는 것이다.",
+      "context": "2025년 12월 프롬프티드 플레이리스트 발표 시"
+    },
+    {
+      "speaker": "구스타프 쇠데르스트룀(Gustav Söderström)",
+      "title": "스포티파이 공동 CEO",
+      "quote_en": "We consider ourselves the R&D department for the music industry...those who embrace this change and move fast, will benefit the most.",
+      "quote_kr": "우리는 스스로를 음악 산업의 R&D 부서로 여기며, 이 변화를 받아들이고 빠르게 움직이는 자가 가장 큰 혜택을 받을 것이다.",
+      "context": "Q4 2025 실적 발표"
+    },
+    {
+      "speaker": "다니엘 에크(Daniel Ek)",
+      "title": "스포티파이 CEO",
+      "quote_en": "The next wave of technology shifts—AI, new interfaces, wearables...will reshape how people discover and experience audio and media.",
+      "quote_kr": "AI, 새로운 인터페이스, 웨어러블 등 차세대 기술 전환이 사람들이 오디오와 미디어를 발견하고 경험하는 방식을 재편할 것이다.",
+      "context": "Q4 2025 실적 발표 전망"
+    },
+    {
+      "speaker": "가우탐 탈와르(Gautam Talwar)",
+      "title": "스포티파이 아시아태평양 총괄",
+      "quote_en": "Partnering with Naver, whose services are woven into the fabric of everyday digital life in Korea, enables us to bring those experiences even closer to listeners.",
+      "quote_kr": "한국인의 일상적 디지털 생활에 녹아든 네이버와의 파트너십을 통해 리스너에게 더 가까운 경험을 제공할 수 있게 되었다.",
+      "context": "네이버 파트너십 발표"
+    }
+  ],
+  "competitive_landscape": {
+    "spotify": {
+      "feature": "Prompted Playlist",
+      "status": "7개국 베타 (프리미엄 전용)",
+      "technology": "Meta Llama LLM 기반",
+      "launched": "2024년 4월 초기 버전, 2025년 12월 리뉴얼"
+    },
+    "youtube_music": {
+      "feature": "AI Playlist Generator",
+      "status": "2026년 2월 프리미엄 구독자 대상 출시",
+      "technology": "구글 AI 기반",
+      "note": "모바일 전용, 데스크톱 미지원"
+    },
+    "amazon_music": {
+      "feature": "Maestro",
+      "status": "2024년 출시, 미국 일부 사용자 베타",
+      "technology": "자체 AI",
+      "note": "텍스트+이모지 프롬프트 지원, 무료 티어는 30초 미리듣기만 가능"
+    },
+    "apple_music": {
+      "feature": "AI 플레이리스트 (개발 중)",
+      "status": "iOS 27에서 출시 예정 (2026년 가을 추정)",
+      "technology": "애플 인텔리전스 기반 추정",
+      "note": "현재 'For You' 큐레이션만 제공, 프롬프트 기반 생성 기능 없음"
+    },
+    "analysis": "스포티파이가 AI 플레이리스트 생성에서 가장 앞서 있으며, 유튜브뮤직이 빠르게 추격 중. 애플뮤직은 아직 프롬프트 기반 기능 미출시로 후발주자. 아마존뮤직 Maestro는 미국 한정 베타에 머물러 있어 확장 속도가 느림."
+  },
+  "user_concerns": {
+    "ai_generated_music_flooding": "사용자들이 AI 생성 음악이 추천에 넘치는 것에 대해 불만 표출",
+    "labeling_requests": "AI 생성 곡에 라벨링과 제한 요구",
+    "engagement_impact": "파워 유저들이 AI 콘텐츠 과잉으로 플랫폼 사용 감소 보고",
+    "molly_holder_response": "스포티파이 개인화 VP 몰리 홀더(Molly Holder)가 레딧 Q&A에서 해당 이슈 논의, 구체적 대응책은 제한적"
+  },
+  "korean_implications": {
+    "market_context": "스포티파이는 한국에서 424만 MAU로 3위, 168% 성장률로 급성장 중. 네이버와의 전략적 제휴로 한국 시장 공략 가속화.",
+    "ai_feature_availability": "현재 프롬프티드 플레이리스트는 영어만 지원하며 한국 미출시. 한국어 지원과 한국 시장 출시 시기가 핵심 관전 포인트.",
+    "competitive_impact": "한국 1위 유튜브뮤직도 AI 플레이리스트 출시. 멜론·지니뮤직 등 토종 서비스의 AI 대응 필요성 증가.",
+    "kpop_opportunity": "K-pop 글로벌 팬들이 AI 프롬프트로 '방탄소년단 스타일 에너지 플레이리스트' 등 생성 가능, K-pop 발견성(discoverability) 확대 기대.",
+    "naver_partnership": "네이버 생태계 통합으로 한국 사용자 접근성 향상. AI 기능 한국 출시 시 네이버 플랫폼과의 시너지 효과 기대."
+  },
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/02/23/spotify-ai-prompted-playlists-uk-markets/",
+      "title": "Spotify rolls out AI-powered Prompted Playlists to the UK and other markets - TechCrunch",
+      "type": "original",
+      "date": "2026-02-23"
+    },
+    {
+      "url": "https://newsroom.spotify.com/2026-02-23/prompted-playlist-prompts-to-try/",
+      "title": "3 Prompts to Try Using Prompted Playlist - Spotify Newsroom",
+      "type": "official",
+      "date": "2026-02-23"
+    },
+    {
+      "url": "https://www.digitalmusicnews.com/2026/02/23/spotify-prompted-playlist-expansion/",
+      "title": "Spotify Prompted Playlist Hits the UK, Ireland, Sweden, & Australia - Digital Music News",
+      "type": "additional",
+      "date": "2026-02-23"
+    },
+    {
+      "url": "https://newsroom.spotify.com/2025-12-10/spotify-prompted-playlists-algorithm-gustav-soderstrom/",
+      "title": "You're in Control: Spotify Lets You Steer the Algorithm - Spotify Newsroom",
+      "type": "additional",
+      "date": "2025-12-10"
+    },
+    {
+      "url": "https://newsroom.spotify.com/2026-02-10/spotify-q4-2025-earnings/",
+      "title": "Spotify Reports Fourth Quarter 2025 Earnings - Spotify Newsroom",
+      "type": "additional",
+      "date": "2026-02-10"
+    },
+    {
+      "url": "https://www.koreatimes.co.kr/amp/business/tech-science/20251106/spotify-tops-700-mil-users-after-price-hike-accelerates-expansion-in-korea",
+      "title": "Spotify tops 700 mil. users, accelerates expansion in Korea - Korea Times",
+      "type": "additional",
+      "date": "2025-11-06"
+    },
+    {
+      "url": "https://techcrunch.com/2025/12/10/spotify-tests-more-personalized-ai-powered-prompted-playlists/",
+      "title": "Spotify tests more personalized, AI-powered Prompted Playlists - TechCrunch",
+      "type": "additional",
+      "date": "2025-12-10"
+    },
+    {
+      "url": "https://techcrunch.com/2026/02/10/youtube-rolls-out-an-ai-playlist-generator-for-premium-users/",
+      "title": "YouTube rolls out an AI playlist generator for Premium users - TechCrunch",
+      "type": "additional",
+      "date": "2026-02-10"
+    }
+  ]
+}

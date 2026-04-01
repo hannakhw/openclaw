@@ -1,0 +1,79 @@
+{
+  "article_id": "56a8664eeba8",
+  "topic": "미국 AI 책임법(AI Accountability Act) 통과 및 편향 감사 의무화",
+  "researched_at": "2026-03-23T09:00:00",
+  "sources": [
+    {
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1694",
+      "title": "H.R.1694 - AI Accountability Act (Congress.gov)",
+      "type": "original",
+      "key_facts": "AI 책임법(H.R.1694), NTIA에 AI 시스템 신뢰성 보장을 위한 감사·평가·인증 등 책임 메커니즘 연구 및 보고서 제출 의무 부여"
+    },
+    {
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2164/text",
+      "title": "S.2164 - Algorithmic Accountability Act of 2025 (Congress.gov)",
+      "type": "original",
+      "key_facts": "알고리즘 책임법, FTC에 자동화 의사결정 시스템의 영향 평가 수행 의무 부여, 편향성·비차별 공정성 평가 포함, 결과 공개 의무"
+    },
+    {
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6356",
+      "title": "H.R.6356 - AI Civil Rights Act of 2025 (Congress.gov)",
+      "type": "additional",
+      "key_facts": "AI 시민권법, 주거·고용·의료 3대 분야 알고리즘 차별 금지, 독립 제3자 감사 의무화, 개인 소송권 부여"
+    },
+    {
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7110",
+      "title": "H.R.7110 - Eliminating Bias in Algorithmic Systems Act of 2026",
+      "type": "additional",
+      "key_facts": "연방기관 AI 사용 시 시민권 전담 사무소 설치 의무, 2년마다 알고리즘 편향 보고서 의회 제출"
+    },
+    {
+      "url": "https://leg.colorado.gov/bills/sb24-205",
+      "title": "Colorado AI Act SB 24-205",
+      "type": "additional",
+      "key_facts": "2026년 6월 30일 발효, 고위험 AI 시스템 배포 전 영향평가 의무화, 위반 시 건당 최대 2만 달러 벌금"
+    },
+    {
+      "url": "https://drata.com/blog/artificial-intelligence-regulations-state-and-federal-ai-laws-2026",
+      "title": "Artificial Intelligence Regulations: State and Federal AI Laws 2026 (Drata)",
+      "type": "additional",
+      "key_facts": "2026년 미국 AI 규제 전반 정리, 연방·주 차원 규제 병존 상황"
+    },
+    {
+      "url": "https://www.monahariri.com/blog/understanding-the-algorithmic-accountability-act-of-2025-a-new-era-of-ai-regulation",
+      "title": "Algorithmic Accountability Act of 2025 분석 (Mona Hariri)",
+      "type": "additional",
+      "key_facts": "FTC 제출 의무, 공개 요약 의무, 미이행 시 FTC법 위반으로 불공정·기만행위 처벌"
+    },
+    {
+      "url": "https://www.cpomagazine.com/data-protection/2026-ai-legal-forecast-from-innovation-to-compliance/",
+      "title": "2026 AI Legal Forecast (CPO Magazine)",
+      "type": "additional",
+      "key_facts": "2026년 AI 법률 전망, 규제 준수가 혁신의 전제 조건으로 부상"
+    }
+  ],
+  "key_data_points": {
+    "bills_count": "119대 의회에서 AI 관련 법안 최소 5건 이상 계류",
+    "colorado_penalty": "위반 건당 최대 2만 달러, 피해자 수 곱셈 적용",
+    "colorado_effective_date": "2026년 6월 30일",
+    "ftc_deadline": "2026년 3월 11일까지 AI 관련 FTC법 적용 정책 성명 발표 의무",
+    "commerce_deadline": "2026년 3월 11일까지 상무장관, 연방 정책과 충돌하는 주법 평가 보고서 발표",
+    "nyc_ll144": "뉴욕시 Local Law 144, 자동화 고용 결정 도구 편향 감사 의무화 (이미 시행 중)",
+    "ai_civil_rights_act_scope": "주거·고용·의료 3대 분야",
+    "nist_framework": "NIST AI RMF 및 ISO 42001 준수 시 적극적 항변 가능"
+  },
+  "quotes": [
+    {
+      "source": "Yvette Clarke 하원의원 (D-NY)",
+      "quote": "알고리즘이 시민의 삶을 결정하는 시대에, 공정성과 투명성은 선택이 아닌 의무이다"
+    },
+    {
+      "source": "Edward Markey 상원의원 (D-MA)",
+      "quote": "연방기관이 AI를 사용할 때 시민권 보호를 위한 전담 감시 체계가 반드시 필요하다"
+    },
+    {
+      "source": "산업계 반응 (로비스트)",
+      "quote": "개인 소송권 조항은 소송 폭발을 야기할 수 있으며, 중소기업에 과도한 부담이 될 것이다"
+    }
+  ]
+}

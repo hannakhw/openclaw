@@ -1,0 +1,93 @@
+{
+  "topic": "앤스로픽 펜타곤 AI 안전 블랙리스트",
+  "article_id": "0303dd0da0f0",
+  "research_date": "2026-02-28",
+  "summary": "앤스로픽이 펜타곤의 AI 무제한 사용 요구를 거부하자 트럼프 행정부가 전 연방기관 사용 중단 명령 및 공급망 위험 기업 지정",
+  "key_data_points": [
+    {
+      "data": "앤스로픽-펜타곤 계약 규모 2억 달러(약 2,900억 원)",
+      "source": "TechCrunch, CNBC"
+    },
+    {
+      "data": "클로드는 기밀 군사 네트워크에 배치된 유일한 프론티어 AI 모델",
+      "source": "TechCrunch"
+    },
+    {
+      "data": "피터 헤그세스 국방장관 최후통첩: 2월 27일 오후 5시까지",
+      "source": "Washington Post"
+    },
+    {
+      "data": "다리오 아모데이 CEO: 양심상 해당 요구에 동의할 수 없다",
+      "source": "TechCrunch, NPR"
+    },
+    {
+      "data": "앤스로픽 연간 매출 140억 달러(약 20조 3,000억 원), IPO 준비 중",
+      "source": "CNBC"
+    },
+    {
+      "data": "공급망 위험 지정 - 통상 중국 등 적대국 기업에만 적용",
+      "source": "Washington Post"
+    },
+    {
+      "data": "국방물자생산법(DPA) 발동 검토",
+      "source": "CNBC, NPR"
+    },
+    {
+      "data": "6개월 전환 기간 부여, 클로드 대체 시 3~12개월 소요",
+      "source": "TechCrunch"
+    },
+    {
+      "data": "오픈AI, 구글, xAI도 각각 2억 달러 국방계약 보유",
+      "source": "NPR"
+    },
+    {
+      "data": "샘 올트먼 오픈AI CEO: 앤스로픽의 레드라인에 공감 표명",
+      "source": "TechCrunch"
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "다리오 아모데이 (앤스로픽 CEO)",
+      "quote": "양심상 해당 요구에 동의할 수 없다",
+      "source": "TechCrunch"
+    },
+    {
+      "speaker": "피터 헤그세스 (국방장관)",
+      "quote": "앤스로픽의 입장은 미국 원칙에 근본적으로 양립할 수 없다",
+      "source": "Washington Post"
+    }
+  ],
+  "korea_implications": [
+    "한국 국방 AI 도입 시 윤리적 가이드라인 선제 마련 필요",
+    "AI 기업의 정부 사업 참여 시 사용 범위 명확화 필요",
+    "AI 안전과 국가 안보 사이의 균형점에 대한 글로벌 논의 참여 필요",
+    "공급망 위험 지정이 자국 기업에 적용된 전례로서 규제 리스크 환기"
+  ],
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/02/27/anthropic-vs-the-pentagon-whats-actually-at-stake/",
+      "title": "TechCrunch - Anthropic vs the Pentagon: What's actually at stake",
+      "type": "original"
+    },
+    {
+      "url": "https://www.washingtonpost.com/technology/2026/02/27/trump-anthropic-claude-drop/",
+      "title": "Washington Post - Trump orders agencies to drop Anthropic",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/02/27/trump-anthropic-ai-pentagon.html",
+      "title": "CNBC - Trump Anthropic AI Pentagon",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.npr.org/2026/02/27/nx-s1-5729118/trump-anthropic-pentagon-openai-ai-weapons-ban",
+      "title": "NPR - Trump Anthropic Pentagon AI weapons ban",
+      "type": "additional"
+    },
+    {
+      "url": "https://byline.network/2026/02/25-519/",
+      "title": "바이라인네트워크",
+      "type": "additional"
+    }
+  ]
+}

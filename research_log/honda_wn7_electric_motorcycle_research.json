@@ -1,0 +1,81 @@
+{
+  "topic": "Honda WN7 Electric Motorcycle iF Design Gold Award",
+  "article_id": "79b9df78ad0d",
+  "research_date": "2026-03-23",
+  "sources": [
+    {
+      "url": "https://electrek.co/2026/03/23/hondas-new-full-size-electric-motorcycle-snags-awards-on-way-to-production/",
+      "title": "Electrek - Honda's new full-size electric motorcycle snags awards",
+      "type": "original"
+    },
+    {
+      "url": "https://global.honda/en/topics/2026/c_2026-03-19eng.html",
+      "title": "Honda Global - WN7 iF DESIGN AWARD 2026 Gold Award",
+      "type": "official"
+    },
+    {
+      "url": "https://www.rideapart.com/news/790586/honda-wn7-electric-motorcycle-if-design-award/",
+      "title": "RideApart - Honda WN7 iF Design Award",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.motorcyclenews.com/bike-reviews/honda/wn7/2026/",
+      "title": "MCN - Honda WN7 2026 Full Review & Specs",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.revzilla.com/common-tread/2026-honda-wn7-first-look-big-reds-first-ever-electric-motorcycle",
+      "title": "RevZilla - 2026 Honda WN7 First Look",
+      "type": "additional"
+    }
+  ],
+  "key_data": {
+    "model": "Honda WN7",
+    "naming": "W=Be the Wind, N=Naked, 7=power class",
+    "award": "iF DESIGN AWARD 2026 Gold Award (Product Design)",
+    "award_note": "Honda 최초 iF 골드 수상",
+    "max_power": "50kW (67bhp)",
+    "continuous_power": "24bhp",
+    "a1_version_power": "15bhp (A1 라이선스용)",
+    "max_torque": "100Nm (74 lb-ft)",
+    "equivalent_ice": "출력 600cc급, 토크 1000cc급",
+    "battery": "9.3kWh 리튬이온, 349.44V, 공랭식",
+    "range": "약 130-140km (87마일)",
+    "fast_charging": "CCS2, 20-80% 30분",
+    "home_charging_3pin": "5.5시간 (0-100%)",
+    "wallbox_6kva": "2.4시간",
+    "weight": "218kg",
+    "seat_height": "800mm",
+    "0_to_100kmh": "4.6초",
+    "top_speed": "129km/h (연속 113km/h)",
+    "frame": "프레임리스, 배터리 케이스가 차체 구조",
+    "front_brake": "듀얼 296mm 디스크, 2피스톤 캘리퍼, 코너링 ABS",
+    "rear_brake": "싱글 256mm 디스크, 코너링 ABS",
+    "front_suspension": "43mm USD 포크",
+    "rear_suspension": "싱글 쇼크",
+    "tires_front": "120/70 x 17",
+    "tires_rear": "150/60 x 17",
+    "price_uk": "12,999 GBP",
+    "price_usd_approx": "약 17,000 USD",
+    "availability_eu_uk": "2026년 3월",
+    "availability_us": "2026년 여름"
+  },
+  "quotes": {
+    "honda_exec": {
+      "name": "Toshinobu Minami",
+      "title": "혼다 R&D 디자인센터 전무이사 겸 COO",
+      "quote": "We are extremely honored to receive the Gold Award for the first time ever. Honda will continue to create new values that surprise and inspire people and provide the joy of expanding their life's potential."
+    },
+    "if_jury": {
+      "quote": "The Honda WN7 electric motorcycle masterfully combines classic motorbike DNA with a confident electric identity...resulting in a unique design that is more than the sum of its parts. Bravo!"
+    }
+  },
+  "design_concept": "Be the Wind - 기능성을 정제하여 모터사이클 디자인의 본질을 실현",
+  "design_features": [
+    "프레임리스 구조 (배터리 케이스가 바디 프레임 역할)",
+    "CB시리즈 스트리트파이터 실루엣 계승",
+    "수평형 바 헤드라이트",
+    "블랙 바디 + 골드 컴포넌트 악센트",
+    "벨트 드라이브 (저유지보수)"
+  ]
+}

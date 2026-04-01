@@ -1,0 +1,14 @@
+{
+  "title": "멀티버스컴퓨팅, 양자 영감 AI 압축 모델 '하이퍼노바 60B' 무료 공개... \"AI는 근본적으로 잘못된 방식으로 만들어지고 있다\"",
+  "category": "인공지능",
+  "tags": ["AI압축", "양자컴퓨팅", "멀티버스컴퓨팅", "하이퍼노바", "CompactifAI", "텐서네트워크", "온디바이스AI", "LLM경량화", "오픈소스AI", "허깅페이스"],
+  "요약": "스페인 스타트업 멀티버스컴퓨팅이 오픈AI의 gpt-oss-120B를 양자 영감 텐서 네트워크 기술로 50% 압축한 '하이퍼노바 60B 2602' 모델을 허깅페이스에 무료 공개했다. 61GB를 32GB로 줄이면서도 에이전트 도구 사용 성능은 5배 향상되었으며, 추론 비용은 50~80% 절감된다. 기업가치 15억 유로(약 2조 5,875억 원)의 이 회사는 5억 유로 규모 신규 펀딩을 추진 중이며, AI 모델의 '효율화 경쟁' 시대를 선도하고 있다.",
+  "sources": [
+    "https://techcrunch.com/2026/02/24/spanish-soonicorn-multiverse-computing-releases-free-compressed-ai-model/",
+    "https://www.globenewswire.com/news-release/2026/02/24/3243695/0/en/Multiverse-Computing-Opens-Full-Access-to-HyperNova-60B-2602-on-Hugging-Face.html",
+    "https://siliconangle.com/2026/02/10/report-ai-model-compression-startup-multiverse-seeking-e500m-funding-round/",
+    "https://quantumzeitgeist.com/multiverse-computing-hypernova-60b-llm-compression/",
+    "https://fortune.com/2025/10/09/artificial-intelligence-multiverse-computing-compressed-ai-models-slms/",
+    "https://multiversecomputing.com/resources/multiverse-computing-raises-usd215m-to-scale-ground-breaking-technology-that-compresses-llms-by"
+  ]
+}

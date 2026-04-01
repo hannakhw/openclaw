@@ -1,0 +1,135 @@
+{
+  "topic": "디스코드 연령 인증 글로벌 롤아웃 연기",
+  "date": "2026-02-25",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/02/24/discord-delays-global-rollout-of-age-verification-after-backlash/",
+      "title": "Discord delays global rollout of age verification after backlash - TechCrunch",
+      "type": "original"
+    },
+    {
+      "url": "https://discord.com/blog/getting-global-age-assurance-right-what-we-got-wrong-and-whats-changing",
+      "title": "Getting Global Age Assurance Right: What We Got Wrong and What's Changing - Discord Blog",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.eff.org/deeplinks/2026/02/discord-voluntarily-pushes-mandatory-age-verification-despite-recent-data-breach",
+      "title": "Discord Voluntarily Pushes Mandatory Age Verification Despite Recent Data Breach - EFF",
+      "type": "additional"
+    },
+    {
+      "url": "https://fortune.com/2026/02/24/discord-peter-thiel-backed-persona-identity-verification-breach/",
+      "title": "Discord cuts ties with Peter Thiel-backed Persona verification software - Fortune",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.pcgamer.com/software/platforms/discord-delays-its-global-age-verification-rollout-and-cuts-ties-with-peter-thiel-backed-verification-vendor-after-upsetting-almost-everyone-on-earth-weve-made-mistakes/",
+      "title": "Discord delays age verification rollout and cuts ties with Peter Thiel-backed vendor - PC Gamer",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.technobezz.com/news/discord-delays-global-age-verification-rollout-to-late-2026-after-user-backlash",
+      "title": "Discord Delays Global Age Verification Rollout to Late 2026 After User Backlash - Technobezz",
+      "type": "additional"
+    },
+    {
+      "url": "https://zdnet.co.kr/view/?no=20260210093020",
+      "title": "디스코드, 모든 이용자에게 3월부터 연령 인증 적용 - ZDNet Korea",
+      "type": "additional"
+    }
+  ],
+  "key_facts": [
+    "디스코드가 2026년 3월로 예정됐던 글로벌 연령 인증 롤아웃을 2026년 하반기로 연기했다",
+    "연기 결정은 사용자들의 대규모 반발(backlash)에 따른 것이다",
+    "디스코드는 피터 틸(Peter Thiel)의 파운더스 펀드가 투자한 신원 확인 업체 퍼소나(Persona)와의 파트너십을 종료했다",
+    "퍼소나는 영국에서 1월 한 달간 제한적으로 테스트됐으며, 한 달도 안 돼 계약이 해지됐다",
+    "2025년 10월 제3자 벤더(5CA) 해킹으로 약 7만 명 이상의 사용자 정부 발행 신분증이 유출된 전력이 있다",
+    "보안 연구자들이 퍼소나의 미국 정부 인가 엔드포인트에서 약 2,500개의 접근 가능한 파일을 발견했다",
+    "퍼소나는 269종의 검증 체크를 수행 중이었으며, 테러·간첩 등 14개 카테고리의 '부정적 미디어' 스크리닝, 정치적 노출인물(PEP) 검색, 감시 리스트 대조 등을 포함했다",
+    "디스코드 사용자의 90% 이상은 연령 인증이 필요 없으며, 연령 제한 콘텐츠에 접근하려는 소수만 인증이 필요하다",
+    "새로운 인증 방식으로 신용카드 인증, 온디바이스(on-device) 얼굴 연령 추정, 신분증 제출, 계정 수준 신호(가입 기간, 결제 이력, 활동 패턴) 분석 등을 제공한다",
+    "얼굴 연령 추정을 제공하는 모든 파트너사는 반드시 온디바이스(on-device)에서만 처리해야 하며, 이 기준을 충족하지 못하면 파트너십을 맺지 않겠다고 선언했다",
+    "k-ID는 영국, 호주, 브라질에서 현지 법률에 따라 계속 사용된다",
+    "퍼소나는 오픈AI(OpenAI), 라임(Lime), 로블록스(Roblox) 등에도 인증 서비스를 제공 중이다",
+    "EFF(전자프론티어재단)는 디스코드의 연령 인증 자발적 도입에 강한 우려를 표명했다",
+    "디스코드는 글로벌 출시 전 모든 벤더의 관행을 공개 문서화하고, 기술 블로그를 통해 자동 연령 판별 시스템의 방법론을 설명하겠다고 약속했다",
+    "미인증 계정은 민감한 콘텐츠 블러 해제 불가, 연령 제한 채널/서버 접속 제한, 스테이지 발언 권한 제한 등의 제약을 받는다"
+  ],
+  "numerical_data": [
+    "디스코드 월간 활성 사용자(MAU) 2억 명 이상(200 million+)",
+    "2026년 Q4까지 MAU 3억 명 돌파 전망, 아시아태평양 지역이 전체 사용자의 34% 차지",
+    "사용자의 90% 이상은 연령 인증이 필요 없음",
+    "2025년 10월 데이터 유출로 약 7만 명(70,000+) 사용자의 정부 신분증 노출",
+    "퍼소나 엔드포인트에서 약 2,500개의 접근 가능한 파일 발견",
+    "퍼소나가 수행한 269종의 검증 체크(14개 카테고리 포함)",
+    "인증 데이터 임시 보관 기간: 최대 7일 후 삭제",
+    "원래 롤아웃 예정: 2026년 3월 → 연기 후: 2026년 하반기",
+    "영국에서의 퍼소나 테스트 기간: 2026년 1월(약 1개월 미만)",
+    "디스코드 게임 개발 시장 점유율: 15.2% (2025년 6월 기준)"
+  ],
+  "quotes": [
+    {
+      "speaker": "스탠 비슈네프스키(Stanislav Vishnevskiy), 디스코드 공동창업자/CTO",
+      "quote": "The way this landed, many of you walked away thinking we're requiring face scans and ID uploads from everyone just to use Discord. That's not what's happening, but the fact that so many people believe it tells us we failed at our most basic job.",
+      "translation": "이번 발표가 전달된 방식 때문에, 많은 분들이 디스코드를 사용하려면 모든 사람에게 얼굴 스캔과 신분증 업로드를 요구하는 것으로 오해하셨습니다. 그것은 사실이 아니지만, 그렇게 많은 사람들이 그렇게 믿고 있다는 것 자체가 우리가 가장 기본적인 역할에 실패했다는 것을 말해줍니다."
+    },
+    {
+      "speaker": "릭 송(Rick Song), 퍼소나 CEO",
+      "quote": "We have no relationship whatsoever with ICE, Palantir.",
+      "translation": "우리는 ICE(이민세관집행국)나 팔란티어와 어떤 관계도 없습니다."
+    },
+    {
+      "speaker": "디스코드 공식 블로그",
+      "quote": "Over 90% of users will never need to verify their age to continue using Discord exactly as they do today.",
+      "translation": "90% 이상의 사용자는 현재와 정확히 동일하게 디스코드를 계속 사용하기 위해 연령 인증을 할 필요가 없습니다."
+    },
+    {
+      "speaker": "디스코드 공식 블로그",
+      "quote": "Your age group is private. No other user on Discord can see it.",
+      "translation": "당신의 연령대 정보는 비공개입니다. 디스코드의 다른 어떤 사용자도 이를 볼 수 없습니다."
+    },
+    {
+      "speaker": "EFF(전자프론티어재단)",
+      "quote_summary": "얼굴 연령 추정 도구는 특히 유색인종, 트랜스젠더 및 논바이너리, 장애인에게 '악명 높게 신뢰할 수 없다(notoriously unreliable)'. 현재 완전한 프라이버시 보호, 보편적 접근성, 일관된 정확성을 동시에 갖춘 기술은 없다.",
+      "translation": "EFF는 디스코드가 법적 의무 없이 자발적으로 신원 확인을 확대하는 것이 야기할 피해를 재고할 것을 촉구했다."
+    }
+  ],
+  "korean_implications": [
+    "한국은 이미 게임 산업을 중심으로 강력한 연령 인증 체계(주민번호, 휴대폰 인증 등)를 운영 중이며, 디스코드의 글로벌 연령 인증은 한국 사용자에게 이중 인증 부담으로 작용할 수 있다",
+    "한국과 대만은 전 세계에서 가장 높은 음성 채팅 대 텍스트 비율을 보여, 디스코드가 한국에서 특히 게이머 커뮤니티의 핵심 소통 플랫폼으로 자리잡고 있음을 시사한다",
+    "아시아태평양 지역이 디스코드 사용자의 34%를 차지하며, 한국은 이 지역의 핵심 시장 중 하나이다",
+    "한국에서는 셧다운제(게임 시간 제한) 폐지(2021년) 이후에도 청소년 보호 논의가 활발하며, 디스코드의 연령 인증 정책은 한국 규제 당국에도 참고 사례가 될 수 있다",
+    "한국 ZDNet 등 국내 매체에서도 디스코드 연령 인증 도입을 보도, 국내 사용자들의 관심과 우려가 존재한다",
+    "퍼소나와의 계약 해지 및 데이터 유출 사건은 한국의 개인정보보호법(PIPA) 강화 추세와 맞물려 데이터 보안 이슈로 부각될 수 있다",
+    "한국 게임·IT 커뮤니티에서 디스코드는 사실상 표준 커뮤니케이션 도구로, 연령 인증 의무화가 실제 시행될 경우 대체 플랫폼(카카오톡, 네이버 밴드 등)으로의 이탈 가능성도 있다"
+  ],
+  "timeline": [
+    {
+      "date": "2025년 10월",
+      "event": "제3자 벤더 5CA 해킹으로 약 7만 명의 정부 신분증 유출"
+    },
+    {
+      "date": "2026년 1월",
+      "event": "영국에서 퍼소나(Persona)를 통한 연령 인증 제한적 테스트 시작"
+    },
+    {
+      "date": "2026년 2월 초",
+      "event": "디스코드, 3월부터 모든 사용자에게 연령 인증 적용 계획 발표 → 글로벌 반발 촉발"
+    },
+    {
+      "date": "2026년 2월 24일",
+      "event": "디스코드, 글로벌 롤아웃을 2026년 하반기로 연기 발표. 퍼소나와 파트너십 종료. 온디바이스 처리 의무화, 신용카드 인증 옵션 추가 등 새 기준 제시"
+    },
+    {
+      "date": "2026년 하반기(예정)",
+      "event": "새로운 기준과 투명성 강화 조치를 적용한 글로벌 연령 인증 롤아웃"
+    }
+  ],
+  "context": {
+    "what_is_age_verification": "디스코드가 모든 사용자를 기본적으로 '10대 적합 경험(teen-appropriate experience)'에 배치하고, 성인으로 확인된 사용자에게만 연령 제한 콘텐츠 접근을 허용하는 시스템. 인증 방법으로는 얼굴 연령 추정(AI 기반), 정부 신분증 제출, 신용카드 인증, 계정 활동 패턴 분석 등이 있다.",
+    "why_backlash": "1) 모든 사용자에게 얼굴 스캔/신분증을 요구하는 것으로 오해 확산, 2) 2025년 10월 데이터 유출로 인한 신뢰 저하, 3) 피터 틸 관련 퍼소나의 감시 연계 우려, 4) 얼굴 인식 기술의 편향성(유색인종, 성소수자, 장애인에 불리), 5) 익명성·가명 활동의 위축 우려",
+    "discord_response": "글로벌 롤아웃 2026년 하반기로 연기, 퍼소나 파트너십 종료, 온디바이스 처리 의무화, 신용카드 인증 등 다양한 대안 도입, 벤더 관행 공개 문서화 약속",
+    "persona_controversy": "퍼소나는 피터 틸의 파운더스 펀드가 투자한 회사로, 보안 연구자들이 미국 정부 인가 엔드포인트에서 2,500개 파일과 269종의 검증 체크(감시 리스트 대조, 정치적 노출인물 검색 등)를 발견. CEO는 팔란티어·ICE와의 관계를 부인했으나, 오픈AI·로블록스 등에도 서비스 제공 중이라 파급 효과가 넓다"
+  },
+  "raw_content": "Discord announced on February 24, 2026 that it is delaying the global rollout of its age verification system from March 2026 to the second half of 2026. The delay comes after massive user backlash following the company's announcement that all users would be placed into a 'teen-appropriate experience' by default until verified as adults.\n\nKey trigger: Discord co-founder/CTO Stanislav Vishnevskiy acknowledged 'We've made mistakes' and that the company 'failed at our most basic job' of communicating the policy clearly. Many users believed Discord was requiring face scans and ID uploads from everyone.\n\nThe backlash was compounded by: (1) An October 2025 data breach through third-party vendor 5CA that exposed government IDs of approximately 70,000+ users, (2) Discord's partnership with Persona, backed by Peter Thiel's Founders Fund, which researchers found had 2,500 accessible files on a US government-authorized endpoint with 269 distinct verification checks including watchlist screening and politically exposed person searches.\n\nDiscord has now: ended the Persona partnership (after less than 1 month of UK testing), mandated that all facial age estimation must be performed entirely on-device, added credit card verification as an alternative, committed to publicly documenting all vendor practices before global launch, and clarified that 90%+ of users will never need to verify.\n\nThe EFF criticized Discord for voluntarily pushing identity verification without legal mandates, noting facial age estimation tools are 'notoriously unreliable' for people of color, trans/nonbinary people, and people with disabilities. EFF emphasized threats to pseudonymous speech essential for LGBTQ+ youth, abuse survivors, and political dissidents.\n\nDiscord has 200M+ monthly active users, with projections to reach 300M by Q4 2026. Asia-Pacific represents 34% of the user base, with Korea and Taiwan showing the highest voice-chat-to-text ratios globally."
+}

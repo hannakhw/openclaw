@@ -1,0 +1,64 @@
+{
+  "topic": "OpenAI AI alignment independent research funding",
+  "source_url": "https://openai.com/index/advancing-independent-research-ai-alignment/",
+  "additional_sources": [
+    "https://www.businesstoday.in/technology/story/openai-commits-75-million-to-independent-ai-alignment-research-fund-517155-2026-02-20",
+    "https://www.gov.uk/government/news/openai-and-microsoft-join-uks-international-coalition-to-safeguard-ai-development",
+    "https://alignmentproject.aisi.gov.uk/about"
+  ],
+  "key_facts": [
+    "오픈AI가 2026년 2월 19일 영국 AI안전연구소(UK AISI)가 설립한 글로벌 독립 AI 정렬 연구 기금 '얼라인먼트 프로젝트(The Alignment Project)'에 750만 달러(약 108억 7,500만 원, £560만)를 출연한다고 발표",
+    "마이크로소프트도 추가 지원에 참여하여 총 기금 규모가 £2,700만(약 3,400만 달러, 약 493억 원) 이상으로 확대",
+    "이번 발표는 인도 AI 임팩트 서밋에서 영국 데이비드 래미 부총리와 카니시카 나라얀 AI 장관이 공동 발표",
+    "얼라인먼트 프로젝트는 2025년 여름 최초 발표되었으며 현재 약 60개 프로젝트를 지원 중",
+    "오픈AI의 자금은 새로운 선발 프로세스를 만들지 않으며 기존 프로세스에 영향을 미치지 않음 - 이미 검증된 고품질 프로젝트의 지원 규모만 확대",
+    "연구 분야는 경제학, 게임이론, 인지과학, 암호학, 계산복잡도 이론, 정보이론 등 학제간 영역을 포괄",
+    "개별 프로젝트는 보통 £5만~£100만(약 6,300만~12억 6,000만 원) 규모의 지원금을 받으며 컴퓨팅 자원과 전문가 멘토링도 제공",
+    "르네상스 필란트로피(Renaissance Philanthropy)가 기금 운영을 관리",
+    "프로젝트 자문위원회에 요슈아 벤지오(Yoshua Bengio), 지코 콜터(Zico Kolter), 샤피 골드와서(Shafi Goldwasser), 안드레아 링컨(Andrea Lincoln) 등 세계적 전문가 참여"
+  ],
+  "numerical_data": [
+    {"value": "750만 달러(약 108억 7,500만 원)", "context": "오픈AI의 얼라인먼트 프로젝트 출연금(£560만)"},
+    {"value": "£2,700만(약 3,400만 달러, 약 493억 원)", "context": "얼라인먼트 프로젝트 총 기금 규모"},
+    {"value": "약 60개", "context": "현재 얼라인먼트 프로젝트가 지원 중인 연구 프로젝트 수"},
+    {"value": "£5만~£100만(약 6,300만~12억 6,000만 원)", "context": "개별 프로젝트당 지원금 범위"},
+    {"value": "1,000만 달러", "context": "오픈AI가 이전에 진행한 슈퍼얼라인먼트 패스트 그랜트(Superalignment Fast Grants) 총 규모"},
+    {"value": "10만~200만 달러", "context": "슈퍼얼라인먼트 패스트 그랜트 개별 지원금 범위"},
+    {"value": "2025년 여름", "context": "얼라인먼트 프로젝트 최초 발표 시점"}
+  ],
+  "quotes": [
+    {
+      "quote": "A healthy alignment ecosystem depends on independent teams testing diverse assumptions, developing alternative frameworks, and exploring conceptual, theoretical, and blue-sky ideas that may not align neatly with any one organization's roadmap.",
+      "source": "OpenAI 공식 블로그",
+      "speaker": "오픈AI"
+    },
+    {
+      "quote": "The hardest problems won't be solved by any one organisation working in isolation—we need independent teams testing different assumptions and approaches.",
+      "source": "GOV.UK 발표문",
+      "speaker": "오픈AI/영국 정부 관계자"
+    },
+    {
+      "quote": "Our funding does not create a new program or selection process, nor influence the existing process; it increases the number of already-vetted, high-quality projects that can be funded in the current round.",
+      "source": "OpenAI 공식 블로그",
+      "speaker": "오픈AI"
+    },
+    {
+      "quote": "AI offers us huge opportunities, but we will always be clear-eyed on the need to ensure safety is baked into it from the outset. We've built strong safety foundations which have put us in a position where we can start to realise the benefits of this technology.",
+      "source": "GOV.UK 발표문",
+      "speaker": "영국 정부 관계자"
+    },
+    {
+      "quote": "We can only unlock the full power of AI if people trust it – that's the mission driving all of us. Trust is one of the biggest barriers to AI adoption, and alignment research tackles this head-on. With fresh backing from OpenAI and Microsoft, we're supporting work that's crucial to ensuring AI delivers its huge benefits safely, confidently and for everyone.",
+      "source": "GOV.UK 발표문",
+      "speaker": "카니시카 나라얀(Kanishka Narayan) 영국 AI 장관"
+    },
+    {
+      "quote": "It's important to support research that would matter even if today's dominant methods turn out not to scale.",
+      "source": "OpenAI 공식 블로그",
+      "speaker": "오픈AI"
+    }
+  ],
+  "background": "AI 정렬(alignment)은 AI 시스템이 인간의 의도와 가치에 맞게 작동하도록 보장하는 핵심 연구 분야이다. AI 능력이 급격히 발전하면서 안전성 연구의 중요성이 더욱 부각되고 있다. 영국 AI안전연구소(UK AISI)는 2025년 여름 '얼라인먼트 프로젝트'를 출범시켜 독립적인 AI 정렬 연구를 지원하는 글로벌 기금을 조성했다. 이 프로젝트는 영국 정부, 캐나다 AI안전연구소, 슈미트 사이언스(Schmidt Sciences), AWS, 앤스로픽(Anthropic), 할시온 퓨처스(Halcyon Futures), 세이프AI펀드(Safe AI Fund), 영국 첨단연구발명국(ARIA) 등 정부·산업·자선기관의 국제 연합체가 지원한다. 오픈AI는 이전에도 슈퍼얼라인먼트 패스트 그랜트를 통해 1,000만 달러를 독립 연구자들에게 지원한 바 있으며, 이번 출연은 그 연장선에서 더 큰 규모의 글로벌 기금에 참여하는 것이다. 특히 오픈AI가 '프론티어 랩 밖에서 추진할 수 있는 독립적 연구와 개념적 접근을 지원해야 한다'고 명시한 점이 주목된다. 이는 AI 안전 연구가 단일 기업이 아닌 다양한 독립 연구팀의 협력을 통해 이뤄져야 한다는 인식이 확산되고 있음을 보여준다.",
+  "korea_implications": "한국에 대한 시사점은 다음과 같다. 첫째, 한국도 AI 안전 및 정렬 연구에 대한 독립적 연구 기반을 강화할 필요가 있다. 현재 한국은 AI 기술 개발에는 적극적이나 정렬·안전 연구 투자는 상대적으로 미흡하다. 둘째, 영국 AISI와 같은 정부 주도의 AI 안전 연구 기관 설립을 검토할 시점이다. 한국 정부는 2024년 AI 안전연구소 설립을 추진하고 있으나 구체적 연구 기금 조성에서는 영국·미국에 비해 뒤처져 있다. 셋째, 이번 프로젝트의 학제간 연구 접근(경제학, 게임이론, 인지과학, 암호학 등)은 한국 대학과 연구기관이 AI 안전 연구에 참여할 수 있는 다양한 경로를 시사한다. 넷째, 한국 기업들이 글로벌 AI 안전 연합체에 적극 참여하여 국제 표준 형성에 목소리를 낼 필요가 있다. 다섯째, 약 60개 프로젝트를 지원하는 얼라인먼트 프로젝트에 한국 연구팀도 지원을 고려할 만하며, 개별 프로젝트당 £5만~£100만의 지원금은 소규모 연구팀에게도 접근 가능한 규모이다.",
+  "raw_content_summary": "오픈AI가 2026년 2월 19일 영국 AI안전연구소(UK AISI)의 '얼라인먼트 프로젝트'에 750만 달러(£560만)를 출연한다고 발표했다. 이로써 얼라인먼트 프로젝트의 총 기금은 £2,700만(약 3,400만 달러)을 넘어서게 되었다. 마이크로소프트도 추가 지원에 참여했다. 이 발표는 인도 AI 임팩트 서밋에서 영국 데이비드 래미 부총리와 카니시카 나라얀 AI 장관에 의해 이루어졌다. 얼라인먼트 프로젝트는 2025년 여름 출범하여 현재 약 60개 독립 연구 프로젝트를 지원하고 있으며, 경제학·게임이론·인지과학·암호학·계산복잡도 등 학제간 연구를 포괄한다. 개별 프로젝트는 £5만~£100만의 지원금과 함께 컴퓨팅 자원, 전문가 멘토링을 받을 수 있다. 오픈AI는 자사의 자금이 기존 선발 프로세스에 영향을 미치지 않으며, 이미 검증된 프로젝트의 지원 규모만 확대한다고 밝혔다. 자문위원회에는 요슈아 벤지오, 지코 콜터, 샤피 골드와서, 안드레아 링컨 등이 참여한다. 국제 지원 연합에는 캐나다 AI안전연구소, 슈미트 사이언스, AWS, 앤스로픽, ARIA 등이 포함된다."
+}

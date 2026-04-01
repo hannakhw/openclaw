@@ -1,0 +1,56 @@
+{
+  "topic": "Amazon-USPS Contract Dispute and Postal Service Financial Crisis",
+  "article_id": "dda1b075954e",
+  "date": "2026-03-23",
+  "sources": [
+    {
+      "url": "https://www.theverge.com/tech/897114/amazon-usps-contract-money-running-out",
+      "title": "The Verge - Amazon doesn't want the blame for the Post Office going under",
+      "type": "original"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/18/amazon-usps-shipping-negotiations.html",
+      "title": "CNBC - Amazon says USPS walked away at the eleventh hour",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-packages-usps-postal-volume",
+      "title": "About Amazon - Setting the record straight on USPS partnership",
+      "type": "primary"
+    },
+    {
+      "url": "https://www.npr.org/2026/03/17/nx-s1-5750419/usps-running-out-of-money-postal-service-david-steiner",
+      "title": "NPR - USPS is running out of money",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.pymnts.com/amazon/2026/amazon-could-slash-postal-service-package-volume-by-two-thirds/",
+      "title": "PYMNTS - Amazon Could Slash Postal Service Package Volume by Two-Thirds",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/transportation/amazon-investment-delivery-network-small-town-rural-us",
+      "title": "About Amazon - $4B rural delivery expansion",
+      "type": "additional"
+    }
+  ],
+  "key_data": {
+    "usps_net_loss_fy2025": "$9 billion",
+    "usps_q1_fy2026_loss": "$1.3 billion",
+    "amazon_annual_usps_spend": "over $5 billion",
+    "contract_expiry": "September 30, 2026",
+    "amazon_usps_packages_2025": "over 1 billion (15% of all USPS deliveries)",
+    "amazon_usps_packages_annual": "1.7 billion",
+    "amazon_volume_cut_plan": "two-thirds reduction",
+    "amazon_rural_investment": "$4 billion",
+    "usps_borrowing_cap": "$15 billion (unchanged since 1992)",
+    "amazon_total_packages_2025": "6.7 billion",
+    "partnership_duration": "over 30 years",
+    "usps_cash_runway": "less than 12 months"
+  },
+  "key_quotes": {
+    "amazon": "We negotiated with them in good faith for over a year to try and reach a deal that would bring them billions in revenue and believed we were heading toward an agreement, when the USPS abruptly walked away at the 11th hour.",
+    "steiner_cash": "We will be out of cash in less than 12 months",
+    "steiner_negotiations": "I couldn't tell you where that's going to end"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "topic": "한국 정부, 구글 고정밀 지도 데이터 국외 반출 18년 만에 조건부 허가",
+  "article_id": "5630ef2701c0",
+  "research_date": "2026-02-28",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/02/27/south-korea-opens-the-door-to-let-google-maps-operate-fully/",
+      "title": "TechCrunch - South Korea opens the door to let Google Maps operate fully",
+      "type": "original",
+      "key_facts": [
+        "구글 고정밀 지도 데이터 국외 반출 조건부 허가",
+        "2007년 첫 요청 이후 18년 만의 허가",
+        "크리스 터너 구글 부사장 환영 성명"
+      ]
+    },
+    {
+      "url": "https://www.koreaherald.com/article/10684189",
+      "title": "Korea Herald",
+      "type": "additional",
+      "key_facts": [
+        "네이버 지도 월간 사용자 2,650만 명 (70% 점유율)",
+        "네이버 주가 -2.1%, 카카오 +1.5% 반응",
+        "5가지 조건 상세"
+      ]
+    },
+    {
+      "url": "https://zdnet.co.kr/view/?no=20260227120235",
+      "title": "ZDNet Korea",
+      "type": "additional",
+      "key_facts": [
+        "한국 연간 고정밀 지도 투자 1,500억 원",
+        "대한공간정보학회 197조 원 경제적 비용 경고",
+        "업계 반응 및 전문가 의견"
+      ]
+    },
+    {
+      "url": "https://www.upi.com/Top_News/World-News/2026/02/27/korea-Google-map-data-South-Korea-approval-high-precision/4641772177574/",
+      "title": "UPI",
+      "type": "additional",
+      "key_facts": [
+        "미 USTR 관세 압박 배경",
+        "국제적 관점에서의 한국 정부 결정 분석"
+      ]
+    },
+    {
+      "url": "https://www.khan.co.kr/article/202602271403001",
+      "title": "경향신문",
+      "type": "additional",
+      "key_facts": [
+        "위광재 관계자 인용: 무료 데이터 이전 반발",
+        "경희대 최진무 교수 독점 의존성 경고",
+        "관광 활성화 기대"
+      ]
+    }
+  ],
+  "numerical_data": [
+    {"metric": "첫 반출 신청 연도", "value": "2007년"},
+    {"metric": "2차 불허 연도", "value": "2016년"},
+    {"metric": "3차 신청 연도", "value": "2025년 2월"},
+    {"metric": "최종 허가 일자", "value": "2026년 2월 27일"},
+    {"metric": "지도 축척", "value": "1:5,000"},
+    {"metric": "네이버 지도 월간 사용자", "value": "2,650만 명 (70% 점유율)"},
+    {"metric": "T맵 월간 사용자", "value": "1,440만 명"},
+    {"metric": "카카오맵 월간 사용자", "value": "1,060만 명"},
+    {"metric": "구글맵 월간 사용자", "value": "880만 명"},
+    {"metric": "네이버 주가 반응", "value": "-2.1%"},
+    {"metric": "카카오 주가 반응", "value": "+1.5%"},
+    {"metric": "향후 10년 예상 경제적 비용", "value": "최대 197조 원"},
+    {"metric": "한국 연간 고정밀 지도 투자액", "value": "1,500억 원"}
+  ],
+  "quotes": [
+    {
+      "speaker": "크리스 터너 구글 부사장",
+      "quote": "이번 결정을 환영하며 한국 관계자들과의 지속적 협력을 기대한다"
+    },
+    {
+      "speaker": "최진무 경희대 교수",
+      "quote": "시장 통제와 국가안보에 대한 심각한 우려가 있으며, 구글에 대한 독점 의존성이 커질 수 있다"
+    },
+    {
+      "speaker": "위광재 지도업체 관계자",
+      "quote": "한국이 매년 1,500억 원 투자하는 데이터를 외국 기업에 무료로 넘기는 건 말이 안 된다"
+    }
+  ],
+  "conditions": [
+    "영상보안처리 - 군사시설 등 안보 관련 지역 블러 처리",
+    "좌표제한 - 특정 좌표 정밀도 제한",
+    "국내서버활용 - 지도 데이터 처리용 국내 서버 필수",
+    "레드버튼 - 안보 위기 시 즉시 서비스 차단 기능",
+    "한국지도전담관 상주 - 구글 내 전담 인력 배치"
+  ],
+  "korea_implications": [
+    "네이버 지도 70% 점유율 장기적 하락 압력",
+    "자율주행·UAM 등 차세대 모빌리티 인프라에서 구글 종속 우려",
+    "외국인 관광객 편의성 향상 기대",
+    "데이터 주권과 산업 경쟁력 간 균형 과제",
+    "한미 통상 관계에서의 양보 카드로 활용된 분석"
+  ]
+}

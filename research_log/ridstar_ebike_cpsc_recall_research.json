@@ -1,0 +1,63 @@
+{
+  "topic": "Ridstar 전기자전거 CPSC 안전 경고 - 제조사 리콜 거부",
+  "article_id": "84a101312047",
+  "research_date": "2026-03-23",
+  "original_source": {
+    "url": "https://electrek.co/2026/03/23/cheap-e-bike-maker-refuses-recall-as-cpsc-tells-riders-to-stop-using-it-immediately/",
+    "title": "Cheap e-bike maker refuses recall as CPSC tells riders to stop using it immediately",
+    "publisher": "Electrek"
+  },
+  "key_facts": {
+    "brand": "Ridstar",
+    "models": ["Q20", "Q20 Pro"],
+    "manufacturer": "Huizhou Xingqishi Sporting Goods Co., Ltd. (중국)",
+    "price_range": "700달러 미만",
+    "battery_spec": "48V 20Ah 리튬이온 배터리",
+    "cpsc_warning_date": "2026-03-19",
+    "cpsc_warning_number": "26-337",
+    "fire_incidents": 11,
+    "burn_injuries": 1,
+    "smoke_inhalation_cases": 5,
+    "property_damage_incidents": 2,
+    "property_damage_total": "4만 달러 이상",
+    "sales_channels": ["Amazon.com", "Walmart.com", "Ridstar.net"],
+    "manufacturer_response": "리콜 거부",
+    "hazard": "리튬이온 배터리 시스템 및 관련 배선의 화재 위험"
+  },
+  "related_context": {
+    "rad_power_bikes": {
+      "status": "리콜 거부 후 파산 신청 (Chapter 11)",
+      "fire_incidents": 31,
+      "property_damage": "73만 4,500달러",
+      "affected_models": ["RadWagon 4", "RadCity HS 4", "RadRover High Step 5", "RadCity Step Thru 3", "RadRover Step Thru 1", "RadRunner 2", "RadRunner 1", "RadRunner Plus", "RadExpand 5"]
+    },
+    "upp_batteries": {
+      "status": "CPSC 경고 발령",
+      "fire_incidents": 7,
+      "overheating_reports": 13,
+      "affected_models": ["U004", "U004-1"]
+    }
+  },
+  "cross_verified_sources": [
+    {
+      "url": "https://www.cpsc.gov/Warnings/2026/CPSC-Warns-Consumers-to-Immediately-Stop-Using-Ridstar-E-Bikes-Due-to-Fire-Hazard-Risk-of-Serious-Injury-or-Death",
+      "title": "CPSC 공식 경고문",
+      "type": "original"
+    },
+    {
+      "url": "https://electrek.co/2026/03/23/cheap-e-bike-maker-refuses-recall-as-cpsc-tells-riders-to-stop-using-it-immediately/",
+      "title": "Electrek 보도",
+      "type": "original"
+    },
+    {
+      "url": "https://www.bicycleretailer.com/recalls/2026/03/19/cpsc-issues-fire-warning-over-ridstar-e-bikes",
+      "title": "Bicycle Retailer and Industry News",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.batterytechonline.com/battery-news/cpsc-issues-e-bike-battery-warning-and-recall",
+      "title": "Battery Tech Online",
+      "type": "additional"
+    }
+  ]
+}

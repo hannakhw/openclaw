@@ -1,0 +1,111 @@
+{
+  "topic": "퍼플렉시티 퍼스널 컴퓨터 및 Ask 2026 개발자 컨퍼런스",
+  "research_date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://9to5mac.com/2026/03/11/perplexitys-personal-computer-is-a-cloud-based-ai-agent-running-on-mac-mini/",
+      "title": "9to5Mac - Perplexity's Personal Computer is a cloud-based AI agent running on Mac mini",
+      "type": "tech_media"
+    },
+    {
+      "url": "https://thenextweb.com/news/perplexity-personal-computer-enterprise",
+      "title": "The Next Web - Perplexity turns your Mac mini into a 24/7 AI agent",
+      "type": "tech_media"
+    },
+    {
+      "url": "https://venturebeat.com/technology/perplexity-takes-its-computer-ai-agent-into-the-enterprise-taking-aim-at",
+      "title": "VentureBeat - Perplexity takes its Computer AI agent into the enterprise",
+      "type": "tech_media"
+    },
+    {
+      "url": "https://www.axios.com/2026/03/11/perplexity-personal-computer-mac",
+      "title": "Axios - Perplexity rolls out enterprise AI agent tools",
+      "type": "tech_media"
+    },
+    {
+      "url": "https://www.macworld.com/article/3086893/perplexitys-personal-computer-is-a-mac-mini-running-an-ai-os.html",
+      "title": "Macworld - Perplexity's Personal Computer is a Mac mini running an AI OS",
+      "type": "tech_media"
+    },
+    {
+      "url": "https://www.theregister.com/2026/03/12/perplexity_extends_cloud_computer_to_enterprise/",
+      "title": "The Register - Perplexity extends cloud computer to enterprise",
+      "type": "tech_media"
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/everything-is-computer",
+      "title": "Perplexity Official Blog - Everything is Computer",
+      "type": "original"
+    },
+    {
+      "url": "https://www.tech42.co.kr/퍼플렉시티-퍼스널-컴퓨터-공개-오픈클로에-도전장/",
+      "title": "테크42 - 퍼플렉시티 퍼스널 컴퓨터 공개",
+      "type": "korean_media"
+    },
+    {
+      "url": "https://awesomeagents.ai/news/perplexity-agent-api-mcp-shift/",
+      "title": "Awesome Agents - Perplexity CTO Moves Away from MCP",
+      "type": "tech_media"
+    }
+  ],
+  "key_data": {
+    "event": "Ask 2026 (첫 개발자 컨퍼런스)",
+    "location": "샌프란시스코 노스비치 (구 교회 건물)",
+    "date": "2026-03-11",
+    "products_announced": [
+      "Personal Computer (퍼스널 컴퓨터)",
+      "Computer for Enterprise (엔터프라이즈용 컴퓨터)",
+      "Developer APIs (Search, Agent, Embeddings, Sandbox)",
+      "Perplexity Finance 확장"
+    ],
+    "personal_computer": {
+      "hardware": "M4 Mac mini",
+      "operation": "24/7 상시 가동",
+      "features": [
+        "로컬 파일/앱/세션 상시 접근",
+        "Gmail, Slack, GitHub, Notion, Salesforce 연동",
+        "원격 제어 가능",
+        "민감 작업 사용자 승인 필수",
+        "전체 행동 감사 로그",
+        "킬 스위치"
+      ],
+      "pricing": "월 200달러 (Perplexity Max 구독)",
+      "compute_credits": "월 10,000 컴퓨트 크레딧 포함",
+      "availability": "웨이팅 리스트, Mac 전용 우선 출시"
+    },
+    "enterprise": {
+      "compliance": "SOC 2 Type II",
+      "auth": "SAML SSO",
+      "features": [
+        "격리 샌드박스",
+        "감사 로그",
+        "Slack 통합 (DM 및 채널)",
+        "Snowflake, Salesforce, HubSpot 등 100+ 플랫폼 네이티브 연결",
+        "20개 AI 모델 오케스트레이션"
+      ],
+      "claimed_performance": {
+        "queries_tested": "16,000+",
+        "labor_cost_savings": "160만 달러",
+        "work_equivalent": "4주 만에 3.2년 분량 업무 처리"
+      }
+    },
+    "developer_api": {
+      "types": ["Search API", "Agent API", "Embeddings API", "Sandbox API"],
+      "agent_api_ga": "2026년 2월",
+      "mcp_stance": "CTO Denis Yarats가 앤스로픽 MCP 대신 전통적 API/CLI 지향 선언"
+    },
+    "finance": {
+      "user_stat": "75% 사용자가 월간 금융 질문",
+      "data_sources": "40+ 실시간 데이터 소스 (SEC, FactSet, S&P Global, Coinbase, LSEG, Quartr)",
+      "features": "인터랙티브 대시보드, 엑셀 모델 생성"
+    },
+    "company_financials": {
+      "mid_2025_annualized_revenue": "약 1억 4,800만 달러",
+      "2026_target": "6억 5,600만 달러 (230% 성장 목표)",
+      "model_usage_shift": "2025년 1월 90% 쿼리가 2개 모델 → 12월에는 단일 모델 25% 이하"
+    },
+    "quotes": {
+      "ceo_aravind_srinivas": "기존 운영체제는 명령을 받지만, AI 운영체제는 목표를 받는다 (A traditional operating system takes instructions; an AI operating system takes objectives.)"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "topic": "Memory Shortage Smartphone Shipment Decline - Updated Analysis",
+  "date": "2026-02-28",
+  "article_id": "2d6d417bd8a8",
+  "sources": [
+    {"url": "https://techcrunch.com/2026/02/27/memory-shortage-could-cause-the-biggest-smartphone-shipments-dip-in-over-a-decade/", "title": "TechCrunch", "type": "original"},
+    {"url": "https://counterpointresearch.com/en/insights/2026-smartphone-shipment-forecasts-revised-down-as-memory-shortage-drives-bom-costs-up", "title": "Counterpoint Research", "type": "additional"},
+    {"url": "https://www.cnbc.com/amp/2026/02/27/smartphone-market-poised-for-sharpest-decline-on-record-in-2026-according-to-reports-memory-chip-data-center-ai-samsung-apple-google-meta.html", "title": "CNBC", "type": "additional"}
+  ],
+  "key_facts": [
+    "IDC: 2026년 스마트폰 출하량 12.9% 감소 → 11억 2,000만 대 (2025년 12억 6,000만 대)",
+    "카운터포인트: 12.4% 감소, 11억 대 미만 (2013년 이후 최저)",
+    "가트너: 스마트폰 8.4% 감소, PC 10.4% 감소",
+    "평균판매가격(ASP) 14% 상승 → 사상 최고 523달러(약 69만 원)",
+    "RAM 8GB+256GB 기준 계약가 전년 대비 200% 상승",
+    "메모리 부품원가 비중: 10~15% → 30~40%",
+    "저가형(200달러 미만) 20% 감소",
+    "100달러 미만 세그먼트 '영구적으로 비경제적'",
+    "171만 대가 100달러 미만에서 판매 불가",
+    "1월 안드로이드 OEM 포트폴리오 10~20% 가격 인상",
+    "SK하이닉스: HBM 점유율 62%, 생산 '완판'",
+    "삼성전자 S26 울트라 1TB: 254만5,400원 (전작 대비 30만원 상승)",
+    "2027년 중반 메모리 가격 안정화 전망",
+    "출하량 2027년 2%, 2028년 5.2% 회복 전망"
+  ],
+  "numerical_data": [
+    "스마트폰 출하량 12.9% 감소(IDC), 12.4% 감소(카운터포인트), 8.4% 감소(가트너)",
+    "출하량 11억 2,000만 대(IDC), 11억 대 미만(카운터포인트)",
+    "ASP 523달러(사상 최고), 14% 상승",
+    "RAM 계약가 200% 상승",
+    "메모리 부품원가 비중 30~40%",
+    "저가형 20% 감소",
+    "171만 대 100달러 미만 판매 불가",
+    "안드로이드 OEM 10~20% 가격 인상",
+    "SK하이닉스 HBM 점유율 62%",
+    "갤럭시 S26 울트라 1TB 254만5,400원(+30만원)",
+    "PC 시장 10.4% 감소(가트너)",
+    "2027년 2% 회복, 2028년 5.2% 회복"
+  ],
+  "quotes": [
+    {"speaker": "IDC 프란시스코 제로니모", "quote": "쓰나미 같은 충격"},
+    {"speaker": "IDC 나빌라 포팔", "quote": "구조적 리셋...장기적으로 TAM, 벤더 구도, 제품 믹스를 근본적으로 재편"},
+    {"speaker": "퀄컴 CEO 크리스티아노 아몬", "quote": "메모리 가용성이 핸드셋 시장의 전체 규모를 결정할 것"}
+  ],
+  "korean_implications": [
+    "삼성전자: HBM 반도체 호황 vs 스마트폰 부품원가 급등의 양면",
+    "SK하이닉스: HBM 점유율 62% 수혜 vs 범용 DRAM 공급 감소 제로섬",
+    "갤럭시 S26 울트라 254만원대 - 프리미엄 가격 인상 본격화",
+    "중저가 갤럭시 A시리즈 가격 인상 불가피, 판매량 감소 우려",
+    "국내 스마트폰 평균 구매가 80만원 돌파 전망",
+    "PC 시장 10.4% 축소로 교육·기업IT 투자에도 영향"
+  ],
+  "analysis": "AI 데이터센터의 HBM 수요가 메모리 공급망을 구조적으로 재편하면서 스마트폰·PC 시장이 역대급 위축을 맞고 있다. IDC, 카운터포인트, 가트너 3사 모두 10% 이상 감소를 전망하는 것은 이례적이다. 핵심은 이것이 단순한 가격 사이클이 아닌 '구조적 리셋'이라는 점이다. 메모리 업체들이 HBM의 고마진을 포기할 유인이 없는 한 범용 DRAM 공급 정상화는 기대하기 어렵다. 한국은 반도체 호황의 수혜와 소비자 부담 가중이라는 양면을 동시에 경험하게 된다."
+}

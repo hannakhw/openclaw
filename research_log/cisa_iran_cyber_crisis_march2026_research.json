@@ -1,0 +1,483 @@
+{
+  "topic": "CISA 인력 30% 감축과 이란 사이버 위협 고조: 미국 사이버 방어의 최대 위기",
+  "research_date": "2026-03-04",
+  "key_facts": [
+    "CISA는 트럼프 행정부의 2026 회계연도 예산안에 따라 인력의 약 30%(968명)를 감축, 3,292명에서 2,324명으로 축소 예정",
+    "CISA는 현재 정상 인력의 약 38% 수준에서 운영 중이며, DHS 예산 실효(funding lapse)로 인해 추가 운영 차질 발생",
+    "DOGE(정부 효율부)가 CISA 레드팀 100명 이상 해고, 130명의 수습직원 대량 해고('밸런타인데이 대학살'), 약 300명 계약 해지 주도",
+    "CISA 운영 예산은 23억 8,000만 달러에서 19억 6,000만 달러로 4억 2,000만 달러 삭감, 총 예산은 약 4억 9,500만 달러 감소",
+    "2026년 2월 28일 미국-이스라엘 공동 군사작전('로링 라이언/에픽 퓨리') 개시 후 이란의 다중 벡터 보복 캠페인 시작",
+    "2월 28일~3월 1일 사이 150건 이상의 핵티비스트 사이버 공격 주장 기록, 약 60개 핵티비스트 그룹 활동",
+    "이란 인터넷 연결이 정상 수준의 1~4%로 급감, 국가 차원 사이버 공격 조율 능력 일시적 약화",
+    "UK NCSC가 2026년 3월 2일 중동 분쟁 관련 사이버 위협 경고 발령, 공급망 연계 조직에 즉각 보안 점검 촉구",
+    "이란 IRGC 연계 CyberAv3ngers는 2023년 미국 수도시설 75개 이상 PLC 장치 침투, 2026년에도 수도·연료 시스템 지속 표적",
+    "선거 보안실 14명 전원 해고 및 3,670만 달러 예산 전액 삭감, 카운터랜섬웨어 프로그램 폐지, MS-ISAC 연방 지원 종료",
+    "한국·일본은 호르무즈 해협 통과 원유의 주요 수입국으로, 중동 에너지 공급망 및 ICS/OT 사이버 리스크에 직접 노출"
+  ],
+  "quotes": [
+    {
+      "speaker": "Annie Fixler",
+      "title": "Foundation for Defense of Democracies(FDD) 사이버·기술혁신센터 소장",
+      "quote": "This is a bad time for Washington's cyber agency to be operating with limited staff. It limits the ability of the federal government to provide timely cyber threat information to the private sector.",
+      "quote_kr": "워싱턴의 사이버 기관이 제한된 인력으로 운영되기에는 최악의 시점이다. 이는 연방정부가 민간 부문에 적시에 사이버 위협 정보를 제공하는 능력을 제한한다.",
+      "context": "CISA 인력 감축과 이란 위협 고조의 동시 발생에 대한 우려"
+    },
+    {
+      "speaker": "Annie Fixler",
+      "title": "FDD 사이버·기술혁신센터 소장",
+      "quote": "Iran might also see some limited but highly visible successes in the coming days against these operators, similar to what we saw in the fall of 2023 with the attacks on small U.S. water systems.",
+      "quote_kr": "이란은 2023년 가을 소규모 미국 수도시설 공격 때와 유사하게, 방어가 취약한 기반시설 운영자들에 대해 제한적이지만 매우 가시적인 성과를 거둘 수 있다.",
+      "context": "디폴트 패스워드를 사용하는 소규모 인프라 운영자에 대한 이란의 공격 가능성"
+    },
+    {
+      "speaker": "Tatyana Bolton",
+      "title": "Monument Advocacy",
+      "quote": "Iran possesses some of the most creative and dangerous cyber operators in the world.",
+      "quote_kr": "이란은 세계에서 가장 창의적이고 위험한 사이버 운영 인력을 보유하고 있다.",
+      "context": "이란 사이버 역량에 대한 평가"
+    },
+    {
+      "speaker": "John Hultquist",
+      "title": "Google Threat Intelligence",
+      "quote": "Iran has historically had mixed results with disruptive cyberattacks... take their claims with a grain of salt.",
+      "quote_kr": "이란은 역사적으로 파괴적 사이버 공격에서 엇갈린 결과를 보여왔다. 그들의 주장은 신중하게 받아들여야 한다.",
+      "context": "이란 핵티비스트 그룹의 과장된 공격 주장에 대한 경고"
+    },
+    {
+      "speaker": "JP Castellanos",
+      "title": "Binary Defense",
+      "quote": "Expect elevated activity for the foreseeable future.",
+      "quote_kr": "당분간 사이버 활동이 고조될 것으로 예상해야 한다.",
+      "context": "이란 관련 사이버 위협 전망"
+    },
+    {
+      "speaker": "Tom Cole",
+      "title": "미 하원 세출위원회 위원장",
+      "quote": "CISA's personnel are already stretched thin and a shutdown would hinder the country's ability to protect critical infrastructure and hospitals.",
+      "quote_kr": "CISA 인력은 이미 극도로 부족한 상태이며, 정부 셧다운은 핵심 인프라와 병원을 보호하는 국가 역량을 저해할 것이다.",
+      "context": "DHS 예산 실효 상황에서 CISA 운영에 대한 의회 우려"
+    },
+    {
+      "speaker": "Matt Van Epps",
+      "title": "테네시주 하원의원",
+      "quote": "Because of Democrats' refusal to fund DHS, the Cybersecurity and Infrastructure Security Agency (CISA) is operating at ~38% staffing. This is putting our nation's critical infrastructure at risk, especially considering Tehran's history of retaliatory cyber attacks.",
+      "quote_kr": "민주당의 DHS 예산 거부로 CISA는 약 38% 인력으로 운영되고 있다. 이는 테헤란의 보복적 사이버 공격 이력을 고려할 때 우리 국가의 핵심 인프라를 위험에 빠뜨리고 있다.",
+      "context": "정치적 공방 속 CISA 인력 부족과 이란 위협의 결합"
+    },
+    {
+      "speaker": "Brian Harrell",
+      "title": "전 CISA 관리",
+      "quote_summary": "이란이 인터넷 노출 산업제어시스템(ICS)을 통해 운영기술(OT)과 핵심 인프라를 표적으로 삼을 것으로 예상",
+      "context": "이란의 ICS/OT 공격 벡터 전망"
+    },
+    {
+      "speaker": "Cynthia Kaiser",
+      "title": "Halcyon, 전 FBI 부국장",
+      "quote": "Other agencies like FBI and NSA maintain full capacity and people marshal themselves together to focus on a big threat.",
+      "quote_kr": "FBI와 NSA 같은 다른 기관들은 전체 역량을 유지하고 있으며, 큰 위협에 집중하기 위해 인력을 결집한다.",
+      "context": "CISA 외 다른 사이버 기관의 대응 역량은 유지된다는 반론"
+    }
+  ],
+  "data_points": [
+    {
+      "metric": "CISA 인력 감축률",
+      "value": "약 30% (29%)",
+      "detail": "3,292명 → 2,324명, 968명 감소 (FY2026 예산안 기준)"
+    },
+    {
+      "metric": "CISA 현재 운영 인력 수준",
+      "value": "정상의 약 38%",
+      "detail": "DHS 예산 실효와 누적 해고로 최적 인력의 38% 수준에서 운영"
+    },
+    {
+      "metric": "CISA 총 예산 삭감액",
+      "value": "4억 9,500만 달러(약 7,178억 원)",
+      "detail": "운영 예산 23억 8,000만 달러 → 19억 6,000만 달러 (4억 2,000만 달러 감소)"
+    },
+    {
+      "metric": "선거 보안실 폐지",
+      "value": "14명 전원 해고, 3,670만 달러 예산 전액 삭감",
+      "detail": "선거 인프라 정보공유분석센터(EI-ISAC) 포함 전면 폐쇄"
+    },
+    {
+      "metric": "사이버 운영 예산 삭감",
+      "value": "약 1억 5,000만 달러 감소",
+      "detail": "사이버 방어 교육·훈련 프로그램 포함 대폭 삭감"
+    },
+    {
+      "metric": "위험관리 운영 예산",
+      "value": "1억 3,400만 달러 → 3,600만 달러",
+      "detail": "73% 삭감"
+    },
+    {
+      "metric": "사이버 방어 교육·훈련 삭감",
+      "value": "4,540만 달러 삭감",
+      "detail": "교육 프로그램 전면 폐지"
+    },
+    {
+      "metric": "취약점 평가 삭감",
+      "value": "3,080만 달러 삭감",
+      "detail": "현장 보안 평가 서비스 축소"
+    },
+    {
+      "metric": "합동 협업 환경(JCE) 삭감",
+      "value": "3,650만 달러 삭감",
+      "detail": "기관 간 사이버 위협 정보 공유 플랫폼 축소"
+    },
+    {
+      "metric": "DOGE 주도 레드팀 해고",
+      "value": "100명 이상",
+      "detail": "공격 시뮬레이션 전문팀 2개 팀 순차 해체"
+    },
+    {
+      "metric": "수습직원 대량 해고",
+      "value": "130명",
+      "detail": "2025년 2월 '밸런타인데이 대학살'로 불린 대규모 해고"
+    },
+    {
+      "metric": "핵티비스트 사이버 공격 건수",
+      "value": "150건 이상 (2월 28일~3월 1일)",
+      "detail": "DDoS, 웹사이트 변조, 데이터 유출 주장 포함"
+    },
+    {
+      "metric": "활동 핵티비스트 그룹 수",
+      "value": "약 60개 그룹 (3월 2일 기준)",
+      "detail": "친이란, 친팔레스타인, 반이스라엘 계열 다수"
+    },
+    {
+      "metric": "이란 인터넷 연결률",
+      "value": "정상의 1~4%",
+      "detail": "2월 28일 미-이스라엘 사이버 공격 이후 거의 전면 차단"
+    },
+    {
+      "metric": "CyberAv3ngers 미국 수도시설 침투",
+      "value": "최소 75개 장치, 34개 수도시설",
+      "detail": "2023년 11월~2024년 1월, Unitronics PLC 대상, 4차례 공격"
+    },
+    {
+      "metric": "UAE 사이버 공격 사전 건수",
+      "value": "128건 (2026년 2월 21~26일)",
+      "detail": "AI 강화 공격 캠페인으로 정부·금융 시스템 타격"
+    },
+    {
+      "metric": "호르무즈 해협 일일 원유 통과량",
+      "value": "1,400만 배럴/일 이상 (2025년)",
+      "detail": "세계 해상 원유 수출의 1/3, 75%가 중국·인도·일본·한국행"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.cnbc.com/2026/03/03/iran-cisa-cybersecurity-war-threat.html",
+      "title": "CNBC - The lead U.S. cyber agency is stretched thin as Iran hacking threat escalates",
+      "type": "original",
+      "date": "2026-03-03"
+    },
+    {
+      "url": "https://unit42.paloaltonetworks.com/iranian-cyberattacks-2026/",
+      "title": "Palo Alto Unit 42 - Threat Brief: March 2026 Escalation of Cyber Risk Related to Iran",
+      "type": "original",
+      "date": "2026-03-02"
+    },
+    {
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-uk-organisations-take-action-following-conflict-in-middle-east",
+      "title": "UK NCSC - Alert: Advises UK organisations to take action following conflict in the Middle East",
+      "type": "original",
+      "date": "2026-03-02"
+    },
+    {
+      "url": "https://www.nextgov.com/cybersecurity/2025/06/cisa-projected-lose-third-its-workforce-under-trumps-2026-budget/405726/",
+      "title": "Nextgov/FCW - CISA projected to lose a third of its workforce under Trump's 2026 budget",
+      "type": "additional",
+      "date": "2025-06"
+    },
+    {
+      "url": "https://www.meritalk.com/articles/white-house-eyes-29-cisa-workforce-cut/",
+      "title": "MeriTalk - White House Eyes 29% CISA Workforce Cut",
+      "type": "additional",
+      "date": "2025"
+    },
+    {
+      "url": "https://www.nextgov.com/defense/2026/02/strikes-iran-will-test-us-cyber-strategy-abroad-and-defenses-home/411783/",
+      "title": "Nextgov - Strikes on Iran will test US cyber strategy abroad, and defenses at home",
+      "type": "additional",
+      "date": "2026-02-28"
+    },
+    {
+      "url": "https://www.theregister.com/2026/03/02/cyber_warfighters_iran/",
+      "title": "The Register - Iran's cyberwar has begun",
+      "type": "additional",
+      "date": "2026-03-02"
+    },
+    {
+      "url": "https://www.cloudsek.com/blog/middle-east-escalation-israel-iran-us-cyber-war-2026",
+      "title": "CloudSEK - Situation Report: Middle East Escalation (February 27 - 1st March, 2026)",
+      "type": "additional",
+      "date": "2026-03-01"
+    },
+    {
+      "url": "https://www.sophos.com/en-us/blog/cyber-advisory-increased-cyber-risk-amid-u-s-israel-iran-escalation",
+      "title": "Sophos - Cyber Advisory: Increased Cyber Risk Amid U.S.-Israel-Iran Escalation",
+      "type": "additional",
+      "date": "2026-03-01"
+    },
+    {
+      "url": "https://techcrunch.com/2025/03/11/doge-axes-cisa-red-team-staffers-amid-ongoing-federal-cuts/",
+      "title": "TechCrunch - DOGE axes CISA red team staffers amid ongoing federal cuts",
+      "type": "additional",
+      "date": "2025-03-11"
+    },
+    {
+      "url": "https://www.valleytechlogic.com/2026/02/27/government-backed-cybersecurity-agency-cisa-down-to-just-38-of-its-optimal-staffing-levels-after-funding-cuts-what-it-means-for-your-business/",
+      "title": "Valley Techlogic - CISA down to just 38% of its optimal staffing levels",
+      "type": "additional",
+      "date": "2026-02-27"
+    },
+    {
+      "url": "https://www.bankinfosecurity.com/trump-homeland-security-budget-guts-cisa-staff-key-programs-a-28576",
+      "title": "BankInfoSecurity - Trump Homeland Security Budget Guts CISA Staff, Key Programs",
+      "type": "additional",
+      "date": "2025"
+    },
+    {
+      "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-335a",
+      "title": "CISA - IRGC-Affiliated Cyber Actors Exploit PLCs in Multiple Sectors",
+      "type": "additional",
+      "date": "2023-12"
+    },
+    {
+      "url": "https://www.dailysignal.com/2026/03/03/dont-let-iran-retaliate-through-our-networks/",
+      "title": "Daily Signal - Don't Let Iran Retaliate Through Our Networks",
+      "type": "additional",
+      "date": "2026-03-03"
+    },
+    {
+      "url": "https://www.govexec.com/defense/2026/02/strikes-iran-will-test-us-cyber-strategy-abroad-and-defenses-home/411784/",
+      "title": "Government Executive - Strikes on Iran will test US cyber strategy abroad, and defenses at home",
+      "type": "additional",
+      "date": "2026-02-28"
+    },
+    {
+      "url": "https://industrialcyber.co/critical-infrastructure/ncsc-warns-of-cyber-spillover-risk-amid-middle-east-conflict-as-experts-flag-potential-iranian-attacks-on-critical-infrastructure/",
+      "title": "Industrial Cyber - NCSC warns of cyber spillover risk amid Middle East conflict",
+      "type": "additional",
+      "date": "2026-03"
+    },
+    {
+      "url": "https://www.cyber.gc.ca/en/guidance/cyber-threat-bulletin-iranian-cyber-threat-response-usisrael-strikes-february-2026",
+      "title": "Canadian Centre for Cyber Security - Cyber threat bulletin: Iranian Cyber Threat Response",
+      "type": "additional",
+      "date": "2026-03"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2025-02-14",
+      "event": "DOGE 주도 CISA 수습직원 130명 대량 해고 ('밸런타인데이 대학살')"
+    },
+    {
+      "date": "2025-03-11",
+      "event": "DOGE, CISA 레드팀(공격 시뮬레이션팀) 100명 이상 해고, 이후 2번째 레드팀도 해체"
+    },
+    {
+      "date": "2025-06",
+      "event": "트럼프 FY2026 예산안 공개: CISA 인력 30% 감축, 4억 9,500만 달러 예산 삭감 제안"
+    },
+    {
+      "date": "2025-09-30",
+      "event": "CISA-CIS 협력 협약 종료, MS-ISAC(다주 정보공유분석센터) 연방 지원 중단"
+    },
+    {
+      "date": "2026-02-17",
+      "event": "DHS 예산 실효(funding lapse)로 CISA 웹사이트 관리 중단, 보안 평가 서비스 취소"
+    },
+    {
+      "date": "2026-02-21~26",
+      "event": "UAE, AI 강화 사이버 공격 128건 확인 (정부·금융 시스템 대상)"
+    },
+    {
+      "date": "2026-02-27",
+      "event": "CISA, 이란 국가 후원 행위자의 에너지·수도·교통·의료 부문 스캐닝 활동 증가 경고 발령"
+    },
+    {
+      "date": "2026-02-28",
+      "event": "미국-이스라엘 공동 군사작전 '로링 라이언/에픽 퓨리' 개시, 이란 인터넷 연결 1~4%로 급감"
+    },
+    {
+      "date": "2026-02-28~03-01",
+      "event": "150건 이상의 핵티비스트 사이버 공격 주장 기록, DDoS·웹사이트 변조·데이터 유출 등"
+    },
+    {
+      "date": "2026-03-02",
+      "event": "UK NCSC, 중동 분쟁 관련 사이버 위협 경고 발령; 약 60개 핵티비스트 그룹 활동 확인"
+    },
+    {
+      "date": "2026-03-03",
+      "event": "CNBC, 'CISA가 이란 해킹 위협 고조 속 극도로 부족한 인력으로 운영 중' 보도"
+    }
+  ],
+  "iran_threat_groups": [
+    {
+      "name": "CyberAv3ngers",
+      "affiliation": "IRGC 사이버전자전사령부(IRGC-CEC)",
+      "capability": "산업제어시스템(PLC/HMI) 해킹, 수도·연료 시스템 원격 제어",
+      "notable_attack": "2023년 미국 34개 수도시설 Unitronics PLC 침투, 미 재무부 6명 제재"
+    },
+    {
+      "name": "Cotton Sandstorm (Haywire Kitten)",
+      "affiliation": "IRGC",
+      "capability": "WezRat 인포스틸러, WhiteLock 랜섬웨어, 스피어피싱",
+      "notable_attack": "이스라엘 대상 랜섬웨어 배포, 바레인 침투 주장"
+    },
+    {
+      "name": "Handala Hack",
+      "affiliation": "MOIS(이란 정보보안부)",
+      "capability": "데이터 유출, 와이퍼 공격, 이스라엘 에너지·의료 표적",
+      "notable_attack": "요르단 주유소 인프라 교란 주장"
+    },
+    {
+      "name": "APT33 (Elfin)",
+      "affiliation": "이란 국가 후원",
+      "capability": "항공·에너지 부문 스피어피싱, 파괴적 악성코드",
+      "notable_attack": "사우디 아람코 등 에너지 기업 표적"
+    },
+    {
+      "name": "APT34 (OilRig)",
+      "affiliation": "이란 국가 후원",
+      "capability": "중동 정부·금융·통신 부문 표적 첩보",
+      "notable_attack": "걸프 국가 정부 기관 침투"
+    },
+    {
+      "name": "APT35 (Charming Kitten)",
+      "affiliation": "IRGC",
+      "capability": "크리덴셜 수집, 소셜 엔지니어링, 장기 첩보",
+      "notable_attack": "인터넷 노출 PLC/HMI 표적 스캐닝 활동"
+    },
+    {
+      "name": "MuddyWater",
+      "affiliation": "MOIS",
+      "capability": "백도어·RAT 배포, 중동·남아시아 정부 표적",
+      "notable_attack": "다국적 정부·통신 기관 침투"
+    },
+    {
+      "name": "Dark Storm Team",
+      "affiliation": "친이란 핵티비스트",
+      "capability": "대규모 DDoS 및 랜섬웨어 공격",
+      "notable_attack": "이스라엘 금융기관 DDoS, 사우디 확산"
+    },
+    {
+      "name": "FAD Team",
+      "affiliation": "친이란",
+      "capability": "와이퍼 악성코드, 영구 데이터 파괴",
+      "notable_attack": "중동 지역 목표 대상 와이퍼 배포"
+    },
+    {
+      "name": "Cyber Islamic Resistance",
+      "affiliation": "친이란 우산 조직",
+      "capability": "DDoS 조율, 다수 하위 그룹(RipperSec, Cyb3rDrag0nzz 등) 운영",
+      "notable_attack": "이스라엘 라우터 접근 주장"
+    }
+  ],
+  "cisa_programs_affected": [
+    {
+      "program": "선거 보안실(Election Security Office)",
+      "status": "완전 폐쇄",
+      "detail": "14명 전원 해고, 3,670만 달러 전액 삭감, EI-ISAC 포함"
+    },
+    {
+      "program": "레드팀(Red Team / 공격 시뮬레이션)",
+      "status": "해체",
+      "detail": "2개 레드팀 순차 해체, 100명 이상 해고"
+    },
+    {
+      "program": "카운터랜섬웨어 이니셔티브",
+      "status": "폐지",
+      "detail": "랜섬웨어 대응 프로그램 전면 중단"
+    },
+    {
+      "program": "MS-ISAC(다주 정보공유분석센터)",
+      "status": "연방 지원 종료",
+      "detail": "20년간 연방-주-지방 정부 사이버 협력 허브, 2025년 9월 30일 지원 종료"
+    },
+    {
+      "program": "사이버 방어 교육·훈련",
+      "status": "4,540만 달러 삭감",
+      "detail": "프로그램 전면 폐지"
+    },
+    {
+      "program": "사이버 운영",
+      "status": "약 1억 5,000만 달러 삭감",
+      "detail": "핵심 사이버 방어 운영 예산 대폭 감소"
+    },
+    {
+      "program": "위험관리 운영",
+      "status": "1억 3,400만 → 3,600만 달러 (73% 삭감)",
+      "detail": "핵심 인프라 위험 평가 역량 대폭 약화"
+    },
+    {
+      "program": "취약점 평가(Vulnerability Assessments)",
+      "status": "3,080만 달러 삭감",
+      "detail": "무료 보안 스캐닝 및 침투 테스트 서비스 축소"
+    },
+    {
+      "program": "합동 협업 환경(Joint Collaborative Environment)",
+      "status": "3,650만 달러 삭감",
+      "detail": "기관 간 사이버 위협 정보 공유 플랫폼 축소"
+    },
+    {
+      "program": "안전한 소프트웨어 개발 감독",
+      "status": "폐지",
+      "detail": "소프트웨어 개발 보안 기준 프로그램 중단"
+    }
+  ],
+  "critical_infrastructure_impact": {
+    "water": "CyberAv3ngers가 2023~2024년 미국 34개 이상 수도시설 PLC 침투. 2026년에도 디폴트 패스워드 사용 시설 스캐닝 지속. CISA 현장 자문관(field advisor) 감축으로 소규모 수도 운영자 지원 공백",
+    "energy": "호르무즈 해협 일일 1,400만 배럴 원유 통과, 에너지 ICS/OT 시스템 표적 위험 증가. 이란 APT33·OilRig 등이 에너지 인프라 집중 공격 이력. CISA 위험관리 예산 73% 삭감으로 에너지 부문 보안 평가 역량 급감",
+    "healthcare": "이란 연계 그룹의 병원·의료시설 표적 이력. CISA 현장 자문관 감축으로 의료 부문 보안 지원 약화. 하원 세출위 위원장 Tom Cole '병원 보호 역량 저해' 경고",
+    "financial": "DarkStormTeam 이스라엘 금융기관 DDoS, 사우디로 확산. 2012~2013년 이란의 미국 주요 은행 DDoS 공격 전례. 걸프 국가 금융 시스템 표적 다수",
+    "telecommunications": "중동 통신 인프라 표적, 터키 IXP 프로빙 노출. 이란 인터넷 차단으로 인한 통신 교란이 글로벌 공급망에 파급"
+  },
+  "secondary_country_risks": {
+    "korea": {
+      "risk_level": "상승",
+      "factors": [
+        "호르무즈 해협 원유 수입 의존 (세계 해상 원유의 75%가 중·인·일·한 4국행)",
+        "중동 에너지 인프라 프로젝트 참여 기업의 ICS/OT 사이버 리스크",
+        "걸프 국가 공급망 연계 기업 대상 DDoS·랜섬웨어 파급 위험",
+        "에너지 공급망 교란 시 원유 운송비 상승 및 보험료 급등 직접 영향",
+        "미국 CISA 역량 축소로 한미 사이버 위협 정보 공유 약화 가능성"
+      ]
+    },
+    "japan": {
+      "risk_level": "상승",
+      "factors": [
+        "중동 원유·LNG 수입 의존도 높음",
+        "걸프 지역 인프라 프로젝트 참여 기업의 ICS/OT 리스크",
+        "기술·산업 경제로서 공급망 침투 및 첩보 활동 표적"
+      ]
+    },
+    "india": {
+      "risk_level": "상승",
+      "factors": [
+        "걸프·이스라엘 클라이언트 대상 IT/BPO 서비스 제공 기업의 DDoS·갈취 리스크",
+        "중동 에너지 수입 의존",
+        "인도-유럽/미국 노선 물류비 상승 및 운송 지연"
+      ]
+    },
+    "europe": {
+      "risk_level": "상승",
+      "factors": [
+        "UK NCSC 직접 경고 발령",
+        "중동 사업장·공급망 보유 은행·에너지 기업 대상 정치적 데이터 유출 우려",
+        "HomeLand Justice 페르소나의 알바니아 정부 와이퍼 공격 전례 (2022년~)"
+      ]
+    }
+  },
+  "historical_comparison": {
+    "2012_shamoon": "사우디 아람코 3만 대 워크스테이션 파괴. 이란이 스턱스넷에서 학습한 전술을 무기화한 최초 대규모 와이퍼 공격",
+    "2012_2013_bank_ddos": "뱅크오브아메리카, JP모건체이스 등 미국 주요 은행 대상 대규모 DDoS 공격. 금융 부문 사이버 위협의 전환점",
+    "2023_cyberav3ngers": "IRGC-CEC 연계 CyberAv3ngers, 미국 34개 수도시설 PLC 침투. 핵심 인프라 OT 시스템 직접 공격의 새 단계",
+    "2024_custom_malware": "CyberAv3ngers, 맞춤형 악성코드로 미국·이스라엘 수도·연료 관리 시스템 원격 제어",
+    "2026_current": "국가급 APT와 60개 이상 핵티비스트 그룹의 동시 다발 공격. DDoS·와이퍼·랜섬웨어·정보작전의 다중 벡터 캠페인. 단, 이란 인터넷 1~4% 차단으로 정교한 국가 차원 공격 조율 능력은 일시 저하"
+  },
+  "korean_angle": "한국은 호르무즈 해협을 통한 원유 수입 의존도가 높아 중동 사이버 분쟁의 에너지 공급망 교란에 직접 노출돼 있다. 걸프 지역 에너지·인프라 프로젝트에 참여하는 한국 기업들의 ICS/OT 시스템이 이란 연계 공격의 2차 표적이 될 수 있으며, 미국 CISA의 역량 축소는 한미 사이버 위협 정보 공유 약화로 이어질 가능성이 있다. CloudSEK 분석에 따르면 일본·한국은 '원유·가스 바이어로서 걸프 인프라 프로젝트의 ICS/OT 침해 리스크'에 직접 노출된 2차 영향국으로 분류됐다. 한국 정부와 기업은 중동 공급망 의존도 점검, ICS/OT 보안 강화, 독자적 사이버 위협 정보 역량 확충이 시급하다."
+}

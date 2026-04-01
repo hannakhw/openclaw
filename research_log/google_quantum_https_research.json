@@ -1,0 +1,42 @@
+{
+  "topic": "구글-클라우드플레어, 머클 트리 인증서로 양자내성 HTTPS 인증서 크기 10배 축소",
+  "research_date": "2026-02-28",
+  "key_facts": [
+    "구글과 클라우드플레어(Cloudflare)가 공동 개발한 머클 트리 인증서(Merkle Tree Certificates, MTC)로 양자내성 HTTPS 인증서 크기를 약 10배 축소",
+    "양자내성 서명 ML-DSA-44 기준, 서명 하나당 2,420바이트 차지",
+    "기존 방식: TLS 핸드셰이크에 5개 서명 + 2개 공개키 필요, 약 15,124바이트 오버헤드 발생",
+    "MTC 방식: 서명 없는 인증서로 포함 증명(inclusion proof) 736바이트만 필요, 서명 자체를 제거",
+    "ML-DSA 기반 기존 방식 대비 약 10배 작은 크기 달성",
+    "크롬(Chrome) 브라우저에 MTC 지원이 이미 구현된 상태",
+    "2026년 초 클라우드플레어 무료 계정 일부에서 실험 시작",
+    "IETF 인터넷 드래프트: draft-ietf-plants-merkle-tree-certs-01 (2026년 2월 18일 발행)",
+    "주도 저자: 구글 D. Benjamin, 클라우드플레어 B. E. Westerbaan, L. Valenta",
+    "클라우드플레어 트래픽의 50%가 이미 양자내성 키 교환으로 보호 중",
+    "Q-Day(양자컴퓨터가 공개키 암호 파괴하는 날) 예상 시기: 2029년",
+    "상위 100만 웹사이트 중 8.6%만 하이브리드 PQC 키 교환 지원",
+    "NIST 양자내성 암호 표준: FIPS 203(ML-KEM), FIPS 204(ML-DSA), FIPS 205(SLH-DSA)",
+    "인증서 유효기간 단축 계획: 2026년 3월 200일, 2027년 3월 100일로 축소"
+  ],
+  "data_points": [
+    {"metric": "ML-DSA-44 서명 크기", "value": "2,420바이트", "context": "양자내성 디지털 서명 하나의 크기"},
+    {"metric": "기존 방식 오버헤드", "value": "약 15,124바이트", "context": "TLS 핸드셰이크 시 5개 서명 + 2개 공개키 포함 시"},
+    {"metric": "MTC 포함 증명 크기", "value": "736바이트", "context": "머클 트리 기반 서명 없는 인증서의 포함 증명(inclusion proof) 크기"},
+    {"metric": "크기 축소 비율", "value": "약 10배", "context": "ML-DSA 기반 기존 방식 대비 MTC 방식의 크기 절감"},
+    {"metric": "양자내성 키 교환 비율", "value": "50%", "context": "클라우드플레어 트래픽 중 양자내성 키 교환으로 보호되는 비율"},
+    {"metric": "PQC 키 교환 지원율", "value": "8.6%", "context": "상위 100만 웹사이트 중 하이브리드 PQC 키 교환 지원 비율"},
+    {"metric": "Q-Day 예상 시기", "value": "2029년", "context": "양자컴퓨터가 현재 공개키 암호를 파괴할 수 있는 시점 전문가 예측"},
+    {"metric": "인증서 유효기간(2026년)", "value": "200일", "context": "2026년 3월부터 적용되는 인증서 최대 유효기간"},
+    {"metric": "인증서 유효기간(2027년)", "value": "100일", "context": "2027년 3월부터 적용될 인증서 최대 유효기간"},
+    {"metric": "IETF 드래프트 버전", "value": "01", "context": "draft-ietf-plants-merkle-tree-certs-01, 2026년 2월 18일 발행"}
+  ],
+  "quotes": [
+    {"speaker": "구글 D. Benjamin (IETF 드래프트 저자)", "text": "머클 트리 인증서는 서명을 완전히 제거함으로써 양자내성 암호 전환의 가장 큰 병목인 인증서 크기 문제를 해결한다"},
+    {"speaker": "클라우드플레어 B. E. Westerbaan", "text": "클라우드플레어 트래픽의 50%가 이미 양자내성 키 교환으로 보호되고 있으며, MTC는 인증서 측면의 마지막 퍼즐 조각이다"}
+  ],
+  "sources": [
+    {"url": "https://arstechnica.com/security/2026/02/google-is-using-clever-math-to-quantum-proof-https-certificates/", "title": "Ars Technica - Google is using clever math to quantum-proof HTTPS certificates", "type": "original", "accessed": "2026-02-28"},
+    {"url": "https://blog.cloudflare.com/bootstrap-mtc/", "title": "Cloudflare Blog - Bootstrapping Merkle Tree Certificates", "type": "additional", "accessed": "2026-02-28"},
+    {"url": "https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/", "title": "IETF - Merkle Tree Certificates for TLS", "type": "additional", "accessed": "2026-02-28"}
+  ],
+  "korean_implications": "한국은 2024년부터 양자내성 암호 전환 로드맵을 추진 중이며, 국가정보원과 한국인터넷진흥원(KISA)이 공동으로 양자내성 암호 가이드라인을 마련하고 있다. MTC 기술은 한국 정부와 금융권의 HTTPS 전환 비용을 크게 낮출 수 있는 핵심 기술이다. 특히 네이버, 카카오 등 국내 대형 플랫폼과 금융결제원, 은행권 인터넷뱅킹 시스템의 양자내성 전환 시 인증서 크기 문제가 주요 걸림돌로 지적돼왔는데, MTC가 이를 해결할 수 있다."
+}

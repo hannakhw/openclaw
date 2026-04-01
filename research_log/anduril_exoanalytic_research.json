@@ -1,0 +1,58 @@
+{
+  "topic": "Anduril acquires ExoAnalytic Solutions",
+  "research_date": "2026-03-11",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/03/11/anduril-snaps-up-space-surveillance-firm-exoanalytic-solutions/",
+      "title": "TechCrunch - Anduril snaps up space surveillance firm ExoAnalytic Solutions",
+      "type": "original",
+      "author": "Tim Fernholz"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/11/anduril-acquires-exoanalytic-solutions-i-trump-golden-dome.html",
+      "title": "CNBC - Anduril acquires ExoAnalytic Solutions in push for Trump's Golden Dome",
+      "type": "additional"
+    },
+    {
+      "url": "https://spacenews.com/anduril-to-acquire-space-tracking-firm-exoanalytic-solutions/",
+      "title": "SpaceNews - Anduril to acquire space-tracking firm ExoAnalytic Solutions",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.defensedaily.com/anduril-acquiring-space-domain-awareness-missile-defense-software-company-exoanalytic-solutions/business-financial/",
+      "title": "Defense Daily - Anduril Acquiring Space Domain Awareness Company",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.airandspaceforces.com/anduril-space-portfolio-space-sensing-firm/",
+      "title": "Air & Space Forces Magazine - Anduril Bolstering Space Portfolio",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-03-11/anduril-to-double-size-of-space-unit-with-defense-acquisition",
+      "title": "Bloomberg - Anduril To Double Size of Space Unit With Defense Acquisition",
+      "type": "additional"
+    }
+  ],
+  "key_data_points": {
+    "acquisition_amount": "Not disclosed",
+    "exoanalytic_founded": 2008,
+    "exoanalytic_employees": 130,
+    "telescope_count": "400+",
+    "anduril_space_employees_before": 120,
+    "anduril_space_employees_after": "250+",
+    "anduril_total_employees": 7000,
+    "anduril_annual_revenue": "$1B+",
+    "anduril_valuation_june_2025": "$30.5B",
+    "anduril_valuation_discussed": "$60B+",
+    "planned_spacecraft_launches_2026": 3
+  },
+  "key_quotes": {
+    "gokul_subramanian_svp_space": [
+      "supercharge everything we do in space, on Earth, and in missile defense",
+      "we will maintain it exactly the same way, which is, it is a merchant supplier",
+      "we expect Exo's expertise to become part of our solution to enable us to do that onboard processing, discrimination, and tracking",
+      "We believe the [Department of Defense] deserves the best catalog of everything going on in space across commercial and government-specific investments"
+    ]
+  }
+}

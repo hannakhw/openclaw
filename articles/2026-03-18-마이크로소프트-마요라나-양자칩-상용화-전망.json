@@ -1,0 +1,15 @@
+{
+  "title": "마이크로소프트, 위상 양자칩 '마요라나 1' 공개... 100만 큐비트 상용화 언제?",
+  "category": "R&D",
+  "related_keywords": ["양자컴퓨팅", "마요라나", "위상큐비트", "토포컨덕터", "마이크로소프트", "DARPA", "양자암호", "IBM", "구글윌로우"],
+  "tags": ["양자컴퓨팅", "마이크로소프트", "마요라나1", "위상큐비트", "토포컨덕터", "DARPA", "양자보안", "PQC", "초전도큐비트", "IBM양자"],
+  "excerpt": "마이크로소프트가 세계 최초 위상 큐비트 기반 양자 프로세서 '마요라나 1'을 공개했다. 현재 8개 큐비트에서 100만 큐비트로의 확장을 목표로 하며, DARPA 프로그램을 통해 2033년까지 산업용 양자컴퓨터 실증을 추진한다. 다만 물리학계 일부의 회의론도 상존한다.",
+  "sources": [
+    "https://news.microsoft.com/source/features/innovation/microsofts-majorana-1-chip-carves-new-path-for-quantum-computing/",
+    "https://azure.microsoft.com/en-us/blog/quantum/2025/02/19/microsoft-unveils-majorana-1-the-worlds-first-quantum-processor-powered-by-topological-qubits/",
+    "https://www.sciencenews.org/article/microsoft-topological-quantum-majorana",
+    "https://www.science.org/content/article/debate-erupts-around-microsoft-s-blockbuster-quantum-computing-claims",
+    "https://fortune.com/2025/02/20/microsoft-quantum-computing-breakthrough-questioned-by-experts/",
+    "https://www.programming-helper.com/tech/quantum-computing-race-2026-ibm-google-microsoft-breakthroughs-advantage"
+  ]
+}

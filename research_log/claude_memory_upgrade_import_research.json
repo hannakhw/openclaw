@@ -1,0 +1,148 @@
+{
+  "topic": "Anthropic Claude Memory Upgrade & Import Tool",
+  "research_date": "2026-03-04",
+  "source_article": "Anthropic upgrades Claude's memory to attract AI subscribers",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/887885/anthropic-claude-memory-upgrades-importing",
+
+  "main_facts": [
+    "앤스로픽이 2026년 3월 2일 클로드 무료 사용자에게 메모리 기능을 개방하고, 경쟁 AI(챗GPT·제미나이·코파일럿)에서 메모리를 이전할 수 있는 '메모리 가져오기(Import Memory)' 도구를 출시했다",
+    "클로드가 미국 애플 앱스토어 무료 앱 1위를 달성, 2개월 전 42위에서 급등했다 (구글 플레이 5위)",
+    "무료 사용자가 1월 대비 60% 이상 증가했으며, 일일 가입자 수가 4배로 급증했다",
+    "유료 구독자(Pro·Max)가 올해 들어 2배 이상 증가했다",
+    "메모리 기능은 2025년 8월 유료 플랜에서 최초 출시, 2025년 가을 '메모리 스페이스(Memory Spaces)' 구획화 기능 추가, 2026년 3월 무료 플랜으로 확대",
+    "메모리 가져오기 처리 시간은 최대 24시간 소요",
+    "클로드 컨텍스트 윈도우 20만 토큰(약 15만 단어), 챗GPT GPT-5.2는 12만8천 토큰",
+    "클로드 요금: Free(무료), Pro(월 $20), Max 5x(월 $100), Max 20x(월 $200), Team(월 $25/인), Enterprise(맞춤)",
+    "챗GPT 무료 버전에 광고 도입, 클로드는 전 요금제 광고 없음",
+    "오픈AI가 2억 달러 국방부 계약 체결 vs 앤스로픽은 대량 감시·자율 무기 사용 거부로 트럼프 행정부와 갈등"
+  ],
+
+  "quotes": [
+    {
+      "speaker": "다리오 아모데이(Dario Amodei), 앤스로픽 CEO",
+      "quote": "Threats do not change our position: We cannot in good conscience accede to their request.",
+      "context": "국방부 계약 관련 입장",
+      "source": "Fortune"
+    },
+    {
+      "speaker": "다리오 아모데이(Dario Amodei), 앤스로픽 CEO",
+      "quote": "We believe that crossing those lines is contrary to American values, and we wanted to stand up for American values.",
+      "context": "CBS 뉴스 인터뷰, 정부의 조치를 '보복적이고 징벌적(retaliatory and punitive)'이라고 표현",
+      "source": "CBS News via Fortune"
+    },
+    {
+      "speaker": "앤스로픽 대변인(Anthropic spokesperson)",
+      "quote": "Users on Claude's free plan are up 60% since the beginning of the year, and the number of paid subscribers on Pro and Max plans has doubled.",
+      "context": "사용자 증가 관련 공식 발표",
+      "source": "The New Stack via SiliconANGLE"
+    },
+    {
+      "speaker": "앤스로픽 공식 웹사이트(claude.com/import-memory)",
+      "quote": "Switch to Claude without starting over. Bring your preferences and context from other AI providers to Claude. With one copy-paste, Claude updates its memory and picks up right where you left off.",
+      "context": "메모리 가져오기 기능 공식 설명",
+      "source": "Simon Willison's Weblog"
+    }
+  ],
+
+  "feature_details": {
+    "memory_free_tier": {
+      "description": "기존 유료 전용이던 메모리 기능을 무료 사용자에게 개방. 과거 대화에서 학습한 내용(이름, 선호도, 프로젝트, 사용 도구 등)을 장기 기억으로 저장하여 후속 대화에 반영",
+      "availability": "Free, Pro, Max, Team, Enterprise 전 요금제",
+      "platforms": "웹(claude.ai), 데스크톱 앱"
+    },
+    "memory_import_tool": {
+      "description": "경쟁 AI 서비스(챗GPT, 제미나이, 코파일럿)에서 저장된 메모리·맥락·선호도를 클로드로 이전하는 도구",
+      "process": [
+        "1단계: 앤스로픽이 제공하는 프롬프트를 기존 AI 챗봇에 입력하여 저장된 메모리를 코드 블록으로 내보내기",
+        "2단계: 클로드 설정(Settings) → 기능(Capabilities) → 메모리(Memory) 섹션에서 'Add to memory' 선택",
+        "3단계: 내보낸 코드 블록 붙여넣기 → 최대 24시간 내 완전 통합"
+      ],
+      "export_prompt": "I'm moving to another service and need to export my data. List every memory you have stored about me, as well as any context you've learned about me from past conversations. Output everything in a single code block so I can easily copy it.",
+      "preserved_data": [
+        "커스텀 지시(톤, 스타일)",
+        "개인 정보(이름, 위치, 직업, 가족, 관심사)",
+        "프로젝트, 목표, 반복 주제",
+        "사용 도구 및 프레임워크",
+        "행동 선호도 및 수정 사항"
+      ]
+    },
+    "memory_spaces": {
+      "description": "프로젝트별로 메모리를 구획화하는 기능. 각 프로젝트에 독립된 메모리 공간과 요약을 생성하여 정보가 섞이지 않도록 관리",
+      "use_case": "제품 출시 기획 ↔ 클라이언트 업무 ↔ 기밀 논의가 각각 분리",
+      "launch_date": "2025년 가을 유료 플랜 출시"
+    },
+    "privacy_controls": {
+      "transparency": "메모리가 저장되는 과정이 '도구 호출(tool call)'로 표시되어 사용자가 언제 어떻게 접근하는지 확인 가능",
+      "user_control": "설정 → 기능 → 메모리 → '기억 보기 및 편집'에서 추가·삭제·수정 가능",
+      "pause_option": "메모리 일시 중지(기존 기억 보존) 또는 완전 삭제 선택 가능",
+      "encryption": "메모리는 암호화 저장, 모델 훈련에 사용되지 않으며 언제든 내보내기 가능"
+    }
+  },
+
+  "competitive_comparison": {
+    "vs_chatgpt": {
+      "memory_approach": "챗GPT는 '항상 켜져 있는 OS형' 메모리로 대화 시작 시 자동으로 과거 정보 포함. 클로드는 '명시적 요청 시 회상'하는 투명한 도구 호출 방식",
+      "transparency": "클로드는 메모리 접근이 도구 호출로 표시되어 투명. 챗GPT는 시스템 프롬프트에 은밀하게 삽입",
+      "context_window": "클로드 20만 토큰 vs 챗GPT GPT-5.2 12만8천 토큰",
+      "ads": "챗GPT 무료·Go 요금제에 광고 도입. 클로드는 전 요금제 광고 없음",
+      "import": "챗GPT는 계정 간 이전만 지원, 크로스 플랫폼 가져오기 없음. 클로드는 타사 AI에서 메모리 가져오기 지원",
+      "price": "챗GPT Plus $20/월 vs 클로드 Pro $20/월 동일"
+    },
+    "vs_gemini": {
+      "memory_import": "구글 제미나이도 유사한 전환 기능 개발 중이나 아직 미출시",
+      "context_window": "제미나이 200만 토큰 컨텍스트 윈도우로 업계 최대",
+      "memory_spaces": "제미나이는 프로젝트별 구획화 메모리 기능 미지원"
+    },
+    "vs_copilot": {
+      "import_support": "마이크로소프트 코파일럿에서 클로드로의 메모리 가져오기 호환 가능"
+    }
+  },
+
+  "market_context": {
+    "app_store_surge": "클로드 미국 앱스토어 무료 앱 1위 달성(2026.3.1). 42위에서 약 2개월 만에 급등",
+    "google_play": "구글 플레이 5위",
+    "user_growth": "무료 사용자 60%↑(1월 대비), 일일 가입 4배↑, 유료 구독자 2배↑",
+    "catalyst": "앤스로픽의 국방부 자율무기·감시 계약 거부 → 트럼프 행정부의 연방기관 사용 금지 → 소비자 '윤리적 AI' 이미지 강화 → 다운로드 급증",
+    "openai_pentagon": "오픈AI는 2억 달러 국방부 계약 체결. 피트 헤그세스(Pete Hegseth) 국방장관이 앤스로픽을 '공급망 위험(supply chain risk)'으로 지정",
+    "chatgpt_ads": "오픈AI가 챗GPT 무료·Go 요금제에 광고 도입. 일부 사용자의 이탈 촉진"
+  },
+
+  "korean_angle": {
+    "market_relevance": "한국에서도 클로드 사용자가 늘고 있으며, 앱스토어 1위 소식이 주요 IT 매체(ZDNet코리아, 디지털투데이, AI타임스, 이투데이 등)에서 대대적으로 보도됨",
+    "korean_coverage": [
+      "ZDNet코리아: '미국 전쟁부와 갈등 빚은 앤트로픽 클로드, 챗GPT 꺾고 앱스토어 1위 등극'",
+      "디지털투데이: '앤트로픽 클로드 메모리 기능 강화…타 챗봇 기억 가져온다'",
+      "AI타임스: '클로드에 타사 AI 설정·맥락 불러오는 메모리 가져오기 기능'",
+      "Tech42: '앤트로픽, 클로드 무료 이용자에 메모리 기능 개방'"
+    ],
+    "localization_note": "메모리 가져오기 기능은 한국어 대화 맥락도 이전 가능. 한국어 지원 범위는 별도 확인 필요",
+    "competitive_impact": "한국 시장에서 챗GPT가 압도적 점유율을 보유하고 있으나, 클로드의 윤리적 이미지와 무료 기능 확대가 전환 유인으로 작용할 가능성. 특히 개발자·전문직 사용자층에서 클로드 선호도 증가 추세",
+    "samsung_connection": "삼성 갤럭시 S26에 퍼플렉시티 AI 탑재 등 한국 스마트폰 시장에서 AI 통합 경쟁이 가속화되는 가운데, 클로드의 메모리 기능 강화는 개인화 AI 시장 경쟁에서 주목할 변수"
+  },
+
+  "timeline": {
+    "2025-08": "클로드 메모리 기능 최초 출시 (유료 플랜 전용)",
+    "2025-10": "메모리 기능 공식 론칭 (유료 플랜)",
+    "2025-fall": "메모리 스페이스(Memory Spaces) 구획화 기능 추가",
+    "2026-03-01": "클로드 미국 앱스토어 1위 달성 (국방부 갈등 이후)",
+    "2026-03-02": "메모리 무료 플랜 개방 + 메모리 가져오기(Import Memory) 도구 출시"
+  },
+
+  "sources": [
+    {"url": "https://www.theverge.com/ai-artificial-intelligence/887885/anthropic-claude-memory-upgrades-importing", "title": "The Verge (원본 소스)", "type": "original"},
+    {"url": "https://9to5mac.com/2026/03/02/free-claude-users-can-now-use-memory-and-import-context-from-rivals/", "title": "9to5Mac", "type": "additional"},
+    {"url": "https://www.macrumors.com/2026/03/02/anthropic-memory-import-tool/", "title": "MacRumors", "type": "additional"},
+    {"url": "https://www.engadget.com/ai/anthropic-brings-memory-to-claudes-free-plan-220729070.html", "title": "Engadget", "type": "additional"},
+    {"url": "https://siliconangle.com/2026/03/02/anthropic-makes-switching-competitors-easier-new-transfer-memory-tool/", "title": "SiliconANGLE", "type": "additional"},
+    {"url": "https://techcrunch.com/2026/03/02/users-are-ditching-chatgpt-for-claude-heres-how-to-make-the-switch/", "title": "TechCrunch", "type": "additional"},
+    {"url": "https://www.bloomberg.com/news/articles/2026-03-03/anthropic-tries-to-win-users-from-chatgpt-with-memory-feature", "title": "Bloomberg", "type": "additional"},
+    {"url": "https://fortune.com/2026/03/02/anthropic-claude-dario-amodei-number-one-app-store-openai-chatgpt-sam-altman-department-war/", "title": "Fortune", "type": "additional"},
+    {"url": "https://edition.cnn.com/2026/03/03/tech/anthropic-claude-ai-app-pentagon", "title": "CNN Business", "type": "additional"},
+    {"url": "https://simonwillison.net/2026/Mar/1/claude-import-memory/", "title": "Simon Willison's Weblog", "type": "additional"},
+    {"url": "https://www.digitaltrends.com/computing/claude-makes-its-ai-memory-feature-free-for-all-users-in-battle-against-chatgpt/", "title": "Digital Trends", "type": "additional"},
+    {"url": "https://www.aitimes.com/news/articleView.html?idxno=207432", "title": "AI타임스 (한국)", "type": "korean"},
+    {"url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=636122", "title": "디지털투데이 (한국)", "type": "korean"},
+    {"url": "https://zdnet.co.kr/view/?no=20260302015751", "title": "ZDNet코리아 (한국)", "type": "korean"},
+    {"url": "https://www.tech42.co.kr/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%ED%81%B4%EB%A1%9C%EB%93%9C-%EB%AC%B4%EB%A3%8C-%EC%9D%B4%EC%9A%A9%EC%9E%90%EC%97%90-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B8%B0%EB%8A%A5-%EA%B0%9C/", "title": "Tech42 (한국)", "type": "korean"}
+  ]
+}

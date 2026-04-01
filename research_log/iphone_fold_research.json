@@ -1,0 +1,96 @@
+{
+  "topic": "애플 폴더블 아이폰(iPhone Fold) 가격·스펙 유출",
+  "research_date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://9to5mac.com/2026/03/12/new-iphone-fold-details-include-rumored-ram-storage-and-pricing/",
+      "title": "9to5Mac - New iPhone Fold details include rumored RAM, storage, and pricing",
+      "type": "original",
+      "key_data": {
+        "pricing": {"256GB": "$1,999", "512GB": "$2,199", "1TB": "$2,399"},
+        "ram": "12GB LPDDR5X (Samsung supplier)",
+        "sources_cited": ["The Bell", "Instant Digital"],
+        "launch": "Fall 2026 (September)"
+      }
+    },
+    {
+      "url": "https://www.macrumors.com/2026/03/12/iphone-fold-these-three-storage-capacities/",
+      "title": "MacRumors - iPhone Fold Said to Come in These Three Storage Options",
+      "type": "original",
+      "key_data": {
+        "pricing_yuan_converted": {"256GB": "$2,320", "512GB": "$2,610", "1TB": "$2,900"},
+        "note": "Chinese yuan conversion includes 13% VAT. USD prices could be $1,999/$2,299/$2,499",
+        "leaker": "Instant Digital (Weibo)",
+        "leaker_track_record": ["yellow iPhone 14", "iPhone 15 frosted glass", "iPhone 17 Pro 256GB base", "camera improvements"]
+      }
+    },
+    {
+      "url": "https://www.macrumors.com/guide/foldable-iphone/",
+      "title": "MacRumors - Apple's 2026 iPhone Fold Rumors Guide",
+      "type": "comprehensive",
+      "key_data": {
+        "inner_display": "7.76 inches, 2713x1920",
+        "outer_display": "5.49 inches, 2088x1422, 4:3 aspect ratio",
+        "crease_depth": "under 0.15mm",
+        "crease_angle": "under 2.5 degrees",
+        "thickness_open": "4.5mm",
+        "thickness_closed": "9mm to 9.5mm",
+        "chip": "A20 (2nm TSMC)",
+        "performance": "15% faster, 30% more efficient than A19",
+        "ram": "12GB (Samsung supplied)",
+        "modem": "Second-gen C2 modem with mmWave 5G",
+        "cameras": {
+          "under_display": "24MP (inner)",
+          "rear_main": "48MP",
+          "rear_ultrawide": "48MP",
+          "front_outer": "hole-punch"
+        },
+        "battery": "5400-5800 mAh",
+        "hinge": "liquid metal + titanium + stainless steel",
+        "biometric": "Touch ID side button (no Face ID)",
+        "sim": "eSIM only",
+        "colors": "deep red testing, standard black/white"
+      }
+    },
+    {
+      "url": "https://www.tomsguide.com/phones/iphones/iphone-fold-specs-and-price-leak-and-the-sales-projections-are-absolutely-bonkers-versus-samsung",
+      "title": "Tom's Guide - iPhone Fold specs and price leak — sales projections bonkers vs Samsung",
+      "type": "additional",
+      "key_data": {
+        "headline_price": "$2,000 price tag",
+        "publish_date": "2026-03-13"
+      }
+    },
+    {
+      "url": "https://www.phonearena.com/news/apple-expects-the-iphone-fold-to-crush-samsungs-foldable-sales_id178909",
+      "title": "PhoneArena - Apple expects the iPhone Fold to crush Samsung's foldable sales",
+      "type": "additional",
+      "key_data": {
+        "apple_order": "20 million units (up from 13-15 million)",
+        "samsung_foldable_target_2026": "7 million units",
+        "samsung_foldable_sold_2025": "5.21 million units",
+        "apple_vs_samsung_ratio": "nearly 3x higher",
+        "battery": "5500 mAh",
+        "inner_display": "7.8 inches",
+        "outer_display": "5.5 inches"
+      }
+    },
+    {
+      "url": "https://www.ibtimes.co.uk/iphone-fold-leak-apple-agrees-massive-price-hike-samsung-reportedly-supply-12gb-ram-1785127",
+      "title": "IBTimes - iPhone Fold Leak: Samsung To Reportedly Supply 12GB RAM",
+      "type": "additional"
+    }
+  ],
+  "key_findings": {
+    "pricing_consensus": "256GB $1,999-$2,320 / 512GB $2,199-$2,610 / 1TB $2,399-$2,900 (VAT included vs excluded variance)",
+    "display": "7.76-inch inner (2713x1920), 5.49-inch outer (2088x1422)",
+    "crease": "under 0.15mm depth, under 2.5 degrees angle — nearly invisible",
+    "ram": "12GB LPDDR5X from Samsung",
+    "chip": "A20 (TSMC 2nm), 15% faster, 30% more efficient",
+    "battery": "5,400-5,800 mAh (largest iPhone ever)",
+    "thickness": "4.5mm open, 9-9.5mm closed",
+    "sales_projection": "Apple orders 20M units vs Samsung's 7M foldable target",
+    "release": "September 2026",
+    "analyst_quote": "Ming-Chi Kuo: pricing between $2,000 and $2,500"
+  }
+}

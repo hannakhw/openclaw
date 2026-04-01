@@ -1,0 +1,112 @@
+{
+  "topic": "AMD Ryzen AI 400 Series Desktop Expansion",
+  "research_date": "2026-03-10",
+  "summary": "AMD가 MWC 2026에서 Ryzen AI 400 시리즈 데스크톱 프로세서를 발표. 세계 최초 코파일럿+ PC 지원 데스크톱 CPU로, XDNA 2 NPU 50 TOPS 탑재. 6개 SKU(65W/35W 변형) 및 PRO 시리즈 동시 발표. Q2 2026 OEM 시스템으로 출시 예정.",
+
+  "key_facts_and_numbers": [
+    {
+      "fact": "세계 최초 코파일럿+ PC 데스크톱 프로세서",
+      "detail": "마이크로소프트 코파일럿+ PC 요구사항(40 TOPS 이상)을 초과하는 50 TOPS XDNA 2 NPU 탑재"
+    },
+    {
+      "fact": "제품 라인업 6개 SKU",
+      "detail": "Ryzen AI 7 450G/450GE(8코어/16스레드, 5.1GHz, 24MB, Radeon 860M 8CU), Ryzen AI 5 440G/440GE(6코어/12스레드, 4.8GHz, 22MB, Radeon 840M 4CU), Ryzen AI 5 435G/435GE(6코어/12스레드, 4.5GHz, 14MB, Radeon 840M 4CU)"
+    },
+    {
+      "fact": "65W 'G' 변형과 35W 'GE' 변형",
+      "detail": "G 모델은 일반 데스크톱용, GE 모델은 미니PC/SBC용 저전력 설계"
+    },
+    {
+      "fact": "Zen 5 아키텍처 + RDNA 3.5 그래픽 + XDNA 2 NPU",
+      "detail": "TSMC 4nm FinFET 공정, AM5 소켓 호환"
+    },
+    {
+      "fact": "PRO 시리즈 동시 발표",
+      "detail": "Ryzen AI 9 HX PRO 470(모바일)은 60 TOPS NPU, 데스크톱 PRO 모델은 50 TOPS"
+    },
+    {
+      "fact": "인텔 대비 멀티스레드 성능 30% 우위 주장",
+      "detail": "Ryzen AI 9 HX PRO 470이 Intel Core Ultra X7 3581 대비 Cinebench 2026 멀티스레드 30% 빠름(AMD 자체 테스트, 2026년 2월)"
+    },
+    {
+      "fact": "OEM 전용 출시, 리테일 박스 미판매",
+      "detail": "Q2 2026 HP, 레노버, 델 등 OEM 시스템으로만 출시. DIY 시장 별도 출시 미정"
+    },
+    {
+      "fact": "PCIe 제한 논란",
+      "detail": "PCIe 4.0 최대 12레인만 제공, GPU는 x8 대역폭으로 제한. 이전 Ryzen 8000G의 20레인 대비 축소"
+    },
+    {
+      "fact": "AI PC 시장 2026년 55% 점유율 전망",
+      "detail": "AI PC 출하량 1억 4,300만 대 예상(2026), 전체 PC 시장의 54.7%. 2027년 60% 전망"
+    },
+    {
+      "fact": "AI PC 시장 규모",
+      "detail": "2025년 912.3억 달러 → 2031년 2,604.3억 달러, CAGR 19.1% 성장 전망"
+    },
+    {
+      "fact": "AMD 주가 전망",
+      "detail": "KeyBanc 존 빈(John Vinh) 애널리스트: $270 목표가(30% 상승여력). 51명 애널리스트 합의 $282.82. AI 매출 2026년 140~150억 달러 전망"
+    },
+    {
+      "fact": "코파일럿+ PC 시스템 요구사항",
+      "detail": "NPU 40 TOPS 이상, DDR5/LPDDR5 16GB 이상, 256GB SSD 이상"
+    }
+  ],
+
+  "executive_quotes": [
+    {
+      "person": "잭 후인(Jack Huynh)",
+      "title": "AMD 컴퓨팅·그래픽 사업부 수석 부사장 겸 총괄",
+      "quote": "데스크톱 PC는 사용하는 도구에서 함께 일하는 지능형 어시스턴트로 진화하고 있다. 세계 최초로 데스크톱에서 새로운 코파일럿+ 경험을 구현하도록 설계된 Ryzen AI 400 시리즈 프로세서로, 파트너들이 기업과 소비자 모두에게 더 많은 것을 할 수 있는 시스템을 구축할 수 있도록 강력한 AI 가속을 제공한다.",
+      "context": "MWC 2026 발표(2026년 3월 2일)"
+    },
+    {
+      "person": "리사 수(Lisa Su)",
+      "title": "AMD 회장 겸 CEO",
+      "quote": "CES에서 우리 파트너들은 업계가 함께 AI를 모든 곳에, 모든 사람에게 가져올 때 무엇이 가능한지 보여주었다.",
+      "context": "CES 2026 기조연설(2026년 1월)"
+    }
+  ],
+
+  "competitive_context": {
+    "vs_intel": "인텔 Core Ultra 1세대 NPU는 11~13 TOPS로 AMD의 50 TOPS에 크게 뒤처짐. 인텔은 안정성·호환성·vPro 기업 배포에서 우위. AMD는 성능과 AI 연산에서 압도적 우위 주장",
+    "vs_qualcomm": "퀄컴도 데스크톱 프로세서 로드맵이 빈약한 상황. AMD·인텔·퀄컴 모두 2026년 데스크톱 프로세서 로드맵이 약함",
+    "market_position": "AMD 주가 합의 목표가 $282.82(32% 상승여력), 3년 매출 CAGR 34.8%로 인텔의 8.1% 대비 압도적"
+  },
+
+  "timeline": [
+    {"date": "2026-01-05~07", "event": "CES 2026: AMD Ryzen AI 400 시리즈 모바일 발표, 리사 수 기조연설"},
+    {"date": "2026-03-02", "event": "MWC 2026: Ryzen AI 400 시리즈 데스크톱 및 PRO 400 시리즈 공식 발표"},
+    {"date": "2026-Q2", "event": "HP, 레노버, 델 등 OEM 시스템 출시 예정"}
+  ],
+
+  "specifications_table": {
+    "consumer_lineup": [
+      {"model": "Ryzen AI 7 450G", "cores_threads": "8/16", "base_boost_ghz": "2.0/5.1", "cache_mb": 24, "gpu": "Radeon 860M (8 CU)", "npu_tops": 50, "tdp_w": 65},
+      {"model": "Ryzen AI 7 450GE", "cores_threads": "8/16", "base_boost_ghz": "2.0/5.1", "cache_mb": 24, "gpu": "Radeon 860M (8 CU)", "npu_tops": 50, "tdp_w": 35},
+      {"model": "Ryzen AI 5 440G", "cores_threads": "6/12", "base_boost_ghz": "2.0/4.8", "cache_mb": 22, "gpu": "Radeon 840M (4 CU)", "npu_tops": 50, "tdp_w": 65},
+      {"model": "Ryzen AI 5 440GE", "cores_threads": "6/12", "base_boost_ghz": "2.0/4.8", "cache_mb": 22, "gpu": "Radeon 840M (4 CU)", "npu_tops": 50, "tdp_w": 35},
+      {"model": "Ryzen AI 5 435G", "cores_threads": "6/12", "base_boost_ghz": "2.0/4.5", "cache_mb": 14, "gpu": "Radeon 840M (4 CU)", "npu_tops": 50, "tdp_w": 65},
+      {"model": "Ryzen AI 5 435GE", "cores_threads": "6/12", "base_boost_ghz": "2.0/4.5", "cache_mb": 14, "gpu": "Radeon 840M (4 CU)", "npu_tops": 50, "tdp_w": 35}
+    ],
+    "pro_lineup": "동일 사양 + AMD PRO 기업 기능(보안, 관리)",
+    "architecture": "Zen 5 CPU + RDNA 3.5 GPU + XDNA 2 NPU",
+    "process": "TSMC 4nm FinFET",
+    "socket": "AM5"
+  },
+
+  "sources": [
+    {"url": "https://www.amd.com/en/newsroom/press-releases/2026-3-2-amd-gives-consumers-and-businesses-more-ai-pc-opti.html", "title": "AMD 공식 보도자료", "type": "original"},
+    {"url": "https://www.globenewswire.com/news-release/2026/03/02/3247061/0/en/AMD-Gives-Consumers-and-Businesses-More-AI-PC-Options-with-Expanded-Ryzen-AI-400-Series-Portfolio.html", "title": "GlobeNewsWire AMD 보도자료", "type": "original"},
+    {"url": "https://wccftech.com/amd-ryzen-ai-400-desktop-apus-8-cpu-gpu-cores-50-tops-am5-socket-official/", "title": "WCCFTech 상세 스펙 기사", "type": "additional"},
+    {"url": "https://www.notebookcheck.net/AMD-launches-Ryzen-AI-400-desktop-processors-with-up-to-50-TOPS-NPU-and-Copilot-support.1239340.0.html", "title": "NotebookCheck 리뷰", "type": "additional"},
+    {"url": "https://www.techspot.com/news/111521-amd-announces-ryzen-ai-400-series-desktop-chips.html", "title": "TechSpot 기사", "type": "additional"},
+    {"url": "https://www.tomshardware.com/pc-components/cpus/amd-details-ryzen-ai-400-desktop-with-up-to-8-cores-radeon-860m-graphics-apus-wont-be-available-as-boxed-units-only-in-oem-systems", "title": "Tom's Hardware 상세 분석", "type": "additional"},
+    {"url": "https://www.servethehome.com/amd-launches-ryzen-ai-400-pro-400-desktop-chips/", "title": "ServeTheHome PRO 시리즈 분석", "type": "additional"},
+    {"url": "https://www.marketsandmarkets.com/Market-Reports/ai-pc-market-64905377.html", "title": "Markets and Markets AI PC 시장 전망", "type": "market_data"},
+    {"url": "https://www.computerworld.com/article/4047019/ai-pcs-to-surge-claiming-over-half-the-market-by-2026.html", "title": "Computerworld AI PC 점유율 전망", "type": "market_data"},
+    {"url": "https://seekingalpha.com/article/4864748-amd-vs-intel-amd-takes-the-lead-in-2026", "title": "Seeking Alpha AMD vs Intel 분석", "type": "financial"},
+    {"url": "https://videocardz.com/newz/amd-ryzen-ai-400-does-not-support-radeon-rx-9000-gpus-at-full-pcie-speed", "title": "VideoCardz PCIe 제한 분석", "type": "additional"}
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "topic": "L3Harris 아이폰 해킹 도구 러시아 스파이 사용 의혹",
+  "research_date": "2026-03-11",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/03/10/us-military-contractor-likely-built-iphone-hacking-tools-used-by-russian-spies-in-ukraine/",
+      "title": "TechCrunch - US military contractor likely built iPhone hacking tools used by Russian spies in Ukraine",
+      "type": "original",
+      "author": "Lorenzo Franceschi-Bicchierai"
+    },
+    {
+      "url": "https://www.nextgov.com/cybersecurity/2026/03/potential-us-built-hacking-tools-obtained-foreign-spies-and-cybercriminals-research-says/411861/",
+      "title": "Nextgov/FCW - Potential US-built hacking tools obtained by foreign spies and cybercriminals",
+      "type": "additional"
+    },
+    {
+      "url": "https://cybersecuritynews.com/iphone-exploit-toolkit-and-russian-spies/amp/",
+      "title": "CyberSecurity News - iPhone Exploit Toolkit Used by Russian Spies Likely Originated from U.S. Contractor",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.techtimes.com/articles/315042/20260310/coruna-iphone-hacking-toolkit-links-us-contractor-global-cyberattacks.htm",
+      "title": "TechTimes - Coruna iPhone Hacking Toolkit Links US Contractor to Global Cyberattacks",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.archyde.com/us-contractor-l3harris-tools-used-to-hack-iphones-in-ukraine-china/",
+      "title": "Archyde - US Contractor L3Harris Tools Used to Hack iPhones in Ukraine & China",
+      "type": "additional"
+    }
+  ],
+  "key_facts": {
+    "toolkit_name": "Coruna",
+    "components": 23,
+    "target_ios_range": "iOS 13 ~ 17.2.1",
+    "developer": "Trenchant (L3Harris Technologies 산하 해킹·감시 부문)",
+    "intended_customers": "미국 정부 및 파이브 아이즈(Five Eyes) 동맹국",
+    "insider_name": "Peter Williams",
+    "insider_role": "Trenchant 전 총괄 매니저, 39세, 호주 국적",
+    "theft_period": "2022~2025년",
+    "tools_stolen": 8,
+    "sale_amount": "$1.3 million (약 18억 8,500만 원)",
+    "buyer": "Operation Zero (러시아 익스플로잇 브로커, 미 재무부 제재 대상)",
+    "williams_sentence": "징역 7년 (2025년 10월 유죄 인정, 2026년 2월 선고)",
+    "russian_group": "UNC6353 (구글 명명)",
+    "attack_method": "워터링홀 공격 (우크라이나 웹사이트 해킹 후 특정 아이폰 사용자 타겟팅)",
+    "chinese_use": "대규모 금융·암호화폐 탈취 캠페인",
+    "linked_cves": [
+      "CVE-2023-32434 (Photon) - iOS 메모리 매핑 정수 오버플로",
+      "CVE-2023-38606 (Gallium) - 애플 페이지 보호 레이어 우회"
+    ],
+    "operation_triangulation": "2023년 카스퍼스키가 발견한 아이폰 해킹 캠페인, Coruna의 Photon·Gallium 익스플로잇 재사용 확인",
+    "vulnerabilities_exploited": "20개 이상 (iOS 13~17.2.1)",
+    "google_publish_date": "2026년 3월 3일",
+    "treasury_sanction_date": "2026년 2월"
+  },
+  "quotes": {
+    "rocky_cole_iverify": "We found a tool that was very likely developed by a nation state … very likely developed by or for the U.S. government, that has been on a strange journey through zero day brokers around the world.",
+    "trenchant_employees": "When Triangulation was first revealed in 2023, other employees at the company believed that at least one of the zero-days caught by Kaspersky 'were from us, and potentially ripped out of' the overarching project that included Coruna."
+  }
+}

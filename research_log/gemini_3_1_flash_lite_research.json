@@ -1,0 +1,276 @@
+{
+  "topic": "Gemini 3.1 Flash-Lite: Built for intelligence at scale",
+  "research_date": "2026-03-04",
+  "source_url": "https://deepmind.google/discover/blog/gemini-3-1-flash-lite-built-for-intelligence-at-scale/",
+  "main_facts": [
+    "구글 딥마인드가 2026년 3월 3일 제미나이 3.1 플래시 라이트(Gemini 3.1 Flash-Lite)를 개발자 프리뷰로 공개",
+    "제미나이 3 시리즈 중 '가장 빠르고 비용 효율적인' 모델로 포지셔닝",
+    "혼합 전문가(Mixture-of-Experts) 아키텍처 기반, 제미나이 3 프로에서 파생",
+    "입력 100만 토큰당 0.25달러(약 363원), 출력 100만 토큰당 1.50달러(약 2,175원)",
+    "제미나이 2.5 플래시 대비 첫 토큰 응답 2.5배 빠름, 출력 속도 45% 향상",
+    "초당 363~389 토큰 출력 속도 (Artificial Analysis 기준 132개 모델 중 2위)",
+    "컨텍스트 윈도우 100만 토큰, 최대 출력 65,536 토큰",
+    "조절 가능한 사고(Thinking) 수준: Minimal, Low, Medium, High 4단계",
+    "Arena.ai 엘로 점수 1432",
+    "GPQA 다이아몬드(대학원급 과학 추론) 86.9%",
+    "MMMU-Pro(멀티모달 이해) 76.8%",
+    "MMMLU(다국어 Q&A) 88.9%",
+    "LiveCodeBench(코드 생성) 72.0%",
+    "SimpleQA Verified(사실 지식) 43.3%",
+    "HLE(세계 최고난도 벤치마크) 16% (제미나이 3.1 프로 44.4%)",
+    "Artificial Analysis 인텔리전스 인덱스 34점 (동일 가격대 중앙값 19점 대비 압도)",
+    "11개 벤치마크 중 6개에서 GPT-5 mini와 클로드 4.5 하이쿠를 상회",
+    "멀티모달 입력 지원: 텍스트, 이미지, 오디오, 비디오, PDF",
+    "구글 AI 스튜디오 및 버텍스 AI를 통해 프리뷰 접근 가능",
+    "전작(제미나이 2.5 플래시 라이트) 대비 입력 가격 150% 인상($0.10→$0.25), 출력 가격 275% 인상($0.40→$1.50)",
+    "지식 기준일(Knowledge cutoff): 2025년 1월",
+    "지원 기능: 배치 API, 캐싱, 코드 실행, 파일 검색, 함수 호출, 검색 그라운딩, 구조화 출력, 사고(Thinking), URL 컨텍스트",
+    "미지원 기능: 오디오 생성, 컴퓨터 사용, 이미지 생성, 라이브 API, 구글 맵스 그라운딩",
+    "초기 도입 기업: Latitude, Cartwheel, Whering 등"
+  ],
+  "quotes": [
+    {
+      "text": "the fastest and most cost-efficient model in the Gemini 3 lineup",
+      "source": "Google (공식 블로그)",
+      "context": "제미나이 3.1 플래시 라이트 포지셔닝 설명"
+    },
+    {
+      "text": "can handle complex inputs with the precision of a larger-tier model",
+      "source": "초기 도입 기업 (Latitude, Cartwheel, Whering)",
+      "context": "얼리 어답터 피드백"
+    },
+    {
+      "text": "the most cost-efficient multimodal model designed for high-volume agentic tasks, simple data extraction, and extremely low-latency applications where budget and speed are the primary constraints",
+      "source": "Google AI for Developers 공식 문서",
+      "context": "모델 설명"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://deepmind.google/discover/blog/gemini-3-1-flash-lite-built-for-intelligence-at-scale/",
+      "title": "Gemini 3.1 Flash-Lite: Built for intelligence at scale (Google DeepMind Blog)",
+      "type": "original",
+      "note": "원본 소스 URL (404 반환, Google Blog 렌더링 이슈)"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite/",
+      "title": "Gemini 3.1 Flash Lite: Our most cost-effective AI model yet (Google Blog)",
+      "type": "original"
+    },
+    {
+      "url": "https://deepmind.google/models/model-cards/gemini-3-1-flash-lite/",
+      "title": "Gemini 3.1 Flash-Lite Model Card (Google DeepMind)",
+      "type": "original"
+    },
+    {
+      "url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite-preview",
+      "title": "Gemini 3.1 Flash-Lite Preview API 문서 (Google AI for Developers)",
+      "type": "original"
+    },
+    {
+      "url": "https://venturebeat.com/technology/google-releases-gemini-3-1-flash-lite-at-1-8th-the-cost-of-pro",
+      "title": "Google releases Gemini 3.1 Flash Lite at 1/8th the cost of Pro (VentureBeat)",
+      "type": "additional"
+    },
+    {
+      "url": "https://siliconangle.com/2026/03/03/google-launches-speedy-gemini-3-1-flash-lite-model-preview/",
+      "title": "Google launches speedy Gemini 3.1 Flash-Lite model in preview (SiliconANGLE)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.marktechpost.com/2026/03/03/google-drops-gemini-3-1-flash-lite-a-cost-efficient-powerhouse-with-adjustable-thinking-levels-designed-for-high-scale-production-ai/",
+      "title": "Google Drops Gemini 3.1 Flash-Lite (MarkTechPost)",
+      "type": "additional"
+    },
+    {
+      "url": "https://the-decoder.com/googles-fastest-and-cheapest-model-gemini-3-1-flash-lite-got-smarter-but-also-tripled-the-price/",
+      "title": "Gemini 3.1 Flash-Lite got smarter but also tripled the price (The Decoder)",
+      "type": "additional"
+    },
+    {
+      "url": "https://artificialanalysis.ai/models/gemini-3-1-flash-lite-preview",
+      "title": "Gemini 3.1 Flash-Lite Preview Intelligence, Performance & Price Analysis (Artificial Analysis)",
+      "type": "benchmark"
+    },
+    {
+      "url": "https://dev.to/googleai/gemini-31-flash-lite-built-for-intelligence-at-scale-3i8e",
+      "title": "Gemini 3.1 Flash-Lite: Built for intelligence at scale (DEV Community / Google AI)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.tokenpost.kr/news/ai/335738",
+      "title": "구글, '제미나이 3.1 플래시 라이트' 공개…고속·저비용으로 대규모 트래픽 겨냥 (토큰포스트)",
+      "type": "korean"
+    },
+    {
+      "url": "https://www.tomsguide.com/ai/google-just-launched-gemini-3-1-flash-lite-7-prompts-to-test-its-new-thinking-mode",
+      "title": "7 prompts to test Gemini 3.1 Flash-Lite's new Thinking mode (Tom's Guide)",
+      "type": "additional"
+    },
+    {
+      "url": "https://thenewstack.io/google-gemini-3-1-flash-lite/",
+      "title": "Google launches Gemini 3.1 Flash-Lite, its fastest Gemini 3 model yet (The New Stack)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.respan.ai/blog/fast-model-comparison",
+      "title": "GPT-5 mini vs Gemini 3 Flash vs Claude 4.5 Haiku comparison (Respan)",
+      "type": "comparison"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_3-1_flash-lite_model_evaluation.pdf",
+      "title": "Gemini 3.1 Flash-Lite Model Evaluation (Google DeepMind, PDF)",
+      "type": "benchmark"
+    }
+  ],
+  "model_specs": {
+    "model_name": "Gemini 3.1 Flash-Lite",
+    "model_id": "gemini-3.1-flash-lite-preview",
+    "release_date": "2026-03-03",
+    "status": "개발자 프리뷰 (Preview)",
+    "architecture": "혼합 전문가(Mixture-of-Experts), Gemini 3 Pro 기반 파생",
+    "context_window": "1,048,576 토큰 (약 100만)",
+    "max_output_tokens": "65,536 토큰",
+    "input_modalities": ["텍스트", "이미지", "오디오", "비디오", "PDF"],
+    "output_modalities": ["텍스트"],
+    "knowledge_cutoff": "2025년 1월",
+    "pricing": {
+      "input": "$0.25 / 100만 토큰 (약 363원)",
+      "output": "$1.50 / 100만 토큰 (약 2,175원)",
+      "vs_gemini_3_1_pro": "프로의 1/8 수준 (프로: 입력 $2.00, 출력 $18.00)",
+      "vs_gemini_2_5_flash_lite": "입력 +150% ($0.10→$0.25), 출력 +275% ($0.40→$1.50)"
+    },
+    "speed": {
+      "tokens_per_second": "363~389 (Artificial Analysis 기준 132개 모델 중 2위)",
+      "ttft_improvement": "제미나이 2.5 플래시 대비 2.5배 빠른 첫 토큰 응답",
+      "output_speed_improvement": "제미나이 2.5 플래시 대비 45% 빠른 출력 생성",
+      "average_response_time": "5.1초",
+      "ttft_absolute": "5.33초 (추론 포함)"
+    },
+    "thinking_levels": {
+      "levels": ["Minimal", "Low", "Medium", "High"],
+      "description": "작업 복잡도에 따라 추론 깊이를 조절. Minimal/Low는 분류·감성 분석 등 고속 작업, Medium/High는 다단계 추론·UI 생성 등 복잡 작업에 적합",
+      "parameter": "thinking_level"
+    },
+    "supported_features": [
+      "배치 API (Batch API)",
+      "캐싱 (Caching)",
+      "코드 실행 (Code execution)",
+      "파일 검색 (File search)",
+      "함수 호출 (Function calling)",
+      "검색 그라운딩 (Search grounding)",
+      "구조화 출력 (Structured outputs)",
+      "사고 (Thinking)",
+      "URL 컨텍스트 (URL context)"
+    ],
+    "not_supported": [
+      "오디오 생성 (Audio generation)",
+      "컴퓨터 사용 (Computer use)",
+      "이미지 생성 (Image generation)",
+      "라이브 API (Live API)",
+      "구글 맵스 그라운딩 (Google Maps grounding)"
+    ],
+    "availability": [
+      "Google AI Studio (개발자)",
+      "Vertex AI (기업 고객)",
+      "Gemini API"
+    ]
+  },
+  "benchmark_scores": {
+    "arena_ai_elo": 1432,
+    "artificial_analysis_intelligence_index": "34 (동일 가격대 중앙값 19)",
+    "gpqa_diamond": "86.9% (대학원급 과학 추론)",
+    "mmmu_pro": "76.8% (멀티모달 이해)",
+    "mmmlu": "88.9% (다국어 Q&A)",
+    "livecodebench": "72.0% (코드 생성)",
+    "simpleqa_verified": "43.3% (사실 지식)",
+    "hle": "16.0% (세계 최고난도 벤치마크, 프로 44.4%)",
+    "long_context_1m": "12.3% (100만 토큰 장문맥)",
+    "overall_vs_competitors": "11개 벤치마크 중 6개에서 GPT-5 mini, Claude 4.5 Haiku 상회"
+  },
+  "competitive_comparison": {
+    "vs_gpt5_mini": {
+      "pricing": "입력 동일 ($0.25), GPT-5 mini 출력은 $0.60으로 플래시 라이트($1.50)보다 저렴",
+      "speed": "플래시 라이트 363~389 t/s vs GPT-5 mini 약 71 t/s → 속도 약 5배 우위",
+      "strengths": "플래시 라이트가 과학 추론(GPQA)·멀티모달에서 우위",
+      "weaknesses": "GPT-5 mini가 코딩(LiveCodeBench 80.4% vs 72.0%)·수학 추론에서 우위",
+      "context_window": "플래시 라이트 100만 vs GPT-5 mini 12.8만 토큰"
+    },
+    "vs_claude_4_5_haiku": {
+      "pricing": "입력 동일 ($0.25 vs $0.25), 출력 플래시 라이트 $1.50 vs 하이쿠 $1.25",
+      "speed": "플래시 라이트 363~389 t/s vs 하이쿠 약 108 t/s → 속도 약 3.5배 우위",
+      "strengths": "플래시 라이트가 멀티모달 작업, 과학 추론에서 우위",
+      "weaknesses": "하이쿠가 컴퓨터 사용(Computer Use), 에이전트 오케스트레이션에서 우위 (플래그십 소네트 4.5 성능의 90% 유지)",
+      "context_window": "플래시 라이트 100만 vs 하이쿠 20만 토큰"
+    },
+    "vs_gemini_3_1_pro": {
+      "pricing": "플래시 라이트가 프로의 1/8 수준",
+      "intelligence": "HLE 기준 플래시 라이트 16% vs 프로 44.4%",
+      "positioning": "프로는 복잡 추론, 플래시 라이트는 대량 처리·저비용"
+    },
+    "vs_gemini_2_5_flash_lite": {
+      "speed": "첫 토큰 2.5배, 출력 45% 빠름",
+      "intelligence": "AI 인텔리전스 인덱스 12점 상승 (22→34)",
+      "price_tradeoff": "성능은 올랐지만 가격도 입력 +150%, 출력 +275% 인상"
+    },
+    "summary_table": {
+      "headers": ["항목", "Gemini 3.1 Flash-Lite", "GPT-5 mini", "Claude 4.5 Haiku"],
+      "rows": [
+        ["입력 가격(/1M 토큰)", "$0.25", "$0.25 (추정)", "$0.25"],
+        ["출력 가격(/1M 토큰)", "$1.50", "$0.60", "$1.25"],
+        ["속도(토큰/초)", "363~389", "~71", "~108"],
+        ["컨텍스트 윈도우", "100만", "12.8만", "20만"],
+        ["GPQA Diamond", "86.9%", "-", "-"],
+        ["LiveCodeBench", "72.0%", "80.4%", "-"],
+        ["특화 영역", "멀티모달·대량처리", "수학·코딩", "에이전트·도구사용"],
+        ["사고 수준 조절", "4단계", "N/A", "N/A"]
+      ]
+    }
+  },
+  "korean_angle": {
+    "market_implications": [
+      "한국 AI 스타트업과 개발자에게 저비용 고속 추론 모델 선택지가 확대됨",
+      "100만 토큰 컨텍스트 윈도우는 한국어 문서 처리(계약서, 법률문서 등)에 큰 이점",
+      "MMMLU 88.9%로 다국어 성능이 높아 한국어 처리 품질도 기대 가능",
+      "버텍스 AI를 통한 기업 접근 가능 → 한국 대기업 AI 도입 가속화 가능",
+      "입력 토큰 100만당 363원 수준으로 대량 번역·콘텐츠 모더레이션 비용 절감",
+      "사고 수준 조절 기능으로 한국 기업이 작업별 비용 최적화 가능",
+      "삼성, LG 등 한국 기업의 온디바이스 AI와는 다른 클라우드 기반 경량 모델 전략",
+      "오픈AI GPT-5 mini, 앤트로픽 클로드 4.5 하이쿠와의 3파전 구도에서 구글이 속도·컨텍스트로 차별화"
+    ],
+    "developer_impact": [
+      "Google AI Studio에서 무료 프리뷰 사용 가능 → 한국 개발자 즉시 테스트 가능",
+      "함수 호출·검색 그라운딩·구조화 출력 등 에이전트 개발에 필요한 기능 완비",
+      "Thinking 수준 조절로 프로토타입(Minimal)→프로덕션(적정 수준) 전환 유연",
+      "전작 대비 가격 인상(출력 275%)이 대량 사용 기업에는 비용 부담 요인"
+    ]
+  },
+  "use_cases": [
+    "대량 번역 및 콘텐츠 모더레이션 (이커머스 제품 목록 등)",
+    "대시보드·UI 생성 (자연어 프롬프트 → BI 대시보드)",
+    "실시간 시뮬레이션 생성",
+    "고빈도 분류 및 감성 분석",
+    "구조화 데이터 추출",
+    "대량 이미지 분류·분석",
+    "에이전틱 AI 워크플로 (고빈도·저비용)",
+    "제품 카탈로그 확장 (이커머스)"
+  ],
+  "key_analysis": {
+    "strengths": [
+      "압도적 속도 (경쟁 모델 대비 3~5배)",
+      "100만 토큰 컨텍스트 윈도우 (경쟁 모델의 5~8배)",
+      "조절 가능한 사고 수준으로 비용-품질 트레이드오프 유연화",
+      "멀티모달 입력 지원 (텍스트·이미지·오디오·비디오·PDF)",
+      "동일 가격대 대비 인텔리전스 인덱스 1.8배 (34 vs 중앙값 19)"
+    ],
+    "weaknesses": [
+      "전작 대비 가격 대폭 인상 (출력 275%↑) → '저비용' 포지셔닝에 의문",
+      "코딩 벤치마크에서 GPT-5 mini에 열세 (72.0% vs 80.4%)",
+      "에이전트 오케스트레이션·컴퓨터 사용에서 클로드 4.5 하이쿠에 열세",
+      "HLE(최고난도 벤치마크) 16%로 복잡 추론 한계 (프로 44.4%)",
+      "TTFT 5.33초로 동일 가격대 중앙값(1.83초) 대비 느림 (사고 과정 포함)",
+      "출력만 텍스트 지원 (이미지·오디오 생성 불가)"
+    ],
+    "market_significance": "AI 모델 시장이 '실험→운영' 단계로 전환되면서 단위 비용·지연 시간 경쟁이 격화. 구글은 속도와 컨텍스트 윈도우로 차별화하되, 가격 인상이 '가성비' 포지셔닝을 약화시킬 수 있음"
+  }
+}

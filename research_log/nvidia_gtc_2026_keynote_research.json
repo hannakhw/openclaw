@@ -1,0 +1,83 @@
+{
+  "topic": "Nvidia GTC 2026 Keynote - Jensen Huang",
+  "article_id": "ce0ba54bd548",
+  "research_date": "2026-03-23",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/03/16/nvidia-gtc-how-to-watch-jensen-huang-2026-keynote/",
+      "title": "TechCrunch - How to watch Jensen Huang's Nvidia GTC 2026 keynote",
+      "type": "original"
+    },
+    {
+      "url": "https://www.tomshardware.com/news/live/nvidia-gtc-2026-keynote-live-blog-jensen-huang",
+      "title": "Tom's Hardware - GTC 2026 Keynote Live Blog",
+      "type": "additional"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/gtc-2026-news/",
+      "title": "NVIDIA Blog - GTC 2026 Live Updates",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/16/nvidia-gtc-2026-ceo-jensen-huang-keynote-blackwell-vera-rubin.html",
+      "title": "CNBC - Nvidia GTC 2026 CEO Jensen Huang sees $1 trillion in orders",
+      "type": "additional"
+    },
+    {
+      "url": "https://aimatters.co.kr/news-report/feature-article/39130/",
+      "title": "AI매터스 - 젠슨 황 GTC 2026 키노트 총정리",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.datacenterknowledge.com/data-center-chips/gtc-2026-nvidia-unveils-vera-rubin-ai-platform-eyes-1t-by-2027",
+      "title": "Data Center Knowledge - Nvidia Unveils Vera Rubin AI Platform",
+      "type": "additional"
+    }
+  ],
+  "key_data_points": {
+    "vera_rubin_gpu": {
+      "transistors": "336 billion",
+      "memory": "288GB HBM4",
+      "memory_bandwidth": "22 TB/s",
+      "inference_performance": "50 petaFLOPS per chip",
+      "nvl72_rack_performance": "3,600 petaFLOPS",
+      "components": "1.3 million",
+      "performance_per_watt_vs_blackwell": "10x"
+    },
+    "groq3_lpu": {
+      "acquisition_cost": "$20 billion",
+      "sram": "500 MB",
+      "bandwidth": "150 TB/s",
+      "manufacturing": "Samsung 4nm",
+      "shipping": "Q3 2026",
+      "tokens_per_watt_boost": "35x vs Rubin GPUs"
+    },
+    "dgx_station_gb300": {
+      "memory": "748GB coherent",
+      "performance": "20 petaflops FP4",
+      "max_model_params": "1 trillion",
+      "cpu": "72-core Grace CPU + Blackwell Ultra GPU"
+    },
+    "revenue_projection": "$1 trillion through 2027 (Blackwell + Vera Rubin)",
+    "intel_investment": "$5 billion in Intel stock",
+    "aws_gpus": "more than 1 million GPUs deployed",
+    "event_stats": "450+ sponsors, 1,000+ sessions, 2,000+ speakers",
+    "cuda_anniversary": "20th"
+  },
+  "key_quotes": {
+    "jensen_huang": [
+      "I believe computing demand has increased by 1 million times over the last few years",
+      "This conference is going to cover every single layer of the five-layer cake of artificial intelligence",
+      "GeForce is Nvidia's greatest marketing campaign",
+      "We are an algorithm company"
+    ]
+  },
+  "partnerships": [
+    "Intel - $5B investment, custom x86 processors",
+    "AWS - 1M+ GPUs deployment",
+    "Microsoft Azure - first to power Vera Rubin NVL72",
+    "Uber - robotaxi fleet in 28 cities by 2028",
+    "BYD, Hyundai, Nissan, Geely - Level 4 autonomous vehicles",
+    "Nemotron Coalition - Perplexity, Reflection, Black Forest Labs"
+  ]
+}

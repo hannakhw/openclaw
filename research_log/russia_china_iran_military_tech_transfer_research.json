@@ -1,0 +1,263 @@
+{
+  "topic": "Russia and China accelerating advanced military technology transfer to Iran (2025-2026)",
+  "research_date": "2026-03-04",
+  "key_facts": [
+    "Russia signed a 20-year Comprehensive Strategic Partnership Treaty with Iran in January 2025, providing for defense cooperation including arms sales and intelligence sharing.",
+    "China and Iran formalized a 25-year Comprehensive Cooperation Program, with military technology transfer accelerating dramatically after the June 2025 '12-Day War' between Iran and Israel.",
+    "Russia began delivery of 48 Su-35SE fighter jets under a leaked €6 billion ($6.5 billion) deal; the first two were reportedly handed over on November 18, 2024, with 16 currently under production and full delivery expected by 2027-2028.",
+    "Iran signed a secret €495 million deal with Russia in December 2025 for 500 Verba (9K333) MANPADS launchers and 2,500 9M336 missiles, with delivery in three tranches between 2027-2029.",
+    "China transferred YLC-8B anti-stealth radar systems to Iran, capable of detecting F-35 stealth aircraft at 200+ km and conventional aircraft at 500+ km range, with ballistic missile detection up to 700 km.",
+    "Iran fully switched from US GPS to China's BeiDou satellite navigation system on June 23, 2025, gaining centimeter-level missile guidance precision compared to GPS's 3-5 meter civilian accuracy.",
+    "China granted Iran access to the BeiDou-3 Navigation Satellite System (BDS) military-grade signals in early 2026, directly enhancing precision-guided munition effectiveness.",
+    "China delivered HQ-16 and HQ-17AE surface-to-air missile systems to Iran in summer 2025, followed by HQ-9B long-range SAM batteries to rebuild Iran's air defense grid.",
+    "Russia delivered at least one S-400 Triumf division with 48N6DM missiles to Iran, deployed near Isfahan, with a first field test on July 26, 2025. Four battalions planned for operational readiness by mid-2026.",
+    "China provided Iran with real-time satellite surveillance using its 500+ satellite fleet, including Yaogan ELINT satellite clusters and Jilin-1 optical imaging constellation to track US military movements.",
+    "On February 28, 2026, the US and Israel launched 'Operation Epic Fury' targeting Iranian nuclear facilities, and the Chinese/Russian-supplied air defense systems largely failed under coordinated electronic warfare and strike packages.",
+    "Iran reconstituted its MRBM stockpile to roughly 2,000 systems after losing 40-60% during the June 2025 12-Day War.",
+    "During the June 2025 conflict, Iran launched 631 missiles (500 reaching Israeli airspace); in the current March 2026 conflict, Iran fired 1,200+ missiles and drones in the first 48 hours.",
+    "Israel claimed to have destroyed 200+ Iranian air defense systems since the latest strikes began, with Iran's network characterized as 'severely degraded'.",
+    "CRINK (China, Russia, Iran, North Korea) leaders met together for the first time in September 2025 at a Chinese-hosted military parade in Beijing.",
+    "China deployed its most advanced spy ship to the Persian Gulf and transmitted real-time electronic intelligence including exact coordinates of US ships and bases to Iranian command networks."
+  ],
+  "quotes": [
+    {
+      "speaker": "John Conway",
+      "title": "Defence Analyst, Felix Defence",
+      "quote": "The Verba would be highly effective for Iran if positioned around critical infrastructure or in narrow valleys to intercept low-flying aircraft, helicopters, cruise missiles, and drones.",
+      "context": "On Russia-Iran Verba MANPADS deal"
+    },
+    {
+      "speaker": "Fabian Hinz",
+      "title": "Missile-Technology Expert, International Institute for Strategic Studies (IISS)",
+      "quote": "US strikes on three major Iranian nuclear sites in June 2025 exposed the inadequacy of Tehran's defensive capabilities.",
+      "context": "On Iran's motivation to rapidly acquire new defense systems"
+    },
+    {
+      "speaker": "Stephan Fruehling",
+      "title": "Australian National University, Centre for Strategic and Defence Studies",
+      "quote": "The Verba system would not be able to prevent a high-intensity bombing campaign.",
+      "context": "On limitations of MANPADS against sustained air campaigns"
+    },
+    {
+      "speaker": "Ehsan Chitsaz",
+      "title": "Iran Deputy Communications Minister",
+      "quote": "At times, disruptions are created on this [GPS] system by internal systems, and this very issue has pushed us toward alternative options.",
+      "context": "On Iran's decision to abandon GPS for BeiDou"
+    },
+    {
+      "speaker": "Zhang Heqing",
+      "title": "Chinese Embassy Counsellor",
+      "quote": "Iran's complete transition to BeiDou is a deliberate effort to reduce Western digital infrastructure dependence.",
+      "context": "Confirming China-Iran BeiDou cooperation"
+    },
+    {
+      "speaker": "Defense analyst assessment (unnamed)",
+      "title": "Cited in Defence Security Asia",
+      "quote": "The YLC-8B is one of the few radars of its type in the world which can continuously detect and track a Western fifth-generation aircraft at long range.",
+      "context": "On China's YLC-8B radar transfer to Iran"
+    },
+    {
+      "speaker": "Foreign Policy analysis",
+      "title": "Strategic assessment",
+      "quote": "The attackers do not want to find themselves trapped in an attritional slugfest, where they burn through hundreds of millions of dollars per day, exhaust their stocks of the most advanced interceptors.",
+      "context": "On the US-Israel strategic calculus in the Iran campaign"
+    },
+    {
+      "speaker": "Foreign Policy assessment",
+      "title": "Strategic doctrine analysis",
+      "quote": "Iran's strategy will therefore be to play for time, rather than operate in a way to support the U.S.-Israeli timeline. Israel, the United States, and their regional allies may have the clock, but Iran has the time.",
+      "context": "On Iran's asymmetric strategy leveraging Russian/Chinese technology"
+    },
+    {
+      "speaker": "Army Recognition analysis",
+      "title": "Defense industry publication",
+      "quote": "These systems could increase risks for helicopter assaults and low-flying aircraft operations but are unlikely to fundamentally change Iran's overall defensive posture in near-term conflicts.",
+      "context": "Assessment of Verba MANPADS impact"
+    }
+  ],
+  "data_points": [
+    {"metric": "Su-35 deal value", "value": "€6 billion (~$6.5 billion)", "source": "Leaked Russian Rostec documents"},
+    {"metric": "Su-35 order quantity", "value": "48 aircraft", "source": "Leaked Russian defense files"},
+    {"metric": "Su-35 first batch under production", "value": "16 aircraft", "source": "Army Recognition"},
+    {"metric": "Su-35 delivery timeline", "value": "2025-2028", "source": "Defence Security Asia"},
+    {"metric": "Verba MANPADS deal value", "value": "€495 million (~$584 million)", "source": "Financial Times"},
+    {"metric": "Verba launchers ordered", "value": "500 units", "source": "Financial Times"},
+    {"metric": "Verba missiles ordered", "value": "2,500 missiles", "source": "FDD/Financial Times"},
+    {"metric": "Verba missile unit cost", "value": "€170,000 per missile", "source": "Army Recognition"},
+    {"metric": "Verba launcher unit cost", "value": "€40,000 per launcher", "source": "Army Recognition"},
+    {"metric": "S-400 battalions planned for Iran", "value": "4 battalions", "source": "Iranian sources via defense media"},
+    {"metric": "S-400 operational readiness target", "value": "Mid-2026", "source": "Defense media reporting"},
+    {"metric": "YLC-8B max detection range (ballistic missiles)", "value": "700 km", "source": "Defence Security Asia"},
+    {"metric": "YLC-8B detection range (stealth aircraft like F-35)", "value": "200+ km", "source": "Nanjing Research Institute specs"},
+    {"metric": "YLC-8B detection range (conventional aircraft)", "value": "500+ km", "source": "Defence Security Asia"},
+    {"metric": "YLC-8B deployment/displacement time", "value": "Under 30 minutes", "source": "Defence Security Asia"},
+    {"metric": "HQ-9B engagement range", "value": "260 km", "source": "Army Recognition"},
+    {"metric": "HQ-9B interception ceiling", "value": "50 km altitude", "source": "Army Recognition"},
+    {"metric": "HQ-9B simultaneous target tracking", "value": "100 targets", "source": "Defense specifications"},
+    {"metric": "BeiDou military precision", "value": "Centimeter-level for authorized users", "source": "Defence Security Asia"},
+    {"metric": "GPS civilian accuracy", "value": "3-5 meters", "source": "Reference comparison"},
+    {"metric": "BeiDou satellite constellation", "value": "50+ satellites", "source": "BeiDou specifications"},
+    {"metric": "China satellite fleet (military + dual-use)", "value": "500+ operational", "source": "Intelligence reports"},
+    {"metric": "Iran MRBM stockpile (post-reconstitution)", "value": "~2,000 systems", "source": "JINSA/Critical Threats"},
+    {"metric": "Iran MRBM losses in June 2025 war", "value": "40-60% of stockpile", "source": "FPRI"},
+    {"metric": "Iran missiles launched June 2025", "value": "631 missiles (500 reached Israeli airspace)", "source": "Foreign Policy"},
+    {"metric": "Iran missiles/drones fired March 2026 (first 48hrs)", "value": "1,200+", "source": "Foreign Policy"},
+    {"metric": "Iranian air defense systems destroyed (March 2026)", "value": "200+ systems", "source": "Israeli military"},
+    {"metric": "CRINK joint military exercises (2022-Aug 2025)", "value": "35 exercises (~9.5 per year)", "source": "CSIS"},
+    {"metric": "Russian-Iranian trade in national currencies", "value": "96% of bilateral transactions", "source": "Russian official statements"},
+    {"metric": "Iran Hoveyzeh cruise missile range (with BeiDou)", "value": "2,500 km", "source": "Iranian defense officials"},
+    {"metric": "Iran total air defense agreement with Russia (Dec 2025)", "value": "~$590 million", "source": "Defense Security Monitor"}
+  ],
+  "sources": [
+    {"url": "https://www.specialeurasia.com/2026/03/01/russia-china-iran-tech-military/", "title": "SpecialEurasia - How Russian and China Tech Underpins Iranian Strategic Depth", "type": "original"},
+    {"url": "https://dsm.forecastinternational.com/2026/02/27/iran-turned-to-russia-china-for-missiles-after-12-day-war/", "title": "Defense Security Monitor - Iran Turned to Russia, China for Missiles After 12-Day War", "type": "original"},
+    {"url": "https://defencesecurityasia.com/en/china-iran-ylc-8b-anti-stealth-radar-f35-b2-middle-east-airpower-shift/", "title": "Defence Security Asia - China Arms Iran with 700km Anti-Stealth Radar", "type": "original"},
+    {"url": "https://defencesecurityasia.com/en/iran-abandons-us-gps-china-beidou-middle-east-security/", "title": "Defence Security Asia - Iran Abandons US GPS for China's BeiDou", "type": "original"},
+    {"url": "https://defencesecurityasia.com/en/iran-russia-verba-manpads-deal-us-military-surge-middle-east-airpower-balance/", "title": "Defence Security Asia - Iran Seals €495M Verba Missile Deal with Russia", "type": "original"},
+    {"url": "https://defencesecurityasia.com/en/russia-building-su35-iran-6-billion-deal/", "title": "Defence Security Asia - Russia Begins Building Su-35 Fighters for Iran", "type": "original"},
+    {"url": "https://defensemirror.com/news/39946/Iran_Receives_Russian_S_400__Chinese_HQ_Air_Defense_Systems", "title": "Defense Mirror - Iran Receives Russian S-400, Chinese HQ Air Defense Systems", "type": "additional"},
+    {"url": "https://foreignpolicy.com/2026/03/02/iran-israel-us-trump-war-air-defense-missiles-drones/", "title": "Foreign Policy - As War Escalates, Iran, Israel, and the U.S. Are Racing the Clock", "type": "additional"},
+    {"url": "https://www.visiontimes.com/2026/03/02/china-russia-backed-air-defenses-fail-in-iran-as-israeli-us-missiles-batter-tehran.html", "title": "Vision Times - China/Russia-Backed Air Defenses Fail in Iran", "type": "additional"},
+    {"url": "https://caspianpost.com/analytics/russia-and-china-arming-iran-for-a-showdown-with-the-united-states", "title": "Caspian Post - Russia and China Arming Iran for a Showdown with the United States", "type": "additional"},
+    {"url": "https://www.armyrecognition.com/news/army-news/2026/iran-signs-secret-500m-verba-air-defense-deal-with-russia-as-u-s-iran-nuclear-talks-intensify", "title": "Army Recognition - Iran Signs Secret €500M Verba Air Defense Deal with Russia", "type": "additional"},
+    {"url": "https://moderndiplomacy.eu/2026/02/10/how-iran-gained-the-ability-to-track-stealth-aircraft-china-deal-and-the-ylc-8b-system/", "title": "Modern Diplomacy - How Iran Gained the Ability to Track Stealth Aircraft", "type": "additional"},
+    {"url": "https://www.globaldefensecorp.com/2026/03/02/chinas-hq-9b-surface-to-air-missiles-failure-in-pakistan-and-iran-should-worry-the-chinese-communist-party/", "title": "Global Defense Corp - China's HQ-9B Failure in Pakistan and Iran", "type": "additional"},
+    {"url": "https://nationalinterest.org/feature/iran-china-cooperation-us-attack", "title": "National Interest - How China Is Hardening the Iran Target Before the American Attack", "type": "additional"},
+    {"url": "https://www.washingtoninstitute.org/policy-analysis/irans-failing-eastward-pivot-limits-and-risks-russia-china-alignment", "title": "Washington Institute - Iran's Failing Eastward Pivot? The Limits and Risks of Russia-China Alignment", "type": "additional"},
+    {"url": "https://www.csis.org/analysis/crink-security-ties-growing-cooperation-anchored-china-and-russia", "title": "CSIS - CRINK Security Ties: Growing Cooperation", "type": "additional"},
+    {"url": "https://www.fpri.org/article/2025/10/shallow-ramparts-air-and-missile-defenses-in-the-june-2025-israel-iran-war/", "title": "FPRI - Shallow Ramparts: Air and Missile Defenses in the June 2025 Israel-Iran War", "type": "additional"},
+    {"url": "https://www.aljazeera.com/news/2026/3/2/what-is-irans-military-strategy-how-it-has-changed-since-june-2025-war", "title": "Al Jazeera - What is Iran's Military Strategy? How Has It Changed?", "type": "additional"},
+    {"url": "https://israel-alma.org/iran-situation-assessment-february-2026-the-race-to-rebuild-the-nuclear-and-missile-array-casual-terror-and-the-crink/", "title": "Alma Center - Iran Situation Assessment February 2026", "type": "additional"},
+    {"url": "https://maritime-executive.com/article/chinese-and-russian-satellite-feeds-aid-iranian-war-effort", "title": "Maritime Executive - Chinese and Russian Satellite Feeds Aid Iranian War Effort", "type": "additional"},
+    {"url": "https://www.iranintl.com/en/202510069695", "title": "Iran International - Leaked Russian Files Show Iran's €6bn Plan to Buy 48 Su-35s", "type": "additional"},
+    {"url": "https://defencesecurityasia.com/en/russia-an124-iran-s400-su35-deliveries-2025/", "title": "Defence Security Asia - Russia's An-124 Lands in Iran: S-400 and Su-35 Deliveries", "type": "additional"},
+    {"url": "https://www.thedefensenews.com/news-details/China-Provides-Iran-Real-Time-Satellite-Surveillance-to-Track-US-Military-Movements/", "title": "The Defense News - China Provides Iran Real-Time Satellite Surveillance", "type": "additional"},
+    {"url": "https://mei.edu/policymemo/how-iran-china-and-russia-use-the-shadow-fleet-to-evade-us-sanctions/", "title": "MEI - How Iran, China, and Russia Use the Shadow Fleet to Evade US Sanctions", "type": "additional"},
+    {"url": "https://www.fdd.org/analysis/2026/02/26/russia-to-supply-iran-with-shoulder-fired-air-defense-system/", "title": "FDD - Russia to Supply Iran with Shoulder-Fired Air Defense System", "type": "additional"}
+  ],
+  "timeline": [
+    {"date": "2015", "event": "Iran signs memorandum of understanding with China for BeiDou navigation integration"},
+    {"date": "2021", "event": "Iran-China 25-year Comprehensive Strategic Partnership formalized"},
+    {"date": "January 2024", "event": "Iran begins sending approximately 400 Fateh-110 ballistic missiles to Russia (through 2025)"},
+    {"date": "August 2024", "event": "Russian Il-76 military transport aircraft lands in Tehran, believed carrying S-400 components; first S-400 deliveries from Almaz-Antey reported"},
+    {"date": "November 18, 2024", "event": "First two Su-35SE fighters reportedly handed over at Komsomolsk-on-Amur plant, transported by An-124 to Tehran's Mehrabad Airport"},
+    {"date": "January 2025", "event": "Iranian President Masoud Pezeshkian travels to Moscow to sign 20-year Comprehensive Strategic Partnership Treaty with Russia"},
+    {"date": "June 2025", "event": "12-Day War between Iran and Israel ('Operation Rising Lion'); Israel establishes 'full aerial superiority' over Iran; Iran's air defenses severely degraded; widespread GPS jamming disrupts Iranian systems"},
+    {"date": "June 23, 2025", "event": "Iran formally deactivates GPS reception nationwide, completing transition to China's BeiDou satellite navigation system"},
+    {"date": "July 2025", "event": "Iran formally requests Russian Verba MANPADS following 12-Day War; S-400 Triumf undergoes first field test near Isfahan"},
+    {"date": "Summer 2025", "event": "China delivers HQ-16 and HQ-17AE surface-to-air missile systems and loitering munitions to Iran"},
+    {"date": "September 2025", "event": "UN arms sanctions against Iran reinstated; all four CRINK leaders meet for first time at Chinese military parade in Beijing; Iran-Russia reject sanctions' legality"},
+    {"date": "October 2025", "event": "Leaked Rostec documents reveal Su-35 deal details; 16 aircraft under production"},
+    {"date": "Late 2025", "event": "China delivers YLC-8B anti-stealth radar systems and HQ-9B long-range SAM batteries to Iran; grants BeiDou-3 military-grade access"},
+    {"date": "December 2025", "event": "Iran and Russia sign €495 million Verba MANPADS contract in Moscow; broader $590 million air defense modernization deal finalized"},
+    {"date": "Early 2026", "event": "China grants Iran access to BeiDou-3 military-grade navigation; deploys spy ship to Persian Gulf; begins sharing real-time satellite intelligence on US military movements"},
+    {"date": "February 10, 2026", "event": "Reports emerge confirming China's YLC-8B radar deployment in Iran for stealth aircraft detection"},
+    {"date": "February 27, 2026", "event": "Intelligence reports indicate China sent loitering munitions and additional air defense systems to Iran"},
+    {"date": "February 28, 2026", "event": "US and Israel launch 'Operation Epic Fury' targeting Iranian nuclear facilities, missile infrastructure, and leadership compounds"},
+    {"date": "March 1-2, 2026", "event": "Chinese/Russian-supplied air defense systems (HQ-9B, YLC-8B radars) largely fail under coordinated US-Israeli strikes with electronic warfare; Israeli forces destroy 200+ air defense systems; US EA-18G Growlers destroy YLC-8B radars"},
+    {"date": "Mid-2026 (projected)", "event": "Target date for four S-400 battalions to achieve operational readiness in Iran"},
+    {"date": "2027-2029", "event": "Scheduled delivery of Verba MANPADS in three tranches"}
+  ],
+  "weapons_systems_detailed": {
+    "russian_systems": [
+      {
+        "system": "Su-35SE Flanker-E Fighter Jets",
+        "deal_value": "€6 billion (~$6.5 billion)",
+        "quantity": "48 aircraft",
+        "key_features": "Khibiny-M electronic warfare pods, Irbis-E radar (stealth detection), Generation 4++",
+        "delivery_status": "First 2 delivered Nov 2024; 16 under production; full delivery by 2027-2028",
+        "deployment_plan": "81st TFS (Isfahan), 31st TFS (Hamadan); 25 operational by end 2025"
+      },
+      {
+        "system": "S-400 Triumf Air Defense System",
+        "deal_value": "Not publicly disclosed",
+        "quantity": "4 battalions planned",
+        "key_features": "48N6DM missiles, 400 km engagement range, multi-target tracking",
+        "delivery_status": "At least 1 division delivered; first field test July 26, 2025",
+        "deployment_plan": "Deployed near Isfahan protecting nuclear facilities; full operational readiness mid-2026"
+      },
+      {
+        "system": "9K333 Verba (SA-29 Gizmo) MANPADS",
+        "deal_value": "€495 million (~$584 million)",
+        "quantity": "500 launchers + 2,500 missiles + 500 Mowgli-2 night sights",
+        "key_features": "Three-channel passive optical seeker (UV/near-IR/mid-IR), 6.5 km range, 4.5 km ceiling, <8 sec reaction time",
+        "delivery_status": "Contract signed Dec 2025; delivery in 3 tranches 2027-2029",
+        "deployment_plan": "Critical infrastructure protection, low-altitude intercept"
+      }
+    ],
+    "chinese_systems": [
+      {
+        "system": "YLC-8B Anti-Stealth Radar",
+        "deal_value": "Not publicly disclosed",
+        "quantity": "Multiple units",
+        "key_features": "UHF-band, 700 km detection (ballistic), 200+ km (stealth aircraft), 500+ km (conventional), <30 min deploy/displace",
+        "delivery_status": "Delivered late 2025; confirmed deployed by Feb 2026",
+        "combat_outcome": "Destroyed by US EA-18G Growlers during Operation Epic Fury (March 2026)"
+      },
+      {
+        "system": "HQ-9B Long-Range SAM",
+        "deal_value": "Oil-for-weapons arrangement",
+        "quantity": "Multiple batteries",
+        "key_features": "260 km range, 50 km ceiling, 100 simultaneous targets, active/semi-active radar + IR guidance",
+        "delivery_status": "Delivered late 2025; deployed near Tehran and Isfahan",
+        "combat_outcome": "Neutralized/destroyed in opening phase of March 2026 strikes before launching interceptors"
+      },
+      {
+        "system": "HQ-16 / HQ-17AE Medium-Range SAM",
+        "deal_value": "Not publicly disclosed",
+        "quantity": "Not disclosed",
+        "key_features": "Medium-range, mobile air defense",
+        "delivery_status": "Delivered summer 2025"
+      },
+      {
+        "system": "BeiDou-3 Navigation Satellite System Access",
+        "deal_value": "Part of strategic partnership",
+        "quantity": "System-wide integration",
+        "key_features": "Centimeter-level military precision, 50+ satellites, encrypted short-message capability, jamming-resistant",
+        "delivery_status": "GPS deactivated June 23, 2025; military-grade BeiDou access granted early 2026"
+      },
+      {
+        "system": "Satellite Intelligence Network",
+        "deal_value": "Part of strategic partnership",
+        "quantity": "500+ satellite fleet access",
+        "key_features": "Yaogan ELINT clusters (TDOA geolocation), Jilin-1 optical imaging, real-time tracking of US naval forces",
+        "delivery_status": "Operational as of early 2026"
+      }
+    ],
+    "under_negotiation": [
+      {
+        "system": "CM-302 (YJ-12) Anti-Ship Missile",
+        "origin": "China",
+        "details": "Supersonic, 290 km range, sea-skimming trajectory; negotiations 'close' but China may withdraw citing political sensitivity"
+      },
+      {
+        "system": "DF-17 Hypersonic Glide Vehicle",
+        "origin": "China",
+        "details": "Negotiations intensified; would significantly enhance Iran's strike capabilities"
+      }
+    ]
+  },
+  "sanctions_evasion_methods": [
+    "Front and shell companies deployed globally (Indonesia, Malaysia, Kenya turning regulatory blind eye)",
+    "Oil-for-weapons barter arrangements (HQ-9B acquired through oil-for-weapons deal)",
+    "National currency bilateral trade (96% of Russia-Iran transactions in national currencies)",
+    "Gold payments for military equipment (Iran reportedly received gold for drone supplies to Russia)",
+    "Shadow tanker fleet for illicit oil trade to mask cargo origins",
+    "Ship-to-ship transfers (STS) to hide oil origin country",
+    "Central Asian transit states (Mongolia, Kyrgyzstan, Tajikistan) permitting open trade",
+    "China imports Iranian oil disguised as Indonesian/Malaysian origin (volume exceeding those countries' total production)",
+    "Direct state-to-state transfers between aligned nations without intermediaries",
+    "Russia and China rejected September 2025 UN arms sanctions as illegitimate, enabling continued transfers"
+  ],
+  "combat_performance_assessment": {
+    "june_2025_war": "Iran's existing air defenses (S-300PMU-2, domestic Bavar-373, Khordad-15) failed catastrophically; Israel achieved 'full aerial superiority' within days; 40-60% of MRBM stockpile destroyed; three major nuclear sites struck",
+    "march_2026_operation_epic_fury": "Chinese HQ-9B batteries destroyed/disabled in opening phase before launching interceptors; YLC-8B radars destroyed by EA-18G Growlers; Israeli ALQ-322 EW systems disrupted Chinese radar/fire-control; 200+ air defense systems destroyed; S-400 operational status unclear but overall air defense network 'severely degraded'",
+    "assessment": "Documented gap between advertised specifications and combat performance under high-intensity electronic warfare. Systems overwhelmed by coordinated multi-axis strikes with advanced EW suppression. Key question: operator training/integration deficiency vs. inherent system limitations."
+  },
+  "strategic_motivations": {
+    "russia": "Strengthens partner challenging US Middle East influence; reinforces image as reliable arms supplier; expands leverage in critical energy region; reciprocal arms flow (Iran supplied 400+ Fateh-110 missiles for Ukraine conflict)",
+    "china": "Aligns with Belt & Road interests; energy security (major Iranian oil importer); presents alternative multipolar power center; gains real-world intelligence on US weapons systems and tactics from Iran conflict; tests own defense systems in combat conditions",
+    "iran": "Rebuild destroyed air defenses post-June 2025 war; achieve navigation sovereignty (BeiDou); counter US/Israeli technological superiority; shift from defensive to offensive asymmetric posture"
+  },
+  "korean_angle": "한국에 대한 시사점은 다층적이다. 첫째, CRINK(중국-러시아-이란-북한) 군사 동맹이 강화되면서 북한이 러시아로부터 첨단 군사기술(우주 시스템, 핵기술, 무인무기)을 역수입 받을 가능성이 커져 한반도 안보에 직접적 위협이 된다. 2024년 6월 러시아-북한 포괄적 전략동반자조약 체결 이후 북한군 1만4,000~1만5,000명이 러시아에 파견됐다. 둘째, 이란에 대한 러시아-중국 무기 수출 확대가 한국 방산 수출에는 오히려 기회가 될 수 있다. 중동 국가들이 이란의 드론·미사일 능력 강화에 대응해 한국산 방공 체계(천궁 등)에 관심을 높이고 있다. 셋째, 중국의 베이더우 위성항법 시스템 확산은 미국 GPS 의존도를 줄이려는 글로벌 움직임의 신호탄으로, 한국의 한국형위성항법시스템(KPS) 개발에도 전략적 시사점을 준다. 넷째, 중국산 HQ-9B와 러시아제 방공 체계의 실전 성능 저하는 한국 K-방산의 품질 경쟁력을 부각시키는 사례로 활용할 수 있다."
+}

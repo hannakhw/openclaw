@@ -1,0 +1,53 @@
+{
+  "topic": "Perplexity Computer Launch",
+  "date": "2026-02-26",
+  "sources": [
+    {"url": "https://www.pymnts.com/artificial-intelligence-2/2026/perplexity-enters-autonomous-ai-race-with-launch-of-computer/", "title": "PYMNTS - Perplexity Enters Autonomous AI Race", "type": "original"},
+    {"url": "https://www.implicator.ai/perplexity-launches-computer-an-agent-platform-orchestrating-19-ai-models-at-once/", "title": "Implicator - Perplexity Launches Computer", "type": "additional"},
+    {"url": "https://www.benzinga.com/markets/tech/26/02/50866321/computer-perplexity-introduces-unified-ai-platform-for-research-coding-deployment", "title": "Benzinga - Perplexity Computer", "type": "additional"},
+    {"url": "https://www.businesstoday.in/technology/story/aravind-srinivas-unveils-perplexity-computer-an-ai-system-that-runs-projects-end-to-end-518013-2026-02-26", "title": "BusinessToday - Aravind Srinivas unveils Perplexity Computer", "type": "additional"},
+    {"url": "https://www.trendingtopics.eu/perplexity-computer-orchestrates-19-ai-models-to-execute-month-long-workflows/", "title": "TrendingTopics - Perplexity Computer Orchestrates 19 AI Models", "type": "additional"},
+    {"url": "https://x.com/AravSrinivas/status/2026695864039911684", "title": "Aravind Srinivas X post", "type": "original"}
+  ],
+  "key_facts": [
+    "퍼플렉시티가 2026년 2월 25일 'Perplexity Computer' 공식 출시",
+    "19개 AI 모델을 동시에 오케스트레이션하는 범용 디지털 워커 시스템",
+    "클로드 오퍼스 4.6이 핵심 추론 엔진(오케스트레이터) 역할",
+    "제미나이는 딥 리서치, Grok은 경량 작업, ChatGPT 5.2는 장문맥 회상, Nano Banana는 이미지, Veo 3.1은 비디오 담당",
+    "리서치, 디자인, 코딩, 배포, 프로젝트 관리 등 엔드투엔드 작업 수행",
+    "안전한 샌드박스 환경에서 실제 파일시스템, 브라우저, 도구 통합 접근",
+    "수십 개 병렬 작업 동시 실행 가능",
+    "1월부터 내부 테스트 - 4,000행 스프레드시트를 하룻밤에 완성(수작업 1주일 분량)",
+    "Max 구독자($200/월) 우선 공개, Pro($20/월)와 Enterprise는 추후 확대",
+    "Max 구독자에게 월 10,000 크레딧 + 출시 기념 20,000 크레딧 보너스(30일 유효)",
+    "퍼플렉시티 최초의 소비자 대상 토큰당 과금 모델 도입",
+    "퍼플렉시티 ARR 2억 달러(2025년 10월 기준)",
+    "Srinivas: '모델이 전문화되면 파일시스템, CLI 도구, 커넥터, 브라우저, 검색과 유사한 도구가 된다'",
+    "Srinivas: Steve Jobs 인용 - '뮤지션은 악기를 연주하고, 나는 오케스트라를 연주한다'",
+    "기존 제품과 달리 멀티모델 설계로 사용자가 직접 모델 배정도 가능"
+  ],
+  "numerical_data": [
+    "19개 AI 모델 동시 오케스트레이션",
+    "Max 구독 $200/월, Pro $20/월, Enterprise Pro $40/시트/월, Enterprise Max $325/시트/월",
+    "월 10,000 크레딧 + 20,000 보너스 크레딧",
+    "내부 테스트 중 4,000행 스프레드시트 하룻밤 완성(1주일 → 1일)",
+    "수천 개 작업 내부 테스트 완료",
+    "퍼플렉시티 ARR 2억 달러(2025년 10월)",
+    "퍼플렉시티 기업가치 약 130억 달러(2025년 말 기준)"
+  ],
+  "quotes": [
+    {"speaker": "Aravind Srinivas (CEO)", "quote": "Computer unifies every current capability of AI into a single system. Files, tools, memory, and models, orchestrated together, working for you."},
+    {"speaker": "Aravind Srinivas", "quote": "When AIs can orchestrate a file system with CLI tools + a browser, AI essentially becomes the Computer, running things on the cloud as you sleep."},
+    {"speaker": "Aravind Srinivas", "quote": "It's multi-model by design. When models specialise, they just become tools similar to the file system, CLI tools, connectors, browser, search."},
+    {"speaker": "Aravind Srinivas", "quote": "We're opening it initially to all Max users, and introducing usage-based pricing, which we believe is the right business model for AI instead of ads."},
+    {"speaker": "Aravind Srinivas (Steve Jobs 인용)", "quote": "Musicians play their instruments, I play the orchestra."}
+  ],
+  "korean_implications": [
+    "네이버, 카카오 등 한국 AI 플랫폼의 멀티모델 전략 벤치마크",
+    "삼성 갤럭시 AI와의 연계 가능성 - 퍼플렉시티 이미 갤럭시 S26에 탑재",
+    "한국 기업용 AI 에이전트 시장에 대한 시사점 - RPA 대체 가속",
+    "AI 모델 종속 탈피 전략의 사례 - 특정 모델이 아닌 오케스트레이션에 집중",
+    "광고 대신 구독+사용량 과금 비즈니스 모델의 시사점"
+  ],
+  "analysis": "퍼플렉시티 컴퓨터는 단일 AI 모델 경쟁에서 멀티모델 오케스트레이션 경쟁으로의 패러다임 전환을 상징한다. 클로드 오퍼스 4.6을 핵심 추론 엔진으로 채택하면서 앤스로픽, 오픈AI, 구글의 모델을 모두 활용하는 'AI 오케스트라' 전략이다. 오픈AI가 광고 모델을 도입한 것과 대조적으로 퍼플렉시티는 구독+사용량 과금 모델을 선택했다. AI 에이전트 플랫폼 경쟁이 오픈AI Operator, 구글 Project Mariner, 앤스로픽 Claude Computer Use에 이어 더욱 치열해지고 있다."
+}

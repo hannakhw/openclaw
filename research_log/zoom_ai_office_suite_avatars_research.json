@@ -1,0 +1,202 @@
+{
+  "topic": "Zoom introduces AI-powered office suite and AI avatars",
+  "research_date": "2026-03-10",
+  "status": "complete",
+
+  "core_announcement": {
+    "date": "2026-03-10",
+    "source": "TechCrunch (Ivan Mehta)",
+    "url": "https://techcrunch.com/2026/03/10/zoom-launches-an-ai-powered-office-suite-says-ai-avatars-for-meetings-are-coming-soon/",
+    "summary": "줌이 AI 기반 오피스 스위트(AI Docs, Slides, Sheets)와 실시간 회의용 AI 아바타를 공식 발표. AI 아바타는 2026년 3월 내 출시, 오피스 스위트는 봄 중 프리뷰 제공"
+  },
+
+  "product_details": {
+    "ai_office_suite": {
+      "components": ["AI Docs (기존 Zoom Docs 확장)", "Slides (신규)", "Sheets (신규)"],
+      "availability": "2026년 봄 프리뷰",
+      "features": [
+        "회의 녹취/데이터 기반 문서 초안 자동 생성",
+        "스프레드시트 데이터 자동 구성",
+        "프레젠테이션 생성",
+        "AI로 복잡한 문서 요약/마인드맵 시각화",
+        "여러 회의 요약본을 하나의 데이터 테이블로 통합",
+        "AI가 위험 요소 식별, 인사이트 추출, 피드백 자동 분류"
+      ],
+      "pricing": "Zoom Workplace Pro($13.33/월/사용자, 연간결제) 이상 플랜에 포함. 무료 사용자는 월 제한 사용량",
+      "included_plans": ["Zoom Workplace Pro", "Pro Plus", "Business", "Business Plus", "Education", "Enterprise"]
+    },
+    "ai_avatars": {
+      "launch": "2026년 3월 내 출시",
+      "types": ["사실적(Photorealistic)", "스타일화(Stylized)"],
+      "capabilities": [
+        "사용자의 외모, 표정, 입술/눈 움직임 모방",
+        "실시간 음성 동기화",
+        "카메라 앞에 앉지 않아도 회의 참석 가능",
+        "비동기식 영상 메시징에도 활용 가능",
+        "대기실에서 회의 주제 소개 가능"
+      ],
+      "creation": "앱 내에서 사진 업로드/촬영 → 전문적 복장 커스터마이징",
+      "security": "라이브 카메라 인증, 회의 내 알림 등 오용 방지 안전장치 탑재"
+    },
+    "deepfake_detection": {
+      "feature": "회의 중 실시간 딥페이크 탐지 기술",
+      "purpose": "오디오/비디오 사칭 가능성 참가자에게 알림",
+      "note": "AI 아바타와 동시 출시, 보안 우려 해소"
+    },
+    "ai_companion_3_0": {
+      "status": "데스크톱 앱에 정식 출시 (웹은 2025년 9월 선행 출시)",
+      "key_features": [
+        "에이전틱 AI(Agentic AI) — 사용자 대신 다단계 작업 수행",
+        "크로스 플랫폼 노트 테이킹 (MS Teams, Google Meet 호환)",
+        "자연어 기반 자동화 워크플로 구축",
+        "CRM 자동 업데이트, 서드파티 앱(Slack, Salesforce, Jira 등) 연동",
+        "사용자 정의 AI 에이전트 생성기(로코드 빌더)"
+      ],
+      "mau_growth": "FY2026 Q4 기준 전년 대비 3배 이상 증가"
+    },
+    "voice_translator": {
+      "feature": "회의 내 실시간 음성 번역",
+      "purpose": "참가자가 선호 언어로 발표 내용 청취 가능"
+    },
+    "ai_agent_builder": {
+      "feature": "비기술자를 위한 AI 에이전트 빌더",
+      "type": "로코드(Low-code) 빌더",
+      "capabilities": "관리자가 사전 구축 템플릿과 도구 라이브러리 활용해 맞춤 AI 솔루션 배포"
+    }
+  },
+
+  "executive_quotes": {
+    "eric_yuan_ceo": [
+      {
+        "quote": "Revenue growth accelerated 130 basis points to 4.4%, reflecting growing adoption as a system of action for modern work.",
+        "context": "FY2026 실적 발표"
+      },
+      {
+        "quote": "Each of Zoom's top 10 deals in the quarter included paid AI; 7 represented competitive displacements.",
+        "context": "Q4 FY2026 실적 발표, 마이크로소프트 팀즈 및 시스코 콜링 교체 포함"
+      },
+      {
+        "quote": "We expect to surpass the $5 billion revenue milestone and remain focused on delivering durable, profitable growth and long-term shareholder returns.",
+        "context": "FY2027 가이던스"
+      }
+    ],
+    "lijuan_qin_head_of_product_ai": [
+      {
+        "quote": "AI is no longer just a tool — it's a trusted collaborator that helps users analyze, act, and deliver with greater intent.",
+        "context": "2026년 2월 11일 신기능 발표"
+      }
+    ]
+  },
+
+  "financial_data": {
+    "q4_fy2026": {
+      "revenue": "12억 4,700만 달러(약 1조 8,082억 원)",
+      "yoy_growth": "+5.3%",
+      "non_gaap_net_income": "4억 3,710만 달러(약 6,338억 원)",
+      "eps": "$1.44 (예상 $1.49 대비 미스)",
+      "enterprise_revenue_share": "전체 매출의 61% (전년 대비 1%p 상승)",
+      "enterprise_growth": "+7.1% YoY"
+    },
+    "full_year_fy2026": {
+      "revenue": "48억 6,880만 달러(약 7조 598억 원)",
+      "yoy_growth": "+4.4% (전년 3%에서 가속)",
+      "non_gaap_operating_margin": "40.4%"
+    },
+    "fy2027_guidance": {
+      "revenue": "50억 6,500만~50억 7,500만 달러(약 7조 3,443억~7조 3,588억 원)"
+    },
+    "balance_sheet": {
+      "cash_position": "79억 달러(약 11조 4,550억 원)",
+      "debt": "무차입",
+      "annual_free_cash_flow": "약 20억 달러(약 2조 9,000억 원)",
+      "buyback_authorization": "10억 달러 이상 (2025년 승인)"
+    },
+    "stock": {
+      "ticker": "ZM (NASDAQ)",
+      "current_price": "약 $77~85 (변동)",
+      "market_cap": "약 274억 달러(약 39조 7,300억 원, 2026년 3월 4일 기준)",
+      "forward_pe": "약 14배",
+      "ipo_price": "$36 (2019년)",
+      "since_ipo": "+130%",
+      "from_pandemic_peak": "-70%"
+    },
+    "customer_metrics": {
+      "large_customers_100k_plus": "4,468개사 (전년 대비 +9.3%)",
+      "notable_deals": [
+        "포춘 10 기업: 14만 석 Zoom Phone 배치, 시스코 콜링 교체",
+        "대형 미국 소매업체: ZVA 기반 AI 리셉셔니스트, 1,100개 이상 매장, 거의 7자리 ARR",
+        "글로벌 대형 은행: Q4에 5만 석 Zoom Phone 추가"
+      ]
+    }
+  },
+
+  "competitive_analysis": {
+    "zoom_strategy": "참여 시스템(System of Engagement) → 행동 시스템(System of Action) 전환. 화상회의 중심에서 AI 기반 통합 업무 플랫폼으로 진화",
+    "vs_microsoft": {
+      "microsoft_365_copilot_price": "월 $30/사용자 (추가 요금) 또는 신규 E7 번들 월 $99/사용자",
+      "copilot_paid_seats": "1,500만 석 (전체 3억 석의 3%, 2026년 1월 기준)",
+      "zoom_advantage": "AI 기능이 기본 플랜에 포함 (추가 비용 없음), 플랫폼 중립성",
+      "zoom_disadvantage": "Office 생태계 번들링 대비 단독 경쟁 어려움"
+    },
+    "vs_google_workspace": {
+      "google_approach": "Gemini를 Business Standard 이상에 추가 비용 없이 번들",
+      "google_features": "Gmail AI 분류, Drive DLP, Meet 번역, Docs AI 생성"
+    },
+    "zoom_differentiators": [
+      "비디오 품질 우수성",
+      "플랫폼 중립성 (best-of-breed)",
+      "AI 기능 기본 포함 (별도 AI 요금 없음)",
+      "컨택센터(CCaaS) 통합 — 내외부 워크플로 통합",
+      "AI 컴패니언 MAU 3배 성장"
+    ]
+  },
+
+  "market_context": {
+    "enterprise_collaboration_market": {
+      "size_2026": "약 192억 달러(약 27조 8,400억 원, 기업 협업 도구 시장)",
+      "broader_market": "약 637억 달러(약 92조 3,650억 원, 전체 협업 도구 시장)",
+      "forecast_2032": "약 1,443억 달러(약 209조 2,350억 원, 기업 협업 시장)",
+      "cagr": "13.1%"
+    },
+    "ai_in_collaboration_market": {
+      "size_2025": "229억 달러(약 33조 2,050억 원)",
+      "forecast_2035": "929억 달러(약 134조 7,050억 원)",
+      "cagr": "15.05%"
+    },
+    "enterprise_ai_adoption": {
+      "ai_automation_platforms": "46%의 플랫폼이 AI 자동화/분석/스마트 워크플로 통합",
+      "ai_meeting_features_adoption": "42%의 기업이 AI 회의 요약/자동 업무 배정 도입"
+    }
+  },
+
+  "analyst_sentiment": {
+    "bull_case": {
+      "source": "ARK Invest 등",
+      "view": "줌은 AI 수익화 잠재력을 가진 '과소평가된 데이터 기업'. 현금 79억 달러, 무차입, FCF 20억 달러의 견고한 재무구조",
+      "catalysts": ["컨택센터 업셀 침투", "국제 확장 (APAC/EMEA)", "M&A 기회 (인수 주체 또는 대상)"]
+    },
+    "bear_case": {
+      "view": "줌은 '녹는 얼음(melting ice cube)' — 마이크로소프트 생태계에 밀리고 있음. 성장률 4.4%는 여전히 한 자릿수에 불과하며, 팬데믹 후 프리미엄은 사라짐",
+      "risks": ["핵심 비디오 사업 성장 포화", "번들 경쟁사의 가격 하락 압력", "맞춤형 AI 대규모 수익화 미검증"]
+    },
+    "key_insight": "엔터프라이즈 통합 트렌드 — 기업들이 전화/회의/컨택센터를 단일 벤더로 통합하고 AI 워크플로 자동화를 원하는 추세가 줌에 유리"
+  },
+
+  "leadership": {
+    "ceo": "에릭 위안(Eric Yuan) — 전 시스코 웹엑스(Cisco Webex) 아키텍트",
+    "cfo": "미셸 창(Michelle Chang) — 전 마이크로소프트",
+    "cto": "쉬에동 황(Xuedong Huang) — AI 권위자, 전 마이크로소프트",
+    "board_notable": "빌 맥더모트(Bill McDermott, 서비스나우 CEO)"
+  },
+
+  "sources": [
+    {"url": "https://techcrunch.com/2026/03/10/zoom-launches-an-ai-powered-office-suite-says-ai-avatars-for-meetings-are-coming-soon/", "title": "TechCrunch - Zoom AI Office Suite & Avatars", "type": "original"},
+    {"url": "https://news.zoom.com/zooms-new-agentic-ai-capabilities-supercharge-focus-and-productivity/", "title": "Zoom Newsroom - Agentic AI Capabilities", "type": "original"},
+    {"url": "https://news.zoom.com/ai-companion-3-0-and-zoom-workplace/", "title": "Zoom Newsroom - AI Companion 3.0", "type": "original"},
+    {"url": "https://www.nojitter.com/digital-workplace/zoom-posts-strong-q4-2026-results-powered-by-ai", "title": "No Jitter - Zoom Q4 FY2026 Results", "type": "additional"},
+    {"url": "https://www.uctoday.com/unified-communications/zoom-earnings-system-of-action-growth/", "title": "UC Today - Zoom Earnings Analysis", "type": "additional"},
+    {"url": "https://markets.financialcontent.com/stocks/article/finterra-2026-2-27-the-zoom-paradox-growth-plateaus-and-ai-pivots-after-a-rare-earnings-miss", "title": "Financial Content - The Zoom Paradox", "type": "additional"},
+    {"url": "https://www.cnbc.com/2026/03/09/microsoft-office-365-e7-copilot-ai.html", "title": "CNBC - Microsoft 365 E7 Copilot Pricing", "type": "competitive"},
+    {"url": "https://www.globenewswire.com/news-release/2026/03/06/3250896/0/en/AI-in-Enterprise-Communications-and-Collaboration-Market-Size-to-Hit-USD-92-93-Billion-by-2035-SNS-Insider.html", "title": "GlobeNewsWire - AI Collaboration Market Size", "type": "market_data"}
+  ]
+}

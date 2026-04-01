@@ -1,0 +1,68 @@
+{
+  "title": "디스코드 연령 인증 논란, 대안 서비스 총정리: 스토트·엘리먼트·팀스피크 비교",
+  "slug": "discord-age-verification-controversy-alternatives-comparison",
+  "date": "2026-03-02",
+  "category": "소프트웨어",
+  "tags": [
+    "디스코드",
+    "연령인증",
+    "프라이버시",
+    "오픈소스",
+    "스토트",
+    "엘리먼트",
+    "팀스피크",
+    "매트릭스",
+    "데이터유출",
+    "페르소나",
+    "EFF",
+    "커뮤니티플랫폼"
+  ],
+  "요약": "디스코드가 연령 인증 논란과 7만 명 신분증 유출 사고로 사용자 이탈이 가속화되고 있다. 오픈소스 플랫폼 스토트(Stoat), 분산형 엘리먼트(Element), 초저지연 팀스피크(TeamSpeak 5) 등 대안 서비스의 특징과 한계를 비교 분석하고, 한국 사용자에 대한 시사점을 정리했다.",
+  "sources": [
+    {
+      "title": "Let's explore the best alternatives to Discord - TechCrunch",
+      "url": "https://techcrunch.com/2026/03/01/best-discord-alternatives-age-verification-identity-privacy/"
+    },
+    {
+      "title": "Discord Voluntarily Pushes Mandatory Age Verification Despite Recent Data Breach - EFF",
+      "url": "https://www.eff.org/deeplinks/2026/02/discord-voluntarily-pushes-mandatory-age-verification-despite-recent-data-breach"
+    },
+    {
+      "title": "Getting Global Age Assurance Right: What We Got Wrong and What's Changing - Discord Blog",
+      "url": "https://discord.com/blog/getting-global-age-assurance-right-what-we-got-wrong-and-whats-changing"
+    },
+    {
+      "title": "Discord Delays Global Age Verification After Privacy Backlash - gHacks",
+      "url": "https://www.ghacks.net/2026/02/26/discord-delays-global-age-verification-rollout-after-privacy-backlash/"
+    },
+    {
+      "title": "Discord pushes back age verification rollout following backlash - NBC News",
+      "url": "https://www.nbcnews.com/tech/tech-news/discord-pushes-back-age-verification-rollout-backlash-rcna260604"
+    },
+    {
+      "title": "Discord distances itself from Peter Thiel-backed verification software - Fortune",
+      "url": "https://fortune.com/2026/02/24/discord-peter-thiel-backed-persona-identity-verification-breach/"
+    },
+    {
+      "title": "Build your own private Discord: 5 self-hosted alternatives - How-To Geek",
+      "url": "https://www.howtogeek.com/5-self-hosted-discord-alternatives-that-are-actually-great/"
+    },
+    {
+      "title": "Is Stoat the New Discord? The Open-Source Platform Thousands Are Switching To - Firethering",
+      "url": "https://firethering.com/is-stoat-the-new-discord-the-open-source-platform-thousands-are-switching-to/"
+    },
+    {
+      "title": "Discord Statistics 2026 (Users, Revenue & Market Share) - DemandSage",
+      "url": "https://www.demandsage.com/discord-statistics/"
+    },
+    {
+      "title": "South Korea's Approach to Age Assurance - TechPolicy.Press",
+      "url": "https://www.techpolicy.press/south-koreas-approach-to-age-assurance/"
+    },
+    {
+      "title": "Discord Data Breach: 5CA Named as Vendor Behind Leak of 70,000 IDs - Bitdefender",
+      "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/discord-data-breach-5ca-leak-70000-ids"
+    }
+  ],
+  "article_id": "7477c53de810"
+}

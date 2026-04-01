@@ -1,0 +1,465 @@
+{
+  "topic": "AI 데이터센터 건설 반대 여론",
+  "research_date": "2026-02-26",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/02/25/the-public-opposition-to-ai-infrastructure-is-heating-up/",
+      "title": "The public opposition to AI infrastructure is heating up | TechCrunch",
+      "type": "original",
+      "author": "Lucas Ropek",
+      "date": "2026-02-25"
+    },
+    {
+      "url": "https://www.datacenterwatch.org/report",
+      "title": "$64 billion of data center projects have been blocked or delayed amid local opposition — Data Center Watch",
+      "type": "additional"
+    },
+    {
+      "url": "https://time.com/7377579/ai-data-centers-people-movement-cover/",
+      "title": "The AI Industry Faces a Bipartisan Grassroots Fight | TIME",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/01/01/ai-data-centers-bernie-sanders-ron-desantis-electricity-prices.html",
+      "title": "Sanders and DeSantis opposition to data centers is a bad sign for AI | CNBC",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.npr.org/2026/01/25/nx-s1-5684321/trump-ai",
+      "title": "People are protesting AI data centers, and it's scrambling political lines | NPR",
+      "type": "additional"
+    },
+    {
+      "url": "https://indepthnh.org/2026/02/11/lawmakers-want-to-ban-data-center-construction-for-a-year/",
+      "title": "Lawmakers Want to Ban Data Center Construction for a Year | InDepthNH",
+      "type": "additional"
+    },
+    {
+      "url": "https://coloradosun.com/2026/02/24/denver-data-center-moratorium-state-legislature-opposition/",
+      "title": "Denver proposes data center cutoff as ire grows against tax breaks, environmental cost | Colorado Sun",
+      "type": "additional"
+    },
+    {
+      "url": "https://builtin.com/articles/state-data-center-moratoriums",
+      "title": "States Push Data Center Moratoriums as AI Growth Surges | Built In",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.denverpost.com/2026/02/23/denver-data-center-moratorium-mayor-rules/",
+      "title": "Denver Mayor Mike Johnston backs moratorium on construction of new data centers | Denver Post",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.texastribune.org/2026/02/10/texas-hood-county-rejects-data-center-development-pause-ai/",
+      "title": "Texas county rejects a moratorium on data center development amid AI boom | Texas Tribune",
+      "type": "additional"
+    },
+    {
+      "url": "https://thehill.com/policy/technology/5605667-data-center-criticism-study/",
+      "title": "Bipartisan local backlash to data centers halts $64B in development: Study | The Hill",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.sanders.senate.gov/press-releases/news-sanders-yes-we-need-a-moratorium-on-data-center-construction/",
+      "title": "Sanders: Yes. We Need a Moratorium On Data Center Construction | Senator Bernie Sanders",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.mprnews.org/story/2026/02/20/data-center-opponents-call-for-statewide-moratorium-new-regulations",
+      "title": "Controversy over data centers in Minnesota leads to calls for statewide moratorium | MPR News",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.khan.co.kr/article/202602200600081",
+      "title": "수도권 인구 밀집 지역 데이터센터 설립 철회하라 - 경향신문",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20260225010007630",
+      "title": "매일 물 1.2억ℓ씩…지역 주민 '생존 경쟁' 떠미는 AI데이터센터 - 아시아투데이",
+      "type": "additional"
+    },
+    {
+      "url": "https://zdnet.co.kr/view/?no=20260217070822",
+      "title": "전력 병목 직면한 美 데이터센터…국내는 규제에 '발목' - ZDNet Korea",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.moneys.co.kr/article/2025122416275455769",
+      "title": "허가 받아도 못 짓는다… '데이터센터 붐' 속 커진 님비 갈등 - 머니S",
+      "type": "additional"
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "미국 내 640억 달러(약 92조 8,000억 원) 규모의 데이터센터 프로젝트가 지역 주민 반대로 차단 또는 지연됨",
+      "detail": "180억 달러 규모가 완전히 차단, 460억 달러 규모가 지연. 2025년 2분기만 980억 달러 규모 프로젝트가 차단 또는 지연되어 반대 운동이 가속화되고 있음",
+      "source": "Data Center Watch"
+    },
+    {
+      "fact": "24개 주에 걸쳐 최소 142개 시민단체가 데이터센터 건설 저지 활동 중",
+      "detail": "버지니아주에만 42개 시민단체가 활동 중이며, 230개 이상의 환경·지역 단체가 2025년 12월 의회에 국가 차원의 모라토리엄을 요구하는 서한 발송",
+      "source": "Data Center Watch, NPR"
+    },
+    {
+      "fact": "뉴욕주에서 3년간 데이터센터 건설 허가 발급 중단 법안(NY A 10141/S9144) 발의",
+      "detail": "리즈 크루거(Liz Krueger) 상원의원과 애나 켈레스(Anna Kelles) 하원의원이 공동 발의. 미국 내 가장 강력한 데이터센터 규제 법안으로 평가",
+      "source": "TechCrunch, Spectrum Local News"
+    },
+    {
+      "fact": "버니 샌더스 상원의원이 연방 차원의 데이터센터 건설 모라토리엄 촉구",
+      "detail": "2025년 12월 상원 연설에서 최초로 연방 차원 모라토리엄 제안. '급진적' 아이디어로 치부되던 것이 수개월 만에 주류 정치 의제로 부상",
+      "source": "Senator Bernie Sanders Official, CNN"
+    },
+    {
+      "fact": "론 드산티스 플로리다 주지사가 'AI 권리장전' 제안, 데이터센터 비용 전가 반대",
+      "detail": "데이터센터가 에너지·수자원 사용 비용을 전액 부담해야 하며 지역 주민이 건설 거부권을 가져야 한다고 주장. 좌파 샌더스와 우파 드산티스의 초당파적 합의",
+      "source": "CNBC"
+    },
+    {
+      "fact": "뉴올리언스 시의회가 1년간 데이터센터 신규 건설 전면 중단(모라토리엄) 통과",
+      "detail": "2026년 초 시의회 의결",
+      "source": "TechCrunch"
+    },
+    {
+      "fact": "덴버시 시장이 데이터센터 신규 건설 모라토리엄 지지 선언",
+      "detail": "지역사회 친화적 프레임워크가 마련될 때까지 시 경계 내 데이터센터 신규 건설 유예. 에너지·수자원·토지 사용에 대한 새 규정 마련 목적",
+      "source": "Denver Post, Colorado Sun"
+    },
+    {
+      "fact": "조지아주 상원에서 2026년 7월 1일부터 1년간 데이터센터 신규 개발 금지 법안 검토",
+      "detail": "모라토리엄 기간 중 지방 정부 관료가 데이터센터 개발사와 수자원·전력 사용량에 대한 비밀유지계약(NDA) 체결 금지",
+      "source": "TechCrunch, Built In"
+    },
+    {
+      "fact": "버몬트주에서 2030년 7월까지 데이터센터 신규 건설 동결 법안 발의",
+      "detail": "동결 기간 중 버몬트 공공요금위원회(Public Utility Commission)가 자연자원·지역사회·경제에 미치는 영향 조사",
+      "source": "TechCrunch"
+    },
+    {
+      "fact": "버지니아주에서 2028년 7월까지 데이터센터 신규 부지 신청 전면 중단 법안 발의",
+      "detail": "아이린 신(Irene Shin) 주 하원의원 발의. 특별사용·특별예외·용도변경 허가 포함",
+      "source": "Built In"
+    },
+    {
+      "fact": "오클라호마주에서 100MW 이상 데이터센터에 대해 2029년 11월까지 모라토리엄 법안(SB 1488) 발의",
+      "detail": "수자원·요금·부동산 가치에 미치는 영향 조사 목적",
+      "source": "MultiState"
+    },
+    {
+      "fact": "미국 주거용 전기요금이 2025년 약 5% 인상에 이어 2026년 추가 4% 인상 전망",
+      "detail": "연방 에너지정보청(EIA) 발표. 데이터센터 전력 수요 증가가 가격 상승의 주요 원인 중 하나",
+      "source": "EIA, CNBC"
+    },
+    {
+      "fact": "PJM 전력망의 신규 최대 부하 5,250MW 증가분 중 5,100MW(97%)가 데이터센터 수요",
+      "detail": "미국 최대 전력망인 PJM 인터커넥션에서 데이터센터가 시스템 한계점을 밀어붙이고 있음",
+      "source": "CNBC, Yale Clean Energy Forum"
+    },
+    {
+      "fact": "2028년까지 데이터센터가 미국 전체 전력 소비의 12%를 차지할 전망",
+      "detail": "철강·알루미늄 등 모든 에너지 집약 제조업의 전력 소비를 합친 것보다 많은 수준. 예일 청정에너지포럼 보고서",
+      "source": "Yale Clean Energy Forum"
+    },
+    {
+      "fact": "AI 데이터센터 수냉각 용수 소비가 2023년 170억 갤런에서 2028년 680억 갤런으로 300% 증가 전망",
+      "detail": "5년 만에 4배 증가. 간접 수자원 발자국(전력 생산용)까지 포함하면 2023년 기준 약 2,110억 갤런",
+      "source": "EESI, Lawrence Berkeley National Lab"
+    },
+    {
+      "fact": "대형 데이터센터 1곳이 하루 500만 갤런(약 1,900만 리터) 물 사용, 인구 5만 명 도시 수요와 동일",
+      "detail": "구글은 2023년 전 세계 데이터센터에서 50억 갤런 이상의 물을 사용했으며, 담수 취수량의 31%가 물 부족 지역에서 발생",
+      "source": "EESI, Google 환경보고서"
+    },
+    {
+      "fact": "2022년 이후 전 세계 신규 건설 또는 개발 중인 데이터센터의 3분의 2가 이미 물 부족 지역에 위치",
+      "detail": "2050년대까지 전 세계 데이터센터 시설의 약 45%가 높은 물 스트레스에 노출될 전망",
+      "source": "Lincoln Institute of Land Policy"
+    },
+    {
+      "fact": "버지니아주 북부 모든 데이터센터의 수자원 소비가 2019년 대비 63% 증가하여 2023년 약 20억 갤런 기록",
+      "detail": "세계 최대 데이터센터 시장인 버지니아주에서 수자원 문제 심각",
+      "source": "EESI"
+    },
+    {
+      "fact": "AI가 2025년 상반기 미국 GDP 성장의 92%를 기여했다는 분석",
+      "detail": "하버드대 경제학자 제이슨 퍼먼(Jason Furman) 분석. 모라토리엄 옹호자들에게 불리한 경제 논거",
+      "source": "TechCrunch"
+    },
+    {
+      "fact": "실리콘밸리 리더들이 2026년 중간선거에 친AI 후보 당선을 위해 수억 달러 투입 계획",
+      "detail": "위스콘신의 프란체스카 홍(Francesca Hong) 등 일부 후보는 데이터센터 규제를 핵심 공약으로 내걸고 있음",
+      "source": "TechCrunch"
+    },
+    {
+      "fact": "여론조사에서 미국인의 절반 미만만이 자택 근처 데이터센터를 지지",
+      "detail": "공화당과 민주당 모두에서 적대감 표출. 18~49세 젊은 세대에서 반대가 가장 강함",
+      "source": "Data Center Watch"
+    }
+  ],
+  "opposition_cases": [
+    {
+      "region": "뉴욕주",
+      "type": "주 차원 모라토리엄 법안",
+      "detail": "3년간 데이터센터 건설 허가 발급 중단 법안 발의. 환경부·공공서비스위원회가 요금 영향 규정 마련할 때까지. 30명의 주 의원이 주지사에게 '에너지 비상사태' 선포 요청",
+      "status": "의회 심의 중"
+    },
+    {
+      "region": "뉴올리언스",
+      "type": "시 차원 모라토리엄",
+      "detail": "시의회가 1년간 모든 신규 데이터센터 건설 중단 결의",
+      "status": "시행 중"
+    },
+    {
+      "region": "매디슨, 위스콘신",
+      "type": "시 차원 모라토리엄",
+      "detail": "2026년 1월 초 지역 기술 프로젝트 반대 시위 이후 유사한 건설 중단법 통과",
+      "status": "시행 중"
+    },
+    {
+      "region": "덴버, 콜로라도",
+      "type": "시 차원 모라토리엄",
+      "detail": "시장·시의회 공동으로 지역사회 친화적 프레임워크 마련 시까지 신규 건설 유예 선언. 에너지·수자원·토지 사용에 대한 데이터센터 전용 규정·용도지역 검토",
+      "status": "추진 중"
+    },
+    {
+      "region": "조지아주",
+      "type": "주 차원 모라토리엄 법안",
+      "detail": "2026년 7월 1일부터 1년간 신규 개발 금지. 지방 정부의 수자원·전력 NDA 체결 금지 조항 포함",
+      "status": "의회 심의 중"
+    },
+    {
+      "region": "버몬트주",
+      "type": "주 차원 모라토리엄 법안",
+      "detail": "2030년 7월까지 신규 건설 동결. 공공요금위원회 주도 영향 조사",
+      "status": "의회 심의 중"
+    },
+    {
+      "region": "버지니아주",
+      "type": "주 차원 모라토리엄 법안 + 시민단체 소송",
+      "detail": "2028년 7월까지 모든 신규 데이터센터 부지 신청 중단. 42개 시민단체 활동. 9억 달러 프로젝트 차단, 458억 달러 프로젝트 지연. PW 디지털 게이트웨이(247억 달러) 3건 소송 진행 중",
+      "status": "의회 심의 중 + 소송 진행"
+    },
+    {
+      "region": "오클라호마주",
+      "type": "주 차원 모라토리엄 법안",
+      "detail": "100MW 이상 데이터센터 대상 2029년 11월까지 모라토리엄(SB 1488)",
+      "status": "의회 심의 중"
+    },
+    {
+      "region": "사우스다코타주",
+      "type": "주 차원 모라토리엄 법안",
+      "detail": "1년간 하이퍼스케일 데이터센터 신규 건설·확장 모라토리엄(SB 232). 소규모 에너지 수요 센터는 제외",
+      "status": "의회 심의 중"
+    },
+    {
+      "region": "뉴햄프셔주",
+      "type": "주 차원 모라토리엄 법안",
+      "detail": "1년간 메가 데이터센터 건설 금지. 소규모 주에 미치는 영향 연구 목적",
+      "status": "의회 위원회 심의 중"
+    },
+    {
+      "region": "미네소타주",
+      "type": "주 차원 모라토리엄 요구",
+      "detail": "2년간 신규 데이터센터 모라토리엄과 추가 규제 요구. 다수 시민단체 참여",
+      "status": "요구 단계"
+    },
+    {
+      "region": "미시간주",
+      "type": "지방 차원 모라토리엄 확산",
+      "detail": "다수 지방자치단체에서 모라토리엄 도입. 주 차원 모라토리엄 법안 발의 예고(제니퍼 워츠 의원). 단, 주지사와 하원의장은 주 차원 모라토리엄 반대",
+      "status": "지방 차원 시행 중, 주 차원 논의 중"
+    },
+    {
+      "region": "캔톤, 노스캐롤라이나",
+      "type": "지방 차원 모라토리엄",
+      "detail": "약 50명 주민이 특별회의에서 우려 표명 후 1년간 데이터센터 건설 모라토리엄 승인",
+      "status": "시행 중"
+    },
+    {
+      "region": "채텀 카운티, 노스캐롤라이나",
+      "type": "지방 차원 모라토리엄",
+      "detail": "데이터센터 및 암호화폐 채굴 시설 건설 1년간 금지 승인",
+      "status": "시행 중"
+    },
+    {
+      "region": "후드 카운티, 텍사스",
+      "type": "모라토리엄 거부",
+      "detail": "수십 명 주민 증언 후 카운티 커미셔너가 데이터센터 포함 산업개발 일시 중단 제안 부결",
+      "status": "모라토리엄 거부"
+    },
+    {
+      "region": "산마르코스, 텍사스",
+      "type": "프로젝트 거부",
+      "detail": "시의회가 수개월간의 주민 반대 끝에 15억 달러 규모 데이터센터 프로젝트 부결",
+      "status": "프로젝트 거부"
+    },
+    {
+      "region": "애리조나 웨스트밸리",
+      "type": "프로젝트 철회",
+      "detail": "개발사 트랙트(Tract)가 시 당국의 용도변경 승인 거부 후 140억 달러 규모 프로젝트 철회. 이후 버키(Buckeye)로 이전",
+      "status": "프로젝트 철회 후 이전"
+    },
+    {
+      "region": "멤피스, 테네시",
+      "type": "환경오염 논란",
+      "detail": "일론 머스크의 xAI '콜로서스' 데이터센터에서 메탄가스 터빈 가동, 지역사회 대기오염 논란",
+      "status": "운영 중, 논란 지속"
+    },
+    {
+      "region": "뉴턴 카운티, 조지아",
+      "type": "수질오염 논란",
+      "detail": "메타(Meta) AI 데이터센터 가동 후 주민들의 수돗물에서 침전물·변색 보고. 하루 50만 갤런(카운티 전체 물 소비의 10%) 사용",
+      "status": "운영 중, 주민 민원"
+    }
+  ],
+  "opposition_reasons": [
+    {
+      "category": "전력·전기요금",
+      "detail": "데이터센터의 막대한 전력 소비가 일반 가정의 전기요금 인상으로 전가됨. 2025년 5%, 2026년 추가 4% 인상 전망. PJM 전력망 신규 수요의 97%가 데이터센터. 2028년까지 미국 전체 전력의 12% 차지 전망"
+    },
+    {
+      "category": "수자원",
+      "detail": "대형 데이터센터 1곳이 하루 최대 500만 갤런(1,900만 리터) 사용, 5만 명 도시와 동등. AI 데이터센터 수냉각 용수 2023년 170억 갤런에서 2028년 680억 갤런으로 300% 증가 전망. 신규 데이터센터의 2/3가 물 부족 지역에 위치"
+    },
+    {
+      "category": "소음",
+      "detail": "냉각장비와 백업 발전기의 24시간 소음이 인근 주거지역에 피해. 부동산 가치 하락의 원인으로 지목"
+    },
+    {
+      "category": "부동산 가치 하락",
+      "detail": "데이터센터 인접 주거지역의 부동산 가격 하락 우려가 반대 운동의 주요 동기"
+    },
+    {
+      "category": "환경·탄소배출",
+      "detail": "AI 서버 배치로 2024~2030년 연간 2,400만~4,400만 톤 CO₂ 추가 배출 전망. 테크 기업의 탄소중립 약속과 실제 인프라 확장 간 모순. 2050년대까지 데이터센터 45%가 물 스트레스 고위험 지역에 노출 전망"
+    },
+    {
+      "category": "녹지·농촌 보전",
+      "detail": "대규모 데이터센터가 농촌 지역·녹지대를 잠식. 역사유적지 훼손 우려(버지니아 PW 디지털 게이트웨이의 전쟁터 인근 건설 논란)"
+    },
+    {
+      "category": "환경 정의(Environmental Justice)",
+      "detail": "조지아·캘리포니아 등에서 데이터센터가 흑인·아프리카계 미국인 밀집 지역에 집중 배치되는 환경 정의 문제 제기"
+    },
+    {
+      "category": "투명성 부족",
+      "detail": "데이터센터 개발사가 지방 정부와 수자원·전력 사용량에 대한 비밀유지계약(NDA)을 체결하여 주민 알 권리 침해. 조지아주 등에서 NDA 금지 법안 추진"
+    }
+  ],
+  "quotes": [
+    {
+      "person": "버니 샌더스(Bernie Sanders)",
+      "title": "미국 상원의원(무소속-버몬트)",
+      "quote": "솔직히 이 과정을 늦춰야 한다고 생각한다(Frankly, I think you've got to slow this process down).",
+      "context": "2025년 12월 CNN 인터뷰에서 데이터센터 건설 모라토리엄을 최초로 제안하며",
+      "source": "CNN"
+    },
+    {
+      "person": "버니 샌더스(Bernie Sanders)",
+      "title": "미국 상원의원",
+      "quote": "몇 달 전 내가 AI 데이터센터 모라토리엄을 제안했을 때, 급진적이고 비주류적이며 러다이트적 발상으로 여겨졌다. 글쎄, 더 이상은 아니다(A few months ago, when I proposed a moratorium on AI data centers, it was perceived as a radical, fringe and Luddite idea. Well, not anymore).",
+      "context": "덴버시 모라토리엄 발표 직후 성명",
+      "source": "Senator Bernie Sanders Official"
+    },
+    {
+      "person": "론 드산티스(Ron DeSantis)",
+      "title": "플로리다 주지사(공화당)",
+      "quote": "여러분은 공과금에 단 한 푼도 더 내서는 안 된다. 수도, 전기, 무엇이든. 이들은 인류 역사상 가장 부유한 기업들이기 때문이다(You should not have to pay one dime more in utility costs, water, power, any of this stuff, because these are some of the most wealthy companies in the history of humanity).",
+      "context": "AI 권리장전(AI Bill of Rights) 제안 시 데이터센터 비용 전가 비판",
+      "source": "CNBC"
+    },
+    {
+      "person": "리즈 크루거(Liz Krueger)",
+      "title": "뉴욕주 상원의원",
+      "quote_context": "뉴욕주 3년 모라토리엄 법안을 미국 내 '가장 강력한(strongest)' 데이터센터 규제 법안이라고 자평",
+      "source": "TechCrunch"
+    },
+    {
+      "person": "샘 올트먼(Sam Altman)",
+      "title": "오픈AI CEO",
+      "quote": "데이터센터의 물 사용에 대한 우려는 '가짜(fake)'이며, 인간도 에너지를 사용한다(Water concerns 'fake,' and 'humans use energy too').",
+      "context": "2026년 2월 23일 AI 자원 사용을 방어하며",
+      "source": "CNBC"
+    },
+    {
+      "person": "서울대 시흥캠퍼스 인근 주민단체",
+      "title": "한국 시흥 배곧지구 주민",
+      "quote": "AI 데이터센터는 전자파와 열을 내뿜는 산업시설이다.",
+      "context": "10조 원 규모 국가 AI 컴퓨팅센터 건설 반대 시위",
+      "source": "경향신문"
+    }
+  ],
+  "political_dynamics": {
+    "bipartisan_nature": "데이터센터 반대 운동은 전통적 좌우 이념 대립을 초월하는 초당파적 현상. 반대 의견을 낸 선출직 공무원 중 공화당 55%, 민주당 45%. 샌더스(좌파)는 기업 탐욕 프레임, 드산티스(우파)는 주민 보호 프레임으로 같은 결론에 도달",
+    "midterm_impact": "2026년 중간선거에서 데이터센터 반대가 핵심 이슈로 부상. 버지니아 주지사 선거에서 전기요금 이슈가 민주당 애비게일 스팬버거 압승에 기여. 실리콘밸리는 친AI 후보에 수억 달러 투입 계획",
+    "economic_counterpoint": "하버드대 제이슨 퍼먼 분석에 따르면 AI가 2025년 상반기 미국 GDP 성장의 92% 기여. 테크 기업들은 데이터센터 건설이 2026년 경제성장에서 3,750억~5,000억 달러 투자를 차지한다고 반론"
+  },
+  "korea_implications": [
+    {
+      "issue": "수도권 데이터센터 님비 갈등 심화",
+      "detail": "수도권 데이터센터 33개 사업 중 17곳(51.5%)이 사업 지연 또는 무산. 서울대 시흥캠퍼스 AI센터 10조 원 프로젝트가 주민 반대로 전면 중단. 김포 구래동은 주민 1만 명 서명운동으로 착공 4년 지연. 효성 안양 사업은 주민 반대로 철회. 미국의 모라토리엄 물결이 한국에서도 유사한 형태로 재현될 가능성 높음"
+    },
+    {
+      "issue": "전력 인프라 포화",
+      "detail": "한전에 전기사용 신청한 신규 데이터센터 150곳이 요청한 전력 용량 약 9.36GW로, 기존 운영 중인 161곳의 총용량 2.57GW의 3.6배. 대형 원전 6~7기 규모. 운영 중인 IDC의 70% 이상이 수도권에 위치하나 수도권 전력 공급 여력 부족. 송전망 확충은 주민 갈등과 인허가 문제로 수년째 답보"
+    },
+    {
+      "issue": "전기요금 부담 가중",
+      "detail": "일반용 전기요금이 4년간 35% 인상(kWh당 128.47원→172.99원). 미국에서 데이터센터가 전기요금 인상의 주범으로 지목되듯, 한국에서도 데이터센터 전력 수요 폭증이 일반 가정·기업의 요금 인상 압력으로 작용할 가능성"
+    },
+    {
+      "issue": "수자원 고갈 우려",
+      "detail": "국내 AI 데이터센터가 하루 1.2억 리터 이상의 물 소비 전망. 공공 수자원에서 냉각수를 끌어오는 구조로 지역 주민과 '생존 경쟁' 우려. 수냉식 냉각수의 증발로 재사용률이 낮아 수자원 소모가 큼"
+    },
+    {
+      "issue": "탄소중립 목표와의 충돌",
+      "detail": "데이터센터 전력 사용량 2030년까지 최소 65% 증가 전망. 별도 조치 없으면 2030년 데이터센터 전력 수요가 국가 총전력의 8~10% 차지. 한국의 2030 NDC 목표 달성에 심각한 장애 요인"
+    },
+    {
+      "issue": "AI 데이터센터 특별법과 주민 권리 균형",
+      "detail": "국회에 발의된 여러 AI 데이터센터 특별법은 인허가 간소화와 세제 지원에 초점. 그러나 미국 사례처럼 주민 참여권·환경영향평가·수자원 보호·요금 전가 방지 조항이 병행되지 않으면 대규모 주민 반발과 사업 지연이 불가피"
+    },
+    {
+      "issue": "미국 모라토리엄 물결의 글로벌 파급",
+      "detail": "미국(세계 최대 데이터센터 시장)의 건설 지연이 한국·아일랜드·네덜란드 등으로 수요 전환을 촉발할 수 있으며, 동시에 한국 내에서도 유사한 규제 논의를 자극할 수 있음. 아일랜드·네덜란드 등 유럽에서도 이미 모라토리엄 사례 존재"
+    }
+  ],
+  "numerical_data": [
+    "640억 달러(약 92조 8,000억 원): 미국 내 주민 반대로 차단 또는 지연된 데이터센터 프로젝트 규모",
+    "142개: 24개 주에 걸친 데이터센터 건설 저지 시민단체 수",
+    "3년: 뉴욕주 데이터센터 건설 모라토리엄 기간",
+    "97%: PJM 전력망 신규 최대 부하 증가분 중 데이터센터 비중(5,250MW 중 5,100MW)",
+    "12%: 2028년까지 미국 전체 전력 소비 중 데이터센터 비중 전망",
+    "300%: AI 데이터센터 수냉각 용수 소비 2023~2028년 증가율(170억→680억 갤런)",
+    "500만 갤런: 대형 데이터센터 1곳의 일일 최대 물 사용량(5만 명 도시 수요와 동등)",
+    "63%: 버지니아 북부 데이터센터 수자원 소비 2019~2023년 증가율",
+    "92%: 2025년 상반기 미국 GDP 성장 중 AI 기여 비율(하버드대 분석)",
+    "51.5%: 한국 수도권 데이터센터 33개 사업 중 지연·무산 비율(17곳)",
+    "9.36GW: 한국 신규 데이터센터 150곳의 전력 수요(기존 2.57GW의 3.6배)",
+    "35%: 한국 일반용 전기요금 4년간 인상률(kWh당 128.47원→172.99원)",
+    "1.2억 리터/일: 국내 AI 데이터센터의 일일 물 소비 전망",
+    "10조 원: 서울대 시흥캠퍼스 국가 AI 컴퓨팅센터 투자 규모(주민 반대로 중단)",
+    "247억 달러: 버지니아 PW 디지털 게이트웨이 프로젝트 규모(소송 진행 중)",
+    "140억 달러: 애리조나 웨스트밸리 프로젝트(용도변경 거부로 철회)",
+    "3,750억~5,000억 달러: 테크 기업의 연간 데이터센터 투자 계획(2026년 기준)"
+  ],
+  "timeline": [
+    {"date": "2025-12", "event": "버니 샌더스 상원의원, 연방 차원 데이터센터 건설 모라토리엄 최초 제안"},
+    {"date": "2025-12", "event": "230개 이상 환경·지역 단체, 의회에 국가 모라토리엄 요구 서한 발송"},
+    {"date": "2025-12", "event": "론 드산티스 플로리다 주지사, AI 권리장전 제안"},
+    {"date": "2026-01", "event": "매디슨(위스콘신) 데이터센터 건설 중단법 통과"},
+    {"date": "2026-01", "event": "버몬트주 2030년 7월까지 데이터센터 건설 동결 법안 발의"},
+    {"date": "2026-02-06", "event": "뉴욕주 3년 모라토리엄 법안 발의"},
+    {"date": "2026-02-09", "event": "미시간주 지방 차원 모라토리엄 확산"},
+    {"date": "2026-02-10", "event": "텍사스 후드 카운티 모라토리엄 부결"},
+    {"date": "2026-02-11", "event": "뉴햄프셔주 1년 모라토리엄 법안 위원회 심의"},
+    {"date": "2026-02-12", "event": "캔톤(노스캐롤라이나) 1년 모라토리엄 승인"},
+    {"date": "2026-02-20", "event": "미네소타주 모라토리엄 요구 가열"},
+    {"date": "2026-02-23", "event": "덴버시 시장 모라토리엄 지지 선언"},
+    {"date": "2026-02-23", "event": "샘 올트먼 오픈AI CEO, 데이터센터 물 사용 우려를 '가짜'라고 발언"},
+    {"date": "2026-02-24", "event": "콜로라도 주의회 데이터센터 규제 논의"},
+    {"date": "2026-02-25", "event": "테크크런치, AI 인프라 반대 여론 가열 종합 보도"},
+    {"date": "2026-02-25", "event": "한국 아시아투데이, AI 데이터센터 일일 물 소비 1.2억 리터 보도"}
+  ]
+}

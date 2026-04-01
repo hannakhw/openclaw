@@ -1,0 +1,15 @@
+{
+  "title": "AI가 메모리를 빨아들인다: 스마트폰 출하량 12.9% 급감, 100달러 폰 시대의 종말",
+  "date": "2026-02-27",
+  "category": "하드웨어",
+  "tags": ["메모리부족", "스마트폰출하감소", "HBM", "DRAM가격", "삼성전자", "SK하이닉스", "IDC"],
+  "related_keywords": ["메모리부족", "스마트폰", "삼성전자", "SK하이닉스", "HBM", "DRAM", "마이크론"],
+  "excerpt": "AI 데이터센터의 HBM 수요 폭증으로 범용 DRAM 공급이 급감하면서 2026년 글로벌 스마트폰 출하량이 12.9% 줄어든 11억 대에 그칠 전망이다. 100달러 미만 스마트폰은 영구적으로 비경제적 제품이 될 수 있다는 경고가 나온다.",
+  "sources": [
+    "https://techcrunch.com/2026/02/26/memory-shortage-could-cause-the-biggest-smartphone-shipments-dip-in-over-a-decade/",
+    "https://counterpointresearch.com/en/insights/2026-smartphone-shipment-forecasts-revised-down-as-memory-shortage-drives-bom-costs-up",
+    "https://www.idc.com/resource-center/blog/global-memory-shortage-crisis-market-analysis-and-the-potential-impact-on-the-smartphone-and-pc-markets-in-2026/",
+    "https://www.tomshardware.com/tech-industry/idc-warns-pc-market-could-shrink-up-to-9-percent-in-2026-due-to-skyrocketing-ram-pricing-even-moderate-forecast-hits-5-percent-drop-as-ai-driven-shortages-slam-into-pc-market"
+  ],
+  "article_ids": []
+}

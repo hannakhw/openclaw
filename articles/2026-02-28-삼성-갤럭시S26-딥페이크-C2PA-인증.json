@@ -1,0 +1,50 @@
+{
+  "title": "삼성 갤럭시S26, AI 딥페이크에 C2PA 인증으로 맞선다",
+  "date": "2026-02-28",
+  "category": "하드웨어",
+  "excerpt": "삼성전자가 갤럭시S26 시리즈에 C2PA 콘텐츠 인증 표준을 본격 적용하며 AI 딥페이크 대응에 나섰으나, 워터마크 제거 가능성과 플랫폼 메타데이터 소실 등 한계도 남아 있다.",
+  "related_keywords": [
+    "갤럭시S26",
+    "C2PA",
+    "딥페이크",
+    "AI 인증",
+    "삼성전자",
+    "갤럭시 언팩 2026",
+    "EU AI Act",
+    "콘텐츠 진위 인증",
+    "프라이버시 디스플레이",
+    "AI 생성 콘텐츠"
+  ],
+  "tags": [
+    "삼성전자",
+    "갤럭시S26",
+    "C2PA",
+    "딥페이크",
+    "AI워터마크",
+    "EU AI Act",
+    "스마트폰",
+    "콘텐츠인증"
+  ],
+  "sources": [
+    {
+      "url": "https://www.theverge.com/tech/885727/samsung-execs-unpacked-ai-deepfake-photos-vs-reality-c2pa",
+      "title": "The Verge",
+      "type": "original"
+    },
+    {
+      "url": "https://www.techtimes.com/articles/314844/20260226/samsungs-galaxy-s26-will-auto-tag-aigenerated-photos-new-label-help-curb-deepfakes.htm",
+      "title": "TechTimes",
+      "type": "additional"
+    },
+    {
+      "url": "https://news.samsung.com/global/galaxy-unpacked-2026-highlights-from-galaxy-unpacked-the-beginning-of-truly-agentic-ai",
+      "title": "Samsung Newsroom",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.techbuzz.ai/articles/samsung-dodges-ai-deepfake-question-at-unpacked-event",
+      "title": "TechBuzz",
+      "type": "additional"
+    }
+  ]
+}

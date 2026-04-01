@@ -1,0 +1,283 @@
+{
+  "topic": "Apple unveils new MacBook Air and MacBook Pro with M5",
+  "research_date": "2026-03-04",
+  "source_url": "https://techcrunch.com/2026/03/03/apple-unveils-new-macbook-air-and-macbook-pro-with-m5/",
+
+  "main_facts": [
+    "애플이 2026년 3월 3일(현지시간) M5 칩 탑재 신형 맥북 에어(13인치/15인치)와 M5 프로/M5 맥스 탑재 신형 맥북 프로(14인치/16인치)를 공식 발표했다.",
+    "M5 프로/M5 맥스는 '퓨전 아키텍처(Fusion Architecture)'를 채택, 3세대 3나노미터 다이 2개를 하나의 SoC로 결합한 구조다.",
+    "M5 프로는 최대 18코어 CPU(슈퍼코어 6개 + 퍼포먼스코어 12개), 20코어 GPU를 갖추고, M5 맥스는 40코어 GPU까지 확장된다.",
+    "M5 맥북 에어 시작가는 1,099달러(약 159만 원)로 전작 대비 100달러 인상, 단 기본 저장 공간이 256GB에서 512GB로 2배 확대됐다.",
+    "맥북 프로 14인치 M5 프로 모델은 2,199달러(약 319만 원)로 200달러 인상, 기본 저장 공간 1TB 제공.",
+    "한국 가격: 맥북 에어 13인치 179만 원(+20만 원), 15인치 209만 원(+20만 원). 맥북 프로 14인치 M5 프로 349만 원, 16인치 429만 원.",
+    "AI 성능이 가장 큰 업그레이드: M4 대비 GPU AI 연산 최대 4배, LLM 프롬프트 처리 속도 4배, M1 대비 8배 향상.",
+    "맥북 프로에 썬더볼트 5(120Gbps) 3개 포트 탑재, 최대 8K 외부 디스플레이 지원. 맥북 에어는 썬더볼트 4 유지.",
+    "N1 무선칩 탑재로 Wi-Fi 7(802.11be) 및 블루투스 6 지원 (맥북 프로 M5 모델 제외, 해당 모델은 Wi-Fi 6E).",
+    "SSD 읽기/쓰기 속도 2배 향상, 맥북 프로 최대 14.5GB/s. M5 맥스 모델 기본 2TB 저장 공간 제공.",
+    "배터리: 맥북 에어 최대 18시간, 맥북 프로 최대 24시간.",
+    "M5 맥스는 최대 128GB 유니파이드 메모리, 614GB/s 대역폭 지원.",
+    "사전주문 3월 4일, 출시일 3월 11일.",
+    "M5 칩 Geekbench 6 싱글코어 4,263점—역대 맥/PC 통합 최고 기록. 멀티코어 17,862점으로 M4 대비 약 20% 향상.",
+    "그래픽 성능: 레이 트레이싱 애플리케이션에서 M4 프로/맥스 대비 35% 향상."
+  ],
+
+  "quotes": [
+    {
+      "speaker": "John Ternus",
+      "title": "Apple SVP of Hardware Engineering",
+      "quote": "With M5, MacBook Air powers through a wide range of tasks, from everyday productivity to creative workloads, and is even faster for AI.",
+      "context": "MacBook Air M5 발표 관련"
+    },
+    {
+      "speaker": "John Ternus",
+      "title": "Apple SVP of Hardware Engineering",
+      "quote": "MacBook Pro with M5 Pro and M5 Max redefines what's possible on a pro laptop, now up to 4x faster than the previous generation.",
+      "context": "MacBook Pro M5 프로/맥스 발표 관련"
+    },
+    {
+      "speaker": "Johny Srouji",
+      "title": "Apple SVP of Hardware Technologies",
+      "quote": "M5 Pro and M5 Max represent a monumental leap forward for Apple silicon with world's fastest CPU cores and an unparalleled combination of performance and efficiency.",
+      "context": "M5 프로/M5 맥스 칩 아키텍처 발표"
+    }
+  ],
+
+  "sources": [
+    {"url": "https://techcrunch.com/2026/03/03/apple-unveils-new-macbook-air-and-macbook-pro-with-m5/", "title": "TechCrunch - Apple unveils new MacBook Air and MacBook Pro with M5", "type": "original"},
+    {"url": "https://www.apple.com/newsroom/2026/03/apple-introduces-the-new-macbook-air-with-m5/", "title": "Apple Newsroom - MacBook Air with M5", "type": "official"},
+    {"url": "https://www.apple.com/newsroom/2026/03/apple-introduces-macbook-pro-with-all-new-m5-pro-and-m5-max/", "title": "Apple Newsroom - MacBook Pro with M5 Pro and M5 Max", "type": "official"},
+    {"url": "https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/", "title": "Apple Newsroom - M5 Pro and M5 Max Chip Details", "type": "official"},
+    {"url": "https://www.apple.com/macbook-pro/specs/", "title": "Apple - MacBook Pro Tech Specs", "type": "official"},
+    {"url": "https://www.apple.com/macbook-air/specs/", "title": "Apple - MacBook Air Tech Specs", "type": "official"},
+    {"url": "https://www.tomsguide.com/computing/macbooks/macbook-pro-m5-pro-and-m5-max-announced-price-release-date-specs-and-more", "title": "Tom's Guide - MacBook Pro M5 Pro/Max", "type": "additional"},
+    {"url": "https://www.tomsguide.com/computing/macbooks/macbook-air-m5-revealed-price-release-date-and-all-the-upgrades", "title": "Tom's Guide - MacBook Air M5", "type": "additional"},
+    {"url": "https://www.macworld.com/article/2959129/m4-versus-m5-macbook-pro-benchmarks.html", "title": "Macworld - M5 vs M4 MacBook Pro Benchmarks", "type": "additional"},
+    {"url": "https://www.xda-developers.com/apple-announces-m5-pro-max-macbook-pro-updated-macbook-air/", "title": "XDA - M5 Pro/Max MacBook Pro price analysis", "type": "additional"},
+    {"url": "https://www.macrumors.com/2026/03/03/apple-debuts-m5-pro-and-m5-max-chips/", "title": "MacRumors - M5 Pro and M5 Max Chips", "type": "additional"},
+    {"url": "https://www.macrumors.com/2026/03/03/apple-unveils-macbook-pro-with-m5-pro-and-m5-max-chips-with-neural-accelerators/", "title": "MacRumors - MacBook Pro M5 Pro/Max with Neural Accelerators", "type": "additional"},
+    {"url": "https://www.tomshardware.com/laptops/apple-launches-new-macbook-pros-powered-by-m5-pro-m5-max-and-2x-faster-ssds-new-super-cores-help-deliver-up-to-30-percent-performance-boost", "title": "Tom's Hardware - M5 Pro/Max Super Cores", "type": "additional"},
+    {"url": "https://techcrunch.com/2026/03/03/apple-unveils-m5-pro-and-m5-max-chips-with-new-fusion-architecture/", "title": "TechCrunch - Fusion Architecture", "type": "additional"},
+    {"url": "https://www.macrumors.com/2025/10/17/m5-chip-macbook-pro-geekbench-benchmark/", "title": "MacRumors - M5 Geekbench 4263 Record", "type": "benchmark"},
+    {"url": "https://www.tomshardware.com/pc-components/cpus/apple-m5-chip-smashes-snapdragon-x2-elite-in-early-single-thread-benchmarks-single-core-scores-rival-intels-core-ultra-9-285k-and-beat-amds-9950x3d-teasing-multi-core-potential-of-future-variants", "title": "Tom's Hardware - M5 vs Snapdragon/Intel/AMD Benchmarks", "type": "benchmark"},
+    {"url": "https://biz.heraldcorp.com/article/10686354", "title": "헤럴드경제 - 애플 신형 맥북 출시 한국 가격", "type": "korean"},
+    {"url": "https://support.apple.com/en-us/125405", "title": "Apple Support - MacBook Pro 14-inch M5 Tech Specs", "type": "official"}
+  ],
+
+  "model_lineup": {
+    "macbook_air_13_inch": {
+      "chip": "M5",
+      "cpu": "10-core (4 super cores + 6 efficiency cores)",
+      "gpu": "8-core (base) / 10-core (upgrade), Neural Accelerator in each GPU core",
+      "neural_engine": "16-core",
+      "memory_bandwidth": "153GB/s (M4 대비 28% 향상)",
+      "ram_options": ["16GB", "24GB", "32GB"],
+      "storage_options": ["512GB", "1TB", "2TB", "4TB"],
+      "display": "13.6-inch Liquid Retina, 2560x1664, 224ppi, 500 nits, 1 billion colors",
+      "battery": "최대 18시간(비디오 스트리밍) / 15시간(웹 서핑), 53.8Wh",
+      "ports": "Thunderbolt 4 x2 (40Gbps), MagSafe 3, 3.5mm headphone",
+      "wireless": "Wi-Fi 7 (802.11be), Bluetooth 6 (N1 칩)",
+      "camera": "12MP Center Stage, 1080p",
+      "audio": "4-speaker system, Spatial Audio",
+      "weight": "1.22kg (2.7 lbs)",
+      "dimensions": "0.44\" x 11.97\" x 8.46\"",
+      "colors": ["Sky Blue", "Midnight", "Starlight", "Silver"],
+      "us_price_start": "$1,099",
+      "us_education_price": "$999",
+      "kr_price_start": "₩1,790,000",
+      "price_change_vs_m4": "+$100 (US) / +₩200,000 (KR)"
+    },
+    "macbook_air_15_inch": {
+      "chip": "M5",
+      "cpu": "10-core (4 super cores + 6 efficiency cores)",
+      "gpu": "10-core, Neural Accelerator in each GPU core",
+      "neural_engine": "16-core",
+      "memory_bandwidth": "153GB/s",
+      "ram_options": ["16GB", "24GB", "32GB"],
+      "storage_options": ["512GB", "1TB", "2TB", "4TB"],
+      "display": "15.3-inch Liquid Retina, 2880x1864, 224ppi, 500 nits, 1 billion colors",
+      "battery": "최대 18시간(비디오 스트리밍) / 15시간(웹 서핑), 66.5Wh",
+      "ports": "Thunderbolt 4 x2 (40Gbps), MagSafe 3, 3.5mm headphone",
+      "wireless": "Wi-Fi 7 (802.11be), Bluetooth 6 (N1 칩)",
+      "camera": "12MP Center Stage, 1080p",
+      "audio": "6-speaker system with force-cancelling woofers, Spatial Audio",
+      "weight": "1.50kg (3.3 lbs)",
+      "dimensions": "0.45\" x 13.40\" x 9.35\"",
+      "colors": ["Sky Blue", "Midnight", "Starlight", "Silver"],
+      "us_price_start": "$1,299",
+      "us_education_price": "$1,199",
+      "kr_price_start": "₩2,090,000",
+      "price_change_vs_m4": "+$100 (US) / +₩200,000 (KR)"
+    },
+    "macbook_pro_14_inch_m5": {
+      "chip": "M5 (base model)",
+      "cpu": "10-core (4 performance cores + 6 efficiency cores)",
+      "gpu": "10-core",
+      "neural_engine": "16-core",
+      "memory_bandwidth": "153GB/s",
+      "ram_options": ["16GB", "24GB", "32GB"],
+      "storage_options": ["512GB", "1TB", "2TB", "4TB"],
+      "display": "14.2-inch Liquid Retina XDR, 3024x1964, 254ppi, 1000 nits SDR / 1600 nits HDR peak, ProMotion 120Hz",
+      "battery": "최대 24시간(비디오 스트리밍) / 16시간(웹 서핑), 72.4Wh",
+      "ports": "Thunderbolt 4 x3 (40Gbps), HDMI, SDXC, MagSafe 3, 3.5mm headphone",
+      "wireless": "Wi-Fi 6E (802.11ax), Bluetooth 5.3",
+      "camera": "12MP Center Stage, 1080p",
+      "audio": "6-speaker system, Spatial Audio",
+      "weight": "1.55kg (3.4 lbs)",
+      "us_price_start": "$1,699",
+      "us_education_price": "$1,599",
+      "note": "M5 기본 모델은 N1 칩 미탑재, Wi-Fi 6E/BT 5.3"
+    },
+    "macbook_pro_14_inch_m5_pro": {
+      "chip": "M5 Pro",
+      "cpu": "15-core (5 super cores + 10 performance cores) — configurable to 18-core (6 super + 12 performance)",
+      "gpu": "16-core — configurable to 20-core, Neural Accelerator in each GPU core",
+      "neural_engine": "16-core",
+      "memory_bandwidth": "최대 307GB/s",
+      "ram_options": ["24GB", "32GB", "36GB", "48GB", "64GB", "128GB"],
+      "storage_options": ["1TB", "2TB", "4TB"],
+      "display": "14.2-inch Liquid Retina XDR, 3024x1964, 254ppi, 1000 nits SDR / 1600 nits HDR peak, ProMotion 120Hz, Nano-texture 옵션",
+      "battery": "최대 22시간(비디오 스트리밍) / 14시간(웹 서핑)",
+      "ports": "Thunderbolt 5 x3 (120Gbps), HDMI (8K), SDXC, MagSafe 3, 3.5mm headphone",
+      "wireless": "Wi-Fi 7 (802.11be), Bluetooth 6 (N1 칩)",
+      "camera": "12MP Center Stage, 1080p",
+      "audio": "6-speaker system, Spatial Audio",
+      "weight": "1.59kg (3.5 lbs)",
+      "colors": ["Space Black", "Silver"],
+      "us_price_start": "$2,199",
+      "us_education_price": "$2,049",
+      "kr_price_start": "₩3,490,000",
+      "price_change_vs_m4": "+$200 (US)"
+    },
+    "macbook_pro_14_inch_m5_max": {
+      "chip": "M5 Max",
+      "cpu": "18-core (6 super cores + 12 performance cores)",
+      "gpu": "32-core — configurable to 40-core, Neural Accelerator in each GPU core",
+      "neural_engine": "16-core",
+      "memory_bandwidth": "최대 614GB/s",
+      "ram_options": ["36GB", "48GB", "64GB", "128GB"],
+      "storage_options": ["2TB", "4TB", "8TB"],
+      "display": "14.2-inch Liquid Retina XDR, 3024x1964, ProMotion 120Hz, Nano-texture 옵션",
+      "battery": "최대 20시간(비디오 스트리밍) / 13시간(웹 서핑)",
+      "ports": "Thunderbolt 5 x3 (120Gbps), HDMI (8K), SDXC, MagSafe 3, 3.5mm headphone",
+      "wireless": "Wi-Fi 7 (802.11be), Bluetooth 6 (N1 칩)",
+      "weight": "1.63kg (3.6 lbs)",
+      "us_price_start": "$3,599",
+      "us_education_price": "$3,299"
+    },
+    "macbook_pro_16_inch_m5_pro": {
+      "chip": "M5 Pro",
+      "cpu": "18-core (6 super cores + 12 performance cores)",
+      "gpu": "20-core, Neural Accelerator in each GPU core",
+      "neural_engine": "16-core",
+      "memory_bandwidth": "최대 307GB/s",
+      "ram_options": ["24GB", "48GB", "64GB", "128GB"],
+      "storage_options": ["1TB", "2TB", "4TB"],
+      "display": "16.2-inch Liquid Retina XDR, 3456x2234, 254ppi, 1000 nits SDR / 1600 nits HDR peak, ProMotion 120Hz",
+      "battery": "최대 24시간(비디오 스트리밍) / 17시간(웹 서핑), 100Wh",
+      "ports": "Thunderbolt 5 x3 (120Gbps), HDMI (8K), SDXC, MagSafe 3, 3.5mm headphone",
+      "wireless": "Wi-Fi 7 (802.11be), Bluetooth 6 (N1 칩)",
+      "weight": "2.13kg (4.7 lbs)",
+      "us_price_start": "$2,699",
+      "us_education_price": "$2,499",
+      "kr_price_start": "₩4,290,000",
+      "price_change_vs_m4": "+$200 (US)"
+    },
+    "macbook_pro_16_inch_m5_max": {
+      "chip": "M5 Max",
+      "cpu": "18-core (6 super cores + 12 performance cores)",
+      "gpu": "32-core / 40-core, Neural Accelerator in each GPU core",
+      "neural_engine": "16-core",
+      "memory_bandwidth": "최대 614GB/s",
+      "ram_options": ["36GB", "48GB", "64GB", "128GB"],
+      "storage_options": ["2TB", "4TB", "8TB"],
+      "display": "16.2-inch Liquid Retina XDR, 3456x2234, ProMotion 120Hz, Nano-texture 옵션",
+      "battery": "최대 22시간(비디오 스트리밍) / 16시간(웹 서핑), 100Wh",
+      "ports": "Thunderbolt 5 x3 (120Gbps), HDMI (8K), SDXC, MagSafe 3, 3.5mm headphone",
+      "wireless": "Wi-Fi 7 (802.11be), Bluetooth 6 (N1 칩)",
+      "weight": "2.13kg (4.7 lbs)",
+      "us_price_start": "$3,899",
+      "us_education_price": "$3,599",
+      "kr_price_start": "₩6,299,000",
+      "price_change_vs_m4": "+최대 ₩1,100,000 (KR)"
+    }
+  },
+
+  "performance_comparison": {
+    "m5_vs_m4": {
+      "cpu_single_core": "Geekbench 6 싱글코어 4,263점 — 역대 맥/PC 통합 최고 기록",
+      "cpu_multi_core": "Geekbench 6 멀티코어 17,862점 — M4 대비 약 20% 향상",
+      "gpu_ai_compute": "M4 대비 최대 4배 GPU AI 연산 성능",
+      "llm_processing": "M5 프로/맥스: M4 프로/맥스 대비 LLM 프롬프트 처리 4배 빠름",
+      "ai_image_gen": "M1 프로/맥스 대비 AI 이미지 생성 8배 빠름",
+      "memory_bandwidth": "M5: 153GB/s (M4 대비 28% 향상, M1 대비 2배 이상)",
+      "multithread": "M5 프로: M4 프로 대비 멀티스레드 최대 30% 향상",
+      "ray_tracing": "M5 프로/맥스: M4 프로/맥스 대비 레이 트레이싱 35% 향상",
+      "graphics_overall": "M4 프로/맥스 대비 최대 50% 그래픽 성능 향상",
+      "ssd_speed": "읽기/쓰기 2배 향상, 최대 14.5GB/s",
+      "real_world_ai": "실사용 LLM 작업에서 M4 대비 3.5배 빠른 처리"
+    },
+    "m5_vs_competition": {
+      "vs_snapdragon_x2_elite": "M5 싱글스레드에서 스냅드래곤 X2 엘리트 압도",
+      "vs_intel_core_ultra_9_285k": "M5 싱글코어가 인텔 코어 울트라 9 285K에 필적",
+      "vs_amd_9950x3d": "M5 싱글코어가 AMD 9950X3D를 상회"
+    },
+    "chip_architecture": {
+      "m5": "3세대 3nm, 10-core CPU (4 super + 6 efficiency), 최대 10-core GPU, 16-core Neural Engine",
+      "m5_pro": "퓨전 아키텍처(3세대 3nm 다이 2개 결합), 최대 18-core CPU (6 super + 12 performance), 최대 20-core GPU, 16-core Neural Engine",
+      "m5_max": "퓨전 아키텍처(3세대 3nm 다이 2개 결합), 18-core CPU (6 super + 12 performance), 최대 40-core GPU, 16-core Neural Engine",
+      "fusion_architecture": "2개의 3세대 3나노미터 다이를 고대역폭/저지연 패키징으로 하나의 SoC로 결합. CPU, GPU, 미디어 엔진, 유니파이드 메모리 컨트롤러, Neural Engine, 썬더볼트 5 컨트롤러 통합.",
+      "neural_accelerator": "각 GPU 코어에 뉴럴 액셀러레이터를 내장해 GPU 기반 ML 추론을 직접 가속"
+    }
+  },
+
+  "key_new_features": [
+    "퓨전 아키텍처(Fusion Architecture): M5 프로/맥스에서 3nm 다이 2개를 하나의 SoC로 결합하는 신규 칩 설계",
+    "슈퍼코어(Super Cores): 애플의 새로운 고성능 CPU 코어 명칭. 역대 최고 싱글스레드 성능 제공",
+    "GPU 뉴럴 액셀러레이터: 각 GPU 코어에 전용 ML 추론 가속기를 내장",
+    "썬더볼트 5: 맥북 프로 M5 프로/맥스에 120Gbps 대역폭, 8K 외부 디스플레이 지원",
+    "N1 무선칩: Wi-Fi 7(802.11be) 및 블루투스 6 지원하는 애플 자체 무선칩",
+    "기본 저장 공간 2배 확대: 맥북 에어 512GB, 맥북 프로 1TB, M5 맥스 2TB",
+    "SSD 속도 2배 향상: 최대 14.5GB/s 읽기/쓰기",
+    "맥북 에어 외부 디스플레이 2대 동시 지원 (클램셸 모드)",
+    "나노텍스처 디스플레이 옵션 (맥북 프로)",
+    "HDMI 8K 지원 (맥북 프로)"
+  ],
+
+  "korean_angle": {
+    "kr_pricing": {
+      "macbook_air_13": "₩1,790,000 (전작 대비 +₩200,000)",
+      "macbook_air_15": "₩2,090,000 (전작 대비 +₩200,000)",
+      "macbook_pro_14_m5_pro": "₩3,490,000",
+      "macbook_pro_16_m5_pro": "₩4,290,000",
+      "macbook_pro_16_m5_max": "₩6,299,000 (전작 대비 최대 +₩1,100,000)",
+      "price_range": "₩1,790,000 ~ ₩12,363,000 (최대 사양)"
+    },
+    "availability": {
+      "pre_order": "2026년 3월 4일 오후 11시 15분 (한국시간)",
+      "release": "2026년 3월 11일"
+    },
+    "market_impact": [
+      "삼성 갤럭시북5 프로/울트라와 직접 경쟁 구도. 삼성도 인텔 코어 울트라/스냅드래곤 X 기반 AI PC 강화 중.",
+      "한국 시장 가격 인상폭이 미국보다 크다: 맥북 에어 기준 미국 +$100(약 14.5만 원) vs 한국 +20만 원.",
+      "AI 온디바이스 성능 강조는 국내 AI PC 시장 트렌드와 맞물림. LG그램, 삼성 갤럭시북 등 경쟁사도 NPU 성능 강조 중.",
+      "M5 맥스의 128GB 유니파이드 메모리는 국내 AI 개발자/크리에이터 시장에서 강력한 차별점.",
+      "기본 저장 공간 2배 확대(256→512GB)는 가격 인상에 대한 합리적 근거로 작용할 전망."
+    ]
+  },
+
+  "pricing_summary_usd": {
+    "macbook_air_13_m5": {"base": "$1,099", "education": "$999", "change": "+$100"},
+    "macbook_air_15_m5": {"base": "$1,299", "education": "$1,199", "change": "+$100"},
+    "macbook_pro_14_m5": {"base": "$1,699", "education": "$1,599", "change": "+$100"},
+    "macbook_pro_14_m5_pro": {"base": "$2,199", "education": "$2,049", "change": "+$200"},
+    "macbook_pro_14_m5_max": {"base": "$3,599", "education": "$3,299", "change": "N/A"},
+    "macbook_pro_16_m5_pro": {"base": "$2,699", "education": "$2,499", "change": "+$200"},
+    "macbook_pro_16_m5_max": {"base": "$3,899", "education": "$3,599", "change": "N/A"}
+  },
+
+  "timeline": {
+    "announcement": "2026-03-03 (PDT)",
+    "pre_order": "2026-03-04 (6:15 AM PST / KR: 11:15 PM KST)",
+    "release": "2026-03-11"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "NVIDIA, 팬 제어 버그 해결 드라이버 공개",
+  "category": "하드웨어",
+  "tags": [
+    "NVIDIA",
+    "드라이버 업데이트",
+    "GPU"
+  ],
+  "related_keywords": [
+    "NVIDIA 드라이버",
+    "팬 제어 문제"
+  ],
+  "excerpt": "NVIDIA가 팬 제어 문제를 해결한 GeForce 595.71 드라이버를 출시했다. 이번 업데이트는 RTX 30, 40, 50 시리즈 GPU의 안정성을 높이고 시장 신뢰를 회복하기 위한 조치로, NVIDIA의 향후 품질 관리 강화의 초석이 될 전망이다.",
+  "source_url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-releases-new-geforce-595-71-driver-to-fix-serious-fan-control-bug-new-update-resolves-issues-for-rtx-30-40-and-50-series-gpus-that-reportedly-stopped-some-fans-from-working",
+  "source_name": "Tom's Hardware",
+  "sources_count": 5,
+  "created_at": "2026-03-03T15:50:20.615203"
+}

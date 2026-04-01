@@ -1,0 +1,171 @@
+{
+  "topic": "구글 소환장 응답 데이터 공개 - 엡스타인 파일에서 드러난 구글의 수사기관 데이터 제공 실태",
+  "url": "https://www.wired.com/story/heres-what-a-google-subpoena-response-looks-like-courtesy-of-the-epstein-files/",
+  "research_date": "2026-02-25",
+  "sources": [
+    {
+      "url": "https://www.wired.com/story/heres-what-a-google-subpoena-response-looks-like-courtesy-of-the-epstein-files/",
+      "title": "WIRED - Here's What a Google Subpoena Response Looks Like, Courtesy of the Epstein Files",
+      "type": "original"
+    },
+    {
+      "url": "https://dnyuz.com/2026/02/24/heres-what-a-google-subpoena-response-looks-like-courtesy-of-the-epstein-files/",
+      "title": "DNyuz - Google Subpoena Response Epstein Files (WIRED 전재)",
+      "type": "mirror"
+    },
+    {
+      "url": "https://www.techedubyte.com/google-subpoena-response-epstein-files/",
+      "title": "Tech Edu Byte - Google Subpoena Response Analysis",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cbsnews.com/live-updates/epstein-files-released-doj-2026/",
+      "title": "CBS News - Massive trove of Epstein files released by DOJ",
+      "type": "additional"
+    },
+    {
+      "url": "https://transparencyreport.google.com/user-data/overview",
+      "title": "Google Transparency Report - 사용자 정보 요청",
+      "type": "reference"
+    },
+    {
+      "url": "https://www.khan.co.kr/article/202507181800001",
+      "title": "경향신문 - 수사기관 통신이용자 정보 요청 1년 사이 41% 감소",
+      "type": "korean_context"
+    },
+    {
+      "url": "https://www.seoul.co.kr/news/economy/2025/07/18/20250718500135",
+      "title": "서울신문 - 수사기관 제출 통신자료 41% 급감",
+      "type": "korean_context"
+    },
+    {
+      "url": "https://percipient.co/what-is-the-stored-communications-act-understanding-the-sca-subpoena-compliance/",
+      "title": "Percipient - Stored Communications Act 해설",
+      "type": "legal_reference"
+    }
+  ],
+  "key_data": [
+    {
+      "metric": "미 법무부 엡스타인 관련 문서 공개 규모",
+      "value": "300만 페이지 이상",
+      "detail": "2026년 1월 30일 공개, 2,000개 이상 영상 및 18만 장 이상 이미지 포함"
+    },
+    {
+      "metric": "미 법무부 엡스타인 파일 전체 규모",
+      "value": "600만 페이지",
+      "detail": "총 600만 페이지 중 약 300만 페이지는 아동 성 학대 자료 및 피해자 보호 사유로 비공개"
+    },
+    {
+      "metric": "비공개 명령(gag order) 기간",
+      "value": "180일",
+      "detail": "2019년 서한에서 구글에 수사 대상자(기슬레인 맥스웰)에게 소환장 사실을 180일간 비공개 명령"
+    },
+    {
+      "metric": "구글 투명성 보고서 데이터 수집 시작 연도",
+      "value": "2009년",
+      "detail": "구글이 미국 정부의 사용자 정보 요청 통계를 최초로 공개한 해"
+    },
+    {
+      "metric": "구글의 글로벌 정부 데이터 요청 건수 (2013 하반기)",
+      "value": "31,698건",
+      "detail": "약 48,000개 사용자 계정에 영향, 65%의 경우 데이터 제공"
+    },
+    {
+      "metric": "미국 정부 요청 비중 (2013 하반기)",
+      "value": "12,539건 (글로벌 최다)",
+      "detail": "2009년 대비 250% 증가, 독일 3,338건·프랑스 3,002건 순"
+    },
+    {
+      "metric": "정부 데이터 요청 5년간 증가율",
+      "value": "150%",
+      "detail": "2009년 이후 5년간 글로벌 정부 데이터 요청 150% 증가"
+    },
+    {
+      "metric": "한국 수사기관 통신자료 요청 건수 (2024 하반기)",
+      "value": "130만 6,124건 (전년 대비 41% 감소)",
+      "detail": "전년도 221만 2,642건에서 대폭 감소. 검찰 47만 2,898건 감소, 경찰 43만 1,151건 감소. 국정원·공수처만 증가"
+    },
+    {
+      "metric": "한국 통신사실확인자료 제공 건수 (2024 하반기)",
+      "value": "25만 8,622건 (전년 대비 1.7% 감소)",
+      "detail": "통화 상대방 전화번호, 통화 일시, 인터넷 로그기록 등 포함"
+    },
+    {
+      "metric": "구글의 데이터 요청 응답 비율",
+      "value": "65%",
+      "detail": "2013 하반기 기준, 전체 정부 요청 중 65%에서 데이터 제공"
+    }
+  ],
+  "google_subpoena_data_fields": {
+    "subscriber_information": [
+      "계정 이름 (account name)",
+      "복구 이메일 주소 및 전화번호 (recovery email & phone)",
+      "접근 가능한 구글 서비스 목록",
+      "계정 생성일",
+      "서비스 약관 동의 시 IP 주소 (Terms of Service IP)",
+      "IP 주소 활동 로그"
+    ],
+    "export_summary": [
+      "원래 식별자 (이메일 주소)",
+      "Resolution Path: 구글 계정 ID, 안드로이드 ID, 결제 고객 번호"
+    ],
+    "customer_profile": [
+      "생년월일",
+      "2개의 우편 주소",
+      "신용 승인 상태",
+      "다양한 시스템 식별자"
+    ],
+    "android_device_data": [
+      "하드웨어 및 소프트웨어 세부 정보",
+      "기기 IMEI 번호",
+      "최신 보안 업데이트 정보",
+      "최초 및 최근 안드로이드 구성 서비스 연결 타임스탬프 및 IP",
+      "연결 활동 로그"
+    ]
+  },
+  "legal_framework": {
+    "stored_communications_act": "1986년 제정된 전자통신 프라이버시법(ECPA)의 Title II. 전자 서비스 제공업체가 보관하는 통신 데이터에 대한 정부 접근 규칙을 규정",
+    "data_access_tiers": {
+      "subscriber_info": "소환장(subpoena)만으로 접근 가능 - 사법부 승인 불필요 (가장 낮은 법적 기준)",
+      "metadata": "법원 명령(court order) 필요",
+      "email_content": "영장(search warrant) + 상당한 이유(probable cause) 필요",
+      "real_time_location": "법원 명령 필요"
+    },
+    "gag_order": "수사 대상자에게 소환장 사실 통보 금지 명령. 180일 기간 + 수사 진행 시 연장 가능"
+  },
+  "quotes": [
+    {
+      "speaker": "마리오 트루히요 (Mario Trujillo)",
+      "affiliation": "전자프론티어재단(EFF) 수석 변호사",
+      "quote": "On the opposite end of that is basic subscriber information. The act explicitly permits the government to obtain that information with just a subpoena, which does not necessarily require judicial approval.",
+      "quote_kr": "그 반대편에 기본 가입자 정보가 있다. 저장통신법은 정부가 소환장만으로 해당 정보를 취득할 수 있도록 명시적으로 허용하며, 이는 반드시 사법부 승인을 필요로 하지 않는다."
+    },
+    {
+      "speaker": "메건 그레이엄 (Megan Graham)",
+      "affiliation": "아이오와대학교 법학 교수, 테크놀로지 법률 클리닉 디렉터",
+      "quote": "There's public-facing anonymity, where you're using a handle that has nothing to do with your name.",
+      "quote_kr": "대중에게 보이는 익명성이라는 것이 있다. 자신의 이름과 무관한 핸들(닉네임)을 사용하는 것이다. (그러나 구글 가입자 정보에는 실명이 포함될 수 있어 이 익명성이 허상일 수 있음을 지적)"
+    },
+    {
+      "speaker": "카텔린 자바리 (Katelin Jabbari)",
+      "affiliation": "구글 대변인",
+      "quote": "Google review[s] all legal demands for legal validity.",
+      "quote_kr": "구글은 모든 법적 요구의 법적 유효성을 검토한다."
+    },
+    {
+      "speaker": "구글 엡스타인 파일 서한 (2019)",
+      "affiliation": "구글 법무팀",
+      "quote": "Google would redact information 'exceeding the scope' of the prosecutors' request or otherwise protected from disclosure.",
+      "quote_kr": "구글은 검찰의 요청 범위를 초과하거나 공개로부터 보호되는 정보를 삭제(편집)할 것이다."
+    }
+  ],
+  "korean_implications": "이번 엡스타인 파일 공개로 드러난 구글의 수사기관 데이터 제공 실태는 한국에도 중요한 시사점을 제공한다.\n\n첫째, 한국 이용자도 구글 서비스(지메일, 유튜브, 안드로이드) 이용 시 동일한 수준의 데이터가 수집·보관된다는 점이다. 계정 이름, 복구 이메일, IP 주소, 안드로이드 기기 IMEI 번호 등이 모두 소환장 대상이 될 수 있다.\n\n둘째, 한국에서도 수사기관의 통신자료 요청이 빈번하다. 2024년 하반기 기준 130만 6,124건이 요청되었으며(전년 대비 41% 감소했으나 여전히 대규모), 2022년 헌법재판소의 무분별한 조회 위헌 결정 이후 자정 노력이 진행 중이다.\n\n셋째, 미국의 저장통신법(SCA)처럼 한국도 통신비밀보호법과 전기통신사업법에 따라 수사기관이 이용자 정보를 요청할 수 있으며, 기본 가입자 정보는 영장 없이도 접근 가능한 구조이다. 이는 프라이버시 보호의 사각지대를 보여준다.\n\n넷째, 한국 개인정보보호위원회가 2022년 구글과 메타에 총 1,000억 원(약 7,200만 달러)의 과징금을 부과한 바 있어, 글로벌 빅테크의 데이터 수집 관행에 대한 규제가 강화되는 추세이다. 이번 사건은 '내 데이터가 어디까지 수사기관에 공개될 수 있는가'에 대한 경각심을 일깨운다.\n\n다섯째, 구글의 비공개 명령(gag order) 관행은 한국의 통신제한조치 통지유예 제도와 유사하며, 이용자가 자신의 데이터가 수사기관에 제공된 사실을 알지 못하는 기간이 존재한다는 점에서 투명성 문제가 제기된다.",
+  "summary_kr": "미국 법무부가 엡스타인 관련 300만 페이지 이상의 문서를 공개한 가운데, 와이어드(WIRED)가 이 파일에서 구글이 수사기관 소환장에 응답해 제공하는 사용자 데이터의 구체적 실태를 최초로 분석했다. 구글은 소환장만으로(영장 없이) 계정 이름, 복구 이메일, IP 주소 로그, 안드로이드 기기 IMEI 번호, 결제 정보 등 광범위한 가입자 정보를 제공하며, 180일간 이용자에게 비공개 명령을 받는 구조가 확인되었다. 이는 한국에서도 구글 서비스 이용자의 프라이버시와 수사기관 데이터 요청의 투명성에 대한 경각심을 높이는 사례이다.",
+  "timeline": [
+    {"date": "2018", "event": "엡스타인 파일에 포함된 초기 구글 소환장 관련 서한"},
+    {"date": "2019", "event": "기슬레인 맥스웰 관련 구글 소환장 및 180일 비공개 명령"},
+    {"date": "2025", "event": "FBI 사건 보고서에서 우익 X(트위터) 사용자 'Catturd' 관련 구글 데이터 요청 언급"},
+    {"date": "2026-01-30", "event": "미 법무부, 엡스타인 관련 300만+ 페이지 문서 공개"},
+    {"date": "2026-02-24", "event": "WIRED, 엡스타인 파일에서 구글 소환장 응답 실태 분석 기사 발표"}
+  ]
+}

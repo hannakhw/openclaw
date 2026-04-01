@@ -1,0 +1,62 @@
+{
+  "topic": "Nvidia GTC 2026 로봇 AI 로보틱스",
+  "article_id": "f4027ab9c202",
+  "research_date": "2026-03-23",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/03/22/do-you-want-to-build-a-robot-snowman/",
+      "title": "TechCrunch - Do you want to build a robot snowman?",
+      "type": "original"
+    },
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-isaac-gr00t-n1-open-humanoid-robot-foundation-model-simulation-frameworks",
+      "title": "NVIDIA Newsroom - Isaac GR00T N1",
+      "type": "official"
+    },
+    {
+      "url": "https://theaiinsider.tech/2026/03/21/10-robotics-highlights-from-nvidia-gtc-2026/",
+      "title": "The AI Insider - 10 Robotics Highlights From Nvidia GTC 2026",
+      "type": "additional"
+    },
+    {
+      "url": "https://gizmodo.com/we-met-disneys-most-advanced-robot-yet-olaf-from-frozen-2000733588",
+      "title": "Gizmodo - Disney's Most Advanced Robot Yet: Olaf",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/16/nvidia-gtc-2026-ceo-jensen-huang-keynote-blackwell-vera-rubin.html",
+      "title": "CNBC - Nvidia GTC 2026 $1 trillion projection",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.trendforce.com/news/2026/03/19/insights-nvidia-expands-robotics-ecosystem-at-gtc-as-physical-ai-moves-toward-large-scale-deployment/",
+      "title": "TrendForce - NVIDIA Expands Robotics Ecosystem",
+      "type": "additional"
+    }
+  ],
+  "key_data_points": {
+    "1_trillion_revenue": "Blackwell + Vera Rubin 칩 매출 2027년까지 1조 달러 전망",
+    "gr00t_n1": "세계 최초 오픈소스 휴머노이드 로봇 파운데이션 모델",
+    "gr00t_n2": "기존 비전-언어-액션 모델 대비 성공률 2배 이상",
+    "synthetic_data": "780,000개 합성 궤적 = 6,500시간 인간 시연 데이터, 11시간 만에 생성",
+    "real_data_improvement": "실제 데이터와 합성 데이터 결합 시 성능 40% 향상",
+    "newton_engine": "구글 딥마인드 + 디즈니 리서치와 공동 개발, MuJoCo 대비 70배 가속",
+    "robotics_developers": "110개 이상 로보틱스 개발사가 플랫폼 활용",
+    "industrial_robots": "전 세계 200만 대 이상 산업용 로봇 운용",
+    "rubin_vs_blackwell": "루빈 칩: 블랙웰 대비 훈련 3.5배, 추론 5배 빠름, 최대 50 페타플롭스",
+    "labor_shortage": "전 세계 노동력 부족 5,000만 명 이상"
+  },
+  "key_quotes": {
+    "jensen_huang": "The age of generalist robotics is here. With NVIDIA Isaac GR00T N1 and new data-generation and robot-learning frameworks, robotics developers everywhere will open the next frontier in the age of AI.",
+    "jensen_huang_revenue": "I see through 2027, at least $1 trillion.",
+    "kyle_laughlin_disney": "This collaboration will allow us to create a new generation of robotic characters that are more expressive and engaging than ever before.",
+    "disney_animation": "We bring in animation training data...the actual animators who worked on the Frozen films create the poses and the movements...Olaf doesn't just learn how to stand and walk; he learns how to stand and walk like Olaf.",
+    "bernt_bornich_1x": "NVIDIA's GR00T N1 provides a significant boost to robot reasoning and skills."
+  },
+  "companies_mentioned": [
+    "NVIDIA", "Disney", "Google DeepMind", "1X Technologies", "Agility Robotics",
+    "Boston Dynamics", "Mentee Robotics", "NEURA Robotics", "ABB", "Fanuc",
+    "Yaskawa", "KUKA", "LG Electronics", "Samsung", "PTC", "RoboSense",
+    "Techman Robot", "Hexagon Robotics", "Figure", "AGIBOT"
+  ]
+}

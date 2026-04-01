@@ -1,0 +1,11 @@
+{
+  "title": "구글 '제미나이에 10만 회 이상 프롬프트 공격...복제 시도'",
+  "category": "인공지능",
+  "tags": ["구글", "제미나이", "AI보안", "증류공격", "모델추출", "사이버보안"],
+  "related_keywords": ["distillation", "LLM", "지적재산", "딥시크"],
+  "excerpt": "구글이 제미나이가 10만 회 이상의 프롬프트 공격을 받았다고 밝혔다. 증류 기법으로 AI 추론 로직을 탈취하려는 시도로, 구글은 이를 지적재산 절도로 규정했다.",
+  "source_url": "https://arstechnica.com/ai/2026/02/attackers-prompted-gemini-over-100000-times-while-trying-to-clone-it-google-says/",
+  "source_name": "Ars Technica",
+  "sources_count": 4,
+  "created_at": "2026-02-13T17:15:00"
+}

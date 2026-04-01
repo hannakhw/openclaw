@@ -1,0 +1,57 @@
+{
+  "topic": "AI 메모리 칩 부족 심화, 2026년 테크 지출 6,500억 달러 목표에 제동, HBM 공급 병목",
+  "research_date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://ca.finance.yahoo.com/news/ai-memory-chip-crunch-emerges-123826248.html",
+      "title": "Yahoo Finance - AI Memory Chip Crunch Emerges",
+      "type": "original"
+    },
+    {
+      "url": "https://fortune.com/2026/02/15/ai-demand-memory-chip-shortage-crisis-dram-hbm-micron-skhynix-samsung/",
+      "title": "Fortune - Rampant AI demand fueling memory chip crisis",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.bloomberg.com/graphics/2026-ai-boom-memory-chip-shortage/",
+      "title": "Bloomberg - AI Boom Memory Chip Shortage",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.idc.com/resource-center/blog/global-memory-shortage-crisis-market-analysis-and-the-potential-impact-on-the-smartphone-and-pc-markets-in-2026/",
+      "title": "IDC - Global Memory Shortage Crisis",
+      "type": "additional"
+    },
+    {
+      "url": "https://spectrum.ieee.org/dram-shortage",
+      "title": "IEEE Spectrum - DRAM Shortage",
+      "type": "additional"
+    }
+  ],
+  "key_data": {
+    "tech_spending_2026": "6,500억 달러 (전년 대비 약 80% 증가)",
+    "tech_spending_2025": "약 3,600억 달러",
+    "tech_spending_2024": "2,170억 달러",
+    "dram_spot_price_surge": "지난 1년간 약 700% 급등",
+    "dram_cost_surge_dec_jan": "12월-1월 사이 75% 급등",
+    "hbm_demand_growth_2026": "전년 대비 70% 증가",
+    "hbm_wafer_share_2026": "전체 DRAM 웨이퍼 생산의 23% (2025년 19%에서 상승)",
+    "supply_demand_gap": "DRAM 4%, NAND 3%",
+    "sk_hynix_market_share": "53% (Q3 2025)",
+    "samsung_market_share": "35%",
+    "micron_market_share": "11%",
+    "samsung_capacity_expansion": "2026년 약 50% 증설 계획",
+    "dram_smartphone_cost_ratio": "저가 스마트폰 원가의 최대 30% (2025년 초 10%에서 3배 상승)",
+    "chinese_smartphone_shipment_cut": "최대 20% 감소",
+    "pc_price_increase": "15-20% 인상 예상 (Dell, Lenovo, HP)",
+    "global_pc_market_decline": "10-11% 감소 예상 (가트너, IDC)",
+    "global_smartphone_market_decline": "8-9% 감소 예상",
+    "ai_datacenter_memory_share": "전 세계 메모리 칩의 70%가 AI 데이터센터용",
+    "alphabet_amazon_spending": "1,850-2,000억 달러 투자 계획"
+  },
+  "quotes": {
+    "micron_vp": "이것은 수요와 공급 간 괴리의 규모와 기간 측면에서 제 업계 25년 경력 중 가장 심각한 불일치이다",
+    "tim_cook": "메모리 부족이 아이폰 마진을 압박할 것",
+    "idc": "전례 없는 위기(a crisis like no other)"
+  }
+}

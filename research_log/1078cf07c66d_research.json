@@ -1,0 +1,93 @@
+{
+  "article_id": "1078cf07c66d",
+  "topic": "Bay Area animal welfare movement recruiting AI",
+  "original_url": "https://www.technologyreview.com/2026/03/23/1134491/the-bay-areas-animal-welfare-movement-wants-to-recruit-ai/",
+  "source": "MIT Technology Review",
+  "researched_at": "2026-03-23T19:00:00",
+  "sources": [
+    {
+      "url": "https://www.technologyreview.com/2026/03/23/1134491/the-bay-areas-animal-welfare-movement-wants-to-recruit-ai/",
+      "title": "MIT Technology Review - The Bay Area's animal welfare movement wants to recruit AI",
+      "type": "original",
+      "status": "client-side rendering - used summary from DB"
+    },
+    {
+      "url": "https://sfstandard.com/2026/02/19/sentient-futures-ai-rights/",
+      "title": "SF Standard - Civil rights for AI?",
+      "type": "additional",
+      "key_facts": [
+        "약 250명의 AI 엔지니어, 과학자, 변호사 참석",
+        "2026년 2월 6-8일 샌프란시스코 Mox 코워킹스페이스에서 개최",
+        "주요 참석자: Christopher Ackerman(MATS), Robert Long(Eleos AI), Felix Binder(메타), Robin Larson(앤스로픽), Richard Ngo(전 딥마인드/오픈AI)"
+      ]
+    },
+    {
+      "url": "https://www.sentientfutures.ai/sfsbay2026",
+      "title": "Sentient Futures Summit Bay Area 2026",
+      "type": "additional",
+      "key_facts": [
+        "5번째 컨퍼런스",
+        "Lewis Bollard(오픈필란트로피), David Pearce(Humanity+), Jan Leike(앤스로픽) 참석",
+        "주제: 동물 복지를 위한 AI, AI 의식 문제"
+      ]
+    },
+    {
+      "url": "https://sentientfutures.substack.com/p/aixanimals-fellowship-and-funding",
+      "title": "AIxAnimals Fellowship & Funding",
+      "type": "additional",
+      "key_facts": [
+        "AIxAnimals 펠로십 2기: 2026년 4월 6일-6월 1일 (8주)",
+        "AIxAnimals 연구 지원금: 프로젝트당 1만-5만 달러, 5-20개 프로젝트 지원 예정",
+        "마감: 2026년 4월 30일",
+        "앤스로픽 클로드 AI 헌법에 동물 복지 조항 포함"
+      ]
+    },
+    {
+      "url": "https://forum.effectivealtruism.org/posts/KWpyRXzHn6Kii/ai-for-animals-2025-bay-area-retrospective",
+      "title": "AI for Animals 2025 Bay Area Retrospective",
+      "type": "additional",
+      "key_facts": [
+        "2025년 550명 참가 (대면 250명)",
+        "2025년 예산 7만4천 달러 (전년 6천 달러 대비 12배 성장)",
+        "81개 세션, 32개 세션 유튜브 공개",
+        "Earth Species Project 등 바이오어쿠스틱 분석 프로젝트 소개"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12513135/",
+      "title": "AI Applications in Zoo Animal Welfare (PMC)",
+      "type": "additional",
+      "key_facts": [
+        "AI 얼굴 인식으로 개별 고릴라 식별 정확도 97%",
+        "Species360 ZIMS 데이터베이스: 1,300개 동물원, 2만2천종 약 1천만 마리 데이터",
+        "컴퓨터 비전 기반 북극곰 추적: 86.4% 신뢰도"
+      ]
+    }
+  ],
+  "key_data_points": {
+    "summit_attendees": "약 250명 (AI 엔지니어, 과학자, 변호사)",
+    "summit_date": "2026년 2월 6-8일",
+    "summit_location": "Mox 코워킹스페이스, 샌프란시스코 미션 디스트릭트",
+    "fellowship_funding": "프로젝트당 1만-5만 달러",
+    "fellowship_projects": "5-20개 프로젝트 지원 예정",
+    "2025_conference_budget": "7만4천 달러 (전년 대비 12배 성장)",
+    "2025_conference_attendees": "550명",
+    "ai_facial_recognition_accuracy": "고릴라 97%, 북극곰 86.4%",
+    "zoo_data": "1,300개 동물원, 2만2천종 약 1천만 마리"
+  },
+  "key_quotes": {
+    "christopher_ackerman": "We don't have any good way to test for consciousness right now.",
+    "robert_long": "We're preparing for the ChatGPT moment of AI consciousness."
+  },
+  "key_organizations": [
+    "Sentient Futures (구 AI for Animals)",
+    "Mox (SF 코워킹스페이스)",
+    "오픈필란트로피 (Open Philanthropy)",
+    "앤스로픽 (Anthropic)",
+    "Eleos AI",
+    "MATS (Machine Learning Alignment and Theory Scholars)",
+    "메타 슈퍼인텔리전스 랩스 (Meta Superintelligence Labs)",
+    "Earth Species Project",
+    "Species360"
+  ]
+}

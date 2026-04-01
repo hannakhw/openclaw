@@ -1,0 +1,75 @@
+{
+  "topic": "어도비 CEO 샨타누 나라옌 18년 만에 퇴임, AI가 SaaS 비즈니스 위협",
+  "research_date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://fortune.com/2026/03/12/adobe-ceo-shantanu-narayen-stepping-down-after-18-years-pressure-deliver-ai/",
+      "title": "Fortune - Adobe CEO stepping down after 18 years",
+      "type": "original"
+    },
+    {
+      "url": "https://siliconangle.com/2026/03/12/shantanu-narayen-step-adobe-ceo-nearly-two-decades-leading-company-transformation/",
+      "title": "SiliconANGLE - Narayen steps down",
+      "type": "additional"
+    },
+    {
+      "url": "https://petapixel.com/2026/03/12/adobes-shantanu-narayen-is-stepping-down-after-18-years-as-ceo/",
+      "title": "PetaPixel - Adobe CEO stepping down",
+      "type": "additional"
+    },
+    {
+      "url": "https://dataconomy.com/2026/03/13/shantanu-narayen-to-step-down-as-adobe-ceo-after-18-year-tenure/",
+      "title": "Dataconomy - Narayen to step down",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/12/adobe-ceo-shantanu-narayen-step-down.html",
+      "title": "CNBC - Adobe CEO step down",
+      "type": "additional"
+    }
+  ],
+  "key_data": {
+    "announcement_date": "2026-03-12",
+    "ceo_tenure": "18 years (2007-2026)",
+    "joined_adobe": "1998",
+    "successor": "Not yet named, board search with Frank Calderoni as committee chair",
+    "post_transition_role": "Chair of the Board",
+    "q1_fy2026_results": {
+      "eps": "$6.06 (beat estimate of $5.87)",
+      "revenue": "$6.4 billion (beat estimate of $6.28 billion)",
+      "yoy_revenue_growth": "12.1%",
+      "subscription_revenue": "$6.17 billion (up 13% YoY)",
+      "creative_marketing_revenue": "$4.39 billion (up 12% YoY)",
+      "business_consumer_revenue": "$1.78 billion (up 16% YoY)",
+      "operating_cash_flow": "$2.96 billion (record)",
+      "remaining_performance_obligations": "$22.22 billion"
+    },
+    "q2_guidance": {
+      "eps": "$5.80-$5.85",
+      "revenue": "$6.43-$6.48 billion"
+    },
+    "stock_impact": {
+      "after_hours_drop": "~7-9.3%",
+      "close_price": "$269.78",
+      "after_hours_price": "$250.20",
+      "ytd_decline": "~23%",
+      "market_cap": "$110.74 billion"
+    },
+    "company_growth_under_narayen": {
+      "employees": "3,000 → 30,000+",
+      "revenue": "<$1 billion → $25+ billion"
+    },
+    "ai_metrics": {
+      "ai_first_product_revenue": "Tripled YoY",
+      "firefly_images_generated": "6.5 billion+",
+      "firefly_users": "6 million+ (within 9 months of launch)"
+    }
+  },
+  "quotes": {
+    "narayen_mission": "Our mission to empower everyone to create represents an even larger opportunity as content powers all experiences in the AI era.",
+    "narayen_farewell": "This is not a goodbye by any means but a time for reflection.",
+    "narayen_memo": "The next era of creativity is being written right now — shaped by AI, by new workflows and by entirely new forms of expression.",
+    "narayen_people": "What gives me the greatest confidence isn't just our technology — it's our people."
+  },
+  "market_context": "Wall Street concerns about agentic AI undermining per-seat software pricing; February SaaS-mageddon sell-off; stock down 23% YTD"
+}

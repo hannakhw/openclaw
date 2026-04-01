@@ -1,0 +1,66 @@
+{
+  "topic": "Mandiant 창업자 케빈 만디아, AI 보안 스타트업 Armadin 설립 - 1.9억 달러 조달",
+  "research_date": "2026-03-11",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/03/10/mandiants-founder-just-raised-190m-for-his-autonomous-ai-agent-security-startup/",
+      "title": "TechCrunch - Mandiant's founder just raised $190M for his autonomous AI agent security startup",
+      "type": "original",
+      "author": "Julie Bort"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/10/kevin-mandia-raised-190-million-armadin-after-prior-sale-to-google.html",
+      "title": "CNBC - Kevin Mandia raised $190 million Armadin after prior sale to Google",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.securityweek.com/kevin-mandias-armadin-launches-with-189-9-million-in-funding/",
+      "title": "SecurityWeek - Kevin Mandia's Armadin Launches With $190 Million in Funding",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/armadin-secures-record-breaking-189-9m-in-seed-and-series-a-funding-to-combat-the-era-of-ai-driven-hyperattacks-302709318.html",
+      "title": "PR Newswire - Armadin Secures Record-Breaking $189.9M in Seed and Series A Funding",
+      "type": "press_release"
+    },
+    {
+      "url": "https://www.pymnts.com/cybersecurity/2026/armadin-raises-record-190-million-dollars-combat-ai-driven-cyberattacks",
+      "title": "PYMNTS - Armadin Raises Record $190 Million to Combat AI-Driven Cyberattacks",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.helpnetsecurity.com/2026/03/10/armadin-189-9-million-funding/",
+      "title": "Help Net Security - Armadin secures $189.9 million to counter AI-driven cyber threats",
+      "type": "additional"
+    }
+  ],
+  "key_facts": {
+    "company": "Armadin",
+    "founder": "Kevin Mandia (CEO)",
+    "co_founders": [
+      "Travis Lanham - CTO (전 구글 클라우드 보안 수석 엔지니어)",
+      "Evan Peña - Chief Offensive Security Officer (전 Mandiant)",
+      "David Slater - Founder (전 구글 SecOps 엔지니어)"
+    ],
+    "funding_amount": "$189.9M (시드 + 시리즈A 합산)",
+    "lead_investor": "Accel",
+    "investors": ["Accel", "GV (구글 벤처스)", "Kleiner Perkins", "Menlo Ventures", "8VC", "Ballistic Ventures", "In-Q-Tel (CIA 벤처 부문)"],
+    "record": "사이버보안 역사상 최대 규모 시드+시리즈A 펀딩",
+    "employees": "60명 이상",
+    "founded": "2025년 9월",
+    "customers": "포춘 100대 기업 중 다수가 초기 고객",
+    "previous_exit": "Mandiant를 2004년 설립, 2022년 구글에 54억 달러에 매각",
+    "technology": "AI 네이티브 사이버보안 플랫폼 - 에이전틱 어태커 스웜(agentic attacker swarm)",
+    "mission": "머신 속도의 AI 기반 하이퍼어택에 대응하는 자율 방어 시스템"
+  },
+  "quotes": {
+    "kevin_mandia": "In a world of machine-speed attacks, defense must become autonomous. You cannot have a human in the loop for every defense decision and expect to win.",
+    "ping_li_accel": "Armadin is delivering the autonomous, comprehensive system of record for an enterprise's security posture that boards and CISOs have been demanding for years."
+  },
+  "market_context": {
+    "ai_cybersecurity_market_2026": "354억 달러 규모",
+    "cybersecurity_spending_2026": "5,200억 달러 이상",
+    "2025_early_stage_investment": "75억 달러 (전년 대비 63% 증가)",
+    "2025_total_cybersecurity_investment": "180억 달러 (3년래 최고)"
+  }
+}

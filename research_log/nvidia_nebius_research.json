@@ -1,0 +1,122 @@
+{
+  "topic": "엔비디아, 네오클라우드 네뷔스(Nebius)에 20억 달러 투자, 지분 8.3% 확보",
+  "date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-nebius-partner-to-scale-full-stack-ai-cloud",
+      "title": "NVIDIA and Nebius Partner to Scale Full-Stack AI Cloud (NVIDIA Newsroom 공식 보도자료)",
+      "type": "original"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/11/nebius-nvidia-ai-cloud.html",
+      "title": "Nebius stock pops 16% on Nvidia $2 billion investment announcement (CNBC)",
+      "type": "original"
+    },
+    {
+      "url": "https://thenextweb.com/news/nvidia-invests-2-billion-in-nebius",
+      "title": "NVIDIA invests $2 billion in Nebius (The Next Web)",
+      "type": "additional"
+    },
+    {
+      "url": "https://techstartups.com/2026/03/12/nvidia-invests-2b-in-ai-cloud-startup-nebius-as-ai-data-center-race-intensifies/",
+      "title": "Nvidia invests $2B in AI cloud startup Nebius (TechStartups)",
+      "type": "additional"
+    },
+    {
+      "url": "https://nebius.com/newsroom/nvidia-and-nebius-partner-to-scale-full-stack-ai-cloud",
+      "title": "NVIDIA and Nebius partner to scale full-stack AI cloud (Nebius 공식 보도자료)",
+      "type": "original"
+    },
+    {
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=207825",
+      "title": "엔비디아, '네오클라우드' 네비우스에 2.9조 투자 (AI타임스)",
+      "type": "additional"
+    },
+    {
+      "url": "https://kr.benzinga.com/news/usa/trading/엔비디아-네비우스에-20억-달러-전격-투자하이퍼/",
+      "title": "엔비디아, 네비우스에 20억 달러 전격 투자 (Benzinga Korea)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.newspim.com/news/view/20260311001483",
+      "title": "엔비디아, AI 클라우드 기업 네비우스에 20억달러 투자…주가 10% 급등 (뉴스핌)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.mt.co.kr/world/2026/03/12/2026031209311264393",
+      "title": "엔비디아, 네비우스에 20억달러 투자…네오클라우드에 잇단 투자 (머니투데이)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.fool.com/investing/2026/03/12/nvidia-just-invested-2-billion-in-this-ai-cloud-st/",
+      "title": "Nvidia Just Invested $2 Billion in This AI Cloud Stock (Motley Fool)",
+      "type": "additional"
+    }
+  ],
+  "key_facts": [
+    "엔비디아가 2026년 3월 11일 네뷔스(Nebius Group)에 20억 달러(약 2조 9,000억 원) 투자 발표",
+    "SEC 공시 기준 엔비디아는 네뷔스 지분 약 8.3%를 주당 94.94달러에 인수",
+    "투자 구조: 사전 충전 워런트(pre-funded warrants) 형태로 21,065,936주의 네뷔스 Class A 주식으로 전환 가능, 행사가 주당 0.0001달러",
+    "엔비디아는 워런트 및 취득 주식에 대해 6개월 락업(lockup) 조건 합의",
+    "네뷔스는 네덜란드 암스테르담에 본사를 둔 AI 클라우드 인프라 기업으로 나스닥(NBIS) 상장",
+    "네뷔스는 러시아 최대 인터넷 기업 얀덱스(Yandex N.V.)의 후신 — 2022년 러시아 침공 이후 러시아 사업 매각, 네덜란드로 이전, AI 인프라 기업으로 재탄생",
+    "2024년 7월 얀덱스 N.V.는 러시아 사업 전체를 현지 투자자에게 52억 달러(약 7조 5,400억 원)에 매각 — 러시아 철수 기업 중 최대 규모",
+    "네뷔스 CEO는 아르카디 볼로즈(Arkady Volozh), 전 얀덱스 CEO",
+    "네뷔스 데이터센터: 핀란드 1곳(자사 소유), 미국·프랑스·영국·아이슬란드에 임차 운영",
+    "미국 캔자스시티(미주리주) 데이터센터 운영 중, 인디펜던스(미주리주) 인근에 1.2GW 규모 시설 건설 중(400에이커, 2026년 하반기 전력 공급 예정)",
+    "2030년 말까지 5기가와트(GW) 이상의 엔비디아 시스템 배치 목표 — 약 400만 미국 가정에 전력을 공급할 수 있는 규모",
+    "엔비디아는 네뷔스에 차세대 루빈(Rubin) 플랫폼, 베라(Vera) CPU, 블루필드(BlueField) 스토리지 시스템에 대한 우선 접근권 제공",
+    "협력 4대 분야: ①AI 팩토리 설계·지원, ②추론 및 에이전틱 AI 스택, ③다세대 인프라 배치, ④GPU 플릿 관리",
+    "네뷔스 2025년 4분기 매출 2억 2,770만 달러(전년 동기 대비 547% 증가), 2025년 연간 매출 5억 3,000만 달러(전년 대비 351% 증가)",
+    "네뷔스 2025년 4분기 순손실 2억 4,960만 달러",
+    "네뷔스 4분기 자본지출(CapEx) 21억 달러(전년 동기 4억 1,600만 달러 대비 급증) — H200 및 블랙웰(Blackwell) GPU 구매용",
+    "네뷔스 연간반복수익(ARR) 약 12억 5,000만 달러, 2026년 가이던스 ARR 70억~90억 달러",
+    "마이크로소프트가 2025년 9월 네뷔스와 170억 달러 규모 다년간 용량 공급 계약 체결",
+    "메타 플랫폼스와도 수십억 달러 규모 계약 보유",
+    "발표 당일 네뷔스 주가 16% 급등, 주당 109.72달러, 시가총액 약 280억 달러",
+    "2024년 12월 7억 달러 펀딩 라운드에서 엔비디아가 약 0.5% 지분(약 3,300만 달러) 투자한 이력 있음"
+  ],
+  "quotes": [
+    {
+      "speaker": "젠슨 황(Jensen Huang)",
+      "title": "엔비디아 창립자 겸 CEO",
+      "quote_en": "AI is at another inflection point — agentic AI, driving incredible compute demand. We are scaling the cloud to meet the surging global demand for intelligence.",
+      "quote_kr": "AI는 또 하나의 변곡점에 있다 — 에이전틱 AI가 놀라운 컴퓨팅 수요를 이끌고 있다. 우리는 전 세계적으로 급증하는 인텔리전스 수요를 충족하기 위해 클라우드를 확장하고 있다."
+    },
+    {
+      "speaker": "젠슨 황(Jensen Huang)",
+      "title": "엔비디아 창립자 겸 CEO",
+      "quote_en": "Nebius is building an AI cloud designed for the agentic era.",
+      "quote_kr": "네뷔스는 에이전틱 시대를 위해 설계된 AI 클라우드를 구축하고 있다."
+    },
+    {
+      "speaker": "아르카디 볼로즈(Arkady Volozh)",
+      "title": "네뷔스 CEO (전 얀덱스 CEO)",
+      "quote_en": "Nebius has been built for AI since day one — not adapted from a general-purpose cloud, but designed for what developers actually need. Now with NVIDIA, we are extending that throughout the stack — from gigawatt-scale AI factories to inference and software — as we build one of the first and largest clouds for all AI builders everywhere.",
+      "quote_kr": "네뷔스는 첫날부터 AI를 위해 구축되었다 — 범용 클라우드에서 개조된 것이 아니라, 개발자가 실제로 필요로 하는 것을 위해 설계되었다. 이제 엔비디아와 함께, 기가와트급 AI 팩토리에서 추론과 소프트웨어까지 전체 스택으로 이를 확장해 나가고 있다."
+    }
+  ],
+  "data_points": [
+    "투자 금액: 20억 달러(약 2조 9,000억 원)",
+    "지분율: 약 8.3%",
+    "주당 인수가: 94.94달러",
+    "워런트 주식 수: 21,065,936주(Class A)",
+    "락업 기간: 6개월",
+    "네뷔스 시가총액: 약 280억 달러(발표 후)",
+    "주가 변동: 발표 당일 16% 급등, 109.72달러",
+    "네뷔스 2025년 연간 매출: 5억 3,000만 달러(YoY +351%)",
+    "네뷔스 2025년 4분기 매출: 2억 2,770만 달러(YoY +547%)",
+    "네뷔스 4분기 순손실: 2억 4,960만 달러",
+    "네뷔스 4분기 자본지출: 21억 달러",
+    "네뷔스 ARR: 12억 5,000만 달러 → 2026년 가이던스 70억~90억 달러",
+    "마이크로소프트 계약: 170억 달러 규모 다년간 용량 공급 계약(2025년 9월)",
+    "2030년 목표: 5GW 이상 엔비디아 시스템 배치",
+    "미주리주 인디펜던스 신규 시설: 1.2GW, 400에이커",
+    "얀덱스 러시아 사업 매각가: 52억 달러(2024년 7월)",
+    "이전 엔비디아 투자: 2024년 12월 7억 달러 라운드에서 약 0.5%(약 3,300만 달러)",
+    "매출 대비 밸류에이션: 약 43배",
+    "엔비디아 2026년 AI 생태계 투자 총액: CoreWeave 20억 달러(1월), 루멘텀 20억 달러(3월), 코히런트 20억 달러(3월), 네뷔스 20억 달러(3월), 오픈AI 300억 달러, 앤스로픽 최대 100억 달러"
+  ],
+  "korean_angle": "엔비디아의 네뷔스 투자는 단순 재무 투자가 아닌, AI 인프라 공급망 전체를 수직 통합하려는 전략의 일환이다. 한국 기업에게는 두 가지 시사점이 있다. 첫째, 네오클라우드(neocloud) 시장의 부상 — 하이퍼스케일러(AWS, Azure, GCP) 중심의 클라우드 시장에서 AI 전용 인프라를 제공하는 신생 기업들이 엔비디아의 전략적 지원을 받아 급성장하고 있다. 한국의 클라우드·데이터센터 기업들(KT클라우드, 네이버클라우드 등)도 AI 인프라 특화 전략을 가속해야 한다. 둘째, 엔비디아의 투자가 사실상 자사 GPU 구매로 환류되는 순환 구조에 대한 우려가 커지고 있다. 이는 AI 인프라 시장의 엔비디아 의존도를 더욱 심화시킬 수 있다. 삼성전자·SK하이닉스의 HBM 공급, 한국 AI 스타트업의 인프라 접근성에도 영향을 미칠 수 있는 구조적 변화이다.",
+  "related_context": "엔비디아 GTC 2026이 3월 16~19일 산호세에서 개최 예정이며, 젠슨 황 CEO가 3월 16일 기조연설에서 AI 인프라 전략을 공개할 것으로 예상된다. 네뷔스 투자 발표는 GTC 직전에 이루어져 타이밍이 의미심장하다. 네뷔스의 전신인 얀덱스는 러시아 최대 검색엔진으로, 2022년 러시아-우크라이나 전쟁 이후 EU 제재를 받아 나스닥 거래가 정지됐다. 이후 러시아 사업을 52억 달러에 매각하고, AI 인프라 기업으로 변신해 2024년 10월 나스닥 거래를 재개했다. 엔비디아는 2026년 들어 AI 생태계에 대한 대규모 투자를 가속하고 있으며, 코어위브(CoreWeave) 20억 달러, 루멘텀(Lumentum) 20억 달러, 코히런트(Coherent) 20억 달러 등 주요 AI 인프라 기업에 연이어 투자하고 있다. 비판적 시각에서는 엔비디아의 투자금이 결국 자사 GPU 구매에 사용되는 '순환 투자' 구조라는 지적이 있다."
+}

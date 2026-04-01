@@ -1,0 +1,14 @@
+{
+  "title": "메모리 대란이 스마트폰을 덮치다, 출하량 역대 최대 감소",
+  "date": "2026-02-28",
+  "category": "하드웨어",
+  "tags": ["메모리대란", "스마트폰출하감소", "HBM", "DRAM가격", "삼성전자", "SK하이닉스", "IDC", "카운터포인트", "가트너", "퀄컴"],
+  "related_keywords": ["메모리부족", "스마트폰", "삼성전자", "SK하이닉스", "HBM", "DRAM", "마이크론", "갤럭시S26", "퀄컴", "ASP"],
+  "excerpt": "AI 데이터센터의 HBM 수요 폭증으로 범용 DRAM 공급이 급감하면서 2026년 스마트폰 출하량이 최대 12.9% 줄어든 11억 대에 그칠 전망이다. 메모리 부품원가 비중이 30~40%까지 치솟으며 평균판매가격은 사상 최고 523달러를 기록하고, 100달러 미만 저가폰은 영구적으로 비경제적인 영역이 되었다.",
+  "sources": [
+    "https://techcrunch.com/2026/02/27/memory-shortage-could-cause-the-biggest-smartphone-shipments-dip-in-over-a-decade/",
+    "https://counterpointresearch.com/en/insights/2026-smartphone-shipment-forecasts-revised-down-as-memory-shortage-drives-bom-costs-up",
+    "https://www.cnbc.com/amp/2026/02/27/smartphone-market-poised-for-sharpest-decline-on-record-in-2026-according-to-reports-memory-chip-data-center-ai-samsung-apple-google-meta.html"
+  ],
+  "article_ids": ["2d6d417bd8a8"]
+}

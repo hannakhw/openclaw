@@ -1,0 +1,82 @@
+{
+  "topic": "Oracle BYOC AI Chip CapEx Model",
+  "research_date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://www.benzinga.com/markets/earnings/26/03/51182237/oracle-defied-wall-street-fears-bring-your-own-cloud-solves-50-billion-ai-capex-problem-to-fuel-20-growth",
+      "title": "Benzinga - Oracle Defied Wall Street Fears: BYOC Solves $50B AI Capex Problem",
+      "type": "original"
+    },
+    {
+      "url": "https://www.oracle.com/news/announcement/q3fy26-earnings-release-2026-03-10/",
+      "title": "Oracle Q3 FY2026 Earnings Release (Official)",
+      "type": "original"
+    },
+    {
+      "url": "https://fortune.com/2026/03/09/oracle-earnings-layoffs-debt-cloud/",
+      "title": "Fortune - Oracle Under Pressure from $100B Debt and Layoffs",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/newsletters/2026-03-11/oracle-finds-new-ways-to-pay-for-ai-data-center-build-out",
+      "title": "Bloomberg - Oracle's New Move: Bring Your Own Chips",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.trefis.com/stock/orcl/articles2/593004/how-oracle-stock-slipped-50/2026-03-10",
+      "title": "Trefis - How Oracle Stock Slipped 50%",
+      "type": "additional"
+    },
+    {
+      "url": "https://seekingalpha.com/news/4562986-oracle-targets-rapid-ai-infrastructure-expansion-with-553b-rpo-and-32-percent-gross-margin-in",
+      "title": "Seeking Alpha - Oracle $553B RPO and 32% Gross Margin",
+      "type": "additional"
+    }
+  ],
+  "key_data": {
+    "q3_fy2026_financials": {
+      "total_revenue": "$17.2B (up 22% YoY USD)",
+      "cloud_revenue": "$8.9B (up 44%)",
+      "cloud_iaas_revenue": "$4.9B (up 84%)",
+      "cloud_saas_revenue": "$4.0B (up 13%)",
+      "non_gaap_net_income": "$5.2B (up 23%)",
+      "non_gaap_eps": "$1.79 (up 21%)",
+      "gaap_net_income": "$3.7B",
+      "gaap_eps": "$1.27 (up 24%)",
+      "rpo": "$553B (up 325% YoY)",
+      "operating_cash_flow_12m": "$23.5B (up 13%)"
+    },
+    "capex_and_debt": {
+      "fy2026_capex_guidance": "$50B",
+      "fy2025_capex": "$21.2B",
+      "fy2024_capex": "$6.9B",
+      "total_debt": "$108.1B",
+      "bond_issuance_sep2025": "$18B",
+      "future_lease_obligations": "$248B (off-balance-sheet)",
+      "free_cash_flow": "negative (deficit spending)"
+    },
+    "byoc_model": {
+      "description": "Customers pre-pay for AI chips or bring their own GPUs, Oracle provides data center infrastructure",
+      "upfront_deposit": "40% required from new customers",
+      "q3_new_contracts_alt_funding": "$29B signed using alternative funding models",
+      "gross_margin_on_ai_capacity": "32%"
+    },
+    "stock_performance": {
+      "ytd_decline": "-23.25%",
+      "six_month_decline": "approximately -50%"
+    },
+    "workforce": {
+      "potential_layoffs": "up to 30,000 workers",
+      "restructuring_cost": "$1.6B (announced Sep 2025)"
+    }
+  },
+  "executive_quotes": {
+    "clay_magouyrk": "A combination of bring-your-own-hardware and upfront customer payments enables us to continue expanding without any negative cash flow from Oracle.",
+    "clay_magouyrk_capex": "Less, if not substantially less capital needs than the $100 billion analysts anticipate for completing data center expansion."
+  },
+  "leadership_changes": {
+    "clay_magouyrk": "CEO, Infrastructure (cloud and engineering)",
+    "larry_ellison": "Chairman and CTO (data center architecture and AI strategy)",
+    "safra_catz": "Executive Vice Chair (transitioned from CEO)"
+  }
+}

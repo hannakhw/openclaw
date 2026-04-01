@@ -1,0 +1,49 @@
+{
+  "article_id": "fd144c7b5854",
+  "topic": "OCI MSA - Optical Compute Interconnect Alliance for AI Infrastructure",
+  "research_date": "2026-03-23",
+  "original_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tech-titans-team-up-to-form-optical-interconnect-alliance-to-solve-the-ai-buildouts-big-data-bottleneck-nvidia-amd-broadcom-and-more-set-sights-on-building-phy-to-break-through-the-limitations-of-copper",
+  "announcement_date": "2026-03-12",
+  "alliance_name": "OCI MSA (Optical Compute Interconnect Multi-Source Agreement)",
+  "official_site": "https://oci-msa.org/",
+  "founding_members": ["AMD", "Broadcom", "Meta", "Microsoft", "NVIDIA", "OpenAI"],
+  "notable_absence": "Intel",
+  "key_data_points": {
+    "gen1_spec": "4λ x 50Gbps NRZ, 200Gbps per direction",
+    "gen2_spec": "400Gbps per direction bidirectional (BiDi), up to 800Gbps per fiber",
+    "roadmap_target": "3.2Tbps per fiber and beyond",
+    "power_reduction": "link power consumption from ~30W to ~9W (70% reduction)",
+    "form_factors": "pluggable, on-board, co-packaged optics (CPO)",
+    "modulation": "Non-Return to Zero (NRZ) and Wavelength Division Multiplexing (WDM)"
+  },
+  "copper_limitations": [
+    "Physical reach limitations preventing scaling of massive AI clusters",
+    "Power consumption unsuitable for hyperscale deployments",
+    "Bandwidth bottleneck creating architectural limitations"
+  ],
+  "protocol_agnostic": "Supports NVLink (NVIDIA) and UALink (AMD-led) over same optical infrastructure",
+  "executive_quotes": [
+    {
+      "name": "Brian Amick",
+      "title": "Senior Vice President, Technology & Engineering, AMD",
+      "quote": "The growing need for optical scale-up interconnect to support large AI systems later this decade is clear. AMD is a founding member and strong supporter of the OCI MSA as it establishes an open specification for the industry to foster a robust, multi-vendor optical scale-up interconnect ecosystem."
+    },
+    {
+      "name": "Near Margalit",
+      "title": "Vice President & General Manager, Optical Systems Division, Broadcom",
+      "quote": "Broadcom is proud to draw upon our multi-generational CPO platform and industry partnerships to drive the OCI specification forward. The OCI-MSA allows for seamless integration with existing electrical SerDes-based ASICs while providing a clear path to direct ASIC integration, ensuring the ecosystem remains flexible and high-performing."
+    },
+    {
+      "name": "Gilad Shainer",
+      "title": "SVP of Networking, NVIDIA",
+      "quote": "By equipping best-in-class compute with state-of-the-art optics, the OCI MSA can deliver the scale and performance required by the next era of super-intelligence."
+    }
+  ],
+  "sources": [
+    {"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tech-titans-team-up-to-form-optical-interconnect-alliance-to-solve-the-ai-buildouts-big-data-bottleneck-nvidia-amd-broadcom-and-more-set-sights-on-building-phy-to-break-through-the-limitations-of-copper", "title": "Tom's Hardware", "type": "original"},
+    {"url": "https://www.businesswire.com/news/home/20260312254951/en/Optical-Scale-up-Consortium-Established-to-Create-an-Open-Specification-for-AI-Infrastructure-Led-by-Founding-Members-AMD-Broadcom-Meta-Microsoft-NVIDIA-and-OpenAI", "title": "BusinessWire Press Release", "type": "press_release"},
+    {"url": "https://hyperframeresearch.com/2026/03/16/the-oci-msa-building-the-universal-optical-foundation-for-next-generation-ai-clusters/", "title": "HyperFRAME Research", "type": "analysis"},
+    {"url": "https://www.phoronix.com/news/Optical-Compute-Interconnect", "title": "Phoronix", "type": "additional"},
+    {"url": "https://oci-msa.org/", "title": "OCI MSA Official", "type": "official"}
+  ]
+}

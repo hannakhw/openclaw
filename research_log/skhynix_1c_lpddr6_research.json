@@ -1,0 +1,58 @@
+{
+  "topic": "SK하이닉스 세계 최초 1c 공정 LPDDR6 개발",
+  "research_date": "2026-03-10",
+  "key_facts": {
+    "announcement": "SK hynix 2026년 3월 10일 세계 최초 1c 공정 16Gb LPDDR6 DRAM 개발 완료 발표",
+    "specs": {
+      "density": "16Gb (2GB per die)",
+      "speed": "14.4 Gb/s per pin (JEDEC LPDDR6 최대 규격)",
+      "voltage": "VDD2C 1.025V / VDD2D 0.875V",
+      "power_reduction": "LPDDR5X 대비 20% 절감",
+      "bandwidth_improvement": "LPDDR5X 대비 50% 향상",
+      "data_processing_speed": "LPDDR5X 대비 33% 향상",
+      "low_freq_current_reduction": "저주파 45% 절감",
+      "process": "6세대 10nm급(1c), EUV 6레이어",
+      "architecture": "Dual sub-channel, 32-byte access granularity"
+    },
+    "timeline": {
+      "ces_2026": "2026년 1월 - CES 2026에서 첫 공개",
+      "isscc_2026": "2026년 2월 - ISSCC 2026에서 기술 상세 발표",
+      "mwc_2026": "2026년 3월 2~5일 - MWC 2026 온디바이스 AI 시연",
+      "mass_production_prep": "2026년 상반기 양산 준비 완료",
+      "supply_start": "2026년 하반기 글로벌 모바일 고객사 공급 시작"
+    }
+  },
+  "competition": {
+    "samsung": {
+      "lpddr6": "12nm 공정 16Gb, 12.8Gbps (SK하이닉스보다 12.5% 느림)",
+      "lpddr6x": "퀄컴에 샘플 공급 중, 상용 양산 2027년 하반기 예정",
+      "energy_efficiency": "LPDDR5X 대비 21% 에너지 효율 개선 주장"
+    },
+    "micron": {
+      "status": "1-gamma(1c 상당) 16Gb LPDDR6 OEM 파트너에 샘플링 시작",
+      "advantages": "1-gamma: 전력 20% 절감, 성능 15% 향상, 비트 밀도 30% 증가"
+    }
+  },
+  "market_data": {
+    "global_dram_market_2026": "약 1,260~1,290억 달러",
+    "global_dram_market_2031": "약 2,240~2,680억 달러 전망",
+    "genai_smartphone_spending_2026": "3,933억 달러 (전년 대비 32% 성장)",
+    "sk_hynix_2025_revenue": "97.1조 원 (전년 대비 47% 성장)",
+    "sk_hynix_2025_operating_profit": "47.2조 원 (전년 대비 101% 성장)",
+    "sk_hynix_1c_production_ramp": "2026년 월 2만장 → 16~19만장 (8배)"
+  },
+  "quotes": {
+    "sk_hynix_official": "앞으로도 고객과 함께 AI 메모리 솔루션을 시장에 적시 공급해 온디바이스 AI 사용자들에게 차별화된 가치를 제공할 것",
+    "sk_hynix_ceo_kwak": "To leap forward as a true 'Full Stack AI Memory Creator,' we will not remain confined to existing frameworks but will present and implement the values our customers need most in creative ways."
+  },
+  "qualcomm_adoption": "스냅드래곤 8 엘리트 Gen 6 Pro - LPDDR6 최초 지원 칩 (2026년 하반기 출시)",
+  "jedec_standard": "JESD209-6, 2025년 7월 9일 발표, 10,667~14,400 MT/s 지원",
+  "sources": [
+    {"url": "https://news.skhynix.com/1c-lpddr6-development-2026/", "title": "SK hynix Newsroom", "type": "original"},
+    {"url": "https://www.trendforce.com/news/2026/02/17/news-sk-hynix-samsung-showcase-lpddr6-at-isscc-as-qualcomm-reportedly-eyes-samsungs-lpddr6x/", "title": "TrendForce ISSCC 2026", "type": "additional"},
+    {"url": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202511200013", "title": "KED Global", "type": "additional"},
+    {"url": "https://wccftech.com/isscc-2026-sk-hynix-48-gbps-24-gb-gddr7-14-4-gbps-lpddr6-samsung-36-gb-hbm4/", "title": "WCCFTech ISSCC", "type": "additional"},
+    {"url": "https://www.cnbc.com/2026/01/28/sk-hynix-smashes-earnings-estimates-as-ai-memory-demand-drives-record-profit.html", "title": "CNBC Earnings", "type": "additional"},
+    {"url": "https://www.androidheadlines.com/2026/02/the-snapdragon-8-elite-gen-6-pro-brings-lpddr6-to-android-and-it-wont-come-cheap.html", "title": "Android Headlines", "type": "additional"}
+  ]
+}

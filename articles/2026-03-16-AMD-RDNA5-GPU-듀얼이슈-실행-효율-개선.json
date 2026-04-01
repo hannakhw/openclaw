@@ -1,0 +1,6 @@
+{
+  "related_keywords": ["AMD", "RDNA 5", "GPU", "듀얼 이슈", "VOPD3", "FMA", "셰이더 유닛", "LLVM", "FP32", "TSMC 3nm"],
+  "tags": ["AMD", "RDNA5", "GPU아키텍처", "듀얼이슈", "VOPD3", "컴파일러최적화", "차세대GPU"],
+  "category": "하드웨어",
+  "excerpt": "AMD의 차세대 RDNA 5 GPU에서 듀얼 이슈 실행 효율을 획기적으로 개선하는 LLVM 패치가 발견됐다. 새로운 VOPD3 명령어 포맷과 V_FMA_F32 명령어 추가로, 기존 RDNA 3·4에서 이론 성능의 50%에 불과했던 FP32 처리량이 최대 2배까지 향상될 수 있다."
+}

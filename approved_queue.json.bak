@@ -1,0 +1,106 @@
+{
+  "pending": [
+    {
+      "id": "442f749fa7ad",
+      "url": "https://www.theverge.com/tech/887635/nvidia-ai-photonics-lumentum-coherent",
+      "title": "Nvidia&#8217;s spending $4 billion on photonics to stay ahead of the curve in AI",
+      "summary": "Nvidia announced on Monday that it's investing $2 billion each into Lumentum and Coherent, which are both developing photonics technology for data centers, like optical transceivers, circuit switches, and lasers, which are used to move data at high speeds over long distances. Their tech could improve energy efficiency, data transfer speeds, and bandwidth in future [&#8230;]",
+      "source": "The Verge",
+      "category": "소프트웨어",
+      "published_at": "2026-03-02T16:56:49",
+      "collected_at": "2026-03-03T08:28:18.645349",
+      "score": 6,
+      "reason": "Nvidia의 투자 소식은 AI와 관련된 기술 발전을 포함하나, 한국 기업과의 직접적인 연관성이 낮음.",
+      "keywords": [
+        "Nvidia",
+        "AI",
+        "광통신"
+      ],
+      "evaluated_category": "소프트웨어",
+      "approved_at": "2026-03-05T16:04:22.224658",
+      "note": ""
+    },
+    {
+      "id": "0ab0ad3c572e",
+      "url": "https://techcrunch.com/2026/03/02/stripe-wants-to-turn-your-ai-costs-into-a-profit-center/",
+      "title": "Stripe wants to turn your AI costs into a profit center",
+      "summary": "Stripe released a preview intended to allow AI companies to easily track, pass through, and make a profit on underlying AI model fees.",
+      "source": "TechCrunch",
+      "category": "소프트웨어",
+      "published_at": "2026-03-02T23:18:27",
+      "collected_at": "2026-03-03T08:28:18.519578",
+      "score": 5,
+      "reason": "한국 기업과의 직접적인 연관성이 낮지만 AI 관련 비용 관리에 대한 관심이 높아질 것으로 예상됨.",
+      "keywords": [
+        "Stripe",
+        "AI 비용",
+        "수익화"
+      ],
+      "evaluated_category": "소프트웨어",
+      "approved_at": "2026-03-05T16:04:22.226524",
+      "note": ""
+    },
+    {
+      "id": "fa5dfbbd085c",
+      "url": "https://techcrunch.com/2026/03/02/openai-anthropic-department-of-defense-war-hegseth-ai-companies-work-with-us-government/",
+      "title": "No one has a good plan for how AI companies should work with the government",
+      "summary": "As OpenAI transitions from a wildly successful consumer startup into a piece of national security infrastructure, the company seems unequipped to manage its new responsibilities.",
+      "source": "TechCrunch",
+      "category": "소프트웨어",
+      "published_at": "2026-03-02T22:59:10",
+      "collected_at": "2026-03-03T08:28:18.519611",
+      "score": 5,
+      "reason": "AI 기업의 정부와의 협력 문제는 한국 기업에도 영향을 미칠 수 있지만, 직접적인 한국 기업 언급이 없어 상대적으로 낮은 점수.",
+      "keywords": [
+        "AI",
+        "OpenAI",
+        "정부 협력"
+      ],
+      "evaluated_category": "소프트웨어",
+      "approved_at": "2026-03-05T16:04:22.228148",
+      "note": ""
+    },
+    {
+      "id": "548bd7cf8809",
+      "url": "https://techcrunch.com/2026/03/02/users-are-ditching-chatgpt-for-claude-heres-how-to-make-the-switch/",
+      "title": "Users are ditching ChatGPT for Claude — here’s how to make the switch",
+      "summary": "Following controversies surrounding ChatGPT, many users are ditching the AI chatbot for Claude instead. Here's how to make the switch.",
+      "source": "TechCrunch",
+      "category": "소프트웨어",
+      "published_at": "2026-03-02T18:42:11",
+      "collected_at": "2026-03-03T08:28:18.519649",
+      "score": 5,
+      "reason": "한국 기업 언급이 없고, 산업 영향도와 독자 관심도는 있지만 시의성이 낮음.",
+      "keywords": [
+        "ChatGPT",
+        "Claude",
+        "AI"
+      ],
+      "evaluated_category": "소프트웨어",
+      "approved_at": "2026-03-05T16:04:22.229728",
+      "note": ""
+    },
+    {
+      "id": "6b68eb638d94",
+      "url": "https://techcrunch.com/2026/03/02/apple-speeds-up-the-ipad-air-with-an-m4-upgrade-starting-at-599/",
+      "title": "Apple speeds up the iPad Air with an M4 upgrade, starting at $599",
+      "summary": "Apple refreshes the iPad Air with the M4 chip and more memory to make it better for AI use cases.",
+      "source": "TechCrunch",
+      "category": "소프트웨어",
+      "published_at": "2026-03-02T15:06:20",
+      "collected_at": "2026-03-03T08:28:18.519722",
+      "score": 5,
+      "reason": "Apple의 신제품 발표는 한국 시장에 간접적인 영향을 미칠 수 있으나, 한국 기업과의 직접적인 연관성은 낮음.",
+      "keywords": [
+        "Apple",
+        "iPad Air",
+        "M4 칩"
+      ],
+      "evaluated_category": "소프트웨어",
+      "approved_at": "2026-03-05T16:04:22.231450",
+      "note": ""
+    }
+  ],
+  "processing": [],
+  "completed": []
+}

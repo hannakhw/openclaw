@@ -1,0 +1,276 @@
+{
+  "topic": "구글 Circle to Search 패션 AI 업데이트",
+  "research_date": "2026-02-26",
+  "sources": [
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/circle-to-search-february-2026/",
+      "title": "Google Blog - See the whole picture and find the look with Circle to Search",
+      "type": "original",
+      "author": "Harsh Kharbanda, Director of Product Management, Google Search",
+      "published": "2026-02-25"
+    },
+    {
+      "url": "https://9to5google.com/2026/02/25/circle-to-search-gemini-3/",
+      "title": "9to5Google - Google upgrades Circle to Search with Gemini 3 for multi-search, bottom chat UI",
+      "type": "additional",
+      "published": "2026-02-25"
+    },
+    {
+      "url": "https://www.androidauthority.com/circle-to-search-virtual-try-on-3644080/",
+      "title": "Android Authority - Circle to Search makes finding and trying outfits much easier",
+      "type": "additional",
+      "published": "2026-02-25"
+    },
+    {
+      "url": "https://www.engadget.com/mobile/smartphones/googles-circle-to-search-can-now-identify-multiple-objects-in-an-image-180000385.html",
+      "title": "Engadget - Google's Circle to Search can now identify multiple objects in an image",
+      "type": "additional",
+      "published": "2026-02-25"
+    },
+    {
+      "url": "https://chromeunboxed.com/circle-to-search-gets-a-massive-upgrade-to-understand-everything-on-your-screen-all-at-once/",
+      "title": "Chrome Unboxed - Circle to Search gets a massive upgrade to understand everything on your screen all at once",
+      "type": "additional",
+      "published": "2026-02-25"
+    },
+    {
+      "url": "https://www.bgr.com/2109898/samsung-galaxy-s26-gemini-circle-to-search-scam-detection/",
+      "title": "BGR - The Samsung Galaxy S26 Has 3 New AI Tricks That Could Make Gemini Useful",
+      "type": "additional",
+      "published": "2026-02-25"
+    },
+    {
+      "url": "https://techcrunch.com/2025/10/08/googles-virtual-try-on-shopping-tool-expands-to-more-countries-now-lets-you-try-on-shoes/",
+      "title": "TechCrunch - Google's virtual try-on shopping tool expands to more countries, now lets you try on shoes",
+      "type": "additional",
+      "published": "2025-10-08"
+    },
+    {
+      "url": "https://www.tomsguide.com/ai/the-7-new-ai-features-coming-to-the-galaxy-s26-and-the-one-im-most-excited-about",
+      "title": "Tom's Guide - The 7 new AI features coming to the Galaxy S26",
+      "type": "additional",
+      "published": "2026-02-25"
+    },
+    {
+      "url": "https://mashdigi.com/en/google-announced-several-new-android-ai-features-for-samsungs-flagship-galaxy-s26-series-with-the-pixel-10-series-also-benefiting/",
+      "title": "Mashdigi - Google announces several new Android AI features for Samsung Galaxy S26 series",
+      "type": "additional",
+      "published": "2026-02-25"
+    },
+    {
+      "url": "https://news.samsung.com/global/galaxy-unpacked-2026-a-first-look-at-the-galaxy-s26-series-samsungs-most-intuitive-ai-phone-yet",
+      "title": "Samsung Newsroom - Galaxy Unpacked 2026: Galaxy S26 Series",
+      "type": "additional",
+      "published": "2026-02-25"
+    }
+  ],
+  "key_facts": [
+    {
+      "fact": "Circle to Search 현재 5억 8,000만 대 이상의 안드로이드 기기에서 사용 가능",
+      "source": "9to5Google / Google Blog"
+    },
+    {
+      "fact": "2024년 1월 갤럭시 S24·픽셀 8과 함께 최초 출시, 2024년 5월 1억 대, 2024년 말 2억 대, 2026년 2월 5억 8,000만 대로 성장",
+      "source": "Android Authority / 9to5Google"
+    },
+    {
+      "fact": "전체 구글 검색의 약 10%가 Circle to Search를 통해 이루어짐",
+      "source": "Google Search Statistics"
+    },
+    {
+      "fact": "제미나이 3(Gemini 3) 기반으로 업그레이드 - 에이전틱 플래닝, 추론, 도구 활용 기능 탑재",
+      "source": "Google Blog / 9to5Google"
+    },
+    {
+      "fact": "멀티 오브젝트 검색 기능으로 한 이미지 내 여러 객체를 동시에 인식·검색 가능",
+      "source": "Google Blog / Engadget"
+    },
+    {
+      "fact": "가상 피팅(Try it on) 기능이 Circle to Search에 직접 통합, 현재 미국·인도·호주·캐나다·일본에서 이용 가능",
+      "source": "TechCrunch / Google Blog"
+    },
+    {
+      "fact": "새 기능은 삼성 갤럭시 S26 시리즈와 구글 픽셀 10에서 우선 지원, 이후 더 많은 안드로이드 기기로 확대 예정",
+      "source": "Google Blog"
+    },
+    {
+      "fact": "갤럭시 S26 울트라 가격: 256GB 179만7,400원~1TB 254만5,400원, 3월 11일 출시, 120여 개국 순차 판매",
+      "source": "Samsung / 한국 매체"
+    },
+    {
+      "fact": "구글 AI 기반 사기 탐지 기능: 매월 100억 건 이상의 악성 통화·메시지 차단",
+      "source": "BGR"
+    },
+    {
+      "fact": "갤럭시 S26에서 제미나이 자동화 기능 베타 출시 - 미국·한국에서 우선 사용 가능",
+      "source": "BGR / Samsung"
+    },
+    {
+      "fact": "AI 쇼핑 관련 생성형 AI 플랫폼 검색량이 2024~2025년 사이 4,700% 증가",
+      "source": "Business of Fashion"
+    },
+    {
+      "fact": "2025년 2분기 기준 생성형 AI 검색 사용자의 53%가 쇼핑에도 AI를 활용",
+      "source": "Business of Fashion"
+    },
+    {
+      "fact": "샤오미, 아너(Honor), 모토로라 등으로 Circle to Search 파트너 확대",
+      "source": "Android Authority / Google"
+    },
+    {
+      "fact": "UI 변경: 텍스트 입력창이 화면 상단에서 하단으로 이동, 대화형 채팅 인터페이스로 전환",
+      "source": "9to5Google"
+    },
+    {
+      "fact": "갤럭시 AI 포토 어시스트·크리에이티브 스튜디오는 41개 언어 지원 (2026년 3월 기준)",
+      "source": "Samsung"
+    }
+  ],
+  "new_features": [
+    {
+      "feature": "멀티 오브젝트 검색 (Multi-Object Search)",
+      "description": "한 이미지 내 여러 객체를 동시에 원으로 그려 검색 가능. 기존에는 한 번에 하나의 객체만 검색할 수 있었으나, 제미나이 3의 에이전틱 플래닝 기능으로 여러 객체를 자동 인식하고 각각에 대한 검색을 병렬로 수행한 뒤 결과를 종합 제공",
+      "example": "산호초 사진에서 여러 물고기를 동시에 원으로 그리면 각 어종을 식별하고 상호 관계까지 설명"
+    },
+    {
+      "feature": "Find the Look (룩 찾기)",
+      "description": "소셜 미디어나 사진에서 마음에 드는 전체 의상을 원으로 그리면 AI가 자동으로 의류·바지·신발·액세서리 등 개별 아이템을 분리 식별하여 유사 제품 검색 결과 제공. 인스타그램 등에서 착용한 전체 코디를 하나의 동작으로 해체·검색 가능",
+      "devices": "갤럭시 S26 시리즈, 픽셀 10"
+    },
+    {
+      "feature": "가상 피팅 (Virtual Try-On) 통합",
+      "description": "Circle to Search에서 'Find the Look'으로 찾은 아이템에 'Try On' 버튼을 탭하면 바로 가상 드레싱룸 진입. 다양한 체형·피부톤·사이즈의 모델에 옷이 어떻게 드레이핑되는지 미리 확인 가능. AI가 형태·깊이·질감·주름·비율 등을 정밀하게 인식하여 사실적 프리뷰 제공",
+      "available_countries": ["미국", "인도", "호주", "캐나다", "일본"],
+      "categories": ["의류", "신발(2025년 10월 추가)"]
+    },
+    {
+      "feature": "하단 채팅 UI (Bottom Chat UI)",
+      "description": "텍스트 입력 필드가 화면 상단에서 하단으로 이동하여 대화형 채팅 인터페이스처럼 사용 가능. 더 직관적인 인터랙션 제공"
+    },
+    {
+      "feature": "인테리어·공간 검색",
+      "description": "패션 외에도 실내 공간 전체를 원으로 그려 미드센추리 모던 등 인테리어 스타일의 개별 구성 요소를 식별·검색 가능",
+      "example": "방 전체를 원으로 그리면 가구·조명·소품 등 개별 아이템을 인식하여 유사 제품 검색"
+    },
+    {
+      "feature": "제미나이 3 에이전틱 검색 엔진",
+      "description": "단순 이미지-데이터베이스 매칭이 아닌 에이전틱 플래닝 방식: (1) 이미지에서 중요 부분 자동 크롭 → (2) 복수의 검색을 동시 실행 → (3) 모든 데이터를 교차 참조하여 종합 응답 생성. 구글 AI Mode에서 선보인 비주얼 쿼리 팬아웃(fan-out) 기법 활용"
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "하시 카르반다 (Harsh Kharbanda)",
+      "title": "구글 검색 제품관리 디렉터 (Director of Product Management, Google Search)",
+      "quote": "Circle to Search now lets you search multiple objects within an image at once — just circle everything you want to identify and ask your question.",
+      "translation": "Circle to Search가 이제 이미지 내 여러 객체를 한꺼번에 검색할 수 있게 되었다. 식별하고 싶은 모든 것을 원으로 그리고 질문하면 된다.",
+      "source": "Google Blog"
+    },
+    {
+      "speaker": "구글 공식 블로그",
+      "title": "",
+      "quote": "See the whole picture and find the look with Circle to Search.",
+      "translation": "Circle to Search로 전체 그림을 보고, 원하는 룩을 찾으세요.",
+      "source": "Google Blog 제목"
+    },
+    {
+      "speaker": "구글",
+      "title": "",
+      "quote": "This next-generation Circle to Search experience is made possible by Gemini 3's agentic planning, reasoning and tool capabilities.",
+      "translation": "이 차세대 Circle to Search 경험은 제미나이 3의 에이전틱 플래닝, 추론 및 도구 활용 역량을 통해 가능해졌다.",
+      "source": "Google Blog"
+    },
+    {
+      "speaker": "구글",
+      "title": "",
+      "quote": "Seeing more visual results from a single search creates new opportunities for merchants and businesses to be discovered.",
+      "translation": "단일 검색에서 더 많은 시각적 결과를 보여주는 것은 판매자와 기업이 발견될 새로운 기회를 만들어 준다.",
+      "source": "Google Blog / 9to5Google"
+    },
+    {
+      "speaker": "구글",
+      "title": "",
+      "quote": "It's already completely changed how people interact with more than 580 million Android devices.",
+      "translation": "이미 5억 8,000만 대 이상의 안드로이드 기기에서 사람들의 상호작용 방식을 완전히 바꾸어 놓았다.",
+      "source": "Google Blog"
+    }
+  ],
+  "device_support": {
+    "primary_devices": ["삼성 갤럭시 S26 시리즈 (S26, S26+, S26 Ultra)", "구글 픽셀 10 시리즈"],
+    "total_devices": "5억 8,000만 대 이상의 안드로이드 기기 (기본 Circle to Search)",
+    "advanced_features_devices": "갤럭시 S26·픽셀 10에서 우선 지원, 이후 추가 안드로이드 기기 확대",
+    "partner_brands": ["삼성", "구글", "샤오미", "아너(Honor)", "모토로라"],
+    "gemini_features_countries": ["미국", "한국"],
+    "virtual_tryon_countries": ["미국", "인도", "호주", "캐나다", "일본"],
+    "galaxy_s26_launch": {
+      "date": "2026년 3월 11일",
+      "pre_order_korea": "2026년 2월 27일~3월 5일",
+      "countries": "120여 개국 순차 출시",
+      "price_ultra_korea": "179만7,400원 (256GB) ~ 254만5,400원 (1TB)"
+    }
+  },
+  "growth_timeline": {
+    "2024_01": "갤럭시 S24·픽셀 8과 함께 Circle to Search 최초 출시",
+    "2024_05": "1억 대 돌파 (Google I/O 2024 발표)",
+    "2024_12": "2억 대 돌파",
+    "2025_07": "가상 피팅(Try it on) 기능 미국 출시",
+    "2025_10": "가상 피팅 호주·캐나다·일본 확대, 신발 카테고리 추가",
+    "2025_12": "AI 사기 탐지 기능 추가",
+    "2026_02": "5억 8,000만 대 돌파, 제미나이 3 기반 멀티 오브젝트 검색·Find the Look·가상 피팅 통합"
+  },
+  "technology": {
+    "ai_model": "제미나이 3 (Gemini 3)",
+    "key_capabilities": [
+      "에이전틱 플래닝 (Agentic Planning) - 다단계 계획 수립",
+      "추론 (Reasoning) - 객체 간 관계 분석",
+      "도구 활용 (Tool Use) - 복수의 검색·API 동시 호출",
+      "비주얼 쿼리 팬아웃 (Visual Query Fan-out) - 이미지를 여러 영역으로 크롭하여 병렬 검색"
+    ],
+    "process": "이미지 중요 부분 자동 크롭 → 복수 검색 동시 실행 → 결과 교차 참조 → 종합 응답 생성",
+    "virtual_tryon_tech": "AI 기반 형태·깊이·질감·주름·비율 인식, 다양한 체형·피부톤·사이즈 반영"
+  },
+  "korea_implications": [
+    {
+      "point": "삼성 갤럭시 S26 한국 우선 출시",
+      "detail": "갤럭시 S26이 3월 11일 한국에서 우선 출시되며, 사전 판매는 2월 27일~3월 5일. Circle to Search 최신 기능(멀티 오브젝트 검색, Find the Look)을 한국 소비자가 세계 최초로 경험할 수 있다."
+    },
+    {
+      "point": "제미나이 고급 기능 한국·미국 우선 적용",
+      "detail": "제미나이 자동화 기능(Uber 예약, 백그라운드 작업 처리 등)이 미국과 한국에서만 베타 출시. 한국이 글로벌 AI 기능의 최우선 시장으로 자리매김."
+    },
+    {
+      "point": "가상 피팅 한국 미지원 (현재)",
+      "detail": "가상 피팅(Try it on)은 현재 미국·인도·호주·캐나다·일본에서만 이용 가능. 한국은 아직 미지원이나, 갤럭시 S26 출시국이므로 조만간 확대될 가능성이 높다."
+    },
+    {
+      "point": "한국 패션 이커머스 시장 영향",
+      "detail": "Circle to Search의 패션 검색 기능은 무신사, 에이블리, 지그재그 등 한국 패션 플랫폼에도 영향을 줄 수 있다. 소셜 미디어에서 본 의상을 바로 검색·구매하는 '소셜 커머스' 패러다임이 가속화될 전망."
+    },
+    {
+      "point": "삼성-구글 AI 협력 강화",
+      "detail": "삼성전자가 구글 제미나이 외에 퍼플렉시티까지 탑재하는 멀티 AI 에이전트 전략을 채택. 갤럭시 AI 생태계가 구글 중심에서 다각화되는 가운데, Circle to Search는 구글의 핵심 차별화 포인트로 유지."
+    },
+    {
+      "point": "한국 소비자 AI 쇼핑 수용도",
+      "detail": "생성형 AI 플랫폼의 쇼핑 검색량이 2024~2025년 사이 4,700% 증가한 글로벌 트렌드에서, 한국은 모바일 쇼핑 비중이 높은 시장으로 Circle to Search 패션 검색의 채택률이 빠를 것으로 예상된다."
+    },
+    {
+      "point": "Galaxy AI 다국어 지원 확대",
+      "detail": "갤럭시 AI 포토 어시스트·크리에이티브 스튜디오가 한국어 포함 41개 언어를 지원하며, Personal Data Engine도 한국어를 공식 지원. 한국어 특화 AI 경험 강화."
+    }
+  ],
+  "numerical_data": [
+    {"metric": "Circle to Search 탑재 기기 수", "value": "5억 8,000만 대 이상", "date": "2026년 2월"},
+    {"metric": "전체 구글 검색 중 Circle to Search 비중", "value": "약 10%", "date": "2026년"},
+    {"metric": "2024년 1월 출시 후 2024년 5월 기기 수", "value": "1억 대 이상", "date": "2024년 5월"},
+    {"metric": "2024년 말 기기 수", "value": "2억 대", "date": "2024년 12월"},
+    {"metric": "1년간 기기 수 증가율", "value": "약 190% (2억 → 5.8억)", "date": "2024년 말~2026년 2월"},
+    {"metric": "갤럭시 S26 울트라 한국 가격 (256GB)", "value": "179만7,400원", "date": "2026년 3월"},
+    {"metric": "갤럭시 S26 울트라 한국 가격 (1TB)", "value": "254만5,400원", "date": "2026년 3월"},
+    {"metric": "갤럭시 S26 출시 국가 수", "value": "120여 개국", "date": "2026년 3월"},
+    {"metric": "AI 사기 탐지 월간 차단 건수", "value": "100억 건 이상", "date": "2026년"},
+    {"metric": "생성형 AI 쇼핑 검색량 증가율", "value": "4,700%", "period": "2024~2025년"},
+    {"metric": "생성형 AI 검색 사용자 중 쇼핑 활용 비율", "value": "53%", "date": "2025년 2분기"},
+    {"metric": "Galaxy AI 언어 지원 수", "value": "41개 언어", "date": "2026년 3월"},
+    {"metric": "사기 탐지 지원 국가 수 (Google Messages)", "value": "20개국 이상", "date": "2026년"}
+  ]
+}

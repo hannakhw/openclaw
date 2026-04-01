@@ -1,0 +1,243 @@
+{
+  "research_topic": "Peak Fuel Cell Bus Deliveries in the EU Occurred in 2025",
+  "research_date": "2026-02-22",
+  "original_url": "https://cleantechnica.com/2026/02/21/peak-fuel-cell-bus-deliveries-in-the-eu-occurred-in-2025/",
+
+  "numerical_data": {
+    "eu_city_bus_market_2025": {
+      "zero_emission_share": "60% (6 out of 10 new EU city buses)",
+      "battery_electric_share": "56%",
+      "fuel_cell_share": "4%",
+      "hybrid_share": "9% (down from 16% in 2024, 22% in 2023)",
+      "gas_bus_share": "7% (halved from 2024)",
+      "zero_emission_share_2019_baseline": "12%",
+      "projected_100_percent_ze_year": "2028 (7 years ahead of 2035 target)"
+    },
+    "fuel_cell_bus_registrations_europe": {
+      "2024_full_year": "378 units (Europe-wide, +82% YoY)",
+      "2025_Q1_Q3": "408 units (+163% YoY, already exceeding full 2024)",
+      "2025_Q1_Q3_germany": "266 units (65% of European total)",
+      "solaris_2024_deliveries": "245 units (65% market share of FC buses)",
+      "solaris_cumulative_since_2012": "425 hydrogen buses (44.5% cumulative market share)",
+      "solaris_H1_2025": "163 units (58% market share)"
+    },
+    "battery_electric_bus_registrations_europe": {
+      "2025_Q1_Q3": "8,051 units (+46% YoY)",
+      "acea_ev_bus_share_2025": "24% of all bus registrations (up from 18.5% in 2024, 16% in 2023)"
+    },
+    "germany_specific": {
+      "fuel_cell_share_2024_2025": "~9% of new city bus sales",
+      "hydrogen_buses_awarded_2023": "~130 units",
+      "hydrogen_buses_awarded_2024": "~120+ units",
+      "germany_share_of_eu_fc_buses": "62%",
+      "zero_emission_share_2025": "50% of new city buses"
+    },
+    "country_ze_shares_2025": {
+      "100_percent_ze": ["Bulgaria", "Denmark", "Estonia", "Latvia", "Slovenia"],
+      "over_90_percent_ze": ["Netherlands", "Luxembourg", "Finland", "Belgium", "Lithuania", "Romania"],
+      "uk": "75% (3 out of 4 new city buses)",
+      "italy": "~67% (nearly 2 out of 3)",
+      "spain": "56% (down from 57% in 2024)",
+      "germany": "50%",
+      "france": "42% (last among major markets)"
+    },
+    "cost_comparison_bev_vs_fcev_bus": {
+      "tco_difference": "Battery-electric buses have 10-11% lower TCO than fuel cell buses",
+      "tco_example_site_1": "BEV €1,853,000 vs FCEV €2,074,000",
+      "tco_example_site_2": "BEV €2,272,000 vs FCEV €3,031,000",
+      "operational_cost_premium_hydrogen": "~40% higher per kilometer",
+      "lifetime_cost_premium_hydrogen": "Over 41% more expensive",
+      "hydrogen_bus_purchase_price_2026": "$700,000-$850,000 (75% higher than BEV, more than double diesel)",
+      "bev_tco_vs_diesel_2030": "23.5% lower than diesel",
+      "fcev_tco_vs_diesel_2030": "15.4% higher than diesel"
+    },
+    "de_lijn_belgium_case": {
+      "hydrogen_buses_withdrawn": 5,
+      "battery_electric_replacement_order": "290 units",
+      "replacement_manufacturers": ["BYD", "Iveco Bus", "VDL Bus & Coach"],
+      "replacement_investment": "€185 million",
+      "full_ze_fleet_target_year": 2035
+    }
+  },
+
+  "quotes": [
+    {
+      "quote": "From an operational and financial perspective, hydrogen is currently not a viable option for public transport in Belgium.",
+      "speaker": "Belgian transit operator (De Lijn context)",
+      "source": "CleanTechnica / Transport & Environment report"
+    },
+    {
+      "quote": "Our electrification strategy is focused on battery-powered vehicles. There are no plans to deploy hydrogen buses.",
+      "speaker": "Annick De Ridder, Flemish Minister of Mobility",
+      "source": "Sustainable Bus"
+    }
+  ],
+
+  "source_urls": [
+    {
+      "title": "Peak Fuel Cell Bus Deliveries in the EU Occurred in 2025 - CleanTechnica",
+      "url": "https://cleantechnica.com/2026/02/21/peak-fuel-cell-bus-deliveries-in-the-eu-occurred-in-2025/",
+      "type": "primary"
+    },
+    {
+      "title": "Past the inflection point: electric now clearly dominates the city bus market - Transport & Environment",
+      "url": "https://www.transportenvironment.org/articles/past-the-inflection-point-electric-now-clearly-dominates-the-city-bus-market",
+      "type": "primary_report"
+    },
+    {
+      "title": "Past the Inflection Point - CleanTechnica coverage",
+      "url": "https://cleantechnica.com/2026/02/20/past-the-inflection-point-electric-now-clearly-dominates-the-city-bus-market/",
+      "type": "secondary"
+    },
+    {
+      "title": "The Hidden Cost of Europe's Hydrogen Bus Experiment - CleanTechnica",
+      "url": "https://cleantechnica.com/2026/02/04/the-hidden-cost-of-europes-hydrogen-bus-experiment/",
+      "type": "secondary"
+    },
+    {
+      "title": "Fuel cell bus registrations in Europe up 82% in 2024 - Sustainable Bus",
+      "url": "https://www.sustainable-bus.com/fuel-cell-bus/hydrogen-bus-market-europe-2024/",
+      "type": "secondary"
+    },
+    {
+      "title": "Europe already outpaces 2024 in BEV bus registrations - Sustainable Bus",
+      "url": "https://www.sustainable-bus.com/news/electric-bus-market-2025-europe-three-quarters/",
+      "type": "secondary"
+    },
+    {
+      "title": "Hydrogen Buses Keep Failing - De Lijn - CleanTechnica",
+      "url": "https://cleantechnica.com/2025/03/07/hydrogen-buses-keep-failing-de-lijn-is-just-the-latest-to-cut-losses/",
+      "type": "secondary"
+    },
+    {
+      "title": "De Lijn orders 290 electric buses - Sustainable Bus",
+      "url": "https://www.sustainable-bus.com/electric-bus/de-lijn-order-290-buses-byd-iveco-vdl/",
+      "type": "secondary"
+    },
+    {
+      "title": "Solaris Is Winning the Wrong Race - CleanTechnica",
+      "url": "https://cleantechnica.com/2025/11/21/solaris-is-winning-the-wrong-race-in-europes-zero-emission-bus-market/",
+      "type": "secondary"
+    },
+    {
+      "title": "Half of new EU city buses were zero-emission in 2024 - T&E",
+      "url": "https://www.transportenvironment.org/articles/half-of-new-eu-city-buses-were-zero-emission-in-2024",
+      "type": "secondary"
+    },
+    {
+      "title": "Hydrogen-Powered Buses Surge in Korea - Fuel Cells Works",
+      "url": "https://fuelcellsworks.com/2025/07/23/fuel-cells/one-of-the-five-large-buses-sold-in-korea-this-year-is-hydrogen-powered",
+      "type": "korea"
+    },
+    {
+      "title": "Hyundai expands Hydrogen Bus Presence with Over 1,000 Units Sold",
+      "url": "https://www.korea-certification.com/en/hyundai-expands-hydrogen-bus-presence-with-over-1000-units-sold-in-korea/",
+      "type": "korea"
+    },
+    {
+      "title": "Hyundai Elec City Fuel Cell Bus Trial in Munich",
+      "url": "https://www.hyundai.news/eu/articles/press-releases/hyundais-elec-city-fuel-cell-bus-trial-service-in-germany.html",
+      "type": "korea"
+    },
+    {
+      "title": "Hyundai launches 960km-range hydrogen fuel cell bus",
+      "url": "https://www.h2-view.com/story/hyundai-launches-960km-range-hydrogen-fuel-cell-bus/2130734.article/",
+      "type": "korea"
+    },
+    {
+      "title": "수소버스 보급율 1.4%인데 2030년까지 2만 대 보급?",
+      "url": "https://www.cvinfo.com/news/articleView.html?idxno=28164",
+      "type": "korea"
+    },
+    {
+      "title": "현대차 수소버스 생산시설 6배 증설",
+      "url": "https://www.h2news.kr/news/articleView.html?idxno=12330",
+      "type": "korea"
+    },
+    {
+      "title": "Bus Lifecycle Cost Calculator 2026",
+      "url": "https://buscmms.com/blog/bus-lifecycle-cost-calculator-2026",
+      "type": "cost_analysis"
+    },
+    {
+      "title": "Battery vs. Hydrogen: The Cost Debate - Dinobus",
+      "url": "https://dinobus.eu/electric-buses-more-cost-effective-than-hydrogen/",
+      "type": "cost_analysis"
+    }
+  ],
+
+  "korean_implications": {
+    "hyundai_hydrogen_bus_domestic": {
+      "cumulative_sales": "1,281대 (저상 983대 + 고상 298대, 2024년 8월 기준)",
+      "domestic_market_share": "한국 대형버스 5대 중 1대가 수소버스 (2025년)",
+      "production_capacity_expansion": "연 3,000대 규모로 생산라인 확대",
+      "universe_fcev_2026_range": "1회 충전 960.4km",
+      "wonder_mobility_partnership": "2030년까지 2,000대 수소버스 배치 목표"
+    },
+    "hyundai_europe_strategy": {
+      "vienna_trial": "오스트리아 비엔나 Wiener Linien에 Elec City FCEV 시범 운행 (슬로베니아 TAM과 협력 생산)",
+      "munich_trial": "독일 뮌헨 4개 교통회사에서 시범 운행",
+      "hydrogen_tank_technology": "유럽 최초 700bar 수소 저장 기술 적용",
+      "xcient_truck_europe": "유럽 수소트럭 165대 운행, 누적 2,000만km 달성 (2026년 2월 기준)"
+    },
+    "korea_government_policy": {
+      "total_buses_nationwide": "약 82,000대",
+      "hydrogen_buses_current": "1,185대 (전체의 1.4%, 2024년 8월 기준)",
+      "target_2026": "4,600대 (제4차 친환경자동차 기본계획)",
+      "target_2027": "9,000대",
+      "target_2030": "21,200대",
+      "seoul_target_2026": "1,300대 (공항버스 300대 + 시내버스/통근버스 1,000대)",
+      "highway_bus_2030_target": "전체 광역버스 2,600대의 25%를 수소버스로 전환"
+    },
+    "strategic_risk_analysis": "유럽에서 수소버스가 정점을 지나 하락세로 접어든 반면, 한국은 수소버스 보급을 대폭 확대 중. 유럽의 교훈(높은 TCO, 인프라 비용, 운영 신뢰성 문제)이 한국 수소경제 정책에도 시사하는 바가 큼. 현대차는 국내 수소버스 독점 공급자로서 유럽 시장 축소가 수출 전략에 영향을 줄 수 있으며, 배터리 전기버스와의 병행 전략이 필요할 수 있음."
+  },
+
+  "key_facts": [
+    "2025년 EU 신규 시내버스의 60%가 무배출 차량(배터리 전기 56% + 수소연료전지 4%)",
+    "EU 수소연료전지 버스 점유율은 2024년 3%에서 2025년 4%로 소폭 증가에 그침",
+    "2025년이 EU 수소버스 납품의 정점(peak)이며, 이후 감소 전망",
+    "EU 수소버스의 62%가 독일에 집중, 독일 내 수소버스 비중 ~9%",
+    "독일이 2023년 ~130대, 2024년 ~120대 이상 수소버스를 발주했으나 신규 발주는 거의 소멸",
+    "2025년 1~3분기 유럽 수소버스 등록 408대 vs 배터리 전기버스 8,051대",
+    "솔라리스(폴란드)가 유럽 수소버스 시장 65% 점유 (2024년 245대 납품)",
+    "수소버스 TCO가 배터리 전기버스 대비 41% 이상 비쌈",
+    "수소버스 km당 운영비가 배터리 전기버스보다 약 40% 높음",
+    "벨기에 De Lijn이 수소버스 5대 전량 퇴역, 배터리 전기버스 290대로 대체 (€1.85억 투자)",
+    "5개 EU 회원국(불가리아, 덴마크, 에스토니아, 라트비아, 슬로베니아)이 2025년 신규 시내버스 100% 무배출 달성",
+    "현 성장률 유지 시 2028년 EU 시내버스 100% 무배출 달성 가능 (목표 2035년보다 7년 앞당겨짐)",
+    "2019년 청정차량지침 채택 당시 전기버스 비중은 12%에 불과했음",
+    "하이브리드 버스 비중은 2023년 22% → 2024년 16% → 2025년 9%로 급감",
+    "가스버스 비중은 2025년 7%로 전년 대비 반감",
+    "한국 수소버스 현재 1,185대(전체의 1.4%), 정부 목표 2030년 21,200대",
+    "현대차 수소버스 누적 판매 1,281대, 생산능력 연 3,000대로 확대",
+    "현대차 2026년형 유니버스 수소버스 항속거리 960.4km"
+  ],
+
+  "market_comparison": {
+    "battery_electric_bus": {
+      "eu_market_share_2025": "56% of new city buses",
+      "growth_trajectory": "Rapid growth, from 12% in 2019 to 56% in 2025",
+      "tco_advantage": "10-41% lower than hydrogen depending on context",
+      "infrastructure": "Charging infrastructure simpler and cheaper to deploy",
+      "major_manufacturers": ["Yutong", "Mercedes/Daimler", "Iveco", "Solaris", "BYD", "VDL", "VinFast"],
+      "operational_reliability": "Higher availability, fewer maintenance issues",
+      "trend": "Accelerating adoption across all EU markets"
+    },
+    "fuel_cell_bus": {
+      "eu_market_share_2025": "4% of new city buses",
+      "growth_trajectory": "Peaked in 2025, expected decline from 2026",
+      "tco_disadvantage": "41% higher than BEV over lifetime",
+      "infrastructure": "Complex and expensive hydrogen refueling stations",
+      "major_manufacturers": ["Solaris (65% market share)", "Van Hool (bankrupt)", "Hyundai (entering Europe)"],
+      "operational_challenges": "Higher fuel costs, supply quality issues, maintenance complexity",
+      "trend": "New orders nearly nonexistent in 2025, delivery pipeline from earlier orders draining"
+    },
+    "timeline": {
+      "2019": "EU Clean Vehicles Directive adopted, electric buses at 12% market share",
+      "2023": "Fuel cell bus registrations baseline year, hybrid still at 22%",
+      "2024": "378 fuel cell buses registered in Europe (+82% YoY), battery electric bus share crosses 50% of city bus market",
+      "2025": "Peak fuel cell bus deliveries (4% share), 60% ZE city buses, 408 FC buses in Q1-Q3 alone but new orders vanishing",
+      "2026_onwards": "Fuel cell bus deliveries expected to decline as order pipeline drains, battery electric continues growth toward 100% ZE by 2028"
+    }
+  }
+}

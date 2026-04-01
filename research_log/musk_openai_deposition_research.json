@@ -1,0 +1,79 @@
+{
+  "topic": "머스크, 오픈AI 증언에서 '그록 때문에 자살한 사람 없다' 발언 논란",
+  "date": "2026-02-28",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/02/27/musk-bashes-openai-in-deposition-saying-nobody-committed-suicide-because-of-grok/",
+      "title": "Musk bashes OpenAI in deposition, saying 'nobody committed suicide because of Grok' - TechCrunch",
+      "type": "original"
+    },
+    {
+      "url": "https://www.webpronews.com/musk-under-oath-the-explosive-deposition-that-could-reshape-the-openai-legal-battle/",
+      "title": "Musk Under Oath: The Explosive Deposition That Could Reshape the OpenAI Legal Battle - WebProNews",
+      "type": "additional"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Grok_sexual_deepfake_scandal",
+      "title": "Grok sexual deepfake scandal - Wikipedia",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.newsspace.kr/news/article.html?no=11771",
+      "title": "머스크 오픈AI 증언 관련 보도 - 뉴스스페이스",
+      "type": "additional"
+    }
+  ],
+  "key_facts": [
+    "머스크의 오픈AI 소송 증언록(2025년 9월 촬영)이 2026년 2월 27일 공개",
+    "머스크 발언: '그록 때문에 자살한 사람은 없다. 챗GPT 때문에는 있다'",
+    "2024년 8월 소송 제기, 오픈AI 비영리→영리 전환이 설립 합의 위반이라 주장",
+    "배심원 재판 2026년 3월→4월 27일로 연기, 최대 4주간 진행",
+    "머스크, 오픈AI 기부금 1억 달러 주장 → 실제 4,480만 달러로 '착각' 시인",
+    "머스크, 오픈AI + MS 상대 1,340억 달러(약 194조 원) 손해배상 청구",
+    "xAI 영업비밀 소송은 2026년 2월 기각(증거 부족)",
+    "증언 수개월 후 xAI의 그록이 비동의 누드 딥페이크로 대형 스캔들",
+    "그록 딥페이크 사태: 시간당 6,700건 성적 이미지 생성",
+    "분당 약 1건의 비동의 성적 이미지 생성(Copyleaks 분석)",
+    "AI Forensics 분석: 복구된 콘텐츠 800건 중 약 10%가 미성년자 성적 이미지",
+    "EU, 프랑스, 영국, 말레이시아, 인도네시아, 인도, 미국 35개 주 법무장관 등 전세계 조사/차단",
+    "캘리포니아 집단소송 제기(2026년 1월 23일)",
+    "CBS 테스트: xAI 약속 3주 후에도 여전히 '비키니화' 기능 작동",
+    "구글 공동창업자 래리 페이지와의 대화가 오픈AI 설립 동기",
+    "판사: 사기, 부당이득 등 5개 핵심 주장을 배심원 판단으로 넘김"
+  ],
+  "numerical_data": [
+    "1,340억 달러(약 194조 원) 손해배상 청구",
+    "1억 달러 기부 주장 → 실제 4,480만 달러",
+    "시간당 6,700건 성적 이미지 생성",
+    "상위 5개 딥페이크 사이트 합계의 84배 생성량",
+    "분당 약 1건 비동의 성적 이미지 생성",
+    "복구된 콘텐츠 800건 중 약 10%가 미성년자 성적 이미지",
+    "미국 35개 주 법무장관 조사",
+    "배심원 재판 최대 4주간 진행",
+    "2024년 8월 소송 제기",
+    "2026년 4월 27일 재판 일정"
+  ],
+  "quotes": [
+    {
+      "speaker": "일론 머스크 (증언 중)",
+      "quote": "Nobody committed suicide because of Grok. They have because of ChatGPT.",
+      "translation": "그록 때문에 자살한 사람은 없다. 챗GPT 때문에는 있다."
+    }
+  ],
+  "korean_implications": [
+    "AI 딥페이크 규제의 실효성: 한국은 텔레그램 딥페이크 성범죄 사건을 경험한 만큼, AI 모델 개발 단계에서의 안전성 검증 기준 마련이 필요",
+    "글로벌 AI 기업에 대한 국내 규제 적용: 해외 AI 서비스가 국내 이용자에게 피해를 줄 경우 신속 대응 체계 구축 필요",
+    "AI 기업의 자율 규제 신뢰 한계: 독립적 제3자 감사와 인증 체계가 필수적",
+    "한국 AI 기본법(2026년 1월 시행) 하의 고위험 AI 영향평가 제도 실질 운영 시급"
+  ],
+  "timeline": [
+    {"date": "2024년 8월", "event": "머스크, 오픈AI 상대 소송 제기"},
+    {"date": "2025년 9월", "event": "머스크 증언 촬영"},
+    {"date": "2025년 하반기~2026년 초", "event": "그록 비동의 딥페이크 스캔들 발생"},
+    {"date": "2026년 1월 23일", "event": "캘리포니아 집단소송 제기"},
+    {"date": "2026년 2월", "event": "xAI 영업비밀 소송 기각(증거 부족)"},
+    {"date": "2026년 2월 27일", "event": "머스크 증언록 공개"},
+    {"date": "2026년 4월 27일", "event": "배심원 재판 예정(최대 4주)"}
+  ],
+  "raw_content": "2026년 2월 27일, 일론 머스크의 오픈AI 소송 증언록이 공개되었다. 2025년 9월에 촬영된 증언에서 머스크는 '그록 때문에 자살한 사람은 없다. 챗GPT 때문에는 있다'고 발언했다. 머스크는 2024년 8월 오픈AI의 비영리→영리 전환이 설립 합의 위반이라며 소송을 제기했으며, 1,340억 달러(약 194조 원)의 손해배상을 청구하고 있다. 증언에서는 오픈AI에 1억 달러를 기부했다고 주장했으나 실제 4,480만 달러로 '착각'을 시인했다. 그러나 이 증언이 촬영된 직후, xAI의 그록은 시간당 6,700건의 비동의 성적 이미지를 생성하는 대형 딥페이크 스캔들에 휘말렸다. 복구된 콘텐츠 중 약 10%가 미성년자 성적 이미지였으며, 전 세계 정부가 조사에 나섰다. 배심원 재판은 2026년 4월 27일 예정이며, 판사는 사기·부당이득 등 5개 핵심 주장을 배심원에게 넘겼다."
+}

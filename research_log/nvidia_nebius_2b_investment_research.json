@@ -1,0 +1,204 @@
+{
+  "topic": "Nvidia invests $2B in Nebius — neocloud AI infrastructure expansion",
+  "research_date": "2026-03-13",
+  "announcement_date": "2026-03-11",
+
+  "deal_details": {
+    "investment_amount": "$2 billion",
+    "investor": "NVIDIA (NASDAQ: NVDA)",
+    "target": "Nebius Group N.V. (NASDAQ: NBIS)",
+    "deal_structure": "Pre-funded warrants exercisable into 21,065,936 Nebius Class A ordinary shares at $0.0001 per share exercise price",
+    "equity_stake": "approximately 8.3%",
+    "lockup_period": "6 months on both warrants and acquired shares",
+    "sec_filing": "Exempt SEC offering without share registration",
+    "nebius_pre_announcement_valuation": "approximately $24 billion",
+    "nebius_post_announcement_market_cap": "approximately $28 billion",
+    "stock_reaction": "Nebius shares popped 16% on announcement day (March 11, 2026)",
+    "use_of_proceeds": "Develop full-stack AI cloud platform and build new greenfield data centers",
+    "capacity_target": "Deploy more than 5 gigawatts of NVIDIA-powered compute capacity by end of 2030"
+  },
+
+  "partnership_scope": {
+    "collaboration_areas": [
+      "AI Factory Design & Support — access to partner design materials, design review processes, early samples, system software support, regular business/technical reviews",
+      "Inference & Agentic AI — development of best-in-class inference stack with optimized models and libraries",
+      "AI Infrastructure Deployment — multiple generations of NVIDIA infrastructure across Nebius global platform, early access to NVIDIA Rubin platform, Vera CPUs, and BlueField storage systems",
+      "Fleet Management — GPU health monitoring and software optimization across Nebius systems"
+    ],
+    "technology_access": ["NVIDIA Rubin platform (next-gen)", "NVIDIA Vera CPUs", "BlueField Storage Systems"]
+  },
+
+  "executive_quotes": {
+    "jensen_huang_nvidia_ceo": "AI is at another inflection point — agentic AI, driving incredible compute demand and accelerating infrastructure buildout. Nebius is building an AI cloud designed for the agentic era, fully integrated from silicon to software and powered by NVIDIA's next-generation accelerated compute. Together, we are scaling the cloud to meet the surging global demand for intelligence.",
+    "arkady_volozh_nebius_ceo": "Nebius has been built for AI since day one — not adapted from a general-purpose cloud, but designed for what developers actually need. Now with NVIDIA, we are extending that throughout the stack — from gigawatt-scale AI factories to inference and software — as we build one of the first and largest clouds for all AI builders everywhere."
+  },
+
+  "nebius_company_profile": {
+    "full_name": "Nebius Group N.V.",
+    "ticker": "NASDAQ: NBIS",
+    "headquarters": "Amsterdam, Netherlands",
+    "other_offices": ["Israel", "United States"],
+    "ceo": "Arkady Volozh",
+    "origin": "Spun off from Yandex N.V., the Dutch parent company of Russian search engine Yandex (founded 1997, Dutch parent incorporated 2007)",
+    "spinoff_history": {
+      "background": "After Russia's February 2022 Ukraine invasion triggered EU sanctions on co-founder Arkady Volozh. Volozh publicly condemned Russia's invasion. Kremlin attempted to seize control of Yandex.",
+      "restructuring": "In a compromise, Volozh divested entirely from the Russian business while retaining cloud and data center operations under new name.",
+      "russian_sale": "July 2024 — sold entire Russian Yandex business to local consortium for $5.2 billion",
+      "name_change": "August 2024 — renamed from Yandex N.V. to Nebius Group N.V.",
+      "sanctions_lifted": "March 2024 — Volozh's EU sanctions lifted",
+      "trading_resumed": "October 2024 — Nebius resumed trading on Nasdaq",
+      "netherlands_support": "Netherlands government issued hundreds of work permits for Yandex employees relocating to Amsterdam in 2022"
+    },
+    "subsidiaries": ["Avride (autonomous vehicles)", "TripleTen (edtech)", "stakes in Toloka and ClickHouse"],
+    "business_description": "AI cloud company delivering unified platform spanning complete AI journey — data, model training/tuning, production runtime, deployment. Operates servers and data centers for AI developers."
+  },
+
+  "nebius_financials": {
+    "q4_2025_revenue": "$227.7 million (547% year-over-year increase)",
+    "q4_2025_net_loss": "$249.6 million",
+    "q4_2025_capex": "$2.1 billion (for H200 and Blackwell GPUs)",
+    "q4_2025_adjusted_ebitda": "Turned positive for the first time — margin expanded from 19% in Q3 to 24% in Q4",
+    "2025_exit_arr": "$1.25 billion annualized run-rate revenue (exceeded own guidance)",
+    "2026_arr_guidance": "$7 billion to $9 billion",
+    "price_to_sales_ratio": "approximately 43x",
+    "major_contracts": {
+      "total": "Over $20 billion in AI infrastructure contracts",
+      "microsoft": "Multi-billion dollar agreement for AI infrastructure",
+      "meta": "Multi-billion dollar agreement",
+      "nvidia": "$2 billion strategic investment (March 2026)"
+    },
+    "prior_nvidia_investment": "December 2024 — Nebius closed $700 million funding round including NVIDIA as investor (~0.5% equity stake, ~$33 million value)"
+  },
+
+  "nebius_infrastructure": {
+    "active_power_capacity": "170 megawatts at year-end 2025",
+    "contracted_capacity": "More than 2 gigawatts",
+    "2026_target": "Connect 1 gigawatt in 2026",
+    "2030_target": "Deploy 5+ gigawatts of NVIDIA-powered capacity",
+    "missouri_facility": {
+      "location": "Near Independence, Missouri (Kansas City area)",
+      "size": "400 acres",
+      "capacity": "1.2 gigawatts",
+      "status": "City-council approval secured",
+      "power_delivery": "Second half of 2026"
+    }
+  },
+
+  "nvidia_neocloud_investment_pattern": {
+    "pattern_description": "Jensen Huang has turned the $2 billion strategic investment into a repeating transaction, building a portfolio of companies whose core business involves buying NVIDIA hardware at scale",
+    "investments": [
+      {
+        "company": "Synopsys",
+        "amount": "$2 billion",
+        "date": "December 2025",
+        "description": "Chip design firm"
+      },
+      {
+        "company": "CoreWeave",
+        "amount": "$2 billion",
+        "date": "January 2026",
+        "description": "Neocloud — structurally similar warrant arrangement with multi-gigawatt commitment"
+      },
+      {
+        "company": "Lumentum",
+        "amount": "$2 billion",
+        "date": "March 2026 (week before Nebius)",
+        "description": "Photonics/optical networking for AI data centers"
+      },
+      {
+        "company": "Coherent",
+        "amount": "$2 billion",
+        "date": "March 2026 (week before Nebius)",
+        "description": "Photonics/optical networking for AI data centers"
+      },
+      {
+        "company": "Nebius Group",
+        "amount": "$2 billion",
+        "date": "March 11, 2026",
+        "description": "AI cloud infrastructure (neocloud)"
+      },
+      {
+        "company": "OpenAI",
+        "amount": "$30 billion (part of $110 billion round)",
+        "date": "2026",
+        "description": "AI research company"
+      },
+      {
+        "company": "Anthropic",
+        "amount": "Up to $10 billion planned",
+        "date": "2026",
+        "description": "AI safety research company"
+      }
+    ]
+  },
+
+  "neocloud_market_landscape": {
+    "market_size_2026": "$35.22 billion (USD)",
+    "market_size_2025": "$24.07 billion (USD)",
+    "market_size_2031_projection": "$236.53 billion (USD)",
+    "cagr_2026_2031": "46.37%",
+    "market_size_2030_abi_research": "approximately 90조원 (KRW)",
+    "definition": "GPU-as-a-Service (GPUaaS) providers specializing in AI and HPC workloads, offering flexible, regional, and performance-optimized alternatives to traditional hyperscalers",
+    "leading_players": ["CoreWeave", "Nebius", "Lambda Labs", "Nscale", "Civo", "Crusoe Cloud", "Vultr"],
+    "competitor_details": {
+      "coreweave": {
+        "funding": "$1.1 billion Series C at $19 billion valuation",
+        "plans": "$6 billion data center campus in Pennsylvania; $3.4 billion UK expansion",
+        "nvidia_investment": "$2 billion (January 2026)"
+      },
+      "lambda_labs": {
+        "funding": "$480 million to install 65,000 NVIDIA H100 GPUs",
+        "plans": "Next-gen AI factory in Kansas City, Missouri — 10,000 NVIDIA Blackwell Ultra GPUs, 24 MW capacity (expandable to 100 MW)"
+      }
+    }
+  },
+
+  "korean_angle": {
+    "korean_neocloud_startups": {
+      "vessl_ai": {
+        "name": "베슬AI (VESSL AI)",
+        "services": "GPU 클라우드 서비스 공식 출시",
+        "gpu_plan": "연내 H200, B200, B300 등 최신 GPU 1만 장 규모 인프라 구축 계획",
+        "data_centers": "미국, 이스라엘, 핀란드 등 6개 지역 데이터센터 계약 체결",
+        "customers": "100여 개 기업과 연구기관 이용",
+        "revenue_growth": "2025년 매출 전년 대비 3.4배 성장",
+        "tech": "에너지 효율 개선을 위한 그리드 인지형 MLOps 솔루션 개발 중"
+      },
+      "mondrian_ai": {
+        "name": "몬드리안에이아이 (Mondrian AI)",
+        "strategy": "네오클라우드를 차세대 성장 축으로 설정",
+        "gpu_plan": "엔비디아 B300 GPU 클러스터 구축 추진",
+        "funding": "150억원 규모 시리즈B 투자 유치",
+        "product": "델 테크놀로지스 인프라와 자체 플랫폼 결합한 '몬박스' 개발",
+        "customers": "서울과학기술대학교, 성균관대학교 등"
+      }
+    },
+    "korean_major_cloud_players": {
+      "naver_kt_nhn": "GPU 기반 AI 인프라와 공공 클라우드 전환 수요를 양축으로 외형 확대 및 수익성 개선 추진. AI 중심 플랫폼 사업자로의 전환 본격화"
+    },
+    "government_policy": {
+      "budget": "1조 4,600억원 재정 투입",
+      "gpu_plan": "연내 GPU 1만 장 확보",
+      "supercomputer": "2026년 상반기 GPU 8,500장 규모 슈퍼컴 6호기 구축",
+      "procurement": "GPU 구매 등을 위한 클라우드 기업 공모·선정 추진"
+    },
+    "risks": ["GPU 확보 비용 상승", "전력비 상승", "엔비디아 의존도 (공급 집중 리스크)"]
+  },
+
+  "sources": [
+    {"url": "https://nvidianews.nvidia.com/news/nvidia-and-nebius-partner-to-scale-full-stack-ai-cloud", "title": "NVIDIA Newsroom - Official Announcement", "type": "original"},
+    {"url": "https://nebius.com/newsroom/nvidia-and-nebius-partner-to-scale-full-stack-ai-cloud", "title": "Nebius Newsroom - Official Announcement", "type": "original"},
+    {"url": "https://thenextweb.com/news/nvidia-invests-2-billion-in-nebius", "title": "The Next Web - NVIDIA invests $2B in Nebius", "type": "additional"},
+    {"url": "https://www.cnbc.com/2026/03/11/nebius-nvidia-ai-cloud.html", "title": "CNBC - Nebius stock pops 16%", "type": "additional"},
+    {"url": "https://247wallst.com/investing/2026/03/11/after-2-billion-nvidia-investment-nebius-group-just-became-the-real-neocloud-winner/", "title": "24/7 Wall St - Nebius Neocloud Winner", "type": "additional"},
+    {"url": "https://www.fool.com/investing/2026/03/11/nvidia-just-poured-2-billion-into-this-28-billion/", "title": "Motley Fool - Nvidia $2B into $28B AI Cloud Company", "type": "additional"},
+    {"url": "https://ciente.io/news/nvidias-2-billion-nebius-bet-fits-a-pattern-jensen-huang-has-been-running-for-months", "title": "Ciente - NVIDIA's $2B Pattern", "type": "analysis"},
+    {"url": "https://invezz.com/news/2026/03/12/how-nvidia-is-financing-the-ai-boom-with-billions-in-investments-in-global-startups/", "title": "Invezz - NVIDIA financing the AI boom", "type": "analysis"},
+    {"url": "https://en.wikipedia.org/wiki/Nebius_Group", "title": "Wikipedia - Nebius Group", "type": "background"},
+    {"url": "https://techcrunch.com/2024/07/21/from-yandexs-ashes-comes-nebius-a-startup-with-plans-to-be-a-european-ai-compute-leader/", "title": "TechCrunch - From Yandex's ashes comes Nebius", "type": "background"},
+    {"url": "https://zdnet.co.kr/view/?no=20260301075936", "title": "ZDNet Korea - 글로벌 AI 투자 네오클라우드 한국 스타트업", "type": "korean_angle"},
+    {"url": "https://zdnet.co.kr/view/?no=20260212152003", "title": "ZDNet Korea - 한국 클라우드 AI 인프라 실적", "type": "korean_angle"},
+    {"url": "https://www.mordorintelligence.com/industry-reports/neocloud-market", "title": "Mordor Intelligence - Neocloud Market Report", "type": "market_data"},
+    {"url": "https://seekingalpha.com/article/4840996-nebius-vs-coreweave-the-neocloud-battle-shaping-the-future-of-ai-infrastructure", "title": "Seeking Alpha - Nebius vs CoreWeave", "type": "analysis"}
+  ]
+}

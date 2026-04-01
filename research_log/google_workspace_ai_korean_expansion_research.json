@@ -1,0 +1,191 @@
+{
+  "topic": "Google Workspace AI 한국어 지원 확대 및 AI Expanded Access 애드온",
+  "research_date": "2026-03-05",
+  "original_url": "https://www.theverge.com/tech/889339/google-canvas-ai-mode-search-us-launch",
+  "note": "원본 URL은 Google Canvas AI Mode 관련 기사. 유저가 제공한 맥락(한국어 워크스페이스 AI 확대)에 따라 관련 토픽을 별도 조사함.",
+  "key_facts": {
+    "korean_language_features": {
+      "google_meet_ask_gemini": {
+        "description": "Ask Gemini in Google Meet에 한국어 지원 추가",
+        "rollout_date": "2026년 2월 초",
+        "supported_languages": ["영어", "프랑스어", "독일어", "이탈리아어", "일본어", "한국어", "포르투갈어", "스페인어"],
+        "limitation": "회의당 1개 언어만 지원 (다국어 동시 사용 불가)",
+        "initial_launch": "2025년 9월 Business Plus 전용으로 최초 출시",
+        "expansion": "2026년 1월 말 Business Standard로 확대, 모바일 지원 추가",
+        "features": ["회의 목표 및 주제 빠른 브리핑", "핵심 요약 및 액션 아이템 하이라이트", "늦게 참여 시 캐치업 지원"]
+      },
+      "google_meet_suggested_next_steps": {
+        "description": "Take Notes for Me 사용 시 제안된 다음 단계 기능 한국어 지원",
+        "supported_languages": ["프랑스어", "독일어", "이탈리아어", "일본어", "한국어", "포르투갈어", "스페인어"],
+        "feature": "AI가 자동으로 다음 단계, 후속 조치, 액션 아이템을 식별 및 정리"
+      },
+      "google_chat_summaries": {
+        "description": "Google Chat 대화 요약 한국어 지원",
+        "feature": "홈 뷰에서 Gemini 기반 프리뷰 요약 제공",
+        "supported_languages": ["한국어", "프랑스어", "이탈리아어", "일본어"],
+        "side_panel_languages": ["한국어", "스페인어", "포르투갈어", "이탈리아어", "독일어", "일본어", "프랑스어"]
+      },
+      "google_vids_korean_voice": {
+        "description": "Google Vids AI 아바타 및 음성 내레이션 한국어 지원",
+        "rollout_date_rapid": "2026년 2월 24일 (신속 릴리스)",
+        "rollout_date_scheduled": "2026년 3월 9일 (예약 릴리스)",
+        "supported_languages": ["영어", "스페인어", "포르투갈어", "프랑스어", "독일어", "이탈리아어", "한국어", "일본어"],
+        "usage_limits": "주 20회, 클립당 최대 30초",
+        "avatar_styles": "12개 신규 아바타 (2D/3D 카툰 스타일 + 기존 포토리얼리스틱)",
+        "promotional_access_end": "2026년 5월 31일까지 Business Starter, Enterprise Starter 등에 프로모션 액세스"
+      },
+      "gemini_side_panel": {
+        "description": "Google Workspace 앱 사이드 패널에서 Gemini 한국어 지원",
+        "supported_apps": ["Google Docs", "Google Sheets", "Google Drive", "Gmail", "Google Slides", "Google Chat"],
+        "user_reach": "10억 명 이상의 사용자가 모국어로 Gemini 접근 가능"
+      },
+      "gmail_help_me_write": {
+        "description": "Gmail 'Help me write' 기능 한국어 지원",
+        "source": "workspaceupdates.googleblog.com/2025/04/help-me-write-gmail-language-expansion.html"
+      },
+      "gmail_proofread": {
+        "description": "Gmail 교정 기능 확장 - 문장 명확성, 능동태 변환, 구조, 단어 선택 제안",
+        "rollout_date": "2026년 2월 4일부터"
+      }
+    },
+    "ai_expanded_access_addon": {
+      "name": "AI Expanded Access",
+      "price": "사용자당 월 $20 (연간 약정 기준 시작가)",
+      "effective_date": "2026년 3월 1일",
+      "description": "고급 AI 기능에 대한 높은 사용 한도를 제공하는 유료 부가기능",
+      "included_features": {
+        "image_generation": "나노 바나나 프로(Nano Banana Pro)를 이용한 고급 이미지 생성 - 월 500건",
+        "video_generation": "Veo 3.1을 이용한 AI 동영상 및 AI 아바타 생성 - 월 500건",
+        "gemini_app": "Gemini 3 Pro 심층 추론 기능 접근",
+        "notebooklm": "대규모 소스 라이브러리에서 인사이트 추출, 오디오 개요/인포그래픽/마인드맵 생성",
+        "workspace_studio": "월 10,000건 플로우 실행 - 이메일 자동 분류, 사전 회의 브리프, 후속 작업 자동 생성",
+        "flow": "월 2,000 크레딧 (일부 소스에서는 25,000 크레딧)",
+        "speech_translation": "실시간 음성 번역 (화자 톤과 음성 유지)"
+      },
+      "eligible_plans": ["Business Standard", "Business Plus", "Enterprise Standard", "Enterprise Plus"],
+      "previous_model": "Gemini AI 별도 추가기능이 사용자당 월 $30이었음 → 이제 기본 AI 기능은 플랜에 포함",
+      "standard_features_free": "Gmail 'Help me write', Meet 'Take notes for me' 등 기본 AI 기능은 추가 비용 없이 유지"
+    },
+    "ai_ultra_access": {
+      "name": "AI Ultra Access",
+      "description": "최고 수준의 AI 기능 접근 - 개발자, AI 엔지니어, 크리에이티브 팀 대상",
+      "additional_features": ["우선 트래픽 및 신규 모델 최초 접근", "Google Antigravity (에이전틱 개발 플랫폼)", "Gemini CLI", "Gemini Code Assist", "Whisk - 월 25,000 크레딧 (Flow와 공유)", "월 25,000 Flow 크레딧"],
+      "price": "미공개 (AI Expanded Access보다 상위 티어)"
+    },
+    "workspace_pricing_changes_2026": {
+      "effective_date": "2026년 3월 17일 (월간 요금제)",
+      "business_starter": {"old": "$6/사용자/월", "new": "$8/사용자/월", "increase": "33%"},
+      "business_standard": {"old": "$12/사용자/월", "new": "$14/사용자/월", "increase": "16.7%"},
+      "business_plus": {"old": "$18/사용자/월", "new": "$22/사용자/월", "increase": "22%"},
+      "note": "가격 인상에 Gemini AI 기능이 기본 포함됨. AI 기능을 끄더라도 인상된 가격이 적용됨."
+    },
+    "student_plan": {
+      "name": "Google AI Pro 학생 무료 체험",
+      "duration": "12개월 무료",
+      "included_features": ["Gemini 3.1 Pro", "무제한 이미지 업로드", "NotebookLM (5배 동영상/오디오 개요 용량)", "Deep Research", "Gemini Live", "2TB Google One 스토리지"],
+      "signup_deadline": "2026년 4월 30일 (일부 지역은 2026년 1월 31일)",
+      "post_trial_price": "$19.99/월 자동 갱신",
+      "eligibility": "적격 고등교육기관 재학생, 18세 이상, SheerID 인증",
+      "available_countries": "120개 이상 국가 (북미, 유럽, 아시아, 아프리카, 중동)",
+      "note": "2025년 10월 6일에 1차 프로그램 만료 후 2026년 재개"
+    },
+    "data_regions": {
+      "total_count": 12,
+      "supported_regions": [
+        "미국(US)", "캐나다(Canada)", "영국(UK)", "독일(Germany)",
+        "프랑스(France)", "네덜란드(Netherlands)", "스위스(Switzerland)",
+        "일본(Japan)", "호주(Australia)", "싱가포르(Singapore)",
+        "브라질(Brazil)", "한국(South Korea)"
+      ],
+      "description": "Gemini 기능이 조직의 데이터 지역화 요구 사항을 준수하며, 관리자가 OU 수준까지 세분화된 제어 가능",
+      "initial_announcement": "2025년 6월"
+    },
+    "gemini_conversation_history": {
+      "description": "Workspace 앱 Gemini 사이드 패널에 대화 기록 기능 추가",
+      "alpha_rollout": "2026년 3월 3일 (Gemini Alpha 사용자)",
+      "general_rollout": "2026년 3월 17일 (일반 사용자)"
+    }
+  },
+  "quotes": {
+    "renata_marques_natura_cio": "팀이 미처 고려하지 않았던 분석적 질문을 표면화하는 데 도움이 되며, 콘텐츠가 부족한 상태에서도 아이디어 생성과 템플릿 작성을 요청할 수 있다",
+    "google_official": "10만 개 이상의 조직이 현재 Gemini for Google Workspace를 사용 중이며, 이번 확장으로 10억 명 이상의 사용자가 접근 가능해진다",
+    "gowid_context": "일반적인 업무 용도로는 추가 비용 없이 충분히 활용할 수 있다 (기본 AI 기능 관련)"
+  },
+  "sources": [
+    {
+      "url": "https://workspaceupdates.googleblog.com/2026/01/ask-gemini-google-meet-expansion-business-standard.html",
+      "title": "Google Workspace Updates: Ask Gemini in Meet expansion",
+      "type": "original"
+    },
+    {
+      "url": "https://workspaceupdates.googleblog.com/2026/02/google-workspace-ai-expanded-access.html",
+      "title": "Google Workspace Updates: AI Expanded Access add-on",
+      "type": "original"
+    },
+    {
+      "url": "https://workspaceupdates.googleblog.com/2026/02/vids-avatars-voiceovers-new-languages.html",
+      "title": "Google Workspace Updates: Vids 아바타/음성 7개 신규 언어",
+      "type": "original"
+    },
+    {
+      "url": "https://workspace.google.com/blog/product-announcements/gemini-google-workspace-now-supports-additional-languages",
+      "title": "Google Workspace Blog: Gemini 7개 신규 언어 지원",
+      "type": "original"
+    },
+    {
+      "url": "https://knowledge.workspace.google.com/admin/getting-started/editions/compare-google-ai-expansion-add-ons",
+      "title": "Google Help: AI expansion add-ons 비교",
+      "type": "original"
+    },
+    {
+      "url": "https://workspaceupdates.googleblog.com/2025/06/data-regions-support-for-gemini-features-in-google-workspace.html",
+      "title": "Google Workspace Updates: Gemini 데이터 리전 지원",
+      "type": "original"
+    },
+    {
+      "url": "https://www.thurrott.com/a-i/313454/gemini-for-google-workspace-adds-support-for-7-new-languages",
+      "title": "Thurrott: Gemini 7개 신규 언어 지원",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.androidauthority.com/ask-gemini-in-google-meet-expansion-3634585/",
+      "title": "Android Authority: Ask Gemini in Meet expansion",
+      "type": "additional"
+    },
+    {
+      "url": "https://gadgetbond.com/google-workspace-ai-expanded-access/",
+      "title": "GadgetBond: AI Expanded Access 상세 분석",
+      "type": "additional"
+    },
+    {
+      "url": "https://blog.suitebriar.com/google-ai-portfolio-workspace-expanded-ultra-enterprise",
+      "title": "SuiteBriar: Google AI Portfolio 가격 비교",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.ofzenandcomputing.com/google-workspace-price-increase/",
+      "title": "Ofzen: Google Workspace 2026 가격 인상",
+      "type": "additional"
+    },
+    {
+      "url": "https://blog.gowid.com/구글-워크스페이스-ai-기능-2026년에-이렇게-달라졌어요/",
+      "title": "고위드 블로그: 구글 워크스페이스 AI 기능 2026년 변화",
+      "type": "additional_korean"
+    },
+    {
+      "url": "https://www.cio.com/article/3610836/구글-클라우드-구글-워크스페이스용-제미나이-사이.html",
+      "title": "CIO Korea: 구글 워크스페이스용 제미나이 한국어 지원",
+      "type": "additional_korean"
+    },
+    {
+      "url": "https://gemini.google/students/",
+      "title": "Google: Gemini for Students",
+      "type": "original"
+    },
+    {
+      "url": "https://www.tomsguide.com/ai/gemini-ai-pro-is-free-for-students-for-one-year-heres-how-to-get-the-gemini-3-upgrade-right-now",
+      "title": "Tom's Guide: Gemini AI Pro 학생 무료 제공",
+      "type": "additional"
+    }
+  ]
+}

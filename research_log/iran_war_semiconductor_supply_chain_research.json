@@ -1,0 +1,187 @@
+{
+  "topic": "Iran war threatens global semiconductor supply chain — Samsung/SK Hynix $200B+ impact",
+  "research_date": "2026-03-13",
+  "status": "complete",
+
+  "crisis_timeline": {
+    "2026-02-15_to_20": "Iran triples oil exports and reduces storage to minimize disruption risk ahead of anticipated conflict",
+    "2026-02-28": "US-Israel joint military strikes on Iran, including killing of Supreme Leader Ali Khamenei. Strait of Hormuz crisis begins",
+    "2026-03-02": "QatarEnergy halts production at Ras Laffan Industrial City after Iranian drone strikes. Force majeure declared. IRGC officially confirms Strait of Hormuz closure, threatening any ship that passes. Tanker traffic drops ~70%, then to near zero. 150+ ships anchor outside strait",
+    "2026-03-03": "KOSPI plunges 7.24% (452.22 points). $270B wiped from South Korean market in single day",
+    "2026-03-04": "KOSPI falls another 12.1% to 5,093.54. Circuit breaker triggered. Worst two-day streak since 2008 (18% combined decline)",
+    "2026-03-05": "IRGC announces selective closure — Strait of Hormuz closed only to US, Israel, and Western allies. South Korea industry ministry begins reviewing 14 Middle East-dependent supply chain items",
+    "2026-03-06": "Iranian drone strikes hit three AWS data centers in UAE and Bahrain — first known direct military attack on US cloud provider infrastructure",
+    "2026-03-09": "Third KOSPI sidecar activation in March at 9:06am. KOSPI down 354.34 points (6.36%) to 5,229.53. Samsung -7.86% to 173,400 won. SK Hynix -8.01% to 850,000 won. Philadelphia Semiconductor Index -3.93%, Nvidia -3.01%, Micron -6.74%",
+    "2026-03-10": "US military intelligence reports Iran planting naval mines in Strait of Hormuz. Iranian kamikaze drone boats deployed",
+    "2026-03-11": "Iran fires missiles and drones at Gulf nations. Ship hit in Strait of Hormuz",
+    "2026-03-12": "Six vessels attacked. Reports of Iranian drone boats and sea mines"
+  },
+
+  "material_supply_disruptions": {
+    "helium": {
+      "source": "Qatar (Ras Laffan Industrial City)",
+      "global_share": "30%+ of global supply (one of only two plants producing semiconductor-grade helium)",
+      "production_capacity": "Up to 17 metric tons/day of liquid helium",
+      "usage_in_chips": "Ionized helium used to etch silicon wafers; essential for heat transfer in chip manufacturing; no substitutes exist",
+      "status": "Offline since March 2, 2026 after drone strikes",
+      "recovery_estimate_best_case": "2 weeks if conflict resolves and equipment undamaged",
+      "recovery_estimate_likely": "Minimum 2-3 month production shutdown; 4-6 months before supply chain normalizes",
+      "recovery_estimate_worst_case": "1+ year if helium or natural gas equipment physically damaged",
+      "expert_quote": "Phil Kornbluth: 'It is getting hard to imagine that the world is not looking at a minimum two-to-three month shutdown of helium production and a four-to-six month period before the helium supply chain returns to normal'",
+      "additional_disruption": "Polymers, methanol also face Qatar-related supply disruptions"
+    },
+    "bromine": {
+      "sources": "Israel and Jordan",
+      "global_share": "~66% (two-thirds) of world bromine production (USGS data)",
+      "usage_in_chips": "Key process chemistry in semiconductor manufacturing, especially advanced nodes",
+      "status": "At risk but currently limited direct disruption",
+      "expert_quote": "Ray Wang (SemiAnalysis): 'A prolonged regional conflict could potentially disrupt chipmakers' manufacturing regarding sourcing materials like Helium and Bromine'"
+    },
+    "south_korea_14_items": {
+      "detail": "South Korea's Ministry of Trade, Industry and Energy reviewing supply conditions for 14 items with high Middle East dependence, including helium, bromine, and semiconductor inspection equipment",
+      "source": "Kim Young-bae (ruling party lawmaker), March 5, 2026",
+      "mitigation": "Some inspection components importable from US; some chemicals supplemented via domestic production or existing inventories"
+    },
+    "additional_materials": {
+      "sulfuric_acid": "Prolonged disruption in Gulf refining could choke sulfuric acid supplies, cascading effects on electrification and digital infrastructure",
+      "ev_batteries": "EV batteries and semiconductors for 2026 production stranded in the Gulf"
+    }
+  },
+
+  "strait_of_hormuz_impact": {
+    "oil_transport_share": "20% of global oil and LNG supply passes through the strait",
+    "oil_price": "Brent crude climbed above $100/barrel",
+    "historical_comparison": "Largest oil supply disruption in history — double the 1956 Suez crisis record",
+    "south_korea_dependency": "South Korea imports ~70% of crude from Middle East, much through Strait of Hormuz",
+    "shipping_status": "Traffic dropped to near zero after IRGC closure announcement"
+  },
+
+  "korean_chipmaker_impact": {
+    "combined_market_cap_loss": "$200 billion+ wiped from Samsung + SK Hynix combined market value since war began",
+    "samsung_electronics": {
+      "stock_decline_since_war": "-20.7%",
+      "march_9_single_day": "-7.86% (14,800 won drop to 173,400 won)",
+      "march_4_single_day": "~-12%"
+    },
+    "sk_hynix": {
+      "stock_decline_since_war": "-21.4%",
+      "march_9_single_day": "-8.01% (74,000 won drop to 850,000 won)",
+      "current_market_cap": "659.38 trillion KRW (~$434.30B USD) as of March 12",
+      "helium_response": "SK Hynix states they have 'sufficient helium inventory' and diverse supply chain to weather prolonged disruption"
+    },
+    "kospi_total": {
+      "two_day_crash_march_3_4": "-18% (worst since 2008)",
+      "march_3": "-7.24% (452.22 points)",
+      "march_4": "-12.1% (to 5,093.54). Circuit breaker triggered",
+      "march_9": "-6.36% (354.34 points to 5,229.53). Third sidecar activation in March",
+      "total_wiped_march_3": "$270 billion in single day"
+    },
+    "investor_flows_march_9": {
+      "foreign_investors": "Sold 587.8 billion won",
+      "institutional_investors": "Sold 316 billion won",
+      "retail_investors": "Bought 883.4 billion won (8th consecutive session of net buying)"
+    }
+  },
+
+  "hbm_contract_status": {
+    "sk_hynix_nvidia_share": "~70% of NVIDIA's HBM4 demand for Vera Rubin platform",
+    "samsung_nvidia_share": "30%+ of NVIDIA's HBM4 for 2026",
+    "hbm4_timeline": "NVIDIA requested 16-Hi HBM delivery by Q4 2026. Samsung to begin official HBM4 shipments in March/April 2026",
+    "hbm4_pricing": "12-layer HBM4 expected to exceed $600/unit",
+    "hbm3e_price_hike": "Samsung and SK Hynix plan ~20% HBM3E price hike for 2026",
+    "production_expansion": "Samsung planning ~50% production capacity increase in 2026; SK Hynix investment to increase 4x",
+    "war_impact": "HBM contracts locked in for 2026 but extended conflict could delay AI infrastructure builds and pressure conventional DRAM pricing",
+    "expert_quote": "Jing Jie Yu (Morningstar): 'This could significantly increase total cost of ownership for hyperscalers, thereby posing a threat towards AI infrastructure adoption. An extended war would lead to some pullback in AI memory chip demand.'"
+  },
+
+  "ai_data_center_impact": {
+    "aws_attacks": {
+      "detail": "Iranian drone strikes hit 3 AWS data centers in UAE and Bahrain — first known direct military attack on major US cloud provider infrastructure",
+      "damage": "Fires, power outages, banking/payment service disruptions",
+      "response": "AWS advised customers to migrate workloads out entirely"
+    },
+    "investment_at_risk": "$300 billion+ in planned Gulf nation data center and AI spending jeopardized",
+    "energy_costs": {
+      "electricity_share": "~50% of data center operating expenses",
+      "memory_chips_share": "Roughly half that electricity powers memory chips",
+      "ai_vs_regular": "AI data centers are 3-5x more power-hungry than regular data centers",
+      "oil_above_100": "Crude above $100/barrel directly increases OpEx for power-intensive data centers globally"
+    },
+    "construction_delays": {
+      "underground_facilities": "3+ years to build vs 1.5-3 years for above-ground",
+      "underground_cost": "$2,000+ per square foot in US; ~$200 million for Manhattan block-sized facility",
+      "smallest_bunker": "$45 million for 54,000 sq ft"
+    },
+    "corporate_responses": {
+      "nvidia": "Temporary Dubai office closure",
+      "amazon": "Shuttered regional corporate offices",
+      "google": "Dozens of employees stranded in Dubai"
+    },
+    "geographic_concentration": "Taiwan produces 90%+ of advanced chips but faces pre-existing energy insecurity from oil dependence"
+  },
+
+  "expert_quotes": [
+    {
+      "name": "Phil Kornbluth",
+      "title": "Helium industry analyst",
+      "quote": "It is getting hard to imagine that the world is not looking at a minimum two-to-three month shutdown of helium production and a four-to-six month period before the helium supply chain returns to normal"
+    },
+    {
+      "name": "Ray Wang",
+      "affiliation": "SemiAnalysis",
+      "quote": "A prolonged regional conflict could potentially disrupt chipmakers' manufacturing regarding sourcing materials like Helium and Bromine"
+    },
+    {
+      "name": "Jing Jie Yu",
+      "affiliation": "Morningstar",
+      "quote": "This could significantly increase total cost of ownership for hyperscalers, thereby posing a threat towards AI infrastructure adoption. An extended war would lead to some pullback in AI memory chip demand"
+    },
+    {
+      "name": "MS Hwang",
+      "affiliation": "Counterpoint Research",
+      "quote": "Rising energy costs plus supply instability could reduce capital spending"
+    },
+    {
+      "name": "Lee Kyung-min",
+      "affiliation": "Daishin Securities",
+      "quote": "The KOSPI reversed sharply due to armed conflict between the U.S., Israel, and Iran, amplifying downside"
+    },
+    {
+      "name": "Patrick J. Murphy",
+      "affiliation": "Hilco Global",
+      "quote": "Iran and proxies have targeted oil fields previously, but attacks on UAE data centers shows they are now considered critical infrastructure"
+    },
+    {
+      "name": "Murat Kantarcioglu",
+      "affiliation": "Virginia Tech",
+      "quote": "The physical risks have increased substantially for data centers in the Middle East"
+    },
+    {
+      "name": "John Bekisz",
+      "affiliation": "Guidepost security consultancy",
+      "quote": "Protecting against missile attacks has not been the top priority historically"
+    },
+    {
+      "name": "Kim Young-bae",
+      "affiliation": "South Korean ruling party lawmaker",
+      "quote": "US-Israel war with Iran could disrupt critical semiconductor material supplies, raising energy and production costs for South Korea's chip industry"
+    }
+  ],
+
+  "sources": [
+    {"url": "https://www.cnbc.com/2026/03/10/iran-war-semiconductor-memory-chip-impact.html", "title": "CNBC - Iran war: Energy prices, material access threaten semiconductor demand", "type": "primary"},
+    {"url": "https://energynews.today/2026/03/10/how-the-iran-war-and-rising-energy-prices-are-threatening-semiconductor-demand/", "title": "EnergyNews - Iran war and rising energy prices threatening semiconductor demand", "type": "primary"},
+    {"url": "https://www.tomshardware.com/tech-industry/qatar-helium-shutdown-puts-chip-supply-chain-on-a-two-week-clock", "title": "Tom's Hardware - Qatar helium shutdown puts chip supply chain on a two-week clock", "type": "primary"},
+    {"url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis", "title": "Wikipedia - 2026 Strait of Hormuz crisis", "type": "reference"},
+    {"url": "https://oilprice.com/Energy/Energy-General/How-War-in-Iran-Could-Cripple-the-Global-Digital-Economy.html", "title": "OilPrice - How War in Iran Could Cripple the Global Digital Economy", "type": "primary"},
+    {"url": "https://www.semafor.com/article/03/03/2026/data-centers-are-caught-in-the-crossfire-of-the-iran-war", "title": "Semafor - Data centers caught in the crossfire of Iran war", "type": "primary"},
+    {"url": "https://www.cnbc.com/2026/03/04/south-korea-stocks-kospi.html", "title": "CNBC - South Korea stocks crashed 18% in two days", "type": "additional"},
+    {"url": "https://en.sedaily.com/finance/2026/03/09/kospi-triggers-third-sidecar-in-march-samsung-sk-hynix", "title": "Seoul Economic Daily - KOSPI triggers third sidecar, Samsung SK Hynix plunge 8%", "type": "additional"},
+    {"url": "https://www.disruptionbanking.com/2026/03/03/south-korea-market-crash-kospi-plunges-7-270b-wiped-out-in-iran-war-shock/", "title": "Disruption Banking - South Korea market crash KOSPI plunges 7%, $270B wiped out", "type": "additional"},
+    {"url": "https://cen.acs.org/business/specialty-chemicals/Iran-war-threatens-global-helium/104/web/2026/03", "title": "Chemical & Engineering News - Iran war threatens global helium supply", "type": "additional"},
+    {"url": "https://www.cnbc.com/2026/03/11/iran-war-hyperscalers-huge-middle-east-ai-data-center-plans.html", "title": "CNBC - Iran war impact on hyperscalers Middle East AI data center plans", "type": "additional"},
+    {"url": "https://www.trendforce.com/news/2026/01/28/news-sk-hynix-reportedly-to-supply-about-two-thirds-of-nvidia-hbm4-samsung-targets-early-delivery/", "title": "TrendForce - SK hynix to supply ~2/3 of NVIDIA HBM4", "type": "additional"},
+    {"url": "https://ground.news/article/iran-crisis-could-disrupt-supply-of-key-chipmaking-materials-south-korea-warns", "title": "Ground News - Iran crisis could disrupt key chipmaking materials, South Korea warns", "type": "additional"},
+    {"url": "https://www.businesstoday.in/world/middle-east/story/its-not-just-oil-ceo-warns-hormuz-shutdown-could-choke-sulfur-chip-and-fertilizer-supply-519633-2026-03-08", "title": "BusinessToday - Hormuz shutdown could choke sulfur, chip and fertilizer supply", "type": "additional"}
+  ]
+}

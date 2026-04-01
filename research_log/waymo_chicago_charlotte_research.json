@@ -1,0 +1,51 @@
+{
+  "topic": "Waymo Chicago Charlotte Expansion",
+  "date": "2026-02-26",
+  "sources": [
+    {"url": "https://techcrunch.com/2026/02/25/waymo-to-begin-testing-in-chicago-and-charlotte/", "title": "TechCrunch - Waymo to begin testing in Chicago and Charlotte", "type": "original"},
+    {"url": "https://abc7chicago.com/post/waymo-announces-starting-map-chicago-autonomous-driving/18649323/", "title": "ABC7 Chicago - Waymo mapping Chicago streets", "type": "additional"},
+    {"url": "https://www.chicagotribune.com/2026/02/25/waymo-mapping-chicago/", "title": "Chicago Tribune - Waymo starts mapping Chicago", "type": "additional"},
+    {"url": "https://www.goodcarbadcar.net/twelve-cities-16-billion-one-million-rides-waymos-2026-blitz/", "title": "GCBC - Waymo's 2026 Blitz", "type": "additional"},
+    {"url": "https://awisee.com/blog/waymo-statistics/", "title": "Awisee - Waymo Statistics 2026", "type": "additional"},
+    {"url": "https://seekingalpha.com/news/4557052-waymo-starts-to-test-if-robotaxis-can-handle-a-chicago-winter", "title": "Seeking Alpha - Waymo Chicago winter test", "type": "additional"}
+  ],
+  "key_facts": [
+    "웨이모가 2월 25일 시카고와 샬럿에서 매핑 및 데이터 수집 시작 발표",
+    "시카고에 약 10대 차량 배치, 사람이 운전하며 매핑 수행",
+    "일리노이주에 자율주행 법적 프레임워크 부재 - 주 차원 입법 필요",
+    "시카고 시장 브랜든 존슨: 자율주행 운행은 아직 허가되지 않았다고 확인",
+    "같은 주에 달라스, 휴스턴, 샌안토니오, 올랜도에서 상업 서비스 시작 - 총 10개 도시",
+    "2026년 2월 160억 달러 펀딩 라운드 완료 - 기업가치 1,260억 달러",
+    "총 누적 투자 271억 달러(2020~2026년)",
+    "시카고의 혹한 겨울이 자율주행 센서(라이다, 카메라)에 도전 과제",
+    "샬럿은 급속 성장하는 금융 허브 - 복잡한 교외 인프라",
+    "덴버, 런던, 워싱턴DC, 도쿄 등 20개 이상 추가 도시 진출 계획",
+    "매핑에서 상업 서비스까지 통상 수개월~수년 소요(피닉스: 약 2년)"
+  ],
+  "numerical_data": [
+    "160억 달러 2026년 2월 펀딩 라운드",
+    "기업가치 1,260억 달러",
+    "총 누적 투자 271억 달러",
+    "현재 10개 도시에서 유료 자율주행 서비스 운영",
+    "주당 45만 회 이상 운행(2025년 말 기준)",
+    "2026년 말까지 주당 100만 회 운행 목표",
+    "차량 약 2,500대(2025년 11월 기준), 2026년 3,500대 전망",
+    "2025년 연간 1,500만 회 운행, 누적 2,000만 회 돌파",
+    "자율주행 공공도로 주행 1억 2,700만 마일",
+    "차량당 주 170~210회 운행(일 24~30회)",
+    "연간 매출 런레이트 약 4억 달러 이상 추정"
+  ],
+  "quotes": [
+    {"speaker": "시카고 시장 브랜든 존슨 대변인", "quote": "현재 시카고시 또는 일리노이주에서 자율주행차가 허가되지 않았다"},
+    {"speaker": "Waymo", "quote": "시카고와 샬럿에서 미래 운영을 위한 초기 기반 작업을 시작한다"}
+  ],
+  "korean_implications": [
+    "현대차 모셔널(Motional) - 라스베이거스 로보택시 서비스와 경쟁 구도",
+    "삼성전자 자율주행 반도체(엑시노스 오토) 시장 기회",
+    "한국 자율주행 규제 현황 - 세종시 시범운행 등",
+    "한국의 자율주행 법제화 진행 상황과 비교",
+    "SK텔레콤, KT 등 통신사의 자율주행 인프라 투자",
+    "겨울 혹한 조건 테스트 - 한국 겨울 환경과 유사한 과제"
+  ],
+  "analysis": "웨이모의 시카고·샬럿 진출은 '선벨트 중심' 전략에서 전국 확장으로의 전환점이다. 특히 시카고의 혹한 겨울 테스트는 자율주행 기술의 한계를 시험하는 중요한 이정표다. 160억 달러 메가펀딩과 주당 45만 회 운행 실적은 자율주행 상용화가 더 이상 미래가 아닌 현재임을 증명한다. 다만 일리노이주의 법적 프레임워크 부재는 기술보다 규제가 더 큰 장벽임을 보여준다."
+}

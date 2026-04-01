@@ -1,0 +1,199 @@
+{
+  "topic": "퀄컴 스냅드래곤 웨어 엘리트 칩",
+  "research_date": "2026-03-02",
+  "event": "MWC 2026 (바르셀로나)",
+  "sources": [
+    {
+      "url": "https://www.theverge.com/tech/886434/qualcomm-snapdragon-wear-elite-wearables",
+      "title": "The Verge - Qualcomm's new chip is geared toward wearable AI gadgets",
+      "type": "original"
+    },
+    {
+      "url": "https://9to5google.com/2026/03/01/qualcomm-snapdragon-wear-elite/",
+      "title": "9to5Google - Qualcomm announces Snapdragon Wear Elite for next gen of Wear OS, Galaxy Watch",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.notebookcheck.net/Qualcomm-unveils-Snapdragon-Wear-Elite-with-on-device-NPU-5G-RedCap-and-satellite-connectivity.1232735.0.html",
+      "title": "NotebookCheck - Qualcomm unveils Snapdragon Wear Elite with on-device NPU, 5G RedCap and satellite connectivity",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.androidauthority.com/snapdragon-wear-elite-smartwatch-chip-3643432/",
+      "title": "Android Authority - Snapdragon Wear Elite is here: The first Elite chip for watches and AI gadgets",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.sammobile.com/news/next-galaxy-watch-ultra-will-use-the-snapdragon-wear-elite-chip/",
+      "title": "SamMobile - Next Samsung Galaxy Watch Ultra will use the Snapdragon Wear Elite chip",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.deccanherald.com/technology/snapdragon-wear-elite-at-mwc-2026-10-key-features-you-should-know-about-qualcomms-new-chipset-for-ai-wearables-3917136",
+      "title": "Deccan Herald - Snapdragon Wear Elite at MWC 2026: 10 key features",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.qualcomm.com/news/releases/2026/03/qualcomm-powers-the-rise-of-personal-ai-with-new-snapdragon-wear",
+      "title": "Qualcomm Press Release - Qualcomm Powers the Rise of Personal AI with New Snapdragon Wear Elite Platform",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.techradar.com/health-fitness/smartwatches/qualcomms-snapdragon-wear-elite-aims-to-power-the-next-wave-of-ai-wearables-not-just-smartwatches",
+      "title": "TechRadar - Qualcomm's Snapdragon Wear Elite aims to power the next wave of AI wearables",
+      "type": "additional"
+    }
+  ],
+  "key_data": [
+    {
+      "fact": "공정 기술",
+      "value": "3nm 클래스 공정 (이전 세대 스냅드래곤 W5+ Gen 1은 4nm)",
+      "source": "Android Authority, 9to5Google"
+    },
+    {
+      "fact": "CPU 구성",
+      "value": "5코어 big.LITTLE 구성: 프라임 코어 1개(2.1GHz) + 효율 코어 4개(1.9GHz), 코프로세서 500MHz 지원",
+      "source": "9to5Google, Deccan Herald"
+    },
+    {
+      "fact": "CPU 성능 향상",
+      "value": "싱글코어 성능 최대 5배 향상 (이전 세대 W5+ Gen 2 대비)",
+      "source": "9to5Google, Android Authority"
+    },
+    {
+      "fact": "GPU 성능",
+      "value": "아드레노 A622 GPU, 최대 FPS 7배 향상, 1080p 60fps 지원 (웨어러블 최초)",
+      "source": "9to5Google, Deccan Herald"
+    },
+    {
+      "fact": "NPU AI 처리 능력",
+      "value": "헥사곤 NPU 탑재, 온디바이스 AI 모델 최대 20억(2B) 파라미터 처리, 초당 10토큰 출력",
+      "source": "9to5Google, Android Authority"
+    },
+    {
+      "fact": "배터리 수명 향상",
+      "value": "일일 사용 배터리 수명 30% 향상, 멀티데이 배터리 수명 지원",
+      "source": "9to5Google, NotebookCheck"
+    },
+    {
+      "fact": "급속 충전",
+      "value": "10분 만에 0→50% 충전 (9V 충전, 300~600mAh 배터리 기준)",
+      "source": "9to5Google, Deccan Herald"
+    },
+    {
+      "fact": "센서 지원",
+      "value": "최대 50개 센서 동시 운용 (심박수, 수면 분석, 활동 추적, 스트레스 모니터링 등)",
+      "source": "Deccan Herald"
+    },
+    {
+      "fact": "스토리지/메모리",
+      "value": "eMMC 32GB 스토리지, LPDDR5 6400MHz RAM",
+      "source": "Deccan Herald"
+    },
+    {
+      "fact": "6중 연결성 (헥사 커넥티비티)",
+      "value": "5G 레드캡(RedCap), 마이크로파워 Wi-Fi(전력 80% 절감), 블루투스 6.0, UWB(초광대역), GNSS, NB-NTN(위성 통신)",
+      "source": "9to5Google, Deccan Herald, Android Authority"
+    },
+    {
+      "fact": "지원 폼팩터",
+      "value": "스마트워치, AI 핀, AI 펜던트, 허브 등 다양한 웨어러블 기기",
+      "source": "Android Authority, TechRadar"
+    },
+    {
+      "fact": "출시 일정",
+      "value": "첫 상용 제품 2026년 하반기(H2 2026) 출시 예정",
+      "source": "Android Authority, 9to5Google"
+    },
+    {
+      "fact": "지원 OS",
+      "value": "Wear OS by Google, Android, Linux",
+      "source": "9to5Google, NotebookCheck"
+    },
+    {
+      "fact": "엘리트 브랜드 히스토리",
+      "value": "퀄컴 웨어러블 분야 최초 '엘리트' 브랜딩 (PC용 X Elite 2023년, 스마트폰용 8 Elite 2024년에 이은 세 번째)",
+      "source": "Android Authority"
+    }
+  ],
+  "quotes": [
+    {
+      "person": "InKang Song (송인강)",
+      "role": "삼성전자 MX사업부 기술전략팀장 부사장",
+      "quote": "Samsung and Qualcomm Technologies share a long history of advancing what's possible in mobile computing, and we are thrilled to extend this partnership into the wearable category.",
+      "quote_ko": "삼성과 퀄컴 테크놀로지스는 모바일 컴퓨팅 분야에서 가능성의 한계를 넓혀온 오랜 역사를 공유하고 있으며, 이 파트너십을 웨어러블 분야로 확장하게 되어 매우 기쁘다.",
+      "source": "9to5Google, SamMobile"
+    },
+    {
+      "person": "Google 대변인",
+      "role": "구글 Wear OS 팀",
+      "quote": "The Snapdragon Wear Elite platform opens new possibilities, delivering the performance, battery life and connectivity essential for the next generation of Wear OS.",
+      "quote_ko": "스냅드래곤 웨어 엘리트 플랫폼은 차세대 Wear OS에 필수적인 성능, 배터리 수명, 연결성을 제공하며 새로운 가능성을 열어준다.",
+      "source": "9to5Google"
+    },
+    {
+      "person": "Qualcomm 공식 성명",
+      "role": "퀄컴 테크놀로지스",
+      "quote": "Snapdragon is transforming personal computing by enabling a new category of Personal AI devices.",
+      "quote_ko": "스냅드래곤은 '퍼스널 AI' 기기라는 새로운 카테고리를 가능케 하며 개인 컴퓨팅을 혁신하고 있다.",
+      "source": "Qualcomm Press Release"
+    },
+    {
+      "person": "John Kehrli",
+      "role": "퀄컴 프로젝트 관리 시니어 디렉터",
+      "quote": "What might make sense for you may not make sense for me.",
+      "quote_ko": "당신에게 맞는 것이 나에게는 맞지 않을 수 있다. (다양한 폼팩터·사용 사례의 필요성을 강조하며)",
+      "context": "레이저 Project Motoko 게이밍 헤드셋 등 스마트글래스 이외의 다양한 폼팩터에 대해 여러 파트너와 논의 중이라고 밝힘",
+      "source": "Gizmodo via search results"
+    },
+    {
+      "person": "Samsung 공식 성명",
+      "role": "삼성전자",
+      "quote": "The next-generation Galaxy Watch will use this chip to become an even more holistic wellness companion.",
+      "quote_ko": "차세대 갤럭시 워치는 이 칩을 사용하여 더욱 종합적인 웰니스 동반자가 될 것이다.",
+      "source": "9to5Google"
+    }
+  ],
+  "partner_companies": {
+    "confirmed_partners": [
+      "삼성전자 (Samsung) - 갤럭시 워치 울트라 2에 탑재 예정",
+      "구글 (Google) - Wear OS 최적화 협업",
+      "모토로라 (Motorola) - 웨어러블 기기 탑재 예정",
+      "스카이로 (Skylo) - NB-NTN 위성 연결 파트너십"
+    ],
+    "potential_partners": [
+      "레이저 (Razer) - Project Motoko 게이밍 헤드셋 폼팩터 논의 중"
+    ]
+  },
+  "technical_details": "Snapdragon Wear Elite is Qualcomm's first Elite-branded wearable processor, built on 3nm process technology. It features a big.LITTLE architecture with a 5-core CPU (1x 2.1GHz prime + 4x 1.9GHz efficiency), Adreno A622 GPU supporting 1080p@60fps, and a dedicated Hexagon NPU capable of running 2B-parameter AI models at 10 tokens/sec on-device. A separate embedded NPU (eNPU) handles always-on low-power AI tasks like keyword detection and noise cancellation. The platform introduces hexa-connectivity with 6 wireless standards: 5G RedCap, Micro-power Wi-Fi (80% lower power), Bluetooth 6.0, UWB, GNSS, and NB-NTN satellite (via Skylo partnership). It supports up to 50 simultaneous sensors, eMMC 32GB storage, and LPDDR5 6400MHz RAM. Battery improvements include 30% longer daily use and 0-50% charging in 10 minutes at 9V (300-600mAh range). Supported OS: Wear OS, Android, Linux. Form factors: smartwatches, AI pins, pendants, hubs. Not based on Oryon CPU cores (unlike Snapdragon X Elite for PCs). Silicon-carbon battery compatibility for extended duration. NFC payments supported. First commercial devices expected H2 2026.",
+  "competitive_analysis": {
+    "vs_exynos_w1000": "삼성 엑시노스 W1000과 동일한 3nm 공정, 유사한 big.LITTLE 구성(1+4코어). 그러나 스냅드래곤 웨어 엘리트는 전용 헥사곤 NPU, 6중 연결성(5G RedCap, UWB, 위성통신), 최대 50개 센서 동시 지원 등에서 차별화",
+    "samsung_dual_sourcing": "삼성은 스마트폰에서 이미 사용 중인 듀얼소싱 전략을 스마트워치에도 확대. 갤럭시 워치 울트라 2는 스냅드래곤 웨어 엘리트, 일반 갤럭시 워치 9는 엑시노스 W1000 탑재 예상",
+    "vs_apple_watch": "애플워치 S-시리즈 칩과의 직접 비교는 아직 없으나, 온디바이스 20억 파라미터 AI 모델 구동은 웨어러블 업계 최초 수준"
+  },
+  "korean_implications": "퀄컴 스냅드래곤 웨어 엘리트 출시는 한국 시장에 다각적 영향을 미칠 전망이다.\n\n1. **삼성전자 듀얼소싱 전략 확대**: 삼성전자는 스마트폰(엑시노스 vs 스냅드래곤)에 이어 스마트워치에서도 듀얼소싱 전략을 본격화한다. 갤럭시 워치 울트라 2에는 스냅드래곤 웨어 엘리트를, 일반 갤럭시 워치 9에는 자체 엑시노스 W1000을 탑재할 것으로 전망된다. 삼성 MX사업부 송인강 부사장이 직접 퀄컴과의 파트너십 확대를 발표한 점이 주목할 만하다.\n\n2. **삼성 시스템LSI 사업부 압박**: 삼성의 프리미엄 워치 라인이 퀄컴 칩을 채택하면, 삼성 반도체 사업부(시스템LSI)의 웨어러블 칩 시장 입지가 축소될 수 있다. 엑시노스 W1000이 동일한 3nm 공정, 유사한 1+4 코어 구성임에도 전용 NPU와 6중 연결성 등에서 퀄컴에 뒤처질 경우 경쟁력 약화가 우려된다.\n\n3. **한국 웨어러블 시장 AI 전환 가속**: 온디바이스 20억 파라미터 AI 모델 구동, 실시간 번역, 음성 받아쓰기 등이 스마트워치에서 가능해지면서, 한국 소비자들에게 AI 웨어러블의 실질적 가치가 크게 높아질 전망이다. 특히 삼성 갤럭시 AI 생태계와의 통합이 관건이 될 것이다.\n\n4. **위성통신·5G 레드캡 인프라**: NB-NTN 위성통신과 5G 레드캡 지원은 한국의 통신 인프라(SKT, KT, LGU+)와의 호환성 문제를 야기할 수 있다. 한국은 5G 네트워크가 잘 구축되어 있어 레드캡 활용 가능성이 높으나, 위성통신 서비스는 규제 및 인프라 구축 상황에 따라 지연될 수 있다.\n\n5. **국내 부품·소재 업체 수혜 가능성**: 3nm 공정 기반 칩 양산 확대는 삼성파운드리 또는 TSMC 생산 물량 증가로 이어질 수 있으며, 관련 소재·장비 업체들에게 간접적 수혜가 예상된다.\n\n6. **2026년 7월 출시 전망**: 갤럭시 워치 울트라 2는 갤럭시 Z 플립 8, Z 폴드 8과 함께 2026년 7월 공개될 것으로 예상되어, 하반기 한국 스마트워치 시장의 경쟁이 더욱 치열해질 전망이다.",
+  "ai_features_detail": {
+    "hexagon_npu": "웨어러블 칩 최초 전용 헥사곤 NPU 탑재, 20억 파라미터 AI 모델 온디바이스 구동, 초당 10토큰 생성",
+    "embedded_npu": "저전력 상시 가동 eNPU - 키워드 인식, 노이즈 캔슬링 등 백그라운드 AI 처리",
+    "ai_use_cases": [
+      "컴퓨터 비전 (시각 인식)",
+      "텍스트-투-스피치 (음성 합성)",
+      "개인 AI 비서",
+      "라이프 로깅",
+      "건강/피트니스 코칭",
+      "실시간 음성 전사 (transcription)",
+      "실시간 번역",
+      "스마트 답장 생성",
+      "텍스트 생성 및 요약",
+      "활동 인식"
+    ]
+  },
+  "connectivity_detail": {
+    "5g_redcap": "5G 리듀스드 캐퍼빌리티(RedCap) - 스마트워치용 경량 5G 연결",
+    "micro_power_wifi": "마이크로파워 Wi-Fi - 기존 대비 전력 소비 80% 절감",
+    "bluetooth_6_0": "블루투스 6.0 - 최신 규격 지원",
+    "uwb": "초광대역(UWB) - 웨어러블 최초 통합, 잠금해제 등 근거리 정밀 위치 기능",
+    "gnss": "글로벌 위성항법(GNSS) - GPS 등 위치 서비스",
+    "nb_ntn": "NB-NTN - 스카이로(Skylo)와 협력한 양방향 위성 메시징, Wi-Fi/셀룰러 불가 지역에서 연결"
+  }
+}

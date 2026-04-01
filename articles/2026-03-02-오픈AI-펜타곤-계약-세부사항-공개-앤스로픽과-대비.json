@@ -1,0 +1,64 @@
+{
+  "title": "오픈AI, 펜타곤 계약 세부사항 공개…앤스로픽 퇴출 직후 '합법적 목적' 사용 허용 논란",
+  "slug": "openai-pentagon-deal-details-anthropic-contrast",
+  "date": "2026-03-02",
+  "category": "국제 소식",
+  "tags": [
+    "오픈AI",
+    "앤스로픽",
+    "펜타곤",
+    "군사AI",
+    "AI안전",
+    "샘올트먼",
+    "다리오아모데이",
+    "국방부",
+    "자율무기",
+    "AI윤리",
+    "트럼프",
+    "공급망리스크"
+  ],
+  "요약": "오픈AI가 미 국방부와 체결한 최대 2억 달러 규모 기밀 네트워크 AI 배치 계약의 세부사항을 추가 공개했다. 앤스로픽이 자율 무기·대규모 감시 금지 조항 삽입을 요구하다 퇴출된 직후 체결된 이 계약은, '합법적 목적' 사용을 허용하면서도 자체 안전장치를 주장하는 오픈AI의 접근법에 대한 논란을 촉발하고 있다. 오픈AI 직원 60명 이상과 구글 직원 300명 이상이 앤스로픽 입장을 지지하는 공개서한에 서명했으며, 앤스로픽 클로드 앱은 미국 앱스토어 1위에 올랐다.",
+  "sources": [
+    {
+      "title": "OpenAI reveals more details about its agreement with the Pentagon - TechCrunch",
+      "url": "https://techcrunch.com/2026/03/01/openai-shares-more-details-about-its-agreement-with-the-pentagon/"
+    },
+    {
+      "title": "Our agreement with the Department of War - OpenAI",
+      "url": "https://openai.com/index/our-agreement-with-the-department-of-war/"
+    },
+    {
+      "title": "OpenAI's Sam Altman announces Pentagon deal with 'technical safeguards' - TechCrunch",
+      "url": "https://techcrunch.com/2026/02/28/openais-sam-altman-announces-pentagon-deal-with-technical-safeguards/"
+    },
+    {
+      "title": "OpenAI sweeps in to snag Pentagon contract after Anthropic labeled 'supply chain risk' - Fortune",
+      "url": "https://fortune.com/2026/02/28/openai-pentagon-deal-anthropic-designated-supply-chain-risk-unprecedented-action-damage-its-growth/"
+    },
+    {
+      "title": "OpenAI strikes deal with Pentagon, hours after rival Anthropic was blacklisted by Trump - CNBC",
+      "url": "https://www.cnbc.com/2026/02/27/openai-strikes-deal-with-pentagon-hours-after-rival-anthropic-was-blacklisted-by-trump.html"
+    },
+    {
+      "title": "OpenAI says it shares Anthropic's 'red lines' over military AI - NPR",
+      "url": "https://www.npr.org/2026/02/27/nx-s1-5729118/anthropic-pentagon-openai-ai-weapons"
+    },
+    {
+      "title": "OpenAI strikes deal with Pentagon to use tech in 'classified network' - Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/2/28/openai-strikes-deal-with-pentagon-to-use-tech-in-classified-network"
+    },
+    {
+      "title": "Pentagon approves OpenAI safety red lines after dumping Anthropic - Axios",
+      "url": "https://www.axios.com/2026/02/27/pentagon-openai-safety-red-lines-anthropic"
+    },
+    {
+      "title": "Anthropic got blacklisted by the Pentagon. Then Claude hit No. 1 in the app store - Axios",
+      "url": "https://www.axios.com/2026/03/01/anthropic-claude-chatgpt-app-downloads-pentagon"
+    },
+    {
+      "title": "Employees at Google and OpenAI support Anthropic's Pentagon stand in open letter - TechCrunch",
+      "url": "https://techcrunch.com/2026/02/27/employees-at-google-and-openai-support-anthropics-pentagon-stand-in-open-letter/"
+    }
+  ],
+  "article_id": "872de0e43017"
+}

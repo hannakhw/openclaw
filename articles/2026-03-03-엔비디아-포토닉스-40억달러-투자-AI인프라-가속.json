@@ -1,0 +1,16 @@
+{
+  "title": "엔비디아, 포토닉스에 40억 달러 투자…'기가와트급 AI 팩토리' 시대 연다",
+  "date": "2026-03-03",
+  "category": "AI/반도체",
+  "tags": ["엔비디아", "포토닉스", "루멘텀", "코히런트", "AI인프라", "CPO"],
+  "sources": [
+    "https://www.theverge.com/tech/887635/nvidia-ai-photonics-lumentum-coherent",
+    "https://www.cnbc.com/2026/03/02/nvidia-investment-coherent-lumentum.html",
+    "https://nvidianews.nvidia.com/news/nvidia-announces-strategic-partnership-with-lumentum-to-develop-state-of-the-art-optics-technology",
+    "https://siliconangle.com/2026/03/02/nvidia-invests-4b-co-packaged-optics-suppliers-lumentum-coherent/",
+    "https://sherwood.news/markets/nvidia-invests-2-billion-in-lumentum-coherent-ai-optical-communications-development/",
+    "https://techstartups.com/2026/03/02/nvidia-invests-4b-in-lumentum-and-coherent-to-accelerate-silicon-photonics-for-ai-infrastructure/",
+    "https://developer.nvidia.com/blog/scaling-ai-factories-with-co-packaged-optics-for-better-power-efficiency/"
+  ],
+  "요약": "엔비디아가 실리콘 포토닉스 기업 루멘텀과 코히런트에 각 20억 달러씩 총 40억 달러(약 5조 8,000억 원)를 투자한다. CPO(공동 패키지 광학) 기술로 전력 소비를 3.5배 절감하며, 409.6 Tb/s 대역폭의 차세대 스펙트럼-X 플랫폼에 적용해 '기가와트급 AI 팩토리' 구현을 목표로 한다."
+}

@@ -1,0 +1,357 @@
+{
+  "topic": "이란 인터넷 대란과 미국-이스라엘 사이버전 (2026년 2~3월)",
+  "research_date": "2026-03-04",
+  "key_facts": [
+    "2026년 2월 28일, 미국(Operation Epic Fury)과 이스라엘(Operation Roaring Lion)이 이란에 대한 합동 군사 공격을 개시했다",
+    "합동참모의장 댄 케인(Dan Caine) 장군은 미국 사이버사령부(CYBERCOM)와 우주사령부가 작전의 '선봉(first movers)'으로 '비동력(non-kinetic) 효과를 중첩시키는' 역할을 했다고 밝혔다",
+    "사이버·우주 작전이 이란의 통신 및 센서 네트워크를 교란해 '적이 상황을 파악하거나 조율하거나 효과적으로 대응할 능력을 상실'하게 만들었다",
+    "이란 최고지도자 아야톨라 알리 하메네이와 국방부 장관, IRGC 사령관, 안보위원회 서기장 등 고위 관리 다수가 작전 중 사살되었다",
+    "넷블록스(NetBlocks) 데이터에 따르면 이란 인터넷 연결률이 2월 28일 오전 4%로 급락, 이후 약 1%까지 떨어졌다",
+    "인터넷 차단은 48시간을 넘어 4일 이상 지속되었으며, 약 9,000만 명의 이란 국민이 글로벌 통신에서 차단되었다",
+    "2026년 3월 2일 기준 약 60개 해커 그룹이 활동 중이며, 친러시아 그룹도 포함되어 있다",
+    "2월 28일~3월 1일 사이 150건 이상의 해킹 사건이 보고되었다(CloudSEK)",
+    "이란 정보보안부(MOIS) 산하 한달라 해크(Handala Hack)가 요르단 연료 인프라와 이스라엘 에너지 탐사 기업 공격을 주장했다",
+    "FAD 팀(Fatimiyoun Cyber Team)이 이스라엘 및 기타 국가의 다수 SCADA/PLC 시스템 무단 접근을 주장했다",
+    "이슬라믹 사이버 레지스탕스(Islamic Cyber Resistance)가 '위대한 서사적 전투(great epic battle)'를 위한 사이버 전문가 모집을 선언했다",
+    "바데사바(BadeSaba) 기도 앱(500만 다운로드)이 해킹되어 이란 혁명수비대 항복 지침과 탈영 메시지가 발송되었다(첫 알림 시각: 현지시간 오전 9:52)",
+    "CISA(미국 사이버보안 기관)가 인력의 38%만으로 운영 중이라는 점이 대응 능력에 우려를 낳고 있다",
+    "유닛42(Unit 42)가 이스라엘 홈프론트커맨드 레드얼럿(RedAlert) 앱을 복제한 피싱 캠페인(악성 안드로이드 APK) 발견",
+    "미 국방부는 역대 가장 명확하게 공세적 사이버 작전의 실전 투입을 공개적으로 인정했다",
+    "다이넷(DieNet)이 바레인, 사우디, 요르단, UAE의 공항·은행·통신사에 DDoS 공격을 감행",
+    "노네임057(16)(NoName057(16)) 등 친러시아 그룹이 친이란 세력과 #OpIsrael 캠페인으로 합류",
+    "이란 인터넷 차단은 1월 시위(12% 연결률) → 2월 28일(4%) → 3월 초(1%)로 단계적 악화"
+  ],
+  "quotes": [
+    {
+      "speaker": "댄 케인(Dan Caine) 합동참모의장",
+      "quote": "Coordinated space and cyber operations effectively disrupted communications and sensor networks across the area of responsibility, leaving the adversary without the ability to see, coordinate or respond effectively.",
+      "translation": "조율된 우주·사이버 작전이 작전 지역 전반의 통신 및 센서 네트워크를 효과적으로 교란하여, 적이 상황을 파악하거나 조율하거나 효과적으로 대응할 능력을 완전히 상실하게 만들었다.",
+      "source": "Nextgov/FCW, The Record"
+    },
+    {
+      "speaker": "존 헐트퀴스트(John Hultquist), 구글 위협정보그룹 수석분석가",
+      "quote": "We expect Iran to target the U.S., Israel, and Gulf Cooperation Council countries with disruptive cyberattacks, focusing on targets of opportunity and critical infrastructure. Iran has historically had mixed results with disruptive cyberattacks, and they frequently fabricate and exaggerate their effects in an effort to boost their psychological impact.",
+      "translation": "이란이 미국, 이스라엘, 걸프협력회의(GCC) 국가들을 기회주의적 표적과 핵심 인프라에 집중한 파괴적 사이버 공격으로 겨냥할 것으로 예상한다. 이란은 역사적으로 파괴적 사이버 공격에서 엇갈린 성과를 보여왔으며, 심리적 효과를 극대화하기 위해 결과를 날조하거나 과장하는 경우가 빈번하다.",
+      "source": "Nextgov/FCW"
+    },
+    {
+      "speaker": "애덤 마이어스(Adam Meyers), 크라우드스트라이크 대적작전 총괄",
+      "quote": "Critical infrastructure and financial sector firms should remain vigilant for follow-on activity that moves beyond nuisance-level disruption into more coordinated or destructive operations. These behaviors often precede more aggressive operations.",
+      "translation": "핵심 인프라와 금융 부문 기업들은 단순 방해 수준을 넘어 더 조율되거나 파괴적인 작전으로 확대될 후속 활동에 경계를 유지해야 한다. 이러한 행동들은 더 공격적인 작전의 전조인 경우가 많다.",
+      "source": "Cybersecurity Dive, Nextgov/FCW"
+    },
+    {
+      "speaker": "스콧 맥키넌(Scott McKinnon), 팔로알토 네트웍스 UK·아일랜드 CSO",
+      "quote": "We've observed far more scale in what they're able to do, greater speed, and they're using more sophisticated techniques. They can use some of the tools we use on the defensive side to attack us.",
+      "translation": "우리는 그들이 수행할 수 있는 것의 규모가 훨씬 커지고 속도가 빨라졌으며 더 정교한 기법을 사용하고 있음을 관찰했다. 그들은 우리가 방어에 쓰는 도구 중 일부를 공격에 활용할 수 있다.",
+      "source": "Euronews"
+    },
+    {
+      "speaker": "전 NSA 요원(포춘 인터뷰)",
+      "quote": "It's in the hands of a 19-year-old hacker in a Telegram room.",
+      "translation": "지금은 텔레그램 방에 있는 19살 해커의 손에 달려 있다.",
+      "source": "Fortune"
+    },
+    {
+      "speaker": "전직 군 사이버 법무관",
+      "quote": "You just don't flip this switch on automatically. Establishing network access can require months to years and demands continuous maintenance.",
+      "translation": "이 스위치를 자동으로 켤 수 있는 게 아니다. 네트워크 접근 권한을 확보하는 데 수개월에서 수년이 걸릴 수 있으며 지속적인 유지보수가 필요하다.",
+      "source": "Breaking Defense"
+    },
+    {
+      "speaker": "넷블록스(NetBlocks)",
+      "quote": "Shutdowns are a go-to tactic for the regime, with the previous instance in January lasting several weeks and masking severe human rights violations.",
+      "translation": "인터넷 차단은 이란 정권의 상투적 전술이며, 1월의 전례는 수주간 지속되어 심각한 인권 침해를 은폐하는 데 사용되었다.",
+      "source": "Iran International"
+    },
+    {
+      "speaker": "크리스토퍼 버제스(Christopher Burgess), 전 CIA 사이버보안 관료",
+      "quote": "Multinational firms must develop contingency plans for extended loss of water, power, or communications at overseas locations.",
+      "translation": "다국적 기업들은 해외 사업장에서 수도, 전력, 통신이 장기간 두절되는 상황에 대한 비상 계획을 수립해야 한다.",
+      "source": "Nextgov/FCW"
+    }
+  ],
+  "data_points": [
+    "이란 인터넷 연결률: 2월 28일 4% → 이후 1%까지 하락 (NetBlocks 실측)",
+    "인터넷 차단 지속 시간: 48시간 초과, 4일 이상 (3월 3일 기준)",
+    "영향받은 이란 인구: 약 9,000만 명",
+    "활동 중 해킹 그룹: 약 60개 (3월 2일 기준, 친러시아 그룹 포함)",
+    "2월 28일~3월 1일 해킹 사건: 150건 이상 (CloudSEK)",
+    "표적 금융기관: 10개 (사우디, 요르단, 이스라엘 주요 은행 포함)",
+    "표적 항공·물류 기관: 7개",
+    "CISA 가용 인력: 전체의 38% (DHS 예산 삭감으로)",
+    "바데사바(BadeSaba) 앱 다운로드 수: 500만 회 이상",
+    "첫 해킹 알림 시각: 현지시간 오전 9시 52분 (2월 28일)",
+    "지정학적 긴장으로 사이버 전략을 수정한 기업 비율: 60% (팔로알토 네트웍스)",
+    "인터넷 차단 단계: 1월 시위 12% → 2월 28일 4% → 3월 초 1%",
+    "넷블록스 교란 탐지 시작: 2월 28일 07:10 UTC, 08:30 UTC에 1%로 급락",
+    "사이버 전쟁 참여 친러시아 그룹: NoName057(16), TwoNet, ServerKillers",
+    "FAD 팀: 글로벌 SQL 인젝션 캠페인으로 다수 표적의 PII 유출",
+    "다이넷(DieNet): 바레인, 사우디, 요르단, UAE, 카타르 전역의 공항·은행·통신사 DDoS"
+  ],
+  "threat_groups": [
+    {
+      "name": "한달라 해크(Handala Hack)",
+      "affiliation": "이란 정보보안부(MOIS) / Void Manticore 페르소나",
+      "type": "핵티비스트 + 국가연계",
+      "activities": "요르단 연료 인프라 공격, 이스라엘 에너지 탐사 기업 침해, 데이터 유출+와이퍼, 이란계 미국·캐나다 인플루언서 살해 위협",
+      "assessment": "역량과 영향을 과장하는 경향이 있으나, 간헐적으로 데이터 탈취 및 와이퍼 공격 실행 능력 보유"
+    },
+    {
+      "name": "FAD 팀(Fatimiyoun Cyber Team / Iran's Resistance Hub)",
+      "affiliation": "친이란 체제 지지",
+      "type": "핵티비스트",
+      "activities": "이스라엘 및 기타 국가 SCADA/PLC 시스템 무단 접근 주장, 글로벌 SQL 인젝션, 메카·메디나 방화벽 네트워크 모니터링 대시보드 장악 주장, 바레인 통신사·카타르 가스코(Gasco) DDoS"
+    },
+    {
+      "name": "이슬라믹 사이버 레지스탕스(Islamic Cyber Resistance / Cyber Islamic Resistance)",
+      "affiliation": "친이란 우산 조직",
+      "type": "핵티비스트 연합체",
+      "activities": "'위대한 서사적 전투' 사이버 전문가 총동원령 선언, RipperSec·Cyb3rDrag0nzz 등 하위 그룹 조율, 이스라엘 드론 방어 시스템·결제 인프라 침해 주장, 미국·이스라엘 군수업체 데이터 파괴 및 심리전"
+    },
+    {
+      "name": "다이넷(DieNet)",
+      "affiliation": "친팔레스타인/반미",
+      "type": "핵티비스트",
+      "activities": "카타르·바레인·UAE·쿠웨이트·사우디의 공항·은행·통신·유틸리티 DDoS, 바레인 공항 공격, 오만 최초 표적 공격, DDoS-as-a-Service 활용"
+    },
+    {
+      "name": "NoName057(16)",
+      "affiliation": "친러시아",
+      "type": "핵티비스트",
+      "activities": "이슬라믹 사이버 레지스탕스와 합류, 이스라엘 방위산업체·지방정부·통신·정치 기관 DDoS, #OpIsrael 캠페인 참여"
+    },
+    {
+      "name": "APT34(OilRig)",
+      "affiliation": "이란 국가 후원",
+      "type": "APT",
+      "activities": "이스라엘 국방·정부·정보기관 대상 스파이 활동"
+    },
+    {
+      "name": "APT42(TA453)",
+      "affiliation": "이란 국가 후원",
+      "type": "APT",
+      "activities": "스피어피싱 및 래터럴 무브먼트 캠페인"
+    },
+    {
+      "name": "머디워터(MuddyWater)",
+      "affiliation": "이란 국가 후원",
+      "type": "APT",
+      "activities": "DLL 사이드로딩, 오디오 드라이버 악용"
+    },
+    {
+      "name": "Void Manticore(Storm-842)",
+      "affiliation": "이란 MOIS",
+      "type": "APT / 와이퍼 전문",
+      "activities": "BiBi 와이퍼 배포, Karma·Homeland Justice 페르소나 운영, 데이터 탈취+파괴"
+    },
+    {
+      "name": "사이버 어벤저스(Cyber Av3ngers)",
+      "affiliation": "이란 연계",
+      "type": "핵티비스트/ICS 전문",
+      "activities": "Unitronics PLC 악용, 미국 수처리시설 공격(2023년 전례), 에너지·수도 시스템 표적"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-01-08",
+      "event": "이란 당국, 2025~2026년 시위 대응으로 인터넷 차단 시작 (연결률 약 12%)"
+    },
+    {
+      "date": "2026-01-24",
+      "event": "이란 인터넷 연결 잠시 보고되었으나 28일까지 차단 완화되지 않음"
+    },
+    {
+      "date": "2026-01-28",
+      "event": "이란 인터넷 차단이 완화되기 시작"
+    },
+    {
+      "date": "2026-02-28",
+      "event": "미국(Operation Epic Fury)과 이스라엘(Operation Roaring Lion) 이란 합동 군사 공격 개시. 하메네이·국방장관·IRGC 사령관 등 사살"
+    },
+    {
+      "date": "2026-02-28 07:10 UTC",
+      "event": "넷블록스, 이란 인터넷 교란 탐지 시작"
+    },
+    {
+      "date": "2026-02-28 08:30 UTC",
+      "event": "이란 인터넷 연결률 1%로 급락 (넷블록스)"
+    },
+    {
+      "date": "2026-02-28 09:52 현지시간",
+      "event": "해킹된 바데사바(BadeSaba) 기도 앱이 IRGC 항복 메시지 발송 시작"
+    },
+    {
+      "date": "2026-02-28",
+      "event": "한달라 해크, 요르단·이스라엘 에너지 인프라 공격 주장. FAD 팀, SCADA/PLC 접근 주장"
+    },
+    {
+      "date": "2026-02-28",
+      "event": "유닛42, 이스라엘 RedAlert 앱 복제 피싱 캠페인(악성 안드로이드 APK) 탐지"
+    },
+    {
+      "date": "2026-02-28",
+      "event": "센티넬원, 이란 사이버 활동 전망 보고서 발표 (APT34, APT42, MuddyWater 경고)"
+    },
+    {
+      "date": "2026-03-01",
+      "event": "이란 인터넷 차단 36시간 경과, 연결률 약 1% (넷블록스)"
+    },
+    {
+      "date": "2026-03-01",
+      "event": "포춘, 전 NSA 요원 인터뷰: '19세 해커가 텔레그램 방에서 통제하고 있다'"
+    },
+    {
+      "date": "2026-03-02",
+      "event": "이란 인터넷 차단 48시간 초과. CNBC '디지털 전선' 4일차 보도"
+    },
+    {
+      "date": "2026-03-02",
+      "event": "이슬라믹 사이버 레지스탕스, '위대한 서사적 전투' 사이버 전문가 총동원령 선언 (아랍어·영어)"
+    },
+    {
+      "date": "2026-03-02",
+      "event": "팔로알토 유닛42, 이란 관련 사이버 리스크 위협 보고서(Threat Brief) 발표"
+    },
+    {
+      "date": "2026-03-02",
+      "event": "영국 NCSC, 중동 분쟁 관련 사이버 경계 권고"
+    },
+    {
+      "date": "2026-03-02",
+      "event": "소포스(Sophos), 미-이스라엘-이란 확전에 따른 사이버 리스크 증가 권고"
+    },
+    {
+      "date": "2026-03-03",
+      "event": "친러시아 NoName057(16), 친이란 세력과 #OpIsrael 합류 보도 (Cybersecurity Dive)"
+    },
+    {
+      "date": "2026-03-03",
+      "event": "CNBC 보도: CISA가 38% 인력으로 운영 중, 이란 해킹 위협 속 대응 역량 우려"
+    },
+    {
+      "date": "2026-03-03",
+      "event": "합동참모의장 댄 케인, 사이버사령부의 작전 기여를 공식 브리핑에서 공개"
+    },
+    {
+      "date": "2026-03-04",
+      "event": "CISA·FBI·DC3·NSA 합동성명: 이란 연계 사이버 행위자의 미국 핵심 인프라 표적 가능성 경고"
+    }
+  ],
+  "us_cyber_operations": {
+    "operation_name_us": "Operation Epic Fury",
+    "operation_name_israel": "Operation Roaring Lion",
+    "launch_date": "2026-02-28",
+    "key_commander_quote": "Coordinated space and cyber operations effectively disrupted communications and sensor networks across the area of responsibility",
+    "capabilities_disrupted": [
+      "이란 군 통신 네트워크",
+      "센서 네트워크",
+      "지휘통제(C2) 체계",
+      "방공 센서 시스템"
+    ],
+    "tactics": [
+      "비동력 효과 중첩(layering non-kinetic effects)",
+      "통신 교란",
+      "센서 네트워크 무력화",
+      "정보전(바데사바 앱 해킹으로 항복 메시지 발송)",
+      "인터넷 인프라 차단/교란"
+    ],
+    "significance": "미 국방부가 공세적 사이버 작전의 실전 투입을 역대 가장 명확하게 공개적으로 인정한 사례",
+    "previous_reference": "2025년 6월 'Operation Midnight Hammer'와의 연속성 언급"
+  },
+  "iran_internet_blackout": {
+    "netblocks_data": {
+      "disruption_detected": "2026-02-28 07:10 UTC",
+      "flatline_reached": "2026-02-28 08:30 UTC",
+      "initial_connectivity": "4%",
+      "lowest_connectivity": "~1%",
+      "duration_exceeded": "48시간 (4일 이상 지속)"
+    },
+    "population_affected": "약 9,000만 명",
+    "cause_analysis": "미-이스라엘 사이버 공격 + 이란 정권의 자체 인터넷 차단(이중 요인)",
+    "historical_pattern": [
+      "2026년 1월: 시위 대응 차단 (12% 연결률)",
+      "2026년 2월 28일: 군사 공격 시 4%로 급락",
+      "2026년 3월 초: 1%로 하락, 4일 이상 지속"
+    ],
+    "impact_on_iranian_cyber_operations": "국가 연계 사이버 부대의 지휘통제 네트워크 접근 차단 → 정교한 사이버 공격 조율·실행 능력 단기적 심각 저하"
+  },
+  "iran_retaliatory_operations": {
+    "ics_scada_targeting": {
+      "fad_team": "이스라엘 및 기타 국가의 다수 SCADA/PLC 시스템 무단 접근 주장 (텔레그램 공개)",
+      "handala_hack": "요르단 연료 시스템, 이스라엘 에너지 탐사 기업 공격 주장",
+      "flashpoint_report": "친이란 해커가 요르단 곡물 사일로 기업의 온도제어·계량 시스템 침해 주장"
+    },
+    "ddos_operations": {
+      "dienet": "바레인·사우디·요르단·UAE·카타르 공항·은행·통신·유틸리티 DDoS",
+      "noname057": "이스라엘 방위산업체·지자체·통신·정치기관 DDoS",
+      "scale": "150건 이상 해킹 사건 (2월 28일~3월 1일)"
+    },
+    "data_wiping": {
+      "void_manticore": "BiBi 와이퍼 등 와이퍼 악성코드 배포, 서방 금융·에너지 기업 표적 와이퍼 공격 관찰",
+      "fad_team": "영구 데이터 파괴 초점의 와이퍼 전문 운영"
+    },
+    "information_warfare": {
+      "badesaba_hack": "500만 다운로드 기도앱 해킹 → IRGC 항복 메시지·탈영 지침·시위 집결지 발송",
+      "islamic_cyber_resistance": "미국·이스라엘 군수업체 대상 심리전·데이터 파괴",
+      "redalert_phishing": "이스라엘 RedAlert 앱 모바일 감시·데이터 탈취 악성코드 배포"
+    }
+  },
+  "secondary_country_risks": {
+    "unit42_warning": "주요 표적: 미국, 이스라엘, GCC 국가. 정부, 핵심 인프라, 국방, 금융, 학술, 미디어 부문이 직간접 표적 가능",
+    "crowdstrike_asia_spillover": "크라우드스트라이크 관측: 이란 연계 해킹 활동이 중동·미국·아시아 일부까지 확산",
+    "geographic_expansion": "미군 기지가 소재한 지역의 정부가 병참 교란 목적으로 표적될 수 있음",
+    "korea_japan_india_specific": "한국·일본·인도에 대한 직접적 명시 경고는 확인되지 않았으나, 미군 기지 소재국·미국 동맹국이 간접 표적으로 분류됨. 크라우드스트라이크가 '아시아 일부'까지 활동 확산을 관측했으며, 이는 한·일·인도를 포함할 수 있음",
+    "uk_ncsc": "영국 NCSC, 자국 기관에 중동 분쟁 관련 사이버 경계 권고",
+    "sectors_at_risk": "에너지, 금융, IT, 핵심 인프라, 통신, 의료"
+  },
+  "great_epic_campaign": {
+    "official_name": "위대한 서사적 전투(Great Epic Battle) / 위대한 전쟁 원(Great Circle of War)",
+    "announced_by": "이슬라믹 사이버 레지스탕스(Islamic Cyber Resistance)",
+    "announcement_type": "'총모집의 문을 연다(opening of the gates of general recruitment)' 공식 성명",
+    "recruitment": "사이버전 전문가·기술자를 아랍어·영어로 크라우드소싱 모집",
+    "objectives": "이스라엘과 미국의 인프라·정보 시스템 교란 목적의 광범위한 기술 인력 구축",
+    "sub_groups": ["RipperSec", "Cyb3rDrag0nzz"],
+    "coordination_platforms": "텔레그램, 레딧",
+    "strategic_shift": "기존 국지적 공격에서 지상 군사 작전과 보완적인 사이버 작전으로 확대"
+  },
+  "defensive_recommendations": {
+    "cisa_fbi_nsa_joint": "미국 핵심 인프라 대상 이란 연계 사이버 활동에 대한 경계 유지",
+    "palo_alto": "다중인증(MFA), 보조 통신 채널, 검증 구호(safe words), AI 에이전트 가드레일 설정",
+    "sentinelone": "VPN·이메일·협업 플랫폼 MFA 적용, 인터넷 노출 인프라 즉시 패치, ICS 컴포넌트 분리, 인시던트 대응 프로토콜 수립",
+    "sophos": "원격 접근 및 특권 계정 MFA 적용, 패스워드 스프레이·이상 인증 모니터링, 최소 권한 원칙, 인터넷 노출 시스템 패치"
+  },
+  "sources": [
+    {"url": "https://en.wikipedia.org/wiki/2026_Internet_blackout_in_Iran", "title": "Wikipedia: 2026 Internet blackout in Iran", "type": "additional"},
+    {"url": "https://www.iranintl.com/en/202603027791", "title": "Iran International: Iran internet blackout passes 48 hours", "type": "original"},
+    {"url": "https://www.cnbc.com/2026/03/02/irans-internet-down-amid-reports-of-us-israel-cyberattacks.html", "title": "CNBC: Iran's internet blackout enters fourth day", "type": "original"},
+    {"url": "https://www.nextgov.com/cybersecurity/2026/03/how-cyber-command-contributed-operation-epic-fury-against-iran/411818/", "title": "Nextgov: How Cyber Command contributed to Operation Epic Fury", "type": "original"},
+    {"url": "https://therecord.media/iran-cyber-us-command-attack", "title": "The Record: Cyber Command disrupted Iranian comms, sensors", "type": "original"},
+    {"url": "https://breakingdefense.com/2026/03/how-us-cyber-operators-could-take-on-iran-in-cyberspace-as-epic-fury-plays-out/", "title": "Breaking Defense: How US cyber operators could take on Iran", "type": "additional"},
+    {"url": "https://spacenews.com/pentagon-details-cyber-space-first-mover-role-in-iran-operations/", "title": "SpaceNews: Pentagon details cyber, space 'first mover' role", "type": "additional"},
+    {"url": "https://unit42.paloaltonetworks.com/iranian-cyberattacks-2026/", "title": "Unit 42: Threat Brief March 2026 Escalation of Cyber Risk Related to Iran", "type": "original"},
+    {"url": "https://www.cloudsek.com/blog/middle-east-escalation-israel-iran-us-cyber-war-2026", "title": "CloudSEK: Situation Report Middle East Escalation Feb 27-Mar 1", "type": "original"},
+    {"url": "https://www.sentinelone.com/blog/sentinelone-intelligence-brief-iranian-cyber-activity-outlook/", "title": "SentinelOne Intelligence Brief: Iranian Cyber Activity Outlook", "type": "original"},
+    {"url": "https://www.securityweek.com/us-israel-and-iran-trade-cyberattacks-pro-west-hacks-cause-disruption-as-tehran-retaliates/", "title": "SecurityWeek: US-Israel and Iran Trade Cyberattacks", "type": "original"},
+    {"url": "https://www.darkreading.com/threat-intelligence/war-pro-iranian-actors-cyberattacks", "title": "Dark Reading: Pro-Iranian Actors Launch Barrage of Cyberattacks", "type": "additional"},
+    {"url": "https://fortune.com/2026/03/01/cyber-retaliation-iran-hack-corporate-security/", "title": "Fortune: Cyber retaliation from Iran is a problem for US companies", "type": "additional"},
+    {"url": "https://www.jpost.com/defense-and-tech/article-888468", "title": "Jerusalem Post: Islamic Cyber Resistance launches campaign against Israel, US", "type": "original"},
+    {"url": "https://cybersecuritynews.com/epic-fury-roaring-lion-sparks-escalating-cyber-conflict/", "title": "Cybersecurity News: Epic Fury/Roaring Lion Sparks Escalating Cyber Conflict", "type": "additional"},
+    {"url": "https://www.euronews.com/next/2026/03/02/iran-conflict-may-trigger-wave-of-geopolitical-cyberattacks-palo-alto-executive-warns", "title": "Euronews: Iran conflict may trigger wave of cyberattacks, Palo Alto warns", "type": "original"},
+    {"url": "https://www.cybersecuritydive.com/news/pro-russia-actors-support-iran-nexus-hackers/813647/", "title": "Cybersecurity Dive: Pro-Russia actors team with Iran-linked hackers", "type": "original"},
+    {"url": "https://www.nextgov.com/cybersecurity/2026/03/intelligence-firms-watch-uptick-iran-cyber-activity-after-us-israel-strikes/411802/", "title": "Nextgov: Intelligence firms watch for uptick in Iran cyber activity", "type": "original"},
+    {"url": "https://www.cisecurity.org/insights/blog/hacktivist-group-dienet-claims-ddos-attacks-against-u-s-c-n-i", "title": "CIS: DieNet Claims DDoS Attacks Against US CNI", "type": "additional"},
+    {"url": "https://www.cisa.gov/news-events/news/joint-statement-cisa-fbi-dc3-and-nsa-potential-targeted-cyber-activity-against-us-critical", "title": "CISA/FBI/NSA Joint Statement: Potential Targeted Cyber Activity Against US Critical Infrastructure by Iran", "type": "original"},
+    {"url": "https://www.cnbc.com/2026/03/03/iran-cisa-cybersecurity-war-threat.html", "title": "CNBC: Lead US cyber agency stretched thin as Iran hacking threat escalates", "type": "original"},
+    {"url": "https://www.sophos.com/en-us/blog/cyber-advisory-increased-cyber-risk-amid-u-s-israel-iran-escalation", "title": "Sophos: Cyber Advisory Increased Cyber Risk Amid US-Israel-Iran Escalation", "type": "additional"},
+    {"url": "https://vpncentral.com/hacked-prayer-app-delivers-surrender-messages-to-iranians-amid-us-israel-strikes/", "title": "VPNCentral: Hacked Prayer App Delivers Surrender Messages to Iranians", "type": "additional"},
+    {"url": "https://www.theregister.com/2026/03/03/cyberwarriors_us_iran_war/", "title": "The Register: Top general spotlights cyber role in Iran conflict", "type": "additional"},
+    {"url": "https://socradar.io/blog/cyber-reflections-us-israel-iran-war/", "title": "SOCRadar: Cyber Reflections of the US & Israel-Iran War", "type": "additional"},
+    {"url": "https://www.axios.com/2026/03/04/iran-cyber-retaliation-risks", "title": "Axios: US risks cyber retaliation from Iran", "type": "additional"},
+    {"url": "https://www.ncsc.gov.uk/news/ncsc-advises-uk-organisations-take-action-following-conflict-in-middle-east", "title": "UK NCSC: Advisory for UK organisations following Middle East conflict", "type": "additional"},
+    {"url": "https://www.techradar.com/vpn/vpn-privacy-security/near-complete-shutdown-iranians-face-third-day-of-internet-blackout-as-connectivity-hits-1-percent", "title": "TechRadar: Iranians face third day of internet blackout", "type": "additional"},
+    {"url": "https://defensescoop.com/2026/03/01/cyber-command-message-iran-location-services-apps-operation-epic-fury/", "title": "DefenseScoop: Cybercom didn't tell troops to disable location services", "type": "additional"},
+    {"url": "https://blog.checkpoint.com/research/what-defenders-need-to-know-about-irans-cyber-capabilities/", "title": "Check Point: What Defenders Need to Know about Iran's Cyber Capabilities", "type": "additional"}
+  ],
+  "korean_angle": "한국은 미군 주둔국이자 미국 동맹국으로서, 이란 연계 사이버 공격의 간접적 표적 대상에 포함된다. 크라우드스트라이크는 이란 연계 해킹 활동이 '아시아 일부'까지 확산되고 있음을 관측했으며, 특히 미군 기지 소재국과 미국 동맹국의 에너지·금융·핵심 인프라가 '기회주의적 표적(targets of opportunity)'으로 분류되고 있다. 한국의 주요 에너지 기업, 금융기관, 반도체 기업, 방위산업체는 이란의 보복적 사이버 공격 범위에서 자유롭지 않다. 유닛42와 센티넬원이 경고한 ICS/SCADA 표적 공격, 와이퍼 악성코드, 피싱 캠페인에 대한 선제적 방어 체계 점검이 시급하다. 특히 CISA가 38% 인력으로 축소 운영되는 상황에서, 한국 기업들은 미국 기관의 사이버 위협 정보 공유에만 의존하지 말고 자체적인 위협 모니터링 역량을 강화해야 한다. 또한 60개 이상의 해킹 그룹이 활동하고 친러시아 세력까지 합류한 상황에서, 한국 내 미군 기지 관련 IT 인프라와 방산 협력업체의 사이버 보안 수준이 재점검되어야 할 시점이다."
+}

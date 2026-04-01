@@ -1,0 +1,73 @@
+{
+  "topic": "영국 국가안보투자법(NSI Act) AI 투자심사 완화",
+  "research_date": "2026-03-13",
+  "primary_source": {
+    "url": "https://www.gov.uk/government/news/greater-certainty-for-british-businesses-as-national-security-investment-rules-refined",
+    "title": "Greater certainty for British businesses as national security investment rules refined",
+    "date": "2026-03-12",
+    "type": "official_government"
+  },
+  "additional_sources": [
+    {
+      "url": "https://www.mlex.com/mlex/articles/2452147/ai-systems-won-t-need-mandatory-screening-in-uk-investment-security-shakeup",
+      "title": "AI systems won't need mandatory screening in UK investment security shakeup",
+      "type": "analysis"
+    },
+    {
+      "url": "https://transactions.freshfields.com/post/102kv2j/uk-national-security-investment-screening-a-more-business-friendly-future",
+      "title": "UK National Security & Investment Screening: A More Business-Friendly Future?",
+      "type": "legal_analysis"
+    },
+    {
+      "url": "https://www.mcdermottlaw.com/insights/uk-reforms-national-security-and-investment-regime-streamlining-or-expansion/",
+      "title": "UK Reforms National Security and Investment Regime: Streamlining or Expansion?",
+      "type": "legal_analysis"
+    },
+    {
+      "url": "https://www.ashurst.com/en/insights/proposed-updates-to-the-uk-national-security-and-investment-act-regulations/",
+      "title": "Proposed updates to the UK National Security and Investment Act Regulations",
+      "type": "legal_analysis"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/ai-to-power-national-renewal-as-government-announces-billions-of-additional-investment-and-new-plans-to-boost-uk-businesses-jobs-and-innovation",
+      "title": "AI to power national renewal - UK Government",
+      "type": "context"
+    }
+  ],
+  "key_facts": {
+    "announcement_date": "2026-03-12",
+    "announcer": "Darren Jones, Chief Secretary to the Prime Minister",
+    "main_change": "Off-the-shelf AI 시스템을 의무 신고 대상에서 제외, 고급 AI 개발/수정 기업에 집중",
+    "consultation_period": "12주 (2025년 7월 22일 시작, 10월 14일 마감)",
+    "implementation": "2026년 하반기 의회에 2차 입법 상정 예정",
+    "nsi_act_enacted": "2021년"
+  },
+  "statistics": {
+    "total_notifications_2024_25": 1143,
+    "total_notifications_previous_year": 906,
+    "notification_increase_pct": "25%",
+    "callin_rate": "4.5%",
+    "deals_called_in": 56,
+    "deals_called_in_previous_year": 41,
+    "final_orders_issued": 17,
+    "final_orders_previous_year": 5,
+    "breaches_identified": 60,
+    "data_center_additional_businesses_in_scope": 50,
+    "data_center_additional_notifications_annually": 10,
+    "top_acquirer_origins": ["UK", "China", "United States"],
+    "mandatory_sectors": 17,
+    "uk_ai_investment_announced": "14 billion GBP (Vantage, Nscale, Kyndryl) + 25 billion GBP (International Investment Summit)",
+    "sovereign_compute_investment": "1 billion GBP"
+  },
+  "quotes": {
+    "darren_jones": "We are making the right choices for businesses to invest in the UK. We have listened to their concerns and are refining these rules to give businesses the clarity they need – cutting red tape where we can – while strengthening our controls on critical sectors."
+  },
+  "sector_changes": {
+    "ai": "Off-the-shelf consumer AI 제외, 고급 AI 개발/수정/테스트/평가 기업에 집중",
+    "semiconductors": "Advanced Materials에서 독립 카테고리로 분리",
+    "critical_minerals": "Advanced Materials에서 독립 카테고리로 분리",
+    "water": "신규 추가 - 잉글랜드·웨일스 17개 수도 사업자",
+    "data_infrastructure": "제3자 데이터센터, 클라우드/관리서비스 제공자 추가",
+    "energy": "기준 500MW로 하향 (기존 1GW)"
+  }
+}

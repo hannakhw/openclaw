@@ -1,0 +1,89 @@
+{
+  "topic": "우버 엔지니어들, CEO 다라 코스로샤히의 AI 분신 'Dara AI' 제작",
+  "date": "2026-02-25",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/02/24/uber-engineers-built-ai-version-of-boss-dara-khosrowshahi/",
+      "title": "Uber engineers built an AI version of their boss (TechCrunch)",
+      "type": "original"
+    },
+    {
+      "url": "https://dnyuz.com/2026/02/24/uber-employees-have-an-ai-clone-of-ceo-dara-khosrowshahi-and-use-dara-ai-before-talking-to-the-big-boss-himself/",
+      "title": "Uber employees have an AI clone of CEO Dara Khosrowshahi (DNyuz/Business Insider)",
+      "type": "additional"
+    },
+    {
+      "url": "https://fortune.com/2026/02/23/uber-ceo-dara-khosrowshahi-robotaxis-autonomous-vehicles-diary-of-a-ceo-podcast/",
+      "title": "Uber CEO predicts most rides could be robot-operated within 20 years (Fortune)",
+      "type": "additional"
+    },
+    {
+      "url": "https://bitcoinworld.co.in/uber-engineers-build-ai-boss/",
+      "title": "Uber AI Boss: Engineers Build Revolutionary Chatbot Version of CEO (BitcoinWorld)",
+      "type": "additional"
+    }
+  ],
+  "key_facts": [
+    "우버 엔지니어들이 CEO 다라 코스로샤히(Dara Khosrowshahi)를 모방한 AI 챗봇 'Dara AI'를 자발적으로 제작했다",
+    "팀들이 CEO에게 프레젠테이션하기 전 'Dara AI'로 먼저 리허설하며 슬라이드와 발표 내용을 다듬는 데 활용한다",
+    "코스로샤히가 스티븐 바틀렛(Steven Bartlett)의 팟캐스트 'The Diary of a CEO'에서 이 사실을 공개했다",
+    "우버 소프트웨어 엔지니어의 90%가 일상 업무에 AI 도구를 사용하고 있다",
+    "30%는 '파워 유저'로 분류되며, 회사 아키텍처 자체를 AI로 재설계하고 있다",
+    "Dara AI는 자연어 처리(NLP), 패턴 인식, CEO의 과거 의사결정 패턴 분석, 우버의 전략적 우선순위에 대한 맥락 인식 기능을 활용한다",
+    "코스로샤히는 AI가 아직 실시간 학습 능력이 부족하므로 CEO를 완전히 대체하기는 어렵다고 평가했다",
+    "우버는 2024년 10월 'AI Solutions' 사업부를 출범, 기존 긱 워커(드라이버/배달원)에게 AI 모델 학습 작업을 제공하고 있다",
+    "우버는 'Uber Autonomous Solutions' 사업부를 신설해 로보택시 상용화를 추진 중이다",
+    "코스로샤히는 15~20년 내 우버 대부분의 운행이 로봇(자율주행차)으로 이뤄질 것으로 전망했다"
+  ],
+  "numerical_data": [
+    "우버 소프트웨어 엔지니어의 90%가 AI 도구를 일상 업무에 활용",
+    "30%가 AI '파워 유저'로 회사 아키텍처를 근본적으로 재설계 중",
+    "AI로 엔지니어 생산성 25% 향상 가능성 언급 (코스로샤히)",
+    "향후 10년 내 AI가 인간 업무의 70~80%를 대체할 것으로 전망",
+    "15~20년 내 우버 운행 대부분이 자율주행차로 전환 전망",
+    "골드만삭스: 미국 로보택시 2025년 1,500대 → 2030년 약 35,000대로 성장 예측",
+    "코스로샤히는 궁극적으로 라이드셰어 시장에 2,000만 대의 로보택시가 투입될 것으로 전망",
+    "2025년 한국 기업 55.7%가 생성형 AI 활용 중, 2026년 85%까지 확대 전망 (한국 비교 데이터)"
+  ],
+  "quotes": [
+    {
+      "speaker": "다라 코스로샤히 (Dara Khosrowshahi), 우버 CEO",
+      "quote": "One of my team members told me that some teams have built a Dara AI, you know, so that they basically make the presentation to the Dara AI as a prep for making a presentation to me.",
+      "translation": "한 팀원이 말해주길, 일부 팀들이 'Dara AI'를 만들었다고 한다. 내게 프레젠테이션하기 전에 Dara AI에게 먼저 발표 연습을 하는 것이다.",
+      "context": "The Diary of a CEO 팟캐스트 인터뷰"
+    },
+    {
+      "speaker": "다라 코스로샤히",
+      "quote": "They have Dara AI to tune their prep.",
+      "translation": "그들은 발표 준비를 다듬기 위해 Dara AI를 활용하고 있다.",
+      "context": "프레젠테이션 품질 향상 효과 설명"
+    },
+    {
+      "speaker": "다라 코스로샤히",
+      "quote": "It really is changing their productivity in a way that I've never, ever seen before.",
+      "translation": "AI는 이전에 한 번도 본 적 없는 방식으로 생산성을 변화시키고 있다.",
+      "context": "우버 내부 AI 도입 효과 평가"
+    },
+    {
+      "speaker": "다라 코스로샤히",
+      "quote": "When the models can learn in real-time, that is the point at which I'm going to think that, yeah, we are all replaceable.",
+      "translation": "모델이 실시간으로 학습할 수 있게 되는 순간, 그때가 바로 우리 모두가 대체 가능하다고 생각하게 될 시점이다.",
+      "context": "AI가 CEO를 대체할 수 있는 시점에 대한 견해"
+    },
+    {
+      "speaker": "다라 코스로샤히",
+      "quote": "I want to hire more engineers, because I want to go faster.",
+      "translation": "더 많은 엔지니어를 채용하고 싶다. 더 빠르게 나아가고 싶기 때문이다.",
+      "context": "AI 시대 채용 전략, AI로 인한 감원이 아닌 증원 방향"
+    }
+  ],
+  "korean_implications": [
+    "한국 대기업(삼성, SK, LG 등)도 사내 AI 챗봇 도입이 활발하나, 'CEO AI 분신'처럼 경영진 의사결정 패턴을 모방한 사례는 아직 드물다. 우버의 사례는 한국 기업의 AI 활용 수준을 한 단계 끌어올릴 벤치마크가 될 수 있다.",
+    "우버의 'AI Solutions' 사업부는 기존 긱 워커에게 AI 데이터 라벨링/학습 작업을 제공하는 모델로, 한국의 배달의민족·카카오T 등 플랫폼 기업이 유사한 모델을 적용할 가능성이 있다.",
+    "2025년 한국 기업 55.7%가 생성형 AI를 활용 중이며, 우버처럼 엔지니어 90%가 AI를 쓰는 수준과 비교하면 아직 격차가 크다. 한국 테크 기업의 AI 내재화 속도가 관건이다.",
+    "우버의 로보택시 전략(Uber Autonomous Solutions)은 한국에서도 현대차·네이버랩스·카카오모빌리티 등의 자율주행 모빌리티 경쟁과 직접 연결된다.",
+    "코스로샤히의 '10년 내 AI가 인간 업무 70~80% 대체' 전망은 한국 노동시장에도 시사점이 크며, AI 시대 재교육·직무전환 정책의 필요성을 더욱 부각시킨다.",
+    "'CEO AI'라는 개념은 한국 기업 문화에서 특히 흥미로운데, 상명하달 구조가 강한 한국 기업에서 임원진의 의사결정 패턴을 AI로 학습시키면 의사결정 병목 현상을 줄일 수 있다."
+  ],
+  "raw_content": "TechCrunch (2026-02-24): Uber CEO Dara Khosrowshahi revealed on the 'Diary of a CEO' podcast (hosted by Steven Bartlett) that company engineers have built an AI chatbot version of him called 'Dara AI'. Teams across the company use it to rehearse presentations before meeting the actual CEO. The chatbot helps teams refine their slide decks and anticipate questions. 90% of Uber software engineers use AI tools daily, with 30% as 'power users'. Khosrowshahi said AI is 'changing their productivity in a way I've never seen before'. He noted AI still can't learn in real-time: 'When the models can learn in real-time, that is the point at which I'm going to think that, yeah, we are all replaceable.' He still wants to hire more engineers to go faster. Uber launched AI Solutions division (Oct 2024) to offer gig workers AI data labeling tasks. Uber also launched Uber Autonomous Solutions for robotaxis. Khosrowshahi predicts 15-20 years until most Uber trips use autonomous vehicles. He believes AI could replace 70-80% of human work within 10 years. Goldman Sachs predicts US robotaxis to grow from 1,500 (2025) to ~35,000 (2030), capturing 8% of ride-share market. The Dara AI chatbot uses NLP, pattern recognition based on CEO's historical decision-making, contextual awareness of Uber's strategic priorities, and feedback integration from real meeting outcomes."
+}

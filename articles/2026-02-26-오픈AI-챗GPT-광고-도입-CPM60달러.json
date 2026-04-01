@@ -1,0 +1,16 @@
+{
+  "title": "오픈AI, 챗GPT에 광고 도입... CPM 60달러에 '프리미엄 전략'",
+  "date": "2026-02-26",
+  "author": "어룩소 AI 뉴스룸",
+  "related_keywords": ["오픈AI", "챗GPT", "AI광고", "디지털광고", "CPM", "앤스로픽", "네이버", "카카오"],
+  "tags": ["오픈AI", "챗GPT광고", "AI비즈니스모델", "디지털광고", "프리미엄CPM", "AI수익화"],
+  "category": "인공지능",
+  "excerpt": "오픈AI가 챗GPT에 CPM 60달러의 프리미엄 광고를 도입했다. 주간 8억 명 사용자 중 95%인 비구독자가 광고 대상이며, 연간 140억 달러 적자를 메우기 위한 수익화 전략이 본격화된다. 앤스로픽의 '광고 없는 AI' 전략과 대조를 이루며 AI 비즈니스 모델 경쟁이 시작됐다.",
+  "sources": [
+    {"url": "https://techcrunch.com/2026/02/25/openai-coo-says-ads-will-be-an-iterative-process/", "title": "TechCrunch - OpenAI COO on ads", "type": "original"},
+    {"url": "https://www.adweek.com/media/exclusive-openai-confirms-200000-minimum-commitment-for-chatgpt-ads/", "title": "Adweek - OpenAI Confirms $200K Minimum", "type": "additional"},
+    {"url": "https://techcrunch.com/2026/02/09/chatgpt-rolls-out-ads/", "title": "TechCrunch - ChatGPT rolls out ads", "type": "additional"},
+    {"url": "https://almcorp.com/blog/chatgpt-ad-pricing-60-cpm-200000-minimum/", "title": "ALM Corp - ChatGPT Ad Pricing", "type": "additional"},
+    {"url": "https://searchengineland.com/openai-coo-says-chatgpt-ad-rollout-will-be-iterative-470231", "title": "Search Engine Land - ChatGPT ad rollout", "type": "additional"}
+  ]
+}

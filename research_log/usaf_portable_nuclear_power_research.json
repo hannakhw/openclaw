@@ -1,0 +1,79 @@
+{
+  "topic": "미 공군, 세계 최초 이동식 원자력 발전소 배치 (Operation Windlord / Ward250)",
+  "research_date": "2026-02-23",
+  "key_facts": [
+    "2026년 2월 15일, 미 공군 C-17 수송기 3대가 발라 아토믹스(Valar Atomics)의 Ward250 마이크로원자로를 캘리포니아 마치 공군기지에서 유타 힐 공군기지까지 공수 — 세계 최초 C-17 원자로 공수",
+    "작전명 '오퍼레이션 윈드로드(Operation Windlord)', 프로그램명 '프로젝트 야누스(Project Janus)'",
+    "Ward250은 고온가스냉각원자로(HTGR) 방식으로, 트리소(TRISO) 연료와 헬륨 냉각재, 흑연 감속재 사용",
+    "원자로는 8개 모듈로 분해되어 C-17 3대에 나눠 적재, 약 700마일(1,100km) 비행 후 유타에 도착",
+    "2026년 7월 4일(미국 독립기념일)까지 임계 달성 목표 — 트럼프 대통령 가속화 핵 프로그램 행정명령(Executive Order 14301)에 따른 일정",
+    "원자로는 핵연료 미장전 상태로 수송, 연료는 네바다 국가안보시설에서 별도 공급 예정",
+    "유타 산라파엘 에너지연구소(USREL)에서 시험 가동 후 군사기지 및 민간 배치 확대 계획",
+    "62번 수송비행단(62nd Airlift Wing)이 수송 담당 — 미군 내 핵무기 일상 수송 인증 유일 부대",
+    "별도로 알래스카 아일슨 공군기지(Eielson AFB)에는 오클로(Oklo)가 설계·건설하는 마이크로원자로 프로젝트 진행 중 (2027~2028년 가동 목표)",
+    "프로젝트 펠레(Project Pele)는 BWXT가 개발하는 또 다른 군용 이동식 원자로로, 아이다호국립연구소(INL)에서 2027~2028년 테스트 예정"
+  ],
+  "data_points": [
+    {"label": "Ward250 전력 출력 용량", "value": "5MW (약 5,000가구 전력 공급 가능)", "source": "Electrek, NPR, New Atlas"},
+    {"label": "초기 열출력 목표", "value": "100kWt (열 킬로와트), 2026년 내 250kWt까지 확대", "source": "The Defense Post"},
+    {"label": "운용 온도", "value": "750°C 이상 (1,382°F)", "source": "New Atlas, Valar Atomics"},
+    {"label": "연료 농축도", "value": "HALEU (고순도 저농축 우라늄) 5~20%", "source": "New Atlas"},
+    {"label": "모듈 수", "value": "8개 모듈로 분해 수송", "source": "The War Zone, Valar Atomics CEO 트윗"},
+    {"label": "수송기 수", "value": "C-17 글로브마스터 III 3대", "source": "The War Zone, NPR"},
+    {"label": "C-17 최대 적재량", "value": "77톤(170,900파운드)", "source": "검색 결과"},
+    {"label": "수송 거리", "value": "약 700마일(1,100km)", "source": "NPR"},
+    {"label": "비행 시간", "value": "약 2시간", "source": "NPR"},
+    {"label": "필요 활주로 길이", "value": "3,500피트(약 1,000m)", "source": "Electrek, New Atlas"},
+    {"label": "시연 운영 기간", "value": "12개월", "source": "Valar Atomics 공식 사이트"},
+    {"label": "미국 가동 원자로 수", "value": "94기 (2013년 104기에서 감소)", "source": "NPR"},
+    {"label": "미국 원자력 발전 비중", "value": "전체 전력의 약 19%", "source": "NPR"},
+    {"label": "임계 달성 목표일", "value": "2026년 7월 4일 (미국 독립기념일)", "source": "NPR, New Atlas, Valar Atomics"},
+    {"label": "프로젝트 펠레(BWXT) 출력", "value": "최소 1.5MW, 20피트 컨테이너 크기", "source": "BWXT, Wikipedia"}
+  ],
+  "quotes": [
+    {
+      "speaker": "크리스 라이트(Chris Wright), 미 에너지부 장관",
+      "quote": "Today is history. A multi-megawatt, next-generation nuclear power plant is loaded in the C-17 behind us.",
+      "quote_kr": "오늘은 역사적인 날이다. 다중 메가와트급 차세대 원자력 발전소가 뒤에 있는 C-17에 탑재되었다.",
+      "context": "마치 공군기지 수송 현장에서 발언"
+    },
+    {
+      "speaker": "크리스 라이트(Chris Wright), 미 에너지부 장관",
+      "quote": "The American nuclear renaissance is to get that ball moving again, fast, carefully, but with private capital, American innovation and determination.",
+      "quote_kr": "미국의 원자력 르네상스는 민간 자본과 미국의 혁신, 결단력으로 빠르지만 신중하게 다시 공을 굴리는 것이다.",
+      "context": "원자력 산업 부활 비전 관련 발언"
+    },
+    {
+      "speaker": "마이클 더피(Michael Duffey), 미 국방부 차관",
+      "quote": "Powering next generation warfare will require us to move faster than our adversaries, to build a system that equips warfighters to win at extraordinary speed. Today is a monumental step toward building that system.",
+      "quote_kr": "차세대 전쟁의 전력 공급은 적보다 빠르게 움직여야 하며, 전투원이 비범한 속도로 승리할 수 있는 시스템을 구축해야 한다. 오늘은 그 시스템 구축을 향한 기념비적 한 걸음이다.",
+      "context": "군사적 에너지 독립 필요성 강조"
+    },
+    {
+      "speaker": "이사야 테일러(Isaiah Taylor), 발라 아토믹스(Valar Atomics) CEO·설립자",
+      "quote": "Only nuclear power offers the combination of low cost, rapid timeline, and operational reliability necessary to power America's technological and industrial renaissance.",
+      "quote_kr": "저비용, 빠른 일정, 운영 신뢰성을 동시에 제공할 수 있는 것은 원자력뿐이며, 이것이 미국의 기술·산업 르네상스를 뒷받침할 수 있다.",
+      "context": "원자력의 우위 주장, 상용화 목표 2028년"
+    },
+    {
+      "speaker": "에드윈 라이먼(Edwin Lyman), 우려하는 과학자 연맹(Union of Concerned Scientists) 원자력 안전 이사",
+      "quote": "(비판) The Trump administration hasn't made the safety case for how microreactors, once loaded with nuclear fuel, can be transported securely to data centers or military bases.",
+      "quote_kr": "트럼프 행정부는 핵연료가 장전된 마이크로원자로를 데이터센터나 군사기지로 안전하게 수송할 수 있다는 안전성 근거를 제시하지 못했다.",
+      "context": "핵연료 장전 상태 수송의 안전성, 경제성, 핵폐기물 처리 문제 미해결 지적"
+    }
+  ],
+  "sources": [
+    "https://electrek.co/2026/02/22/worlds-first-us-air-force-deploys-portable-nuclear-power-station/ (Electrek - 원문 기사)",
+    "https://www.npr.org/2026/02/21/nx-s1-5721761/us-military-airlifts-small-reactor (NPR - 미군 소형 원자로 공수, 트럼프 행정부 핵 정책 상세)",
+    "https://thedefensepost.com/2026/02/17/pentagon-c17-nuclear-microreactor/ (The Defense Post - 펜타곤 C-17 핵 마이크로원자로 수송 상세)",
+    "https://www.twz.com/uncategorized/this-is-a-nuclear-reactor-packed-into-a-c-17-globemaster-iii (The War Zone - C-17 원자로 공수 기술 상세)",
+    "https://newatlas.com/military/us-air-force-airlifts-complete-nuclear-reactor/ (New Atlas - 미 공군 원자로 공수 종합)",
+    "https://www.valaratomics.com/ward-250 (Valar Atomics 공식 - Ward250 사양)",
+    "https://www.world-nuclear-news.org/articles/us-microreactor-transported-by-air (World Nuclear News - 마이크로원자로 항공 수송)",
+    "https://www.bwxt.com/sectors/defense-space/land/project-pele/ (BWXT - 프로젝트 펠레 공식 페이지)",
+    "https://www.energy.gov/ne/articles/department-defense-breaks-ground-project-pele-microreactor (DOE - 프로젝트 펠레 착공)",
+    "https://www.world-nuclear-news.org/Articles/Oklo-selected-for-Alaska-airbase-microreactor (WNN - 오클로 알래스카 아일슨 기지 마이크로원자로 선정)"
+  ],
+  "korean_implications": "1. **한국 SMR 산업 경쟁력 시사점**: 미국이 군용 마이크로원자로 실전 배치를 세계 최초로 시연하면서, SMR·마이크로원자로 분야 글로벌 경쟁이 본격화되었다. 한국은 SMART(소형모듈원자로)로 2012년 세계 최초 SMR 표준설계 인가를 받았으나, 마이크로원자로(5MW 이하급) 분야에서는 미국에 뒤처진 상황이다. 혁신소형모듈원자로(i-SMR) 개발을 가속화할 필요가 있다.\n\n2. **두산에너빌리티 수혜 가능성**: 두산에너빌리티는 미국 뉴스케일파워(NuScale) 및 엑스-에너지(X-energy) 등 SMR 개발사에 핵심 기자재를 공급하는 독점적 위치에 있다. 미국의 마이크로원자로 시장이 확대되면 한국 원전 기자재 기업의 수출 기회가 늘어날 수 있다. 2026년 3월부터 창원에 8,068억 원 규모 SMR 전용 공장 건설도 시작된다.\n\n3. **군사 에너지 안보 교훈**: 한국군도 전시 에너지 자립 문제에 직면해 있다. 미군이 C-17으로 원자로를 신속 배치하는 능력을 시연한 것은 전장 에너지 독립의 새로운 패러다임을 제시한다. 한국군의 도서지역·전방 기지 에너지 공급, 재난 대응용 이동식 발전 등에 소형원자로 기술 적용 검토가 필요하다.\n\n4. **AI 데이터센터 전력 수요**: 미국이 마이크로원자로를 AI 인프라 전력 공급에도 활용하려는 점은, AI 데이터센터 확장 수요가 급증하는 한국에도 시사점을 준다. 한국도 데이터센터 전력 부족 문제에 대응해 SMR 기반 분산형 전력 공급 모델을 검토할 시점이다.\n\n5. **규제 및 안전 기준 대응**: 미국이 독립 규제기관(NRC) 권한을 에너지부로 일부 이전하며 인허가를 가속화하고 있으나, 안전성 우려도 제기된다. 한국은 원자력안전위원회의 독립적 규제 체계를 유지하면서도 SMR·마이크로원자로에 맞는 합리적 인허가 절차를 마련해야 한다.",
+  "background": "## 프로젝트 배경\n\n### 오퍼레이션 윈드로드(Operation Windlord)\n2026년 2월 15일 실행된 이 작전은 미 국방부와 에너지부가 공동으로 추진한 세계 최초 원자로 항공 공수 작전이다. 캘리포니아 마치 공군기지에서 유타 힐 공군기지까지 C-17 3대로 발라 아토믹스의 Ward250 마이크로원자로(8개 모듈)를 수송했다.\n\n### 프로젝트 야누스(Project Janus)\n미 국방부의 군사기지 에너지 자립 프로그램이다. 알래스카 등 원격 기지의 연료·전력 공급망이 길고 비용이 높은 문제를 해결하기 위해 이동식 원자로 배치를 추진한다.\n\n### 미국 원자력 정책 전환\n트럼프 대통령은 행정명령 14301호를 통해 차세대 원자로 설계 승인 권한을 독립규제기관인 원자력규제위원회(NRC)에서 에너지부 장관으로 이전했다. AI 데이터센터와 군사 시설의 전력 수요 급증에 대응하기 위해 원자력 인허가를 가속화하는 '탈규제' 접근법을 채택했다.\n\n### 발라 아토믹스(Valar Atomics)\n캘리포니아 호손(Hawthorne) 소재 스타트업으로, CEO 이사야 테일러(Isaiah Taylor)가 설립했다. Ward250은 고온가스냉각원자로(HTGR) 설계로, TRISO 연료(우라늄 커널을 세라믹·탄소층으로 코팅한 구형 연료)와 헬륨 냉각재를 사용한다. 수동적 열제거와 음의 온도 반응도 계수로 멜트다운 위험이 근본적으로 낮다는 것이 특징이다.\n\n### 경쟁 프로젝트\n- **프로젝트 펠레(Project Pele)**: BWXT가 개발하는 군용 이동식 원자로. 1.5MW급, 20피트 컨테이너 크기. 2025년 7월 노심 제조 시작, 12월 TRISO 연료 납품 완료. 아이다호국립연구소에서 2027~2028년 시험 가동 목표.\n- **오클로(Oklo)**: 알래스카 아일슨 공군기지에 마이크로원자로 설계·건설·운영 계약 체결. 3~10MW급, 수년간 무급유 운전 가능. 2027~2028년 가동 목표.\n\n### '미국의 두 번째 맨해튼 프로젝트'\n발라 아토믹스는 이번 사업을 '미국의 두 번째 맨해튼 프로젝트'로 지칭했다. 원래 맨해튼 프로젝트가 국방에 초점을 맞췄다면, 이번에는 민간 발전, AI 인프라, 산업 부흥에 원자력을 활용하는 것이 목표라고 밝혔다.\n\n### 안전성 논란\n우려하는 과학자 연맹(UCS)의 에드윈 라이먼은 이번 수송이 핵연료 미장전 상태에서 물류 능력만 시연한 것이며, (1) 핵연료 장전 상태의 안전한 수송 방안, (2) 경제적 실현 가능성, (3) 핵폐기물 영구 처분 계획이 여전히 미해결이라고 비판했다. 특히 트럼프 행정부가 독립 규제기관의 권한을 축소하고 있어 안전성 검증이 충분히 이뤄지지 않을 수 있다는 우려가 있다."
+}

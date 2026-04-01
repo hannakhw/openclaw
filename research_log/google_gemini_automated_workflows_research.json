@@ -1,0 +1,116 @@
+{
+  "topic": "구글 오팔(Opal)에 에이전트 스텝 추가 - 제미나이 기반 자동화 워크플로우",
+  "date": "2026-02-25",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/02/24/google-adds-a-way-to-create-automated-workflows-to-opal/",
+      "title": "Google adds a way to create automated workflows to Opal | TechCrunch",
+      "type": "original"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/opal-agent/",
+      "title": "Google Labs launches agent step in Opal to build agentic AI workflows | Google Blog",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.infoworld.com/article/4136919/google-adds-ai-agent-to-opal-mini-app-builder.html",
+      "title": "Google adds AI agent to Opal mini-app builder | InfoWorld",
+      "type": "additional"
+    },
+    {
+      "url": "https://developers.googleblog.com/introducing-opal/",
+      "title": "Introducing Opal: describe, create, and share your AI mini-apps | Google Developers Blog",
+      "type": "additional"
+    },
+    {
+      "url": "https://techcrunch.com/2025/12/17/googles-vibe-coding-tool-opal-comes-to-gemini/",
+      "title": "Google's vibe-coding tool Opal comes to Gemini | TechCrunch",
+      "type": "additional"
+    },
+    {
+      "url": "https://blog.google/technology/google-labs/mini-apps-opal-gemini-app-experiment/",
+      "title": "Build interactive mini apps with Opal in the Gemini app | Google Blog",
+      "type": "additional"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/opal-expansion-160/",
+      "title": "Opal is now available in more than 160 countries | Google Blog",
+      "type": "additional"
+    }
+  ],
+  "key_facts": [
+    "구글 랩스(Google Labs)가 2026년 2월 24일 오팔(Opal)에 '에이전트 스텝(agent step)' 기능을 추가했다. 이로써 오팔이 정적 모델 호출에서 '에이전틱 인텔리전스(agentic intelligence)'로 업그레이드되었다.",
+    "오팔의 새 에이전트 기능은 제미나이 3 플래시(Gemini 3 Flash) 모델을 기반으로 작동하며, 사용자를 대신해 자율적으로 계획하고, 추론하고, 실행하는 워크플로우를 구현한다.",
+    "개발자가 수동으로 모델을 선택하는 대신, 'generate' 단계에서 에이전트를 선택하면 에이전트가 자동으로 적합한 도구와 모델을 선택한다. 예를 들어 리서치에는 웹 검색(Web Search), 영상 생성에는 베오(Veo)를 자동 호출한다.",
+    "지속 메모리(persistent memory) 기능을 지원한다. 구글 시트(Google Sheets)를 활용해 세션 간 정보를 기억한다. 스타일 선호도, 진행 중인 목록 등을 저장해 미니앱이 사용할수록 더 똑똑해진다.",
+    "동적 라우팅(dynamic routing) 기능으로 에이전트가 작업 결과를 평가한 뒤 다음에 실행할 워크플로우 단계를 스스로 결정한다.",
+    "인터랙티브 챗(interactive chat) 기능으로 에이전트가 사용자에게 부족한 정보를 요청하거나 선택지를 제시하는 대화를 주도한다.",
+    "데모 사례로 '비주얼 스토리텔러(Visual Storyteller)' 앱이 공개되었다. 에이전트가 자율적으로 필요한 세부사항을 파악하고 줄거리를 제안하며, 사전 정의된 형식이 아닌 사용자 맞춤형 동적 내러티브를 생성한다.",
+    "오팔은 원래 2025년 7월 미국에서 출시됐고, 2025년 10월 한국 포함 15개국으로 확대, 2025년 11월 160개국 이상으로 글로벌 출시되었다.",
+    "2025년 12월 17일 오팔이 제미나이 웹앱에 통합되어, 젬스(Gems)로서 맞춤형 미니앱을 직접 만들 수 있게 되었다.",
+    "오팔은 코드 없이 자연어로 멀티스텝 앱을 구축하는 '바이브 코딩(vibe coding)' 도구로 분류된다. 비주얼 에디터와 고급 에디터(opal.google) 두 가지 편집 모드를 제공한다.",
+    "모든 오팔 사용자에게 즉시 제공(available for all users today)된다고 발표했다."
+  ],
+  "numerical_data": [
+    "오팔은 160개국 이상에서 서비스 중 (2025년 11월 기준)",
+    "제미나이 3 플래시: 입력 컨텍스트 윈도우 100만 토큰",
+    "제미나이 3 플래시: GPQA 다이아몬드 벤치마크 90.4%",
+    "제미나이 3 플래시: Humanity's Last Exam 33.7% (도구 미사용)",
+    "제미나이 3 플래시: MMMU Pro 81.2% (제미나이 3 프로급 성능)",
+    "제미나이 3 플래시: SWE-bench Verified 78% (2.5 시리즈 및 제미나이 3 프로 능가)",
+    "제미나이 3 플래시는 2.5 프로 대비 3배 빠른 속도",
+    "제미나이 3 플래시는 2.5 프로 대비 평균 30% 적은 토큰 사용",
+    "제미나이 3 플래시 API 가격: 입력 $0.50/100만 토큰, 출력 $3/100만 토큰 (제미나이 3 프로의 1/4 이하 비용)",
+    "오팔 확장 타임라인: 2025년 7월 미국 출시 → 10월 15개국 → 11월 160개국 이상",
+    "2025년 12월 17일 제미나이 웹앱 통합"
+  ],
+  "quotes": [
+    "에이전트 스텝은 오팔 워크플로우를 정적 모델 호출에서 에이전틱 인텔리전스로 업그레이드한다. (Google Labs 발표)",
+    "에이전트가 사용자를 대신해 자율적으로 계획하고, 추론하고, 실행하는 워크플로우를 구현한다. (plan, reason, and execute on the user's behalf)",
+    "미니앱이 사용할수록 더 똑똑해진다. (making mini-apps smarter the more they are used)",
+    "디미트리 글라즈코프(Dimitri Glazkov)가 구글 공식 블로그에서 에이전트 스텝 기능을 발표했다.",
+    "메건 리(Megan Li)가 오팔 확장 및 제미나이 앱 통합을 발표했다."
+  ],
+  "competitive_landscape": [
+    "오픈AI 오퍼레이터(Operator): 2025년 1월 출시, 7월 ChatGPT 에이전트 모드로 통합. 브라우저 기반 에이전트로 웹사이트 탐색 및 작업 수행. 스크린샷 캡처, 버튼 클릭, 폼 작성, 페이지 이동을 인간처럼 수행한다.",
+    "마이크로소프트 코파일럿 에이전트: 2025년 워드, 엑셀, 파워포인트용 전용 에이전트 출시. 오피스 앱, 팀즈, 윈도우, 애저 전반에서 작동한다.",
+    "구글 프로젝트 마리너(Project Mariner): 크롬 네이티브 에이전트 경험으로 변환 예정. 소비자 친화적 에이전트 시장 공략 중이다.",
+    "앤스로픽 클로드 컴퓨터 유즈(Computer Use): 컴퓨터 직접 제어 기능 보유. 더 접근하기 쉬운 '책임감 있는' 에이전트로 리패키징 예정이다.",
+    "오팔의 차별점: 코드 없이 자연어로 에이전틱 워크플로우를 구축하는 '바이브 코딩' 접근. 비주얼 에디터로 단계별 확인 가능. 구글 생태계(시트, 검색, Veo 등) 네이티브 통합이 강점이다.",
+    "에이전트 AI 시장이 본격 경쟁 단계 진입: 오픈AI, 마이크로소프트, 구글, 앤스로픽 모두 자동화 에이전트 플랫폼 강화 중이다."
+  ],
+  "korean_implications": [
+    "한국은 2025년 10월부터 오팔 서비스 지역에 포함(15개국 확장 시). 한국 사용자도 에이전트 스텝 기능을 즉시 사용할 수 있다.",
+    "노코드(no-code) 자동화 도구로서 한국 중소기업 및 1인 기업의 업무 자동화에 활용 가능성이 높다. 프로그래밍 지식 없이 AI 미니앱을 만들 수 있다는 점이 핵심이다.",
+    "한국어 지원 여부가 관건이다. 현재 오팔은 영어 중심으로 운영되며, 한국어 자연어 프롬프트의 정확도가 활용도를 좌우할 것이다.",
+    "카카오, 네이버 등 국내 AI 플랫폼과의 경쟁 구도가 형성될 수 있다. 특히 네이버 하이퍼클로바X 기반 자동화 도구와 직접 경쟁이 예상된다.",
+    "구글 시트 연동 지속 메모리 기능은 이미 구글 워크스페이스를 사용하는 한국 기업들에게 특히 매력적이다. 기존 업무 도구와의 자연스러운 통합이 가능하다.",
+    "제미나이 3 플래시의 가격 경쟁력(입력 $0.50/100만 토큰)은 한국 스타트업의 AI 에이전트 도입 비용 부담을 낮출 수 있다.",
+    "바이브 코딩 트렌드가 한국 개발자 커뮤니티에서도 주목받고 있어, 오팔의 에이전트 기능이 비개발자의 AI 앱 제작 진입 장벽을 크게 낮출 전망이다."
+  ],
+  "feature_details": {
+    "name": "에이전트 스텝 (Agent Step)",
+    "platform": "오팔 (Opal) - 구글 랩스 실험 프로젝트",
+    "powered_by": "제미나이 3 플래시 (Gemini 3 Flash)",
+    "launch_date": "2026-02-24",
+    "availability": "모든 오팔 사용자 즉시 사용 가능",
+    "key_capabilities": [
+      "자율적 도구 및 모델 선택 (웹 검색, Veo 영상 생성 등)",
+      "지속 메모리 (구글 시트 기반 세션 간 정보 기억)",
+      "동적 라우팅 (작업 결과 기반 다음 단계 자동 결정)",
+      "인터랙티브 챗 (사용자와 대화로 부족한 정보 수집)",
+      "멀티스텝 자율 실행",
+      "비주얼 에디터 + 고급 에디터 이중 편집 모드"
+    ],
+    "demo_app": "비주얼 스토리텔러 (Visual Storyteller) - 자율적으로 줄거리 제안 및 동적 내러티브 생성",
+    "author_announcer": "디미트리 글라즈코프 (Dimitri Glazkov)"
+  },
+  "opal_timeline": {
+    "2025-07": "미국 출시 (opal.withgoogle.com)",
+    "2025-10": "15개국 확장 (한국, 캐나다, 인도, 일본, 베트남, 인도네시아, 브라질, 싱가포르, 콜롬비아, 엘살바도르, 코스타리카, 파나마, 온두라스, 아르헨티나, 파키스탄)",
+    "2025-11": "160개국 이상 글로벌 출시",
+    "2025-12-17": "제미나이 웹앱 통합 (젬스로 미니앱 생성)",
+    "2026-02-24": "에이전트 스텝 기능 추가 (제미나이 3 플래시 기반)"
+  },
+  "raw_content": "Google Labs launched an 'agent step' in Opal on February 24, 2026, upgrading Opal workflows from static model calls to agentic intelligence. Powered by Gemini 3 Flash, the new agent enables autonomous workflows that plan, reason, and execute on the user's behalf. Instead of manually picking a model, developers can select an agent in the 'generate' step, and the agent then triggers the right tools and models—such as Web Search for research or Veo for video—needed to accomplish the user's intended mission. Key features include persistent memory (using Google Sheets to remember information across sessions like style preferences or ongoing lists), dynamic routing (agent evaluates work and decides which workflow steps trigger next), and interactive chat (agent initiates conversations with users to gather missing information or present choices). The demo Visual Storyteller app shows how the agent autonomously determines required details and suggests plot points. Opal was first introduced for US users in July 2025, expanded to 15 countries including South Korea in October 2025, went global to 160+ countries in November 2025, and integrated into the Gemini web app in December 2025. Gemini 3 Flash, the model powering the agent, features a 1M token context window, achieves 90.4% on GPQA Diamond, 78% on SWE-bench Verified, is 3x faster than 2.5 Pro while using 30% fewer tokens, and is priced at $0.50/1M input tokens and $3/1M output tokens. The competitive landscape includes OpenAI's Operator (integrated into ChatGPT agent mode in July 2025), Microsoft Copilot agents (for Office, Teams, Windows, Azure), Google's own Project Mariner (Chrome-native agent), and Anthropic's Claude Computer Use."
+}

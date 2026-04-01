@@ -1,0 +1,15 @@
+{
+  "title": "AI가 설계한 단백질 센서, 소변 한 방울로 암 조기 진단한다",
+  "category": "헬스케어",
+  "tags": ["AI", "암진단", "MIT", "마이크로소프트", "단백질언어모델", "클리브넷", "프로테아제", "ARPA-H", "소변검사", "나노입자", "바이오센서"],
+  "요약": "MIT와 마이크로소프트 연구팀이 AI 단백질 언어모델 '클리브넷(CleaveNet)'으로 10조 개 아미노산 조합 중 암세포 프로테아제에 최적 반응하는 펩타이드 센서를 설계했다. 미국 ARPA-H는 이 기술을 활용해 30종 이상의 암을 가정에서 100달러짜리 키트로 조기 검진하는 포세이돈(POSEIDON) 프로그램에 5년간 1억 4,700만 달러(약 2,132억 원)를 투자한다.",
+  "sources": [
+    "https://www.technologyreview.com/2026/02/24/1132083/a-i-designed-proteins-may-help-spot-cancer/",
+    "https://news.mit.edu/2026/ai-generated-sensors-open-new-paths-early-cancer-detection-0106",
+    "https://www.nature.com/articles/s41467-025-67226-1",
+    "https://phys.org/news/2026-01-nanoparticles-ai-crafted-sensors-paths.html",
+    "https://www.news-medical.net/news/20260106/AI-designed-molecular-sensors-could-enable-early-detection-of-cancer.aspx",
+    "https://arpa-h.gov/explore-funding/programs/poseidon",
+    "https://www.kukinews.com/article/view/kuk202505130252"
+  ]
+}

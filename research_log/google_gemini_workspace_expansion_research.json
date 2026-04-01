@@ -1,0 +1,185 @@
+{
+  "topic": "Google Gemini Workspace Expansion (Docs, Sheets, Slides, Drive) - 구글 워크스페이스 제미나이 대폭 확장",
+  "research_date": "2026-03-10",
+  "summary": "구글이 제미나이 3.1 프로 기반으로 워크스페이스 전 영역(독스, 시트, 슬라이드, 드라이브)에 AI 기능을 대폭 확장했다. 시트는 스프레드시트벤치 벤치마크에서 70.48% 성공률로 업계 최고 성능을 달성했으며, 독스의 '도움말: 만들기' 기능은 드라이브/지메일/챗에서 정보를 종합해 초안을 자동 생성한다. 마이크로소프트 365 코파일럿과의 경쟁이 심화되는 가운데, 구글은 추가 비용 없이 AI를 기본 탑재하는 전략으로 차별화하고 있다.",
+
+  "key_facts_and_numbers": [
+    {
+      "fact": "구글 시트 제미나이: 스프레드시트벤치(SpreadsheetBench)에서 70.48% 성공률 달성, 경쟁사 초과 및 인간 전문가 수준 근접",
+      "source": "Google Blog (Official)"
+    },
+    {
+      "fact": "스프레드시트벤치 비교: GPT 5.1 Pro 38.4%, 클로드 소넷 4.5 25.0% vs 구글 시트 제미나이 70.48%",
+      "source": "SpreadsheetBench / Google Blog"
+    },
+    {
+      "fact": "워크스페이스 사용자 주당 평균 105분 시간 절약 (구글 기업 고객 조사)",
+      "source": "Google Workspace Blog"
+    },
+    {
+      "fact": "워크스페이스 제미나이 월간 20억 회 이상 AI 지원 제공",
+      "source": "Google Q4 2025 earnings / Sundar Pichai"
+    },
+    {
+      "fact": "지메일/구글 워크스페이스 사용자 30억 명 이상",
+      "source": "Google official"
+    },
+    {
+      "fact": "구글 클라우드 Q4 2025 매출 176.6억 달러(약 25조 6,070억 원), YoY 48% 성장, 연간 런레이트 700억 달러 이상",
+      "source": "Alphabet Q4 2025 earnings / CNBC"
+    },
+    {
+      "fact": "알파벳 2025년 연간 매출 4,000억 달러 사상 최초 돌파",
+      "source": "Sundar Pichai / Google Blog"
+    },
+    {
+      "fact": "클라우드 백로그 2,400억 달러, 전분기 대비 55% 증가",
+      "source": "Alphabet Q4 2025 earnings"
+    },
+    {
+      "fact": "워크스페이스 AI 기능 사용자 만족도 82% (마이크로소프트 365 코파일럿 66% 대비)",
+      "source": "Enterprise survey / Revolgy"
+    },
+    {
+      "fact": "마이크로소프트 365 코파일럿: 월 30달러/사용자 추가 과금 vs 구글 제미나이: 기존 플랜에 무료 포함",
+      "source": "Multiple sources / TTMS / Computerworld"
+    },
+    {
+      "fact": "마이크로소프트 365 코파일럿 잠재 사용자 중 실제 가입률 약 3.3%",
+      "source": "Enterprise survey 2026"
+    },
+    {
+      "fact": "구글 워크스페이스 전체 시장 점유율 약 50% vs 마이크로소프트 365 약 45%, 단 포춘 500 기업의 75%는 마이크로소프트 사용",
+      "source": "6sense / Gartner"
+    },
+    {
+      "fact": "구글 워크스페이스 요금: Business Starter $7, Standard $14, Plus $22/사용자/월 (연간 결제)",
+      "source": "Google Workspace pricing page"
+    },
+    {
+      "fact": "AI Ultra for Business 추가 요금: 월 249.99달러(약 36만 원)",
+      "source": "Google Workspace AI Ultra page"
+    },
+    {
+      "fact": "제미나이 3.1 프로: ARC-AGI-2 벤치마크 77.1% 달성, 혼합전문가(MoE) 아키텍처 기반",
+      "source": "Google Blog / Gemini 3.1 Pro announcement"
+    },
+    {
+      "fact": "피나콜 어슈어런스(Pinnacol Assurance) 사례: 직원 96%가 제미나이 사용으로 시간 절약 보고",
+      "source": "Google Workspace case study"
+    }
+  ],
+
+  "executive_quotes": [
+    {
+      "person": "순다르 피차이(Sundar Pichai), 알파벳 CEO",
+      "quote_en": "It was a tremendous quarter for Alphabet and annual revenue exceeded $400 billion for the first time. Cloud significantly accelerated with revenues growing 48%, now on an annual run rate of over $70 billion.",
+      "quote_kr": "알파벳에 놀라운 분기였으며 연간 매출이 사상 최초로 4,000억 달러를 돌파했다. 클라우드는 매출 48% 성장으로 크게 가속되어 연간 런레이트가 700억 달러를 넘어섰다.",
+      "context": "2025년 Q4 실적 발표",
+      "source": "Alphabet Q4 2025 earnings / Google Blog"
+    },
+    {
+      "person": "에릭 번바움(Eric Birnbaum), 구글 워크스페이스",
+      "quote_en": "Gemini in Sheets has reached state-of-the-art proficiency in autonomously manipulating complex, real-world spreadsheets on the full SpreadsheetBench dataset, which not only exceeds competitors but nears human expert ability.",
+      "quote_kr": "구글 시트의 제미나이는 스프레드시트벤치 전체 데이터셋에서 복잡한 실제 스프레드시트를 자율적으로 조작하는 데 최첨단 성능을 달성했으며, 이는 경쟁사를 초과할 뿐 아니라 인간 전문가 수준에 근접한다.",
+      "context": "구글 시트 제미나이 벤치마크 발표",
+      "source": "Google Blog (March 10, 2026)"
+    }
+  ],
+
+  "new_features_detail": {
+    "google_docs": {
+      "help_me_create": {
+        "description": "'도움말: 만들기(Help me create)' - 사용자가 원하는 문서를 설명하면 제미나이가 드라이브, 지메일, 챗에서 정보를 수집해 초안 생성",
+        "data_sources": ["Google Drive", "Gmail", "Google Chat", "Web"]
+      },
+      "match_writing_style": {
+        "description": "'문체 맞추기(Match writing style)' - 여러 작성자의 문서 톤/보이스를 일관되게 통일하는 편집 제안"
+      },
+      "match_format": {
+        "description": "'서식 맞추기(Match the format)' - 다른 문서의 구조와 스타일을 미러링(예: 여행 일정 템플릿에 이메일 정보 자동 채우기)"
+      }
+    },
+    "google_sheets": {
+      "fill_with_gemini": {
+        "description": "'제미나이로 채우기(Fill with Gemini)' - 맞춤 텍스트 생성, 데이터 분류/요약, 구글 검색에서 실시간 정보 풀링으로 테이블 자동 채우기"
+      },
+      "full_sheet_creation": {
+        "description": "자연어로 전체 스프레드시트 생성/편집 - 데이터 수집, 다단계 시트 설계, 복잡한 계산 구축, 출력 표시까지 자동화"
+      },
+      "benchmark_achievement": {
+        "description": "스프레드시트벤치(SpreadsheetBench) 70.48% 성공률 - 912개 실제 질문 기반 벤치마크에서 업계 최고 성능",
+        "competitors": "GPT 5.1 Pro: 38.4%, Claude Sonnet 4.5: 25.0%"
+      }
+    },
+    "google_slides": {
+      "single_prompt_generation": {
+        "description": "단일 프롬프트로 전체 프레젠테이션 생성 - 여러 슬라이드, 브랜딩 통합, 완전한 내러티브, 편집 가능한 레이아웃/에셋"
+      },
+      "contextual_slide_creation": {
+        "description": "파일, 이메일, 웹에서 컨텍스트를 활용해 완전히 편집 가능한 슬라이드 생성, 전체 테마에 맞춤"
+      },
+      "visual_optimization": {
+        "description": "자동 레이아웃/간격/시각적 가중치 최적화, 스케치/테이블을 편집 가능한 차트/다이어그램으로 변환"
+      }
+    },
+    "google_drive": {
+      "ai_search_overviews": {
+        "description": "AI 기반 검색 개요 - 기존 키워드 검색 결과를 대체"
+      },
+      "ask_gemini": {
+        "description": "'제미나이에 묻기(Ask Gemini)' - 인용 포함 상세 파일 조회, 드라이브/지메일/캘린더/챗 간 교차 소스 분석"
+      },
+      "personalized_knowledge": {
+        "description": "사용자 제어 데이터 범위로 개인화된 지식 저장소 구축"
+      }
+    }
+  },
+
+  "technical_foundation": {
+    "model": "제미나이 3.1 프로(Gemini 3.1 Pro), 2026년 2월 업데이트",
+    "architecture": "혼합전문가(Mixture-of-Experts) 아키텍처",
+    "capabilities": "다중 문서 추론, 이미지/오디오 이해, 100만 토큰 컨텍스트 윈도우",
+    "benchmark": "ARC-AGI-2 벤치마크 77.1% 달성"
+  },
+
+  "availability": {
+    "rollout_date": "2026년 3월 10일부터 즉시 배포 시작",
+    "supported_plans": "Google AI Pro 및 Ultra 구독자",
+    "language": "초기 영어만 지원, 추가 언어 예정",
+    "expanded_access": "2026년 3월 1일부터 AI 확장 접근 애드온 필요"
+  },
+
+  "competitive_comparison": {
+    "microsoft_365_copilot": {
+      "pricing": "월 30달러/사용자 추가 과금 (대기업), 월 21달러/사용자 (중소기업)",
+      "adoption_rate": "잠재 사용자 중 약 3.3% 실제 가입",
+      "user_satisfaction": "66% 실질적 가치 인정",
+      "context_window": "약 32k 토큰 (제미나이의 100만 토큰 대비 제한적)",
+      "strength": "포춘 500 기업 75% 사용, 보안/규정 준수 우위"
+    },
+    "google_workspace_gemini": {
+      "pricing": "기존 워크스페이스 플랜에 무료 포함 (2025년 1월 17~22% 가격 인상 시 번들)",
+      "adoption_rate": "월간 20억 회 AI 지원",
+      "user_satisfaction": "82% 실질적 가치 인정",
+      "context_window": "최대 100만 토큰",
+      "strength": "전체 시장 점유율 50%, 제로 트러스트 클라우드 아키텍처"
+    }
+  },
+
+  "sources": [
+    {"url": "https://techcrunch.com/2026/03/10/google-rolls-out-new-gemini-capabilities-to-docs-sheets-slides-and-drive/", "title": "TechCrunch - Google Gemini Workspace Rollout"},
+    {"url": "https://blog.google/products-and-platforms/products/workspace/gemini-google-sheets-state-of-the-art/", "title": "Google Blog - Sheets State-of-the-Art"},
+    {"url": "https://siliconangle.com/2026/03/10/google-enhances-docs-sheets-slides-drive-deeper-gemini-integration/", "title": "SiliconANGLE - Gemini Workspace Integration"},
+    {"url": "https://workspace.google.com/blog/product-announcements/google-workspace-extends-gemini-benefits-to-more-customers", "title": "Google Workspace Blog - Gemini Benefits"},
+    {"url": "https://workspaceupdates.googleblog.com/2026/02/google-workspace-ai-expanded-access.html", "title": "Google Workspace Updates - AI Expanded Access"},
+    {"url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/", "title": "Google Blog - Gemini 3.1 Pro"},
+    {"url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q4-2025/", "title": "Alphabet Q4 2025 CEO Message"},
+    {"url": "https://www.cnbc.com/2026/02/04/alphabet-googl-q4-2025-earnings.html", "title": "CNBC - Alphabet Q4 2025 Earnings"},
+    {"url": "https://www.revolgy.com/insights/blog/google-workspace-vs-microsoft-365-2026-strategic-playbook-for-enterprises", "title": "Revolgy - Workspace vs M365 2026"},
+    {"url": "https://www.cloudwards.net/google-workspace-vs-microsoft-365/", "title": "Cloudwards - Workspace vs M365 Comparison"},
+    {"url": "https://workspace.google.com/pricing", "title": "Google Workspace Pricing"},
+    {"url": "https://6sense.com/tech/office-suites/google-workspace-market-share", "title": "6sense - Workspace Market Share"},
+    {"url": "https://spreadsheetbench.github.io/", "title": "SpreadsheetBench Official"}
+  ]
+}

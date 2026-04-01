@@ -1,0 +1,15 @@
+{
+  "title": "구글 소환장 응답 실태, 엡스타인 파일에서 최초 공개... 영장 없이 이만큼 넘긴다",
+  "category": "보안",
+  "tags": ["구글", "프라이버시", "데이터", "엡스타인", "소환장", "저장통신법", "수사기관", "개인정보", "투명성보고서", "안드로이드"],
+  "요약": "미국 법무부가 공개한 엡스타인 파일 300만 페이지에서 구글이 소환장만으로 수사기관에 제공하는 사용자 데이터의 구체적 범위가 최초로 드러났다. 계정 이름, IP 주소, 안드로이드 IMEI 번호 등 광범위한 가입자 정보가 영장 없이 넘어가며, 180일간 이용자에게 비공개 명령이 부과되는 구조가 확인되었다. 한국에서도 수사기관 통신자료 요청이 2024년 하반기 130만 건에 달하는 등 유사한 구조적 문제가 존재한다.",
+  "sources": [
+    "https://www.wired.com/story/heres-what-a-google-subpoena-response-looks-like-courtesy-of-the-epstein-files/",
+    "https://www.cbsnews.com/live-updates/epstein-files-released-doj-2026/",
+    "https://transparencyreport.google.com/user-data/overview",
+    "https://www.techedubyte.com/google-subpoena-response-epstein-files/",
+    "https://www.khan.co.kr/article/202507181800001",
+    "https://www.seoul.co.kr/news/economy/2025/07/18/20250718500135",
+    "https://percipient.co/what-is-the-stored-communications-act-understanding-the-sca-subpoena-compliance/"
+  ]
+}

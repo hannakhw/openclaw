@@ -10,9 +10,11 @@ DB_PATH = Path(__file__).parent / "news_cache.db"
 
 
 def get_connection():
-    """DB 연결"""
+    """DB 연결 (WAL 모드 + busy_timeout)"""
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row
+    conn.execute("PRAGMA journal_mode=WAL")
+    conn.execute("PRAGMA busy_timeout=5000")
     return conn
 
 
@@ -44,6 +46,9 @@ def init_db():
     # 스키마 확장 (기존 DB 호환)
     _migrate_schema()
 
+    # X-fast 테이블 초기화
+    init_xfast_db()
+
 
 def _migrate_schema():
     """기존 테이블에 새 컬럼 추가 (없는 경우만)"""
@@ -61,6 +66,12 @@ def _migrate_schema():
         ("json_path", "TEXT"),
         ("wp_status", "TEXT"),
         ("completed_at", "TEXT"),
+        ("x_post_text", "TEXT"),
+        ("x_post_id", "TEXT"),
+        ("x_posted_at", "TEXT"),
+        ("queue_type", "TEXT"),
+        ("processing_started_at", "TEXT"),
+        ("xfast_origin_id", "TEXT"),
     ]
 
     for col_name, col_type in new_columns:
@@ -273,6 +284,33 @@ def mark_article_completed(article_id: str):
     conn.close()
 
 
+# ── X 포스트 관리 ──────────────────────────────────
+
+def update_article_x_draft(article_id: str, post_text: str):
+    """X 포스트 초안 저장"""
+    conn = get_connection()
+    cursor = conn.cursor()
+    cursor.execute("""
+        UPDATE processed_news SET x_post_text = ? WHERE id = ?
+    """, (post_text, article_id))
+    conn.commit()
+    conn.close()
+
+
+def update_article_x_posted(article_id: str, tweet_id: str):
+    """X 게시 완료 기록"""
+    conn = get_connection()
+    cursor = conn.cursor()
+    cursor.execute("""
+        UPDATE processed_news SET
+            x_post_id = ?,
+            x_posted_at = ?
+        WHERE id = ?
+    """, (tweet_id, datetime.now().isoformat(), article_id))
+    conn.commit()
+    conn.close()
+
+
 # ── 출처 저장/조회 ──────────────────────────────────
 
 def save_article_sources(article_id: str, sources_list: List[Dict]):
@@ -409,6 +447,200 @@ def search_articles(keyword: str, limit: int = 20) -> List[Dict]:
     rows = cursor.fetchall()
     conn.close()
     return [dict(r) for r in rows]
+
+
+# ── X-fast 파이프라인 DB ─────────────────────────────
+
+def init_xfast_db():
+    """X-fast 전용 테이블 생성"""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS xfast_posts (
+            id TEXT PRIMARY KEY,
+            url TEXT UNIQUE NOT NULL,
+            title TEXT,
+            summary TEXT,
+            source TEXT,
+            published_at TEXT,
+            collected_at TEXT DEFAULT CURRENT_TIMESTAMP,
+            importance_score INTEGER,
+            keywords TEXT,
+            category TEXT,
+            reason TEXT,
+            status TEXT DEFAULT 'scanned',
+            approved_at TEXT,
+            x_post_text TEXT,
+            x_post_id TEXT,
+            x_posted_at TEXT
+        )
+    """)
+
+    cursor.execute("CREATE INDEX IF NOT EXISTS idx_xfast_url ON xfast_posts(url)")
+    cursor.execute("CREATE INDEX IF NOT EXISTS idx_xfast_status ON xfast_posts(status)")
+
+    # promoted_to_website 컬럼 추가 (기존 DB 호환)
+    try:
+        cursor.execute("ALTER TABLE xfast_posts ADD COLUMN promoted_to_website TEXT")
+    except sqlite3.OperationalError:
+        pass
+
+    conn.commit()
+    conn.close()
+
+
+def xfast_is_duplicate(url: str) -> bool:
+    """X-fast URL 중복 체크 (두 테이블 모두 확인)"""
+    conn = get_connection()
+    cursor = conn.cursor()
+    cursor.execute("SELECT 1 FROM xfast_posts WHERE url = ?", (url,))
+    if cursor.fetchone():
+        conn.close()
+        return True
+    cursor.execute("SELECT 1 FROM processed_news WHERE url = ?", (url,))
+    result = cursor.fetchone()
+    conn.close()
+    return result is not None
+
+
+def xfast_filter_duplicates(articles: List[Dict]) -> List[Dict]:
+    """X-fast 중복 필터링 (xfast_posts + processed_news 양쪽 체크)"""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    new_articles = []
+    for article in articles:
+        url = article.get('url', '')
+        cursor.execute("SELECT 1 FROM xfast_posts WHERE url = ?", (url,))
+        if cursor.fetchone():
+            continue
+        cursor.execute("SELECT 1 FROM processed_news WHERE url = ?", (url,))
+        if cursor.fetchone():
+            continue
+        new_articles.append(article)
+
+    conn.close()
+    return new_articles
+
+
+def xfast_save_articles(articles: List[Dict]):
+    """X-fast 스캔 결과 저장"""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    for article in articles:
+        keywords_json = json.dumps(article.get('keywords', []), ensure_ascii=False)
+        try:
+            cursor.execute("""
+                INSERT OR IGNORE INTO xfast_posts
+                (id, url, title, summary, source, published_at, collected_at,
+                 importance_score, keywords, category, reason, status)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'scanned')
+            """, (
+                article.get('id'),
+                article.get('url'),
+                article.get('title'),
+                article.get('summary', ''),
+                article.get('source'),
+                article.get('published_at'),
+                article.get('collected_at', datetime.now().isoformat()),
+                article.get('score'),
+                keywords_json,
+                article.get('evaluated_category', article.get('category', '')),
+                article.get('reason', ''),
+            ))
+        except Exception as e:
+            print(f"[ERROR] xfast_save_articles: {e}")
+
+    conn.commit()
+    conn.close()
+
+
+def xfast_update_approved(article_id: str):
+    """X-fast 승인 처리"""
+    conn = get_connection()
+    cursor = conn.cursor()
+    cursor.execute("""
+        UPDATE xfast_posts SET status = 'approved', approved_at = ? WHERE id = ?
+    """, (datetime.now().isoformat(), article_id))
+    conn.commit()
+    conn.close()
+
+
+def xfast_update_drafted(article_id: str, post_text: str):
+    """X-fast 초안 저장"""
+    conn = get_connection()
+    cursor = conn.cursor()
+    cursor.execute("""
+        UPDATE xfast_posts SET status = 'drafted', x_post_text = ? WHERE id = ?
+    """, (post_text, article_id))
+    conn.commit()
+    conn.close()
+
+
+def xfast_update_posted(article_id: str, tweet_id: str):
+    """X-fast 게시 완료"""
+    conn = get_connection()
+    cursor = conn.cursor()
+    cursor.execute("""
+        UPDATE xfast_posts SET status = 'posted', x_post_id = ?, x_posted_at = ? WHERE id = ?
+    """, (tweet_id, datetime.now().isoformat(), article_id))
+    conn.commit()
+    conn.close()
+
+
+def xfast_get_article(article_id: str) -> Optional[Dict]:
+    """X-fast 단건 조회 (부분 ID 지원)"""
+    conn = get_connection()
+    cursor = conn.cursor()
+    cursor.execute("SELECT * FROM xfast_posts WHERE id LIKE ?", (f'{article_id}%',))
+    rows = cursor.fetchall()
+    conn.close()
+
+    if not rows:
+        return None
+    if len(rows) > 1:
+        return None  # 여러 건 매칭 시 None
+
+    article = dict(rows[0])
+    if article.get('keywords'):
+        try:
+            article['keywords'] = json.loads(article['keywords'])
+        except (json.JSONDecodeError, TypeError):
+            pass
+    return article
+
+
+def xfast_get_articles(status: Optional[str] = None, limit: int = 50) -> List[Dict]:
+    """X-fast 목록 조회"""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    if status:
+        cursor.execute("""
+            SELECT * FROM xfast_posts WHERE status = ?
+            ORDER BY collected_at DESC LIMIT ?
+        """, (status, limit))
+    else:
+        cursor.execute("""
+            SELECT * FROM xfast_posts
+            ORDER BY collected_at DESC LIMIT ?
+        """, (limit,))
+
+    rows = cursor.fetchall()
+    conn.close()
+
+    results = []
+    for row in rows:
+        article = dict(row)
+        if article.get('keywords'):
+            try:
+                article['keywords'] = json.loads(article['keywords'])
+            except (json.JSONDecodeError, TypeError):
+                pass
+        results.append(article)
+    return results
 
 
 # 모듈 로드 시 DB 초기화

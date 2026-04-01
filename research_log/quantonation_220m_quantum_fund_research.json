@@ -1,0 +1,180 @@
+{
+  "topic": "콴토네이션(Quantonation), 2호 펀드 2억 2,000만 유로(약 3,190억 원) 클로즈 - 양자컴퓨팅 투자 건재",
+  "research_date": "2026-02-23",
+  "key_facts": [
+    "프랑스 파리 소재 양자 전문 VC 콴토네이션(Quantonation)이 2호 펀드를 2억 2,000만 유로(약 2억 6,000만 달러, 약 3,770억 원)에 클로즈",
+    "당초 목표 2억 유로를 초과 달성(오버서브스크라이브드)",
+    "1호 펀드(9,100만 유로) 대비 2배 이상 규모 증가",
+    "운용자산(AUM) 기준 세계 최대 양자 전문 투자사로 부상",
+    "이미 12개 기업에 투자 완료, 총 25개 기업 포트폴리오 목표",
+    "투자 단계: 프리시드~시리즈A, 건당 20만~1,200만 유로, 후속 투자 최대 2,000만 유로",
+    "1호 펀드는 글로벌 상위 25%(top quartile) 수익률 기록",
+    "2025년 글로벌 양자기술 펀딩 사상 최대 50억 달러 기록"
+  ],
+  "data_points": [
+    {
+      "label": "콴토네이션 2호 펀드 규모",
+      "value": "2억 2,000만 유로 (약 2억 6,000만 달러 / 약 3,770억 원)",
+      "source": "Quantonation 공식 발표"
+    },
+    {
+      "label": "콴토네이션 1호 펀드 규모",
+      "value": "9,100만 유로 (약 1,320억 원)",
+      "source": "Quantonation 공식 발표"
+    },
+    {
+      "label": "2호 펀드 목표 대비 초과",
+      "value": "목표 2억 유로 초과 달성 (오버서브스크라이브)",
+      "source": "Sifted"
+    },
+    {
+      "label": "기투자 기업 수 / 목표",
+      "value": "12개 기투자 / 25개 목표",
+      "source": "Quantonation 공식 발표"
+    },
+    {
+      "label": "건당 투자 규모",
+      "value": "20만~1,200만 유로, 후속 최대 2,000만 유로",
+      "source": "Sifted"
+    },
+    {
+      "label": "2025년 글로벌 양자 기술 펀딩",
+      "value": "50억 달러 (사상 최대)",
+      "source": "Sifted"
+    },
+    {
+      "label": "2025년 1분기 양자 투자액",
+      "value": "12.5억 달러 (전년 동기 5.5억 달러 대비 128% 증가)",
+      "source": "The Quantum Insider"
+    },
+    {
+      "label": "양자컴퓨팅 시장 전망 (2035년)",
+      "value": "280억~720억 달러 (맥킨지)",
+      "source": "McKinsey"
+    },
+    {
+      "label": "양자컴퓨팅 경제적 가치 (2040년)",
+      "value": "4,500억~8,500억 달러 (BCG)",
+      "source": "BCG"
+    },
+    {
+      "label": "한국 정부 양자기술 투자 계획",
+      "value": "향후 10년간 3조 원",
+      "source": "한국경제/큐노바컴퓨팅 뉴스"
+    },
+    {
+      "label": "한국 2024년 양자기술 정부 예산",
+      "value": "1,285억 원 (전년 968억 원 대비 32.7% 증가)",
+      "source": "디지털데일리"
+    },
+    {
+      "label": "IQM 퀀텀 시리즈B",
+      "value": "3억 2,000만 달러 (최근 유럽 대형 라운드)",
+      "source": "Sifted"
+    },
+    {
+      "label": "멀티버스 컴퓨팅 시리즈B",
+      "value": "2억 1,500만 달러 (콴토네이션 1호 펀드 포트폴리오 기업)",
+      "source": "Sifted"
+    }
+  ],
+  "quotes": [
+    {
+      "person": "크리스토프 유르착(Christophe Jurczak)",
+      "title": "콴토네이션 매니징 파트너",
+      "quote_en": "Quantum has spent decades being five years away... what's changed is alignment.",
+      "quote_kr": "양자는 수십 년간 '5년 후면 된다'는 말만 반복해왔다. 달라진 것은 이제 생태계 전체가 같은 방향으로 정렬되었다는 점이다.",
+      "context": "양자 생태계의 하드웨어·소프트웨어·공급망 전반의 성숙을 강조"
+    },
+    {
+      "person": "크리스토프 유르착(Christophe Jurczak)",
+      "title": "콴토네이션 매니징 파트너",
+      "quote_en": "There are new architectures that optimise error correction from the start, thanks to attributes within the hardware. We're interested to look into the question of: 'What's an ideal architecture to do error correction at scale?'",
+      "quote_kr": "하드웨어 자체에 내장된 속성 덕분에 처음부터 오류 보정을 최적화하는 새로운 아키텍처들이 등장하고 있다. '대규모 오류 보정을 위한 이상적인 아키텍처는 무엇인가'라는 질문에 관심이 있다.",
+      "context": "양자 오류 보정 기술의 발전 방향에 대한 투자 관점"
+    },
+    {
+      "person": "올리비에 토노(Olivier Tonneau)",
+      "title": "콴토네이션 파트너",
+      "quote_en": "We surpassed our target [of €200m], with strong acceleration in the past six months, which reflected what was happening in the sector.",
+      "quote_kr": "우리는 2억 유로 목표를 초과 달성했으며, 지난 6개월간 펀딩이 강하게 가속되었다. 이는 양자 섹터에서 벌어지고 있는 일을 반영한 것이다.",
+      "context": "양자 섹터 전반의 투자 열기가 펀드레이징에 반영됐음을 시사"
+    },
+    {
+      "person": "올리비에 토노(Olivier Tonneau)",
+      "title": "콴토네이션 파트너",
+      "quote_en": "Quantonation I backed pioneers; Fund II shifts focus to demonstrating practical advantage, building robust products, and preparing for industrialisation.",
+      "quote_kr": "콴토네이션 1호 펀드는 개척자들을 지원했다. 2호 펀드는 실용적 우위를 입증하고, 견고한 제품을 만들며, 산업화를 준비하는 데 초점을 맞추고 있다.",
+      "context": "1호(탐색) → 2호(산업화) 투자 전략 변화"
+    },
+    {
+      "person": "윌 젱(Will Zeng)",
+      "title": "콴토네이션 파트너",
+      "quote_en": "Physics has been a powerful engine... our oversubscribed new fund adds fuel to that engine.",
+      "quote_kr": "물리학은 강력한 엔진이었다. 오버서브스크라이브된 새 펀드는 그 엔진에 연료를 추가한 것이다.",
+      "context": "딥피직스 기술 전반에 대한 투자 확신"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Quantonation 공식 보도자료",
+      "url": "https://www.quantonation.com/2026/02/18/quantonation-closes-e220-million-second-fund-to-back-the-industrialisation-of-quantum-and-physics-based-technologies/",
+      "type": "공식 발표"
+    },
+    {
+      "title": "TechCrunch - Quantonation's double-sized second fund shows quantum still has believers",
+      "url": "https://techcrunch.com/2026/02/22/quantonations-double-sized-second-fund-shows-quantum-still-has-believers/",
+      "type": "원문 기사"
+    },
+    {
+      "title": "Quantum Computing Report - Quantonation Closes €220 Million Second Fund",
+      "url": "https://quantumcomputingreport.com/quantonation-closes-e220-million-260-million-usd-second-fund-to-scale-physics-based-technologies/",
+      "type": "업계 전문 매체"
+    },
+    {
+      "title": "Sifted - Quantonation closes new €220m fund as interest in quantum surges",
+      "url": "https://sifted.eu/articles/quantonation-220m-fund",
+      "type": "유럽 스타트업 매체"
+    },
+    {
+      "title": "BCG - Quantum Computing On Track to Create Up to $850 Billion of Economic Value By 2040",
+      "url": "https://www.bcg.com/press/18july2024-quantum-computing-create-up-to-850-billion-of-economic-value-2040",
+      "type": "컨설팅 보고서"
+    },
+    {
+      "title": "McKinsey - The Rise of Quantum Computing",
+      "url": "https://www.mckinsey.com/featured-insights/the-rise-of-quantum-computing",
+      "type": "컨설팅 보고서"
+    },
+    {
+      "title": "디지털데일리 - 올해 양자기술개발에 1285억원 투입",
+      "url": "https://m.ddaily.co.kr/page/view/2024011016435622879",
+      "type": "한국 매체"
+    },
+    {
+      "title": "양자타임스 - 2026년, 한국 양자산업이 어디로 향할까?",
+      "url": "https://www.quantumtimes.net/news/articleView.html?idxno=55771",
+      "type": "한국 양자 전문 매체"
+    },
+    {
+      "title": "큐노바컴퓨팅 - 양자기술 K-스타트업들 투자·사업화 박차",
+      "url": "https://qunovacomputing.com/news/52",
+      "type": "한국 스타트업"
+    }
+  ],
+  "korean_implications": [
+    "한국 정부는 향후 10년간 양자기술에 3조 원을 투자하겠다고 발표했으나, 유럽·미국의 민간 VC 단일 펀드(3,770억 원) 하나에도 미치지 못하는 규모이다. 민관 합산으로도 글로벌 투자 속도를 따라잡기 어려울 수 있다.",
+    "2026년은 한국 양자정책의 '실행 원년'으로, 제1차 양자종합계획과 양자클러스터 5곳 지정이 예정되어 있다. 글로벌 산업화 흐름에 맞춰 속도를 내야 하는 시점이다.",
+    "콴토네이션의 투자 영역인 양자 오류보정, 제어 스택, 나노소재, 센싱 등은 한국이 강점을 가진 반도체·소재 산업과 연결될 수 있는 분야이다.",
+    "한국 양자 스타트업 큐노바컴퓨팅이 135억 원 시리즈A를 유치하고 IBM 큐이스킷(Qiskit) 등록에 성공했지만, 글로벌 양자 스타트업 투자 규모(수천억 원대 시리즈B)와는 여전히 큰 격차가 있다.",
+    "콴토네이션 LP에 도시바(Toshiba)가 포함된 것은 아시아 양자 생태계와의 연결고리를 시사한다. 한국 대기업·기관투자자의 글로벌 양자펀드 참여도 검토할 시점이다.",
+    "2026년 양자 기업 IPO 붐(인플렉션 NYSE 상장, 콴티눔 S-1 제출)은 한국 양자 스타트업에게도 엑시트 경로를 제시하며, 국내 벤처투자 유입을 촉진할 수 있다."
+  ],
+  "background": {
+    "quantonation_overview": "콴토네이션은 2018년 설립된 프랑스 파리·뉴욕 소재 양자기술 전문 벤처캐피털이다. 크리스토프 유르착(박사), 올리비에 토노, 윌 젱(박사) 등이 파트너로 참여하고 있다. 1호 펀드로 27개 기업에 투자하여 글로벌 상위 25% 수익률을 기록했으며, 포트폴리오에는 파스칼(PASQAL), 노르드퀀틱(Nord Quantique), 멀티버스컴퓨팅(Multiverse Computing) 등이 포함된다.",
+    "quantum_investment_landscape_2025_2026": "2025년 글로벌 양자기술 펀딩은 사상 최대인 50억 달러를 기록했다. 2025년 1분기에만 12.5억 달러가 투자돼 전년 동기(5.5억 달러) 대비 128% 급증했다. 최근 유럽에서는 핀란드 IQM퀀텀(3.2억 달러 시리즈B), 스페인 멀티버스컴퓨팅(2.15억 달러 시리즈B) 등 대형 라운드가 잇따르고 있다. 2026년에는 인플렉션(Infleqtion)이 SPAC을 통해 NYSE에 INFQ로 상장했고, 콴티눔(Quantinuum)은 비밀 S-1을 제출해 양자 최대 IPO를 준비 중이다.",
+    "quantum_market_projections": "맥킨지는 2035년까지 양자컴퓨팅 시장을 280억~720억 달러로 전망하며, BCG는 2040년까지 양자컴퓨팅이 4,500억~8,500억 달러의 경제적 가치를 창출하고 하드웨어·소프트웨어 시장만 900억~1,700억 달러에 달할 것으로 예측한다. BCC리서치는 2025년 16억 달러에서 2030년 73억 달러로 연평균 34.6% 성장을 전망한다.",
+    "korea_quantum_status": "한국 정부는 2024년 양자기술 예산 1,285억 원(전년 대비 32.7% 증가)을 편성했으며, 향후 10년간 3조 원 투자를 발표했다. 2026년 제1차 양자종합계획 실행 원년으로, 양자클러스터 5곳이 지정될 예정이다. 매년 100명 규모 양자인력 양성 체계도 시작된다. 큐노바컴퓨팅(135억 원 시리즈A), 크라이오테크(양자 제어장비) 등 국내 스타트업도 성장 중이다.",
+    "fund2_investment_focus": "콴토네이션 2호 펀드는 양자컴퓨팅, 네트워킹, 센싱, 첨단소재, 포토닉스, 나노소재, 피지컬AI, 딥피직스 등 넓은 영역에 투자한다. 특히 양자 오류보정 아키텍처, 산업화 준비 단계의 기업에 초점을 맞추고 있다. 기투자 기업으로는 디랙(Diraq, 실리콘 양자칩), 큐블록스(Qblox, 모듈형 제어 스택), 파이오닉(Pioniq, 에너지저장용 양자소재), 카이럴나노(Chiral Nano, 나노소재), 프로젝트11(Project11, 보안), 리졸브스트로크(Resolve Stroke, 센싱), 스티어라이트(Steerlight, 센싱) 등이 있다."
+  }
+}

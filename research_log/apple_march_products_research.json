@@ -1,0 +1,147 @@
+{
+  "topic": "애플 3월 신제품 발표 - iPad Air M4 + iPhone 17E",
+  "research_date": "2026-03-03",
+  "source_urls": [
+    "https://techcrunch.com/2026/03/02/apple-speeds-up-the-ipad-air-with-an-m4-upgrade-starting-at-599/",
+    "https://techcrunch.com/2026/03/02/apples-bakes-in-ai-smarts-into-its-new-599-iphone-17e/"
+  ],
+  "additional_sources": [
+    {
+      "url": "https://www.apple.com/newsroom/2026/03/apple-introduces-the-new-ipad-air-powered-by-m4/",
+      "title": "Apple Newsroom - iPad Air M4 공식 보도자료"
+    },
+    {
+      "url": "https://www.apple.com/newsroom/2026/03/apple-introduces-iphone-17e/",
+      "title": "Apple Newsroom - iPhone 17e 공식 보도자료"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/03/02/apple-iphone-17e-ipad-air-m4-chip.html",
+      "title": "CNBC - Apple launches lower cost iPhone 17e and a new iPad Air powered by its M4 chip"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/03/02/apple-announces-ipad-air-with-m4-chip/",
+      "title": "MacRumors - Apple Unveils iPad Air With M4 Chip"
+    },
+    {
+      "url": "https://www.koreaherald.com/article/10575049",
+      "title": "Korea Herald - Apple keeps iPhone 17 prices flat, piling pressure on Korean suppliers"
+    },
+    {
+      "url": "https://www.dailian.co.kr/news/view/1615833",
+      "title": "데일리안 - 99만원에 즐기는 애플 인텔리전스…애플 아이폰 17e 4일부터 사전예약"
+    },
+    {
+      "url": "https://www.techm.kr/news/articleView.html?idxno=149829",
+      "title": "테크M - 애플 보급형 아이폰 17e 공개 국내 출고가 99만원"
+    }
+  ],
+  "key_data_ipad": [
+    "M4 칩 탑재: 8코어 CPU + 9코어 GPU, 16코어 뉴럴 엔진",
+    "통합 메모리 12GB (M3 대비 50% 증가, M3은 8GB)",
+    "메모리 대역폭 120GB/s (M3의 100GB/s에서 증가)",
+    "M3 대비 CPU 멀티코어 성능 최대 30% 향상, GPU 21% 향상",
+    "M1 대비 2.3배 빠른 성능, 3D 프로 렌더링(레이 트레이싱) 4배 향상",
+    "11인치·13인치 두 가지 크기, LCD 디스플레이(500니트, 60Hz)",
+    "저장 용량: 128GB, 256GB, 512GB, 1TB",
+    "전면 12MP Center Stage 카메라 (가로 배치), 후면 12MP 카메라",
+    "N1 무선 칩: Wi-Fi 7 + 블루투스 6 + Thread 지원",
+    "C1X 모뎀 (셀룰러 모델): 셀룰러 속도 50% 향상, 에너지 소비 30% 감소 (기존 퀄컴 모뎀 대비)",
+    "미국 가격: 11인치 Wi-Fi $599 / 셀룰러 $749, 13인치 Wi-Fi $799 / 셀룰러 $949",
+    "교육용 할인: 11인치 $549, 13인치 $749",
+    "색상: 블루, 퍼플, 스타라이트, 스페이스 그레이",
+    "사전주문: 3월 4일, 정식 출시: 3월 11일, 35개국 1차 출시",
+    "재활용 소재 30% 사용, 알루미늄 인클로저 100% 재활용, 배터리 코발트 100% 재활용",
+    "제조 과정 40% 재생 에너지 사용, 포장재 100% 섬유 기반"
+  ],
+  "key_data_iphone": [
+    "A19 칩 (3나노미터 공정): 6코어 CPU + 4코어 GPU(뉴럴 액셀러레이터 탑재) + 16코어 뉴럴 엔진",
+    "아이폰 11 대비 CPU 성능 2배 향상",
+    "기본 저장 용량 256GB (전작 128GB 대비 2배 증가, 가격은 동결)",
+    "저장 옵션: 256GB, 512GB",
+    "6.1인치 슈퍼 레티나 XDR OLED 디스플레이, HDR 피크 밝기 1,200니트",
+    "세라믹 실드 2: 긁힘 저항 3배 향상",
+    "48MP 퓨전 카메라 (기본 촬영 24MP), 광학급 2배 텔레포토",
+    "4K 돌비 비전 영상 60fps 촬영, 공간 오디오 녹음, 바람 소음 감소",
+    "C1X 모뎀: C1 대비 2배 빠른 5G 속도, 아이폰 16 프로 모뎀 대비 에너지 30% 절감",
+    "맥세이프(MagSafe) + Qi2 무선 충전 15W 지원 (아이폰 16e의 7.5W에서 2배)",
+    "USB-C 유선 충전: 30분에 50% 충전 (20W 이상 어댑터)",
+    "IP68 방수방진 (수심 6m, 30분)",
+    "항공우주급 알루미늄 소재, 프리미엄 무광 마감",
+    "색상: 블랙, 화이트, 소프트 핑크",
+    "미국 가격: 256GB $599 / 512GB $799, 월 $24.95(24개월)",
+    "위성 기능: 긴급 구조, 메시지, 도로변 지원, 나의 찾기 (2년 무료)",
+    "사전주문: 3월 4일 (미국 태평양시간 오전 6:15), 정식 출시: 3월 11일, 70개국 이상 1차 출시",
+    "보상 판매: 아이폰 11 최대 $400(통신사) / $100(애플), 아이폰 13 최대 $599(통신사) / $195(애플)",
+    "재활용 소재 30%, 알루미늄 인클로저 85% 재활용, 배터리 코발트 100% 재활용, 제조 55% 재생 에너지"
+  ],
+  "apple_intelligence_features": [
+    "실시간 번역: 메시지, 페이스타임, 전화, 에어팟에서 지원",
+    "비주얼 인텔리전스: 화면 내 객체 인식 및 검색",
+    "통화 스크리닝: 자동 응답 및 문의 처리",
+    "홀드 어시스트: 통화 대기 중 실시간 상담원 연결 알림",
+    "메시지 필터링: 미등록 발신자 자동 분류",
+    "클린업(Clean Up): 생성형 AI 사진 편집 기능",
+    "지원 언어: 영어, 덴마크어, 네덜란드어, 프랑스어, 독일어, 이탈리아어, 노르웨이어, 포르투갈어, 스페인어, 스웨덴어, 터키어, 베트남어, 중국어(간체/번체), 광둥어, 일본어, 한국어"
+  ],
+  "quotes": [
+    {
+      "speaker": "밥 보처스(Bob Borchers)",
+      "title": "애플 월드와이드 제품 마케팅 부사장",
+      "quote": "iPad Air gives users more ways than ever to be creative and productive, offering powerful performance and incredible versatility.",
+      "quote_ko": "아이패드 에어는 강력한 성능과 놀라운 다재다능함을 제공하며, 사용자에게 그 어느 때보다 많은 창작 및 생산성 도구를 제공한다.",
+      "source": "Apple Newsroom"
+    },
+    {
+      "speaker": "카이앤 드랜스(Kaiann Drance)",
+      "title": "애플 월드와이드 아이폰 제품 마케팅 부사장",
+      "quote": "iPhone 17e combines powerful performance and features our users love at an exceptional value, making it a compelling option for customers looking to upgrade.",
+      "quote_ko": "아이폰 17e는 강력한 성능과 사용자들이 좋아하는 기능을 뛰어난 가치에 결합해, 업그레이드를 원하는 고객에게 매력적인 선택지가 된다.",
+      "source": "Apple Newsroom"
+    },
+    {
+      "speaker": "한창욱",
+      "title": "UBI 리서치 애널리스트",
+      "quote": "Unless additional tariff measures are introduced, the pricing strategy alone is unlikely to bring about a major shift for Korean suppliers. Even if Apple's sales volumes grow, the impact on parts manufacturers may remain limited.",
+      "quote_ko": "추가 관세 조치가 도입되지 않는 한, 가격 전략만으로는 한국 부품 공급업체에 큰 변화를 가져오기 어렵다. 애플 판매량이 늘어도 부품 제조업체에 미치는 영향은 제한적일 수 있다.",
+      "source": "Korea Herald"
+    }
+  ],
+  "korean_market_data": {
+    "iphone_17e_pricing_krw": {
+      "256GB": "990,000원",
+      "512GB": "1,290,000원"
+    },
+    "ipad_air_m4_pricing_krw": {
+      "11인치_WiFi_128GB": "949,000원",
+      "11인치_WiFi_256GB": "1,099,000원",
+      "11인치_WiFi_512GB": "1,399,000원",
+      "11인치_WiFi_1TB": "1,699,000원",
+      "11인치_Cellular_128GB": "1,199,000원",
+      "11인치_Cellular_256GB": "1,349,000원",
+      "11인치_Cellular_512GB": "1,649,000원",
+      "11인치_Cellular_1TB": "1,949,000원",
+      "13인치_WiFi_128GB": "1,249,000원",
+      "13인치_WiFi_256GB": "1,399,000원",
+      "13인치_WiFi_512GB": "1,699,000원",
+      "13인치_WiFi_1TB": "1,999,000원",
+      "13인치_Cellular_128GB": "1,499,000원",
+      "13인치_Cellular_256GB": "1,649,000원",
+      "13인치_Cellular_512GB": "1,949,000원",
+      "13인치_Cellular_1TB": "2,249,000원"
+    },
+    "preorder_date_korea": "2026년 3월 4일 오후 11시 15분 (한국시간)",
+    "release_date_korea": "2026년 3월 11일",
+    "korea_first_wave": true,
+    "trade_in_korea": {
+      "아이폰_11": "최대 170,000원",
+      "아이폰_13": "최대 290,000원"
+    }
+  },
+  "korean_implications": "한국은 아이폰 17e와 아이패드 에어 M4 모두 1차 출시국에 포함되어 3월 4일 사전예약, 3월 11일 정식 출시된다. 아이폰 17e는 국내 출고가 99만원(256GB)으로, 전작과 동일한 가격에 저장 용량을 2배로 늘리고 애플 인텔리전스를 한국어로 지원하는 것이 핵심이다. 아이패드 에어 M4의 11인치 Wi-Fi 모델은 94만 9,000원부터 시작한다. 한국 부품 공급업체(LG디스플레이-OLED 패널, LG이노텍-카메라 모듈) 관점에서는 애플이 가격을 동결하면서 판매량을 늘리는 전략을 택했지만, UBI 리서치에 따르면 부품업체에 대한 실질적 영향은 제한적일 수 있다. 다만 폭스콘이 아이폰 17 시리즈 연간 생산 목표를 9,000만 대로 설정해 전작(8,900만 대) 대비 소폭 증가한 점, 그리고 인도로의 생산 다변화가 가속화되는 점은 한국 부품업체들의 물량 확보에 변수로 작용할 수 있다. 애플 인텔리전스의 한국어 지원은 삼성 갤럭시 AI와의 경쟁에서 중요한 의미를 갖는다.",
+  "competitive_context": {
+    "samsung_galaxy_ai": "삼성 갤럭시 S26 시리즈가 이미 한국어 AI 기능을 선점한 상황에서, 애플 인텔리전스의 한국어 지원은 보급형 시장에서의 AI 경쟁을 본격화한다.",
+    "pricing_strategy": "애플은 관세 인상 압박(3분기 8억 달러, 4분기 11억 달러 예상)에도 불구하고 가격을 동결해 시장 점유율 확대를 우선시하는 전략을 택했다.",
+    "production_target": "폭스콘 아이폰 17 시리즈 연간 생산 목표 9,000만 대 (전작 8,900만 대 대비 소폭 증가)"
+  },
+  "summary": "애플이 2026년 3월 2일(현지시간) 아이폰 17e와 M4 칩 탑재 아이패드 에어를 동시 발표했다. 아이폰 17e는 A19 칩(3나노)과 2세대 C1X 모뎀, 맥세이프, 256GB 기본 저장 용량을 탑재하고도 $599(한국 99만원) 가격을 유지해 '가성비 AI폰'을 지향한다. 아이패드 에어는 M4 칩으로 업그레이드되며 통합 메모리를 12GB로 50% 늘리고, Wi-Fi 7과 C1X 모뎀을 지원하면서 $599(한국 94만 9,000원)부터 시작한다. 두 제품 모두 애플 인텔리전스를 한국어 포함 16개 언어로 지원하며, 3월 4일 사전주문 시작 후 3월 11일 전 세계 동시 출시된다. 특히 아이폰 17e는 기본 저장 용량을 2배로 늘리면서 가격을 동결하고, 맥세이프 무선 충전 속도를 7.5W에서 15W로 2배 높인 점이 핵심 업그레이드다."
+}

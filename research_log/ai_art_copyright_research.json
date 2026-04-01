@@ -1,0 +1,106 @@
+{
+  "topic": "미 대법원 AI 생성 예술 저작권 불인정 판결",
+  "source_url": "https://www.theverge.com/policy/887678/supreme-court-ai-art-copyright",
+  "research_date": "2026-03-03",
+  "additional_sources": [
+    {
+      "url": "https://www.cnbc.com/2026/03/02/us-supreme-court-declines-to-hear-dispute-over-copyrights-for-ai-generated-material.html",
+      "title": "CNBC - U.S. Supreme Court declines to hear dispute over copyrights for AI-generated material"
+    },
+    {
+      "url": "https://decrypt.co/359661/supreme-court-declines-ai-copyright-case",
+      "title": "Decrypt - Supreme Court Declines AI Copyright Case, Extending Legal Setback for AI-Generated Works"
+    },
+    {
+      "url": "https://www.engadget.com/ai/the-supreme-court-doesnt-care-if-you-want-to-copyright-your-ai-generated-art-171849407.html",
+      "title": "Engadget - The Supreme Court doesn't care if you want to copyright your AI-generated art"
+    },
+    {
+      "url": "https://www.artnews.com/art-news/news/supreme-court-declines-reconsider-copyright-case-ai-art-1234775358/",
+      "title": "ARTnews - Supreme Court Declines to Reconsider Copyright Case on AI Art"
+    },
+    {
+      "url": "https://www.courthousenews.com/supreme-court-denies-appeal-in-ai-generated-art-case/",
+      "title": "Courthouse News - Supreme Court denies appeal in AI-generated art case"
+    },
+    {
+      "url": "https://patentlyo.com/patent/2026/01/government-copyright-emphasizing.html",
+      "title": "Patently-O - Government Urges Supreme Court to Deny AI Copyright Case"
+    },
+    {
+      "url": "https://www.devdiscourse.com/article/law-order/3823741-the-art-of-copyright-supreme-court-declines-ai-art-case",
+      "title": "Devdiscourse - The Art of Copyright: Supreme Court Declines AI Art Case"
+    },
+    {
+      "url": "https://www.scotusblog.com/cases/case-files/thaler-v-perlmutter/",
+      "title": "SCOTUSblog - Thaler v. Perlmutter Case File"
+    }
+  ],
+  "key_data": [
+    "2018년 스티븐 테일러(Stephen Thaler)가 AI 시스템 DABUS가 생성한 시각 예술 작품 'A Recent Entrance to Paradise'에 대해 미국 저작권 등록 신청",
+    "2022년 미국 저작권청이 인간 저작자 부재를 이유로 등록 거부",
+    "2023년 워싱턴 D.C. 연방 지방법원이 저작권청 결정을 지지 (판사: 인간 저작권은 '저작권의 근간적 요건(bedrock requirement)')",
+    "2025년 3월 미국 D.C. 순회항소법원이 하급심 판결 인용 확정",
+    "2025년 10월 9일 테일러의 변호인 라이언 애보트(Ryan Abbott)가 대법원에 상고허가 청구서(certiorari petition) 제출",
+    "2026년 3월 2일 미국 대법원이 상고허가(certiorari) 거부 결정 - AI 관련 첫 번째 대법원 사건",
+    "글로벌 생성형 AI 콘텐츠 제작 시장 규모: 2025년 197억 5,000만 달러(약 28조 6,375억 원) → 2026년 240억 8,000만 달러(약 34조 9,160억 원) 예상",
+    "2030년까지 생성형 AI 콘텐츠 시장 801억 2,000만 달러(약 116조 1,740억 원) 전망, 연평균 성장률(CAGR) 32.5%",
+    "2022년 이후 AI 이미지 150억 장 이상 생성, 현재 하루 3,400만 장 생성",
+    "소셜미디어 이미지의 71%가 AI 생성, 북미가 글로벌 시장의 37% 점유",
+    "크리스티 경매에서 AI 생성 작품 'Machine Hallucinations'가 27만 달러(약 3억 9,150만 원) 이상에 낙찰"
+  ],
+  "quotes": [
+    {
+      "speaker": "워싱턴 D.C. 연방 지방법원 (2023년 판결문)",
+      "quote": "Human authorship is a bedrock requirement of copyright. (인간 저작권은 저작권의 근간적 요건이다.)",
+      "source": "Thaler v. Perlmutter 지방법원 판결"
+    },
+    {
+      "speaker": "미국 법무부(DOJ) 의견서 (지방법원 판결 인용)",
+      "quote": "The rule requires only that the author of that work be a human being—the person who created, operated, or used artificial intelligence—and not the machine itself. (이 규칙은 해당 작품의 저작자가 인간이기만 하면 된다—인공지능을 만들거나, 운영하거나, 사용한 사람이지, 기계 자체가 아니다.)",
+      "source": "Patently-O / DOJ Solicitor General Brief"
+    },
+    {
+      "speaker": "브라이언 프라이(Brian Fyre), 켄터키대학교 법학 교수",
+      "quote": "Pretty much everyone across the board has said human authorship is required, and AI doesn't have human authorship. (사실상 모든 관계자가 인간 저작권이 필요하다고 말했고, AI에는 인간 저작권이 없다.)",
+      "source": "Decrypt"
+    },
+    {
+      "speaker": "스티븐 테일러(Stephen Thaler)의 상고허가 청구서",
+      "quote": "Copyright law should accommodate technological progress. (저작권법은 기술 발전을 수용해야 한다.)",
+      "source": "대법원 상고허가 청구서(Certiorari Petition)"
+    },
+    {
+      "speaker": "라이언 애보트(Ryan Abbott), 테일러의 변호인",
+      "quote": "Even if it later overturns the Copyright Office's test in another case, it will be too late during critically important years for the creative sector. (설사 나중에 다른 사건에서 저작권청의 기준을 뒤집더라도, 창작 산업에 결정적으로 중요한 시기에는 이미 너무 늦을 것이다.)",
+      "source": "Engadget"
+    },
+    {
+      "speaker": "미국 저작권청(U.S. Copyright Office) 보고서",
+      "quote": "Given current generally available technology, prompts alone do not provide sufficient human control to make users of an AI system the authors of the output. (현재 일반적으로 이용 가능한 기술 수준에서, 프롬프트만으로는 AI 시스템 사용자를 결과물의 저작자로 만들기에 충분한 인간의 통제를 제공하지 못한다.)",
+      "source": "U.S. Copyright Office AI Report"
+    }
+  ],
+  "case_details": {
+    "case_name": "Thaler v. Perlmutter",
+    "case_number": "25-449",
+    "petitioner": "Stephen Thaler (미주리주 세인트 찰스 거주, 컴퓨터 과학자)",
+    "respondent": "Shira Perlmutter (미국 저작권청장)",
+    "ai_system": "DABUS (Device for the Autonomous Bootstrapping of Unified Sentience)",
+    "disputed_work": "A Recent Entrance to Paradise (AI가 자율적으로 생성한 시각 예술 작품)",
+    "petitioner_attorney": "Ryan Abbott (Brown, Neri, Smith & Khan 소속)",
+    "core_question": "AI 시스템이 전통적인 인간 저작자의 직접적 기여 없이 출력한 작품에 저작권이 부여될 수 있는가",
+    "doj_brief_note": "법무부 의견서에 저작권청 변호사가 서명하지 않음 - 트럼프 행정부가 저작권청장 셰이라 펄머터 해임 소송 진행 중이라 기관 간 접근법 불일치 가능성 시사"
+  },
+  "timeline": [
+    {"date": "2018년", "event": "스티븐 테일러, AI 시스템 DABUS가 생성한 'A Recent Entrance to Paradise' 작품에 대해 미국 저작권 등록 신청"},
+    {"date": "2022년", "event": "미국 저작권청, 인간 저작자 부재를 이유로 등록 거부 결정"},
+    {"date": "2023년 8월", "event": "워싱턴 D.C. 연방 지방법원, 저작권청 결정 지지 판결 (Thaler v. Perlmutter)"},
+    {"date": "2025년 3월", "event": "D.C. 순회항소법원, 하급심 판결 인용 확정"},
+    {"date": "2025년 10월 9일", "event": "테일러 측 대법원에 상고허가(certiorari) 청구서 제출"},
+    {"date": "2026년 1월", "event": "법무부(DOJ) 대법원에 상고허가 거부 권고 의견서 제출"},
+    {"date": "2026년 3월 2일", "event": "미국 대법원, 상고허가(certiorari) 거부 - AI 관련 첫 번째 대법원 사건으로서 하급심 판결 확정"}
+  ],
+  "korean_implications": "이번 미국 대법원의 상고허가 거부 결정은 한국 AI 저작권 논의에 중대한 영향을 미칠 전망이다. 한국도 현행 저작권법상 AI 자체를 저작자로 인정하지 않으며, 인간의 창작적 기여가 있어야만 저작권 보호가 가능하다는 입장이다. 그러나 한국에서는 네이버의 생성형 AI '하이퍼클로바X'가 방송사 기사를 무단 학습했다는 저작권 침해 소송이 진행 중이고, 2023년 문화체육관광부가 생성형 AI 저작물 활용 가이드라인 초안을 공개하는 등 입법 논의가 활발하다. 특히 한국에서는 AI 알고리즘 개발자와 학습 데이터를 제공한 원저작자에게 저작권을 부여하는 법 개정안이 논의되고 있어, 미국보다 더 구체적인 법적 프레임워크를 마련할 가능성이 있다. 한국의 AI 콘텐츠 제작 시장이 급성장하는 가운데, 네이버·카카오·삼성 등 국내 빅테크 기업들이 생성형 AI 서비스를 확대하면서 저작권 보호 공백이 산업 발전의 걸림돌이 될 수 있다. 또한 K-콘텐츠(웹툰, 음악, 영상) 산업에서 AI 활용이 증가하면서, 인간 창작자와 AI 도구 사이의 저작권 경계 설정이 시급한 과제로 부상하고 있다.",
+  "summary": "미국 대법원이 2026년 3월 2일 'Thaler v. Perlmutter' 사건에서 상고허가(certiorari)를 거부하며, AI가 자율적으로 생성한 예술 작품에 대한 저작권 보호를 불인정한 하급심 판결을 확정했다. 이 사건은 컴퓨터 과학자 스티븐 테일러가 자신의 AI 시스템 DABUS가 생성한 'A Recent Entrance to Paradise' 작품의 저작권 등록을 2018년 신청한 데서 시작됐다. 미국 저작권청(2022년), 연방 지방법원(2023년), D.C. 순회항소법원(2025년)이 일관되게 '인간 저작권은 저작권의 근간적 요건'이라며 거부해왔다. 대법원의 상고 거부로 AI 생성물의 저작권 불인정이 현행법 체계에서 확정적 판례로 자리잡았다. 다만 법원은 인간이 AI를 '도구'로 활용해 상당한 창작적 기여를 한 경우에는 여전히 저작권 보호가 가능하다는 여지를 남겼다. 생성형 AI 콘텐츠 시장이 2026년 240억 달러(약 34조 9,160억 원) 규모로 성장하는 가운데, 이번 판결은 AI 기업들의 비즈니스 모델과 창작 산업 전반에 광범위한 영향을 미칠 것으로 전망된다."
+}

@@ -1,0 +1,72 @@
+{
+  "article_id": "10ec118d014f",
+  "topic": "Google Accel India AI Accelerator Atoms AI Cohort 2026",
+  "date": "2026-03-16",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/03/15/google-and-accel-cut-through-wrappers-in-4000-ai-startup-pitches-to-pick-five-tied-to-india/",
+      "title": "TechCrunch",
+      "type": "original"
+    },
+    {
+      "url": "https://www.business-standard.com/companies/start-ups/accel-google-ai-futures-fund-back-five-startups-in-india-ai-program-126031500577_1.html",
+      "title": "Business Standard",
+      "type": "additional"
+    },
+    {
+      "url": "https://atoms.accel.com/news/ai-cohort-2026-with-google",
+      "title": "Accel Atoms Official",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.freepressjournal.in/tech/google-accels-atoms-2026-cohort-the-5-ai-startups-that-made-the-cut-from-4000-hopefuls",
+      "title": "Free Press Journal",
+      "type": "additional"
+    },
+    {
+      "url": "https://mezha.net/eng/bukvy/google_and_accel/",
+      "title": "Mezha",
+      "type": "additional"
+    }
+  ],
+  "key_facts": {
+    "program_name": "Atoms AI Cohort 2026",
+    "organizers": "Accel + Google AI Futures Fund",
+    "applicants": "4000+",
+    "selected": 5,
+    "funding_per_startup": "up to $2M",
+    "cloud_credits": "up to $350K",
+    "wrapper_rejection_rate": "70%",
+    "applications_vs_previous": "4x more than previous cohorts",
+    "startups": [
+      {
+        "name": "K-Dense",
+        "focus": "AI co-scientist for life sciences/chemistry"
+      },
+      {
+        "name": "Dodge.ai",
+        "focus": "autonomous agents for enterprise ERP"
+      },
+      {
+        "name": "Persistence Labs",
+        "focus": "voice AI for call centers"
+      },
+      {
+        "name": "Zingroll",
+        "focus": "AI-generated films/shows platform"
+      },
+      {
+        "name": "Level Plane",
+        "focus": "AI industrial automation for automotive/aerospace"
+      }
+    ],
+    "key_people": {
+      "Prayank Swaroop": "Accel Partner",
+      "Jonathan Silber": "Google AI Futures Fund Co-Director"
+    },
+    "quotes": {
+      "Prayank Swaroop": "Wrapper ideas dominated",
+      "Jonathan Silber": "If a company uses an alternative model, it means Google is working on building the best model on the market"
+    }
+  }
+}

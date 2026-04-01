@@ -1,0 +1,146 @@
+{
+  "topic": "MIT, 3D프린터로 완전 작동하는 전기모터 단일 공정 출력 — 개당 재료비 50센트",
+  "research_date": "2026-02-23",
+  "key_facts": [
+    "MIT 연구진이 다중소재 3D프린팅 플랫폼을 개발하여 완전히 작동하는 전기 선형 모터를 단일 공정으로 제작하는 데 성공했다",
+    "전기 도전성 소재, 자성 소재, 구조용 소재 등 5가지 소재를 4개의 압출기로 동시 처리한다",
+    "출력 후 유일한 후처리 공정은 경자성(hard magnetic) 부품의 자화(magnetization) 단계뿐이다",
+    "모터 1개당 재료비가 약 50센트(약 725원)에 불과하며, 제작 시간은 약 3시간이다",
+    "기존 유압 증폭기 방식의 선형 엔진 대비 수 배 더 큰 작동력(actuation)을 생성했다",
+    "4개 압출기 중 3개는 가열 노즐 방식(필라멘트용), 1개는 압력 기반 압출 방식(전도성 잉크용)이다",
+    "전략적으로 배치된 센서와 새로운 제어 프레임워크로 정밀한 위치 조정을 구현했다",
+    "논문은 2026년 2월 18일 'Virtual and Physical Prototyping' 저널에 게재되었다"
+  ],
+  "data_points": [
+    {
+      "metric": "재료비",
+      "value": "약 50센트(약 725원)/개",
+      "context": "모터 1개당 추정 재료비"
+    },
+    {
+      "metric": "제작 시간",
+      "value": "약 3시간",
+      "context": "완전 작동 선형 모터 1개 출력 소요 시간"
+    },
+    {
+      "metric": "사용 소재 수",
+      "value": "5가지",
+      "context": "전도성, 자성, 구조용 등 다중 소재"
+    },
+    {
+      "metric": "압출기 수",
+      "value": "4개",
+      "context": "가열 노즐 3개 + 압력 기반 1개"
+    },
+    {
+      "metric": "후처리 공정",
+      "value": "1단계(자화만)",
+      "context": "기존 제조 대비 대폭 간소화"
+    },
+    {
+      "metric": "성능 비교",
+      "value": "기존 유압 증폭기 방식 대비 수 배 높은 작동력",
+      "context": "일반 선형 엔진과의 비교 실험 결과"
+    },
+    {
+      "metric": "글로벌 3D프린팅 시장",
+      "value": "2025년 235억 달러 → 2034년 1,368억 달러",
+      "context": "연평균 성장률 약 20% 수준"
+    },
+    {
+      "metric": "한국 3D프린팅 시장",
+      "value": "2024년 약 5억 4,150만 달러(약 7,040억 원)",
+      "context": "2033년 약 31억 7,558만 달러(약 4조 1,282억 원)로 성장 전망"
+    },
+    {
+      "metric": "산업용 3D프린팅 성장률",
+      "value": "연평균 27.5%",
+      "context": "2026년까지 산업용 3D프린팅 예상 성장률"
+    }
+  ],
+  "quotes": [
+    {
+      "speaker": "루이스 페르난도 벨라스케스-가르시아(Luis Fernando Velásquez-García)",
+      "title": "MIT 마이크로시스템즈기술연구소(MTL) 수석 연구원, 논문 시니어 저자",
+      "quote_en": "This is a great feat, but it is just the beginning. We have an opportunity to fundamentally change the way things are made by making hardware onsite in one step.",
+      "quote_kr": "이것은 대단한 성과이지만 시작에 불과하다. 우리에게는 현장에서 한 번에 하드웨어를 만들어 제조 방식을 근본적으로 바꿀 기회가 있다."
+    },
+    {
+      "speaker": "루이스 페르난도 벨라스케스-가르시아(Luis Fernando Velásquez-García)",
+      "title": "MIT 마이크로시스템즈기술연구소(MTL) 수석 연구원",
+      "quote_en": "There were significant engineering challenges. We had to figure out how to marry together many different expressions of the same printing method — extrusion — seamlessly into one platform.",
+      "quote_kr": "상당한 엔지니어링 난제들이 있었다. 동일한 출력 방식인 압출의 다양한 형태를 하나의 플랫폼에 매끄럽게 통합하는 방법을 알아내야 했다."
+    }
+  ],
+  "researchers": [
+    {
+      "name": "루이스 페르난도 벨라스케스-가르시아(Luis Fernando Velásquez-García)",
+      "role": "수석 연구원 / 논문 시니어 저자",
+      "affiliation": "MIT 마이크로시스템즈기술연구소(MTL)"
+    },
+    {
+      "name": "호르헤 카냐다(Jorge Cañada)",
+      "role": "논문 제1저자",
+      "affiliation": "MIT EECS 대학원생"
+    },
+    {
+      "name": "조이 비겔로우(Zoey Bigelow)",
+      "role": "공동 연구원",
+      "affiliation": "MIT EECS 대학원생"
+    }
+  ],
+  "publication": {
+    "title": "Fully 3D-Printed Electric Motor Manufactured via Multi-Modal, Multi-Material Extrusion",
+    "journal": "Virtual and Physical Prototyping",
+    "date": "2026-02-18",
+    "doi": "https://doi.org/10.1080/17452759.2026.2613185"
+  },
+  "funding": [
+    "엠피리코(Empiriko) 코퍼레이션",
+    "라카이샤(La Caixa) 재단"
+  ],
+  "sources": [
+    {
+      "title": "Tom's Hardware 원문 기사",
+      "url": "https://www.tomshardware.com/3d-printing/mit-developed-3d-printer-can-output-a-fully-functional-electric-motor-in-a-single-process-team-only-needed-to-magnetize-the-linear-motor-after-printing-motors-cost-just-50-cents-each",
+      "type": "tech_media"
+    },
+    {
+      "title": "MIT News 공식 보도자료",
+      "url": "https://news.mit.edu/2026/3d-printing-platform-rapidly-produces-complex-electric-machines-0218",
+      "type": "official_press_release"
+    },
+    {
+      "title": "Interesting Engineering 보도",
+      "url": "https://interestingengineering.com/energy/mit-multimaterial-3d-printed-electric-motor",
+      "type": "tech_media"
+    },
+    {
+      "title": "Voxel Matters 기술 분석",
+      "url": "https://www.voxelmatters.com/mit-team-develop-multimaterial-3d-printing-platform-to-produce-complex-electric-motors-in-a-single-step/",
+      "type": "industry_analysis"
+    },
+    {
+      "title": "학술 논문 (Virtual and Physical Prototyping)",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/17452759.2026.2613185",
+      "type": "academic_paper"
+    }
+  ],
+  "korean_implications": [
+    "한국 제조업 공급망 혁신: 전기모터 등 핵심 부품을 현장에서 즉시 출력할 수 있게 되면, 해외 부품 의존도가 높은 한국 중소 제조기업들의 공급망 리스크가 크게 줄어들 수 있다",
+    "한국 3D프린팅 시장 성장 가속: 한국 3D프린팅 시장이 2024년 약 7,040억 원에서 2033년 약 4조 1,282억 원으로 성장할 것으로 전망되는 가운데, 다중소재 3D프린팅 기술이 산업용 시장의 핵심 성장 동력이 될 수 있다",
+    "로봇·모빌리티 산업 적용: 현대·삼성 등 한국 대기업들이 로봇 사업에 대규모 투자를 진행 중인 상황에서, 로봇용 맞춤형 소형 모터를 현장에서 빠르게 출력하는 기술은 로봇 개발 속도를 획기적으로 높일 수 있다",
+    "중국산 저가 3D프린터 경쟁: 한국 3D프린팅 업계가 중국산 저가 제품에 밀리는 상황에서, MIT의 다중소재 기술처럼 고부가가치 기능성 출력 기술로 차별화하는 전략이 필요하다",
+    "방위산업·우주항공 활용: 부품 조달이 어려운 군수·우주 분야에서 현장 즉시 제작이 가능한 전기모터 기술은 한국 방산 수출 경쟁력 강화에도 기여할 수 있다"
+  ],
+  "background": {
+    "problem": "전기 기계(모터 등)는 전통적으로 중앙 집중형 제조 시설에서 다수의 제작 단계와 전문 장비를 거쳐 생산된다. 공장에서 모터가 고장 나면 교체 부품을 원거리에서 주문해야 하므로 가동 중단 시간과 비용이 발생한다.",
+    "solution": "MIT 연구진은 전도성, 자성, 구조용 소재를 포함한 5가지 소재를 동시에 처리할 수 있는 다중소재 압출 3D프린팅 플랫폼을 개발하여, 전문 제조 시설 없이도 완전 작동하는 전기모터를 단일 공정으로 제작할 수 있게 했다.",
+    "significance": "이 기술은 분산 제조(distributed manufacturing)의 가능성을 열어, 글로벌 공급망 의존도를 줄이고 로봇, 차량, 의료 장비 등의 맞춤형 전자 부품을 현장에서 신속하게 제작할 수 있는 미래를 제시한다.",
+    "future_plans": [
+      "자화 단계를 출력 공정에 직접 통합",
+      "완전 3D프린팅 회전 모터(rotary motor) 시연",
+      "플랫폼의 도구 수를 확대하여 더 고급 전자 장치의 일체형 제작(monolithic fabrication) 구현"
+    ]
+  }
+}

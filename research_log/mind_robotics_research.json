@@ -1,0 +1,226 @@
+{
+  "topic": "리비안 창업자 RJ 스카린지의 AI 로봇 스타트업 마인드로보틱스(Mind Robotics), 시리즈A 5억 달러 조달, 기업가치 20억 달러",
+  "date": "2026-03-13",
+  "sources": [
+    {
+      "url": "https://techcrunch.com/2026/03/11/rivian-mind-robotics-series-a-500m-fund-raise-industrial-ai-powered-robots/",
+      "title": "Rivian spin-out Mind Robotics raises $500M for industrial AI-powered robots (TechCrunch)",
+      "type": "original"
+    },
+    {
+      "url": "https://www.businesswire.com/news/home/20260311414783/en/Mind-Robotics-Announces-$500M-Financing-to-Support-Deployment-of-AI-Powered-Robots-at-Industrial-Scale",
+      "title": "Mind Robotics Announces $500M Financing (BusinessWire 공식 보도자료)",
+      "type": "original"
+    },
+    {
+      "url": "https://siliconangle.com/2026/03/11/rivians-industrial-automation-startup-mind-robotics-secures-500m-funding/",
+      "title": "Rivian's industrial automation startup Mind Robotics secures $500M (SiliconANGLE)",
+      "type": "additional"
+    },
+    {
+      "url": "https://a16z.com/announcement/investing-in-mind-robotics/",
+      "title": "Investing in Mind Robotics (Andreessen Horowitz 공식)",
+      "type": "additional"
+    },
+    {
+      "url": "https://techfundingnews.com/mind-robotics-500m-series-a-ai-industrial-robotics/",
+      "title": "$500M for AI factory robots: Rivian CEO's Mind Robotics lands Accel, a16z (TechFundingNews)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.humanoidsdaily.com/news/rj-scaringe-unveils-mind-robotics-a-500m-bet-on-captured-distribution-for-industrial-ai",
+      "title": "RJ Scaringe Unveils Mind Robotics: A $500M Bet on 'Captured Distribution' (Humanoids Daily)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.indexbox.io/blog/mind-robotics-secures-500m-series-a-funding-after-rivian-spin-out/",
+      "title": "Mind Robotics: $500M Funding & $2B Valuation After Rivian Spin-Out (IndexBox)",
+      "type": "additional"
+    },
+    {
+      "url": "https://ev.com/news/rivian-launches-new-ai-and-robotics-spinoff-as-it-accelerates-factory-automation-push",
+      "title": "Rivian Launches AI and Robotics Spinoff (EV.com)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.globalbankingandfinance.com/rivian-spinout-mind-robotics-valued-2-billion-series-funding/",
+      "title": "Mind Robotics Valued at $2B (Global Banking & Finance)",
+      "type": "additional"
+    },
+    {
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=432696",
+      "title": "현대차 테슬라 이어 리비안도 AI 로봇 개발에 속도 (비즈니스포스트)",
+      "type": "korean_media"
+    },
+    {
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=43280",
+      "title": "전기차 스타트업 리비안, 피지컬 AI 시장 출사표…'마인드 로보틱스' 설립 (로봇신문)",
+      "type": "korean_media"
+    },
+    {
+      "url": "https://www.theguru.co.kr/news/article.html?no=93967",
+      "title": "리비안, 산업용 AI 로봇 개발 '참전'…1억1500만 달러 자금도 확보 (더구루)",
+      "type": "korean_media"
+    },
+    {
+      "url": "https://x.com/RJScaringe/status/2031752797037981712",
+      "title": "RJ Scaringe 공식 X 포스트 - 투자 발표",
+      "type": "primary_source"
+    }
+  ],
+  "company_profile": {
+    "name": "Mind Robotics (마인드로보틱스)",
+    "founded": "2025년 11월 (리비안에서 스핀아웃)",
+    "headquarters": "미국 캘리포니아 팔로알토(Palo Alto)",
+    "founder_chairman": "RJ 스카린지 (RJ Scaringe) — 리비안 CEO 겸 마인드로보틱스 이사회 의장(Chairman)",
+    "status": "독립 법인, 리비안이 대주주(major shareholder)이자 전략적 파트너",
+    "mission": "AI 기반 산업용 로봇을 실제 제조 현장에 대규모 배포",
+    "product": "풀스택 산업용 로봇 플랫폼: 파운데이션 모델 + 다목적 로봇 하드웨어 + 배포 인프라",
+    "robot_design": "비휴머노이드(Non-humanoid), 산업 특화 'co-design' 접근법. 인간 동작 모방이 아닌 로봇 효율성 최적화",
+    "talent_sources": ["Physical Intelligence (피지컬 인텔리전스)", "Waymo (웨이모)", "Zoox (주스)", "Google (구글)"],
+    "board_members": ["RJ Scaringe (Chairman)", "Sameer Gandhi (Accel partner)"],
+    "investor_representative": "Sarah Wang (a16z 파트너)"
+  },
+  "funding": {
+    "seed_round": {
+      "amount": "1억 1,500만 달러 ($115M, 약 1,667억 원)",
+      "date": "2025년 말",
+      "lead_investor": "Eclipse Capital (이클립스 캐피탈)"
+    },
+    "series_a": {
+      "amount": "5억 달러 ($500M, 약 7,250억 원)",
+      "date": "2026년 3월 11일 발표",
+      "co_leads": ["Accel (액셀)", "Andreessen Horowitz (a16z, 앤드리슨 호로위츠)"],
+      "other_investors": ["Eclipse Capital (후속 투자)", "Rivian Automotive"],
+      "valuation": "20억 달러 ($2B, 약 2조 9,000억 원)",
+      "closing": "2026년 3월 말 클로징 예정",
+      "note": "로봇 기업 역대 최대급 시리즈A 중 하나"
+    },
+    "total_raised": "6억 1,500만 달러 ($615M, 약 8,917억 원)",
+    "rivian_also_spinoff": {
+      "name": "Also Inc. (마이크로 모빌리티: 전기자전거/카고 차량)",
+      "seed": "1억 500만 달러 (Eclipse)",
+      "additional": "2억 달러",
+      "valuation": "10억 달러"
+    }
+  },
+  "technology": {
+    "platform_components": [
+      "파운데이션 모델 (지능·자율성 담당)",
+      "다목적 산업용 로봇 하드웨어 (비휴머노이드)",
+      "배포 인프라 (산업 환경 지원)"
+    ],
+    "ai_training_data": "리비안 공장 전역에 설치된 수천 대의 카메라에서 수집한 실시간 제조 영상 데이터",
+    "data_advantage": "'Captured Distribution' 전략 — 시뮬레이션이나 인터넷 영상이 아닌 실제 생산 환경 데이터로 학습",
+    "data_flywheel": "로봇 배포 → 운영 데이터 수집 → AI 모델 개선 → 더 나은 로봇 배포 (선순환 구조)",
+    "target_tasks": "물건 줍기/운반, 부품 조립, 배선 등 인간 수준 손재주·적응력·물리적 추론이 필요한 제조 작업",
+    "design_philosophy": "인간 동작 모방(human-mimicry)이 아닌, 로봇과 산업 공정을 함께 최적화하는 'co-design' 접근",
+    "future_hardware": "리비안의 자율주행용 커스텀 AI 프로세서를 로봇에도 적용 가능성"
+  },
+  "quotes": [
+    {
+      "speaker": "RJ 스카린지 (마인드로보틱스 창업자/리비안 CEO)",
+      "quote_en": "We are building AI-powered robots—models, hardware, and deployment infrastructure—that will perform real tasks, in real plants, at real scale.",
+      "quote_kr": "우리는 AI 기반 로봇—모델, 하드웨어, 배포 인프라—을 구축하고 있으며, 이 로봇들이 실제 공장에서 실제 작업을 실제 규모로 수행할 것이다."
+    },
+    {
+      "speaker": "RJ 스카린지",
+      "quote_en": "Advanced robotics is going to be critical for global competitiveness, addressing substantial industrial labour shortages that exist today.",
+      "quote_kr": "첨단 로봇공학은 글로벌 경쟁력에 핵심이 될 것이며, 현재 존재하는 심각한 산업 인력 부족 문제를 해결할 것이다."
+    },
+    {
+      "speaker": "RJ 스카린지",
+      "quote_en": "Doing cartwheels does not create value in manufacturing.",
+      "quote_kr": "묘기를 부리는 것은 제조 현장에서 아무런 가치를 창출하지 못한다.",
+      "context": "휴머노이드 로봇의 데모 위주 접근법을 비판하며"
+    },
+    {
+      "speaker": "RJ 스카린지",
+      "quote_en": "As much as we've seen AI shift how we operate and run our businesses through the wide-ranging applications for LLMs, the potential for AI to really shift how we think about operating in the physical world is, in some ways, unimaginably large.",
+      "quote_kr": "LLM의 광범위한 응용을 통해 AI가 비즈니스 운영 방식을 변화시키는 것을 목격했지만, 물리적 세계에서의 AI 잠재력은 어떤 면에서 상상할 수 없을 만큼 크다."
+    },
+    {
+      "speaker": "RJ 스카린지",
+      "quote_kr": "다른 기업과 협력하는 것보다 직접 로봇 회사를 차리는 일이 낫겠다고 판단했다. 우리는 진짜로 일을 하는 로봇을 선보이겠다는 목표를 두고 있다.",
+      "source": "비즈니스포스트 한국어 기사"
+    },
+    {
+      "speaker": "사라 왕 (Sarah Wang, a16z 파트너)",
+      "quote_en": "RJ is one of the very few founders who have built and scaled a vertically integrated hardware company...That kind of end-to-end systems leadership is precisely what it takes to build a generational robotics company.",
+      "quote_kr": "RJ는 수직 통합 하드웨어 기업을 구축하고 스케일업한 극소수의 창업자 중 한 명이다. 이러한 엔드투엔드 시스템 리더십이야말로 세대를 대표하는 로봇 기업을 만드는 데 필요한 것이다."
+    },
+    {
+      "speaker": "사라 왕 (a16z)",
+      "quote_en": "Intelligence is stepping off the screen and into the physical world.",
+      "quote_kr": "지능이 화면에서 벗어나 물리적 세계로 들어서고 있다."
+    },
+    {
+      "speaker": "사라 왕 (a16z)",
+      "quote_en": "The bottleneck will shift from cognition to execution.",
+      "quote_kr": "병목 현상이 인지에서 실행으로 이동할 것이다.",
+      "context": "AI 능력 발전에 따라 물리적 실행 능력이 핵심이 될 것이라는 투자 논거"
+    },
+    {
+      "speaker": "사미르 간디 (Sameer Gandhi, 액셀 파트너)",
+      "quote_summary": "리비안의 EV 제조 실행 역량(execution track record)을 높이 평가하며, AI 산업용 로봇을 '가장 흥미로운 기술적 전환 중 하나'로 평가"
+    }
+  ],
+  "data_points": [
+    "시리즈A 투자금: 5억 달러 (약 7,250억 원)",
+    "기업가치(밸류에이션): 20억 달러 (약 2조 9,000억 원)",
+    "시드 라운드: 1억 1,500만 달러 (Eclipse Capital 주도, 2025년 말)",
+    "총 누적 투자금: 6억 1,500만 달러 (약 8,917억 원) — 설립 약 4개월 만",
+    "설립일: 2025년 11월 (리비안 스핀아웃)",
+    "시리즈A 클로징 예정: 2026년 3월 말",
+    "로봇 배포 목표: 2026년 말까지 리비안 공장에 대규모(large number) 배포",
+    "리비안 공장 카메라: 생산라인 전역에 수천 대 설치, AI 학습 데이터 수집",
+    "리비안 두 번째 스핀아웃 (첫 번째: Also Inc., 마이크로모빌리티, 기업가치 10억 달러)",
+    "글로벌 산업용 로봇 시장 규모: 2026년 약 542.8억 달러",
+    "AI 산업용 로봇 시장 CAGR: 24.69% (2024-2030)",
+    "산업용 로봇 시장 2034년 전망: 843.6억 달러",
+    "2025년 휴머노이드 로봇 투자 총액: 46억 달러",
+    "한국 로봇 밀도: 제조업 근로자 1만 명당 1,012대 (세계 1위)",
+    "Figure 02: BMW 공장 11개월 근무, 1,250시간+ 작동, 30,000대 X3 생산 기여, 90,000개 금속 부품 로딩, 99% 정확도 후 퇴역"
+  ],
+  "competitive_landscape": {
+    "humanoid_robots": {
+      "Tesla Optimus (테슬라 옵티머스)": {
+        "production_target_2026": "5만 대 이상 (3세대)",
+        "approach": "자사 공장 내 휴머노이드 로봇 배포",
+        "note": "스카린지가 직접적으로 휴머노이드 접근법 비판"
+      },
+      "Boston Dynamics Atlas (보스턴다이나믹스 아틀라스)": {
+        "owner": "현대자동차그룹",
+        "status_2026": "전 유닛 판매 완료, 현대 RMAC·구글 딥마인드에 배송 중",
+        "mass_production_target": "2028년까지 연 3만 대"
+      },
+      "Figure AI (피규어 AI)": {
+        "funding": "10억 달러 시리즈C (2025)",
+        "bmw_deployment": "Figure 02가 BMW 공장 11개월 근무 후 퇴역. 팔뚝(forearm)이 최다 고장 부위",
+        "production_target_2026": "1만 대 이상"
+      },
+      "Apptronik (앱트로닉)": {
+        "total_series_a": "9억 3,500만 달러",
+        "valuation": "50억 달러+",
+        "product": "아폴로(Apollo) 휴머노이드 로봇"
+      }
+    },
+    "industrial_ai_robots": {
+      "Rhoda AI (로다 AI)": {
+        "funding": "4억 5,000만 달러 (2026년 3월)",
+        "approach": "인터넷 비디오 아카이브 기반 학습 — 마인드로보틱스와 대조적"
+      },
+      "Neura Robotics (뉴라 로보틱스)": {
+        "target_raise": "12억 달러",
+        "previous_funding": "1억 2,300만 달러 (2025)"
+      }
+    },
+    "mind_robotics_differentiation": "비휴머노이드 산업 특화 설계 + 실제 공장 데이터(Captured Distribution) 학습 vs 경쟁사들의 시뮬레이션/인터넷 영상 학습"
+  },
+  "korean_angle": "한국 제조업(현대차·삼성·LG)의 공장 자동화 트렌드와 직결되는 뉴스. 현대차는 보스턴다이나믹스(아틀라스)를 보유하고 있어 직접적 경쟁 구도이며, 삼성은 레인보우로보틱스(지분 35%) 통해 협동로봇 전략 추진 중. 한국은 제조업 근로자 1만 명당 로봇 1,012대로 세계 1위 로봇 밀도를 자랑하며, 마인드로보틱스의 '실용 산업 로봇' 접근법은 한국 제조업체의 자동화 전략에 시사점을 준다. 정부의 '제4차 지능형 로봇 기본계획(2024-2028)'에 따라 2030년까지 공공·민간 합산 30조 원 투자, 산업·사회 분야 100만 대 로봇 배포 목표. 리비안의 스핀아웃 전략(마인드로보틱스, Also Inc.)은 한국 대기업의 로봇 사업 분사 전략과 비교할 수 있는 참고 사례.",
+  "related_context": {
+    "rivian_background": "리비안은 2009년 설립된 전기차 제조사. R1T 전기 픽업트럭, R1S SUV 생산. 아마존 배송 밴 계약. 일리노이주 노멀(Normal) 공장에서 생산. 2021년 나스닥 상장. 마인드로보틱스는 두 번째 스핀아웃(첫 번째: Also Inc., 마이크로모빌리티).",
+    "figure_02_bmw_lessons": "Figure 02가 BMW 스파르탄버그 공장에서 11개월 근무 후 퇴역. 1,250시간+ 작동, 30,000대 X3 생산 기여, 90,000개 금속 부품 로딩, 99% 정확도. 그러나 긁힘·오염 등 산업 환경의 혹독함 노출. 팔뚝(forearm)이 최다 고장 부위로 Figure 03 설계에 반영. 마인드로보틱스가 비휴머노이드를 선택한 이유의 실증 사례.",
+    "market_trend": "로봇 스타트업 투자 급증 — 2025년 투자액 60억 달러 돌파. AI 산업용 로봇 시장 CAGR 24.69%. 제조업 인력 부족이 글로벌 트렌드로 로봇 수요 견인. a16z는 '로봇공학이 컴파운딩 단계에 진입'했다고 평가."
+  }
+}

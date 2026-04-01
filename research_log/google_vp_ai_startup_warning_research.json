@@ -1,0 +1,254 @@
+{
+  "research_topic": "Google VP warns that two types of AI startups may not survive",
+  "research_date": "2026-02-22",
+  "researcher": "Claude Code Research Agent",
+
+  "two_types_of_startups": {
+    "type_1": {
+      "name": "LLM 래퍼(LLM Wrappers)",
+      "definition": "기존 대규모 언어 모델(클로드, GPT, 제미나이 등)을 감싸고, 그 위에 제품이나 UX 레이어를 씌워 특정 문제를 해결하는 스타트업",
+      "risk_reason": "백엔드 모델에 모든 작업을 의존하면서 사실상 모델을 화이트라벨링하는 형태로, 기반 모델이 스마트해지고 기능이 확장됨에 따라 래퍼가 제공하던 차별화 가치가 빠르게 소멸",
+      "success_examples": ["커서(Cursor) - GPT 기반 코딩 어시스턴트", "하비 AI(Harvey AI) - 법률 AI 어시스턴트"],
+      "survival_condition": "수평적 차별화 또는 특정 버티컬 시장에 특화된 깊고 넓은 해자(moat)를 구축해야 함"
+    },
+    "type_2": {
+      "name": "AI 어그리게이터(AI Aggregators)",
+      "definition": "여러 LLM을 하나의 인터페이스나 API 레이어로 집계하여, 쿼리를 여러 모델에 라우팅하고 모니터링·거버넌스·평가 도구를 포함한 오케스트레이션 레이어를 제공하는 스타트업",
+      "risk_reason": "모델 제공업체(오픈AI, 구글, MS 등)가 직접 엔터프라이즈 기능을 확장하면서 중간자 역할이 불필요해지는 마진 압박에 직면. 애저 AI, 아마존 베드락 등이 멀티모델 접근을 표준화",
+      "historical_parallel": "2000년대 후반~2010년대 초반 클라우드 컴퓨팅 초기, AWS 인프라를 재판매하던 스타트업들이 아마존이 직접 엔터프라이즈 도구를 구축하면서 대부분 시장에서 퇴출된 것과 유사"
+    }
+  },
+
+  "key_facts": {
+    "speaker": "대런 모리(Darren Mowry)",
+    "speaker_title": "구글 클라우드 글로벌 스타트업 담당 부사장(VP)",
+    "speaker_scope": "구글 클라우드, 딥마인드, 알파벳 전반의 글로벌 스타트업 조직 총괄",
+    "media": "테크크런치(TechCrunch) 에퀴티(Equity) 팟캐스트",
+    "reporter": "레베카 벨란(Rebecca Bellan)",
+    "publication_date": "2026-02-21",
+    "metaphor_used": "'체크 엔진 라이트(check engine light)' - 스타트업에 위기 경고등이 켜졌다는 비유",
+    "bullish_areas": "바이브 코딩(vibe coding)과 개발자 플랫폼에 대해 낙관적 전망. 2025년 레플릿(Replit), 러버블(Lovable), 커서(Cursor) 등이 기록적인 투자·고객 성과를 달성 (모두 구글 클라우드 고객)"
+  },
+
+  "quotes": [
+    {
+      "speaker": "대런 모리(Darren Mowry)",
+      "title": "구글 클라우드 글로벌 스타트업 담당 VP",
+      "quote_en": "If you're really just counting on the back-end model to do all the work and you're almost white-labeling that model, the industry doesn't have a lot of patience for that anymore.",
+      "quote_kr": "정말로 백엔드 모델이 모든 일을 하도록 의존하고, 사실상 그 모델을 화이트라벨링하고 있다면, 업계는 더 이상 그런 것에 인내심이 없다.",
+      "context": "LLM 래퍼 스타트업에 대한 경고"
+    },
+    {
+      "speaker": "대런 모리(Darren Mowry)",
+      "title": "구글 클라우드 글로벌 스타트업 담당 VP",
+      "quote_en": "Stay out of the aggregator business.",
+      "quote_kr": "어그리게이터 사업에서 손을 떼라.",
+      "context": "AI 어그리게이터 스타트업에 대한 직접적 경고"
+    },
+    {
+      "speaker": "대런 모리(Darren Mowry)",
+      "title": "구글 클라우드 글로벌 스타트업 담당 VP",
+      "quote_en": "[Startups need] deep, wide moats that are either horizontally differentiated or something really specific to a vertical market [to] progress and grow.",
+      "quote_kr": "[스타트업은] 수평적으로 차별화되거나 특정 버티컬 시장에 정말 특화된 깊고 넓은 해자(moat)를 가져야 [성장하고 발전할 수 있다].",
+      "context": "AI 스타트업 생존 조건"
+    }
+  ],
+
+  "numerical_data": {
+    "global_ai_funding_2025": {
+      "total": "2,023억 달러(약 293조 3,350억 원)",
+      "yoy_growth": "전년 대비 75% 이상 증가 (2024년 1,140억 달러 대비)",
+      "source": "Crunchbase"
+    },
+    "ai_share_of_global_vc": {
+      "2025": "글로벌 전체 펀딩의 약 50%",
+      "2024": "34%",
+      "2026_projection": "전체 VC 펀딩의 33%",
+      "source": "Crunchbase"
+    },
+    "global_vc_total_2025": {
+      "amount": "4,250억 달러(약 616조 2,500억 원)",
+      "deals": "24,000건 이상",
+      "yoy_growth": "전년 대비 30% 증가",
+      "source": "Crunchbase"
+    },
+    "megaround_share": {
+      "value": "AI 펀딩의 58%가 5억 달러 이상 메가라운드",
+      "source": "Crunchbase"
+    },
+    "foundation_model_share": {
+      "value": "글로벌 AI 펀딩의 40%를 파운데이션 모델 기업이 차지",
+      "source": "Crunchbase"
+    },
+    "top3_ai_companies_2025_funding": {
+      "total": "863억 달러(약 125조 1,350억 원)",
+      "share": "전체 AI 펀딩의 38%",
+      "companies": "오픈AI, 앤트로픽, xAI",
+      "source": "Crunchbase"
+    },
+    "openai_valuation": "5,000억 달러(약 725조 원)",
+    "anthropic_valuation": "1,830억 달러(약 265조 3,500억 원)",
+    "ai_acquisitions_2025": {
+      "count": "782건",
+      "comparison": "2024년 대비 1.5배 이상",
+      "source": "CB Insights"
+    },
+    "series_a_shutdown_increase": {
+      "value": "시리즈 A 폐업 건수 전년 대비 2.5배 증가",
+      "source": "SimpleClosure 2025 State of Startup Shutdowns"
+    },
+    "ai_startup_failure_prediction": {
+      "value": "AI 스타트업의 최대 99%가 2026년까지 폐업 또는 인수될 것으로 예상",
+      "source": "업계 분석가 다수"
+    },
+    "wrapper_disappearance_prediction": {
+      "value": "AI 래퍼 스타트업의 80%가 2026년까지 사라질 것으로 예상",
+      "source": "업계 분석"
+    },
+    "global_llm_market": {
+      "2025": "12.8억 달러(약 1조 8,560억 원)",
+      "2034_projection": "59.4억 달러(약 8조 6,130억 원)",
+      "cagr": "34.8%",
+      "source": "ForInsights Consultancy"
+    },
+    "korean_ai_government_budget": {
+      "llm_project": "2,139억 원 (독자 AI 파운데이션 모델 개발 프로젝트)",
+      "supplementary_budget": "2,000억 원 이상 (2025년 1차 추경, GPU 임차 비용 중심)",
+      "source": "한국 정부"
+    },
+    "korean_llm_market_projection": {
+      "value": "2027년까지 연간 1조 원 규모",
+      "source": "업계 전망"
+    },
+    "notable_failed_startups": {
+      "builder_ai": {
+        "valuation": "13억 달러(약 1조 8,850억 원) 이상",
+        "raised": "4억 4,500만 달러(약 6,452억 원)",
+        "backers": "마이크로소프트, 카타르투자청",
+        "status": "파산 절차 진행"
+      },
+      "inflection_ai": {
+        "raised": "15억 달러(약 2조 1,750억 원)",
+        "status": "매출 미미, 사실상 붕괴"
+      },
+      "ghost_autonomy": {
+        "raised": "2억 2,000만 달러(약 3,190억 원)",
+        "status": "2024년 폐업"
+      }
+    }
+  },
+
+  "korean_implications": {
+    "overview": "한국 AI 스타트업 생태계에도 LLM 래퍼형 기업이 다수 존재하며, 글로벌 트렌드와 동일한 구조적 위기에 직면",
+    "case_study_wrtn": {
+      "company": "뤼튼(Wrtn Technologies)",
+      "description": "오픈AI, 앤트로픽, 구글의 모델을 API로 활용하고 검색·문서·캐릭터 챗 등 UX를 덧씌운 전형적인 래퍼/포털형 서비스",
+      "crisis": "사용자 증가에 비례해 API 비용 급증, 지드래곤 광고 등 대규모 마케팅 비용까지 가세하여 'MAU 폭발하지만 손익은 악화'되는 역설적 구조",
+      "annual_deficit": "연간 200억 원대 적자",
+      "restructuring": "대규모 권고사직 단행",
+      "pivot": "2025년 9월 사내독립기업(CIC) '뤼튼 AX' 설립, B2B AI 전환(AX) 사업으로 전환 시도"
+    },
+    "korean_llm_ecosystem": {
+      "upstage": "업스테이지 - 자체 경량 LLM 'SOLAR' 개발, B2B 시장 특화로 유니콘 진입 가시권. 국가대표 AI 프로젝트 5개 팀 중 유일한 스타트업. 1,000억 원 규모 투자 유치",
+      "kakao": "카카오 - 자체 LLM '카나나(Kanana)' 개발, 오픈소스로 공개. 2.1B~8B 모델 배포",
+      "hardware_shift": "2025년 결산에서 '플랫폼 지고 팹리스 떴다' - 리벨리온, 퓨리오사AI 등 AI 반도체 스타트업이 유니콘 등극"
+    },
+    "key_takeaway": "한국 AI 스타트업 시장도 '빠른 모방'에서 '독자적 혁신'으로의 전환이 필수. 래퍼형 모델은 수익 구조가 취약하므로, 자체 모델 개발(업스테이지 방식) 또는 특화 버티컬 진출(의료·법률·금융)이 생존 전략",
+    "market_context": {
+      "vc_quote": "'2025년은 파티 후 청구서를 받은 해'라는 VC 평가",
+      "2026_outlook": "2026년은 '증명'의 해 - 단순 생존이 아닌 실질적 비즈니스 모델 입증 요구",
+      "investment_trend": "2026년 1월 한국 스타트업 투자 통계 기준, 현실적 밸류에이션 재조정 진행 중"
+    }
+  },
+
+  "counterarguments": [
+    {
+      "argument": "성공한 래퍼 기업도 존재",
+      "detail": "커서(Cursor)와 하비 AI(Harvey AI)는 LLM 래퍼이지만 깊은 도메인 전문성과 차별화된 UX로 성공. 핵심은 '래퍼 자체'가 문제가 아니라 '얕은 래퍼'가 문제",
+      "source": "대런 모리 발언"
+    },
+    {
+      "argument": "바이브 코딩·개발자 플랫폼은 성장 중",
+      "detail": "레플릿(Replit), 러버블(Lovable), 커서(Cursor) 등 개발자 도구 스타트업은 2025년 기록적 성과. 모리는 이 분야에 대해 낙관적",
+      "source": "대런 모리 발언"
+    },
+    {
+      "argument": "버티컬 특화 AI의 기회",
+      "detail": "의료·법률·금융·에너지·물류 등 특정 산업에 특화된 AI 기업은 독점적 데이터와 깊은 도메인 전문성으로 생존 가능. 엔터프라이즈 워크플로우에 깊이 통합된 기업이 유리",
+      "source": "업계 전반적 전망"
+    },
+    {
+      "argument": "한국 시장의 특수성",
+      "detail": "한국어 특화 모델의 필요성, 규제 환경의 차이, 정부 2,139억 원 규모 AI 투자 등으로 단순한 글로벌 패턴 적용은 제한적. 업스테이지의 SOLAR처럼 한국어 특화 자체 모델 개발이 차별화 전략이 될 수 있음",
+      "source": "한국 AI 시장 분석"
+    },
+    {
+      "argument": "구글의 이해관계 충돌 가능성",
+      "detail": "구글은 자체 AI 플랫폼(제미나이, 구글 클라우드 등) 확장에 이해관계가 있으므로, 래퍼·어그리게이터에 대한 경고가 자사 플랫폼으로의 고객 유입을 유도하려는 의도일 수 있다는 시각",
+      "source": "비평적 관점"
+    }
+  ],
+
+  "source_urls": [
+    {
+      "title": "Google VP warns that two types of AI startups may not survive (TechCrunch 원문)",
+      "url": "https://techcrunch.com/2026/02/21/google-vp-warns-that-two-types-of-ai-startups-may-not-survive/"
+    },
+    {
+      "title": "Google Cloud's VP for startups on reading your 'check engine light' before it's too late (TechCrunch Equity 팟캐스트)",
+      "url": "https://techcrunch.com/podcast/google-clouds-vp-for-startups-on-reading-your-check-engine-light-before-its-too-late/"
+    },
+    {
+      "title": "Google Cloud VP Flags Two AI Startup Models as Doomed (MLQ.ai)",
+      "url": "https://mlq.ai/news/google-cloud-vp-flags-two-ai-startup-models-as-doomed/"
+    },
+    {
+      "title": "Google VP Warns LLM Wrappers & AI Aggregators Face Significant Challenges (IndexBox)",
+      "url": "https://www.indexbox.io/blog/google-vp-warns-llm-wrappers-ai-aggregators-face-significant-challenges/"
+    },
+    {
+      "title": "6 Charts That Show The Big AI Funding Trends Of 2025 (Crunchbase)",
+      "url": "https://news.crunchbase.com/ai/big-funding-trends-charts-eoy-2025/"
+    },
+    {
+      "title": "Global Venture Funding In 2025 Surged As Startup Deals And Valuations Set All-Time Records (Crunchbase)",
+      "url": "https://news.crunchbase.com/venture/funding-data-third-largest-year-2025/"
+    },
+    {
+      "title": "State of Startup Shutdowns 2025 (SimpleClosure)",
+      "url": "https://simpleclosure.com/blog/posts/state-of-startup-shutdowns-2025/"
+    },
+    {
+      "title": "The AI Wrapper Problem: Why 80% of AI Startups Will Disappear by 2026 (Medium)",
+      "url": "https://medium.com/@Binoykumarbalan/the-ai-wrapper-problem-why-80-of-ai-startups-will-disappear-by-2026-6b4a873b0ad3"
+    },
+    {
+      "title": "뤼튼 대규모 권고사직 (시사저널e)",
+      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=403331"
+    },
+    {
+      "title": "2025 결산: 플랫폼 지고 팹리스 떴다 (벤처스퀘어)",
+      "url": "https://www.venturesquare.net/1029915"
+    },
+    {
+      "title": "업스테이지 1000억원 규모 투자 유치 (CIO)",
+      "url": "https://www.cio.com/article/3519383/"
+    },
+    {
+      "title": "LLM 시장 규모 및 전망 (ForInsights Consultancy)",
+      "url": "https://www.forinsightsconsultancy.com/ko/보고서/대규모-언어-모델-LLM-시장"
+    },
+    {
+      "title": "한국 주요 기업 오픈소스 LLM 공개 현황 (공개SW 포털)",
+      "url": "https://www.oss.kr/oss_guide/show/9246eca5-f639-484c-be09-797d76fc9582"
+    },
+    {
+      "title": "AI Startup Funding Trends 2026 (Qubit Capital)",
+      "url": "https://qubit.capital/blog/ai-startup-fundraising-trends"
+    },
+    {
+      "title": "Top AI Startups That Shut Down in 2025 (TechStartups)",
+      "url": "https://techstartups.com/2025/12/09/top-ai-startups-that-shut-down-in-2025-what-founders-can-learn/"
+    }
+  ]
+}

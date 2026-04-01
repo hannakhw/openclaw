@@ -1,0 +1,63 @@
+{
+  "title": "SaaSpocalypse, AI가 SaaS를 집어삼키다: 투자 트렌드 대전환",
+  "slug": "saaspocalypse-ai-swallows-saas-investment-trend-shift",
+  "date": "2026-03-02",
+  "category": "소프트웨어",
+  "tags": [
+    "SaaS",
+    "AI",
+    "SaaSpocalypse",
+    "벤처투자",
+    "AI에이전트",
+    "세일즈포스",
+    "데이터브릭스",
+    "VC투자",
+    "소프트웨어밸류에이션",
+    "AI인프라",
+    "B2BSaaS"
+  ],
+  "요약": "2026년 초 'SaaSpocalypse'로 불리는 소프트웨어 주식 대폭락이 발생해 3일 만에 2,850억 달러의 시가총액이 증발했다. AI 코딩 에이전트가 소프트웨어 개발 진입장벽을 낮추고, AI 에이전트가 좌석 기반 과금 모델을 위협하면서 VC 투자 자금이 전통 SaaS에서 AI 네이티브 기업으로 급격히 재배치되고 있다. 한국 B2B SaaS 스타트업도 독자 데이터와 도메인 전문성 기반의 차별화 전략이 시급하다.",
+  "sources": [
+    {
+      "title": "SaaS in, SaaS out: Here's what's driving the SaaSpocalypse (TechCrunch)",
+      "url": "https://techcrunch.com/2026/03/01/saas-in-saas-out-heres-whats-driving-the-saaspocalypse/"
+    },
+    {
+      "title": "Investors spill what they aren't looking for anymore in AI SaaS companies (TechCrunch)",
+      "url": "https://techcrunch.com/2026/03/01/investors-spill-what-they-arent-looking-for-anymore-in-ai-saas-companies/"
+    },
+    {
+      "title": "Salesforce CEO Marc Benioff: This isn't our first SaaSpocalypse (TechCrunch)",
+      "url": "https://techcrunch.com/2026/02/25/salesforce-ceo-marc-benioff-this-isnt-our-first-saaspocalypse/"
+    },
+    {
+      "title": "Databricks CEO says SaaS isn't dead, but AI will soon make it irrelevant (TechCrunch)",
+      "url": "https://techcrunch.com/2026/02/09/databricks-ceo-says-saas-isnt-dead-but-ai-will-soon-make-it-irrelevant/"
+    },
+    {
+      "title": "SaaSpocalypse 2026: Why Wall Street is Slashing Software Valuations (FinancialContent/MarketMinute)",
+      "url": "https://markets.financialcontent.com/stocks/article/marketminute-2026-2-11-saaspocalypse-2026-why-wall-street-is-slashing-software-valuations-and-turning-cautious-on-debt"
+    },
+    {
+      "title": "SaaS is dying as a business category (Calcalist/Ctech)",
+      "url": "https://www.calcalistech.com/ctechnews/article/hjlvyl7lze"
+    },
+    {
+      "title": "Global VC Investment Surged In January 2026 (Crunchbase)",
+      "url": "https://news.crunchbase.com/ai/global-vc-investment-surged-us-ai-dominated-january-2026/"
+    },
+    {
+      "title": "SaaS meets AI agents: Transforming budgets, customer experience, and workforce dynamics (Deloitte)",
+      "url": "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/saas-ai-agents.html"
+    },
+    {
+      "title": "Why SaaS Stocks Have Dropped - What It Signals for Software's Next Chapter (Bain & Company)",
+      "url": "https://www.bain.com/insights/why-saas-stocks-have-dropped-and-what-it-signals-for-softwares-next-chapter/"
+    },
+    {
+      "title": "Korea's Startup Investment Rebounds on AI, Energy, and Deep-Tech (KoreaTechDesk)",
+      "url": "https://koreatechdesk.com/korea-startup-investment-january-2026-ai-deep-tech"
+    }
+  ],
+  "merged_article_ids": ["5750ca130431", "2e4e6735f35e"]
+}
